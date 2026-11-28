@@ -8,7 +8,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.jardin-elevages
-version: 0.2.0
+version: 0.2.1
 date: 2026-11-28
 title:
   fr: "Jardin et petits élevages"

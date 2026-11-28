@@ -7,14 +7,14 @@ tags: [verger, botanique, figuier, fruits sauvages, lutte biologique]
 ---
 
 ## figue-blastophage · single
-Dans le Midi, la figue des variétés « primitives » a besoin d'un petit insecte, le blastophage. Quel est son rôle ?
+Certaines variétés de figuier, dites de type « Smyrne », ne gardent leurs figues que si un petit insecte, le blastophage, les a visitées. Quel est son rôle ?
 
 - [x] Il transporte le pollen du caprifiguier, un figuier « sauvage » aux fruits immangeables, jusqu'aux fleurs cachées à l'intérieur des figues
 - [ ] Il perce la peau des figues pour les faire mûrir plus vite
 - [ ] Il protège le figuier des pucerons
 - [ ] Il dissémine les graines en mangeant les figues
 
-> La figue est un faux fruit : une urne charnue, ouverte par un petit orifice, l'ostiole, et tapissée de centaines de minuscules fleurs. Le blastophage femelle pond dans les figues du caprifiguier ; ses petits en sortent couverts de pollen. Dans les figues domestiques, il ne peut pas pondre. La plupart des variétés cultivées dans le Nord se passent de lui : leurs figues se développent sans fécondation.
+> La figue est un faux fruit : une urne charnue, ouverte par un petit orifice, l'ostiole, et tapissée de centaines de minuscules fleurs. Le blastophage femelle pond dans les figues du caprifiguier ; ses petits en sortent couverts de pollen. Dans les figues domestiques, il ne peut pas pondre. Les figuiers « communs », la grande majorité des variétés de nos jardins, se passent de lui : leurs figues se développent sans fécondation. C'est heureux dans le Nord, où l'insecte est absent.
 
 ## bifere · single
 Un figuier « bifère » donne deux récoltes. D'où viennent les premières figues, les « figues-fleurs » de juillet ?
@@ -62,12 +62,12 @@ Pour avoir des fruits, lesquelles de ces plantes demandent un pied mâle et un p
 ## glands · single
 Peut-on manger des glands ?
 
-- [x] Oui, surtout les glands doux de certains chênes verts, comme le chêne ballote d'Espagne ; les autres demandent de longs lavages pour enlever leur amertume
+- [x] Oui, surtout les glands doux des chênes verts de la péninsule Ibérique, comme le chêne ballote ; les autres demandent de longs lavages pour enlever leur amertume
 - [ ] Non, tous les glands sont toxiques pour l'homme
 - [ ] Oui, ceux de tous les chênes, crus, sans préparation
-- [ ] Seulement ceux du chêne-liège
+- [ ] Seulement ceux du chêne pédonculé, le chêne de nos forêts
 
-> Les glands contiennent des tanins, amers et astringents, en quantité très variable selon l'espèce et l'arbre. Le chêne ballote (*Quercus rotundifolia*) est l'arbre des *dehesas* d'Espagne, prairies boisées où pâturent les porcs ibériques. Des projets relancent aujourd'hui des filières de farine de gland, par exemple dans les Pyrénées-Orientales.
+> Les glands contiennent des tanins, amers et astringents, en quantité très variable selon l'espèce et l'arbre. Le chêne ballote (*Quercus rotundifolia*) domine, avec le chêne-liège, les *dehesas* d'Espagne et les *montados* du Portugal, prairies boisées où pâturent les porcs ibériques. Au Portugal, la *bolota* se mange encore (farine, pain, liqueur) ; les glands du chêne-liège, moins doux, servent surtout à nourrir les porcs. Des projets relancent aujourd'hui des filières de farine de gland, par exemple dans les Pyrénées-Orientales.
 
 ## marrons · single
 Peut-on manger les marrons tombés d'un marronnier d'Inde ?
@@ -91,14 +91,14 @@ Lesquels de ces fruits sauvages sont comestibles, au moins après préparation ?
 > Les cornouilles se mangent crues ou en confiture ; des variétés à gros fruits ont été sélectionnées en Europe de l'Est. Les baies de sureau noir crues peuvent donner des troubles digestifs : on les cuit en confiture ou en coulis. Le cornouiller sanguin a des fruits amers, non comestibles. Le fusain, aux jolis fruits roses et orange, est toxique. On peut ajouter à la liste nèfles blettes, cénelles d'aubépine, cormes, sorbes, arbouses, argouses, mûres et épine-vinette.
 
 ## cynips · single
-Le cynips du châtaignier, petite guêpe venue de Chine, provoque des galles qui font chuter la récolte. Depuis 2010, on lâche en France un autre petit insecte, *Torymus sinensis*. Pourquoi ?
+Le cynips du châtaignier, petite guêpe venue de Chine, provoque des galles qui font chuter la récolte. À partir de 2010, on a lâché en France un autre petit insecte, *Torymus sinensis*. Ces lâchers sont aujourd'hui terminés. Pourquoi ?
 
-- [x] C'est son parasite naturel : ses larves se développent dans les galles et tuent celles du cynips ; une fois installé, il régule le ravageur sans traitement
-- [ ] Il mange les feuilles atteintes, ce qui oblige l'arbre à repousser
-- [ ] Il pollinise les fleurs du châtaignier à la place des abeilles
-- [ ] C'est un insecte stérile qui empêche le cynips de se reproduire
+- [x] Parce qu'ils ont réussi : le *Torymus*, parasite naturel du cynips, s'est installé et se maintient seul ; ses larves se développent dans les galles et tuent celles du cynips, régulé sans traitement
+- [ ] Parce que le cynips a été éradiqué par des insecticides
+- [ ] Parce que le *Torymus* s'est révélé inefficace
+- [ ] Parce que les châtaigniers sont devenus résistants par sélection
 
-> C'est la lutte biologique « classique » : introduire l'ennemi naturel d'un ravageur venu d'ailleurs. Le cynips peut faire perdre 60 à 80 % de la récolte, et prive aussi les abeilles de la floraison du châtaignier. Après une phase où le *Torymus* se multiplie, les deux populations baissent ensemble : un équilibre s'installe, sans éradication.
+> C'est la lutte biologique « classique » : introduire l'ennemi naturel d'un ravageur venu d'ailleurs. Le cynips peut faire perdre 60 à 80 % de la récolte, et prive aussi les abeilles de la floraison du châtaignier. Après une phase où le *Torymus* s'est multiplié, les deux populations ont baissé ensemble : un équilibre s'est installé, sans éradication, et l'insecte a colonisé de lui-même les châtaigneraies bien au-delà des sites de lâcher.
 
 ## carat · numeric
 Le carat des pierres précieuses vient du nom de la graine du caroubier, arbre méditerranéen. Combien pèse un carat, en grammes ?

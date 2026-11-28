@@ -79,12 +79,12 @@ L'oponce, ou figuier de Barbarie, peut vivre dehors dans bien des régions de Fr
 ## grenadier · single
 Vous habitez hors de la zone traditionnelle du grenadier. Comment mettre les chances de votre côté ?
 
-- [x] Choisir des variétés précoces venues d'Asie centrale, plus résistantes au froid, et les abriter des vents d'hiver
+- [x] Choisir avant tout une variété précoce, dont les fruits mûrissent avant l'hiver ; celles d'Asie centrale résistent en plus mieux au froid
+- [ ] Choisir les variétés les plus tardives, qui ont plus de temps pour mûrir
 - [ ] Le planter en plein vent, pour l'endurcir
 - [ ] Le tailler au ras du sol chaque automne
-- [ ] Choisir les variétés les plus tardives, pour éviter les gelées de printemps
 
-> Des variétés du Turkménistan ou de Russie (« Kazake », « Salavatski »…) supportent mieux le froid. Un grenadier bien installé peut geler jusqu'au sol, repartir de ses racines et refructifier. Mais la saison chaude doit être assez longue pour mûrir les fruits : d'où l'intérêt des variétés précoces.
+> Hors du Midi, l'arbre lui-même risque peu de geler, surtout avec des variétés du Turkménistan ou de Russie (« Kazake », « Salavatski »…) ; et même gelé jusqu'au sol, un grenadier installé repart de ses racines. Le vrai problème est la maturité : les fruits d'une variété tardive n'ont pas le temps de mûrir avant le froid. D'où les variétés précoces (« Sverkhrannyi », « Sogdiana »…), un mur ensoleillé et un abri contre les vents d'hiver.
 
 ## avocatier · single
 Quel avocatier a le plus de chances de passer l'hiver dans les régions françaises les plus fraîches où on le tente ?
@@ -99,9 +99,9 @@ Quel avocatier a le plus de chances de passer l'hiver dans les régions françai
 ## bananier · single
 Peut-on cultiver un bananier en pleine terre en France pour en manger les bananes ?
 
-- [x] Non, sauf rares sites abrités : le bananier dessert (Cavendish) est tropical ; le bananier du Japon (*Musa basjoo*), lui, repart de sa souche après des hivers rudes, mais ses fruits ne se mangent pas
-- [ ] Oui, partout, s'il est planté au soleil
-- [ ] Oui, le bananier du Japon donne les meilleures bananes
-- [ ] Non, car les bananiers ne supportent pas la lumière d'Europe
+- [x] Oui, avec des variétés choisies (« Himalayan Fruit », « Himalayan Mountain », « Dajiao »…), dont la souche supporte environ −8 à −10 °C et qui peuvent fructifier dehors dans bien des régions ; le choix s'élargit sur les côtes et en région méditerranéenne
+- [ ] Non, car les bananiers ne supportent pas les climats européens
+- [ ] Oui, partout et sans protection, avec la banane Cavendish du commerce
+- [ ] Oui, le bananier du Japon (*Musa basjoo*) donne les meilleures bananes
 
-> Le bananier du Japon perd ses feuilles dès les premières gelées, mais sa souche, paillée, supporte de fortes gelées : il apporte une allure tropicale au jardin. Ses petits fruits sont pleins de graines dures. Les bananes du commerce viennent de variétés parthénocarpiques, sans graines, multipliées par rejets.
+> Ces variétés demandent un sol bien drainé, un plant bien développé et une protection hivernale de la souche ; la récolte n'est pas garantie, car le régime met de longs mois à mûrir. Là où il gèle rarement, des variétés comme « Dwarf Namwah », « Orinoco » ou « Ice Cream » deviennent possibles. La Cavendish du commerce reste une plante tropicale. Le bananier du Japon, très rustique, donne de petits fruits pleins de graines dures, immangeables : il est surtout décoratif.

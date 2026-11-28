@@ -24,7 +24,7 @@ Noah, othello, isabelle, jacquez, clinton, herbemont : ces six cépages ont ét�
 - [ ] D'anciens cépages grecs introduits par les Romains
 - [ ] Des cépages trop sensibles au mildiou
 
-> Ils résistent naturellement au phylloxéra et en partie aux maladies, ce qui explique leur succès dans les années 1920 : ils couvraient alors une part importante du vignoble. On leur reprochait un goût « foxé » et, sans preuve solide, un excès de méthanol. L'interdiction est passée dans le droit européen et y figure toujours (règlement de 2013), malgré des demandes répétées de la lever. On les trouve encore en treille, dans les Cévennes notamment.
+> Ils résistent naturellement au phylloxéra et en partie aux maladies, ce qui explique leur succès dans les années 1920 : ils couvraient alors une part importante du vignoble. On leur reprochait un goût « foxé » et, sans preuve solide, un excès de méthanol. L'interdiction est passée dans le droit européen et y figure toujours (règlement de 2013), malgré des demandes répétées de la lever. On les trouve encore en treille, dans les Cévennes notamment. Bien d'autres hybrides producteurs directs, comme l'oberlin, le couderc, le seibel, le baco ou le villard, n'ont jamais été interdits.
 
 ## mildiou-oidium · single
 Contre quelle maladie de la vigne utilise-t-on traditionnellement la bouillie bordelaise, à base de sulfate de cuivre et de chaux ?
@@ -104,4 +104,4 @@ Vous voulez une treille de raisin de table, au jardin, sans traiter ou presque. 
 - [ ] Un plant obtenu par semis de pépins de raisin du commerce
 - [ ] Un cépage tardif du Midi, quelle que soit la région
 
-> Le muscat bleu, obtenu en Suisse, donne de beaux raisins noirs parfumés et résiste bien aux maladies : c'est un classique des jardins. Un pépin semé donne une vigne différente de ses parents, rarement intéressante. Dans le Nord, on choisit une variété précoce, et un mur ensoleillé.
+> Le muscat bleu, obtenu par Garnier en Suisse, donne de beaux raisins noirs parfumés et résiste bien aux maladies : c'est un bon exemple, mais il en existe d'autres pour le jardin amateur, comme Angela ou les variétés de la gamme Ampelia, créées par l'INRA (Perdin, Aladin, Candin, Amandin). Un pépin semé donne une vigne différente de ses parents, rarement intéressante. Dans le Nord, on choisit une variété précoce, et un mur ensoleillé.
