@@ -6,5 +6,5 @@
 - **Jambons secs** : Parme (sel seul, au moins un an), Bayonne, serrano, ibérico. **Jambon de Paris** : cuit.
 - **Fumage** à froid (sous 30 °C, sans cuire : saumon, lard, Morteau) ou à chaud (cuit en même temps).
 - **Confit, rillettes** : cuits et couverts de graisse.
-- **Andouille** (Vire, Guémené) froide en tranches ; **andouillette** chaude, grillée.
+- **Andouille** (définition du dictionnaire) : boyau de porc rempli de tripes, de viande et de lard hachés (Jargeau : ≈ 60 % de viande, mangée chaude, grillée) ; Guémené et Vire, surtout de tripes, fumées, froides en tranches. **Andouillette** : tripes seulement, grillée ou poêlée.
 - **Muscles entiers** séchés : coppa, lonzo, bresaola.
