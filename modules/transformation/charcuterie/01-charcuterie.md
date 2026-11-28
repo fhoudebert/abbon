@@ -99,12 +99,12 @@ Comment se conservaient, avant le réfrigérateur, le confit de canard ou les ri
 ## andouille · single
 Quelle est la différence entre une andouille et une andouillette ?
 
-- [x] L'andouille (Vire, Guémené) est faite de boyaux et d'estomac de porc, fumée et cuite, et se mange froide en tranches ; l'andouillette se mange chaude, grillée ou poêlée
-- [ ] L'andouillette est une petite andouille, sinon identique
+- [x] L'andouille est un boyau de porc rempli de tripes, de viande et de lard de porc, hachés et assaisonnés ; l'andouillette, plus petite, n'est faite que de tripes
+- [ ] L'andouillette est une petite andouille, de même composition
 - [ ] L'andouille est faite de bœuf, l'andouillette de porc
-- [ ] L'andouille est crue, l'andouillette séchée
+- [ ] Toutes les andouilles se mangent froides en tranches, toutes les andouillettes chaudes
 
-> Les tranches de l'andouille de Guémené montrent des cercles concentriques, les boyaux enfilés les uns dans les autres ; celle de Vire a une coupe irrégulière. L'andouillette de Troyes ou de Lyon est faite de chaudins (gros intestin) ou de fraise de veau, coupés en lanières.
+> C'est la définition traditionnelle du dictionnaire (Trésor de la langue française). L'andouille de Jargeau, dans le Loiret, en est un bon exemple : environ 60 % de viande de porc pour 40 % de tripes, cuite au bouillon et mangée chaude, grillée. Certaines spécialités régionales s'en écartent, comme les célèbres andouilles de Guémené et de Vire, faites surtout de tripes, fumées et mangées froides en tranches. L'andouillette (Troyes, Lyon) se grille ou se poêle. Bien des charcutiers artisans font leur propre andouille, selon leur recette régionale.
 
 ## muscles-entiers · single
 La coppa, le lonzo ou la bresaola se distinguent du saucisson parce que :

@@ -12,9 +12,9 @@
 | Yuzu | −10 à −12 °C | agrume le plus rustique à fruits comestibles |
 | Feijoa | −10 à −12 °C | « goyavier du Brésil », fruits en novembre |
 | Oponce | variable | sol drainant, pas d'humidité l'hiver |
-| Grenadier | variable | variétés précoces d'Asie centrale |
+| Grenadier | variable | variétés précoces (fruits mûrs avant l'hiver) |
 | Avocatier | quelques degrés sous zéro | groupe mexicain, feuilles anisées |
-| Bananier du Japon | souche très rustique | fruits immangeables ; la banane dessert est tropicale |
+| Bananiers « Himalayan », « Dajiao » | souche vers −8 à −10 °C | fruits possibles avec protection ; plus de choix sur les côtes |
 
 ## Zones de rusticité (USDA)
 
@@ -33,7 +33,7 @@
 
 ## Cueillette et protection
 
-- Glands doux : chêne ballote. **Marron d'Inde** : toxique ; le marron comestible est une châtaigne non cloisonnée.
+- Glands doux : chêne ballote (dehesas et montados ; *bolota* au Portugal) ; chêne-liège, moins doux, surtout pour les porcs. **Marron d'Inde** : toxique ; le marron comestible est une châtaigne non cloisonnée.
 - Comestibles : prunelles, cornouilles, sureau noir (cuit), nèfles blettes, cénelles. Non : cornouiller sanguin, fusain.
 - **Carat** : graine de caroube ; 1 carat = 0,2 g.
-- **Cynips du châtaignier** régulé par *Torymus sinensis* (lâchers depuis 2010) : lutte biologique classique.
+- **Cynips du châtaignier** régulé par *Torymus sinensis* (lâchers à partir de 2010, terminés : installation réussie) : lutte biologique classique.

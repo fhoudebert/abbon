@@ -1,7 +1,7 @@
 ## Phylloxéra et greffe
 
 - **Phylloxéra** : puceron américain des racines, arrivé vers 1863 ; la vigne européenne est greffée sur porte-greffe américain résistant.
-- **Hybrides producteurs directs** (noah, othello, isabelle, jacquez, clinton, herbemont) : plantés sans greffe, interdits par la loi du 24 décembre 1934 (surproduction, goût « foxé »), toujours exclus en droit européen.
+- **Hybrides producteurs directs** (noah, othello, isabelle, jacquez, clinton, herbemont) : plantés sans greffe, interdits par la loi du 24 décembre 1934 (surproduction, goût « foxé »), toujours exclus en droit européen. D'autres (oberlin, couderc, seibel, baco, villard) n'ont jamais été interdits.
 
 ## Botanique et culture
 
@@ -9,7 +9,7 @@
 - Vigne sauvage dioïque ; vigne cultivée sélectionnée **hermaphrodite**.
 - Grappes sur les rameaux de l'année, issus du bois de l'an passé : **taille d'hiver** (coursons, baguette).
 - **Véraison** : changement de couleur des grains, environ six semaines avant la vendange.
-- Treille de table sans traitement : cépage résistant (muscat bleu).
+- Treille de table sans traitement : cépage résistant (muscat bleu, Angela, gamme Ampelia de l'INRA : Perdin, Aladin, Candin…).
 
 ## Maladies
 

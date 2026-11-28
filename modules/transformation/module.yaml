@@ -7,7 +7,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.transformation
-version: 0.1.0
+version: 0.1.1
 date: 2026-11-28
 title:
   fr: "Transformer et conserver : fermentation, fromage, charcuterie"
