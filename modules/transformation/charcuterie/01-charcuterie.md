@@ -104,7 +104,7 @@ Quelle est la différence entre une andouille et une andouillette ?
 - [ ] L'andouille est faite de bœuf, l'andouillette de porc
 - [ ] Toutes les andouilles se mangent froides en tranches, toutes les andouillettes chaudes
 
-> C'est la définition traditionnelle du dictionnaire (Trésor de la langue française). L'andouille de Jargeau, dans le Loiret, en est un bon exemple : environ 60 % de viande de porc pour 40 % de tripes, cuite au bouillon et mangée chaude, grillée. Certaines spécialités régionales s'en écartent, comme les célèbres andouilles de Guémené et de Vire, faites surtout de tripes, fumées et mangées froides en tranches. L'andouillette (Troyes, Lyon) se grille ou se poêle. Bien des charcutiers artisans font leur propre andouille, selon leur recette régionale.
+> C'est la définition traditionnelle du dictionnaire (Trésor de la langue française). L'andouille de Jargeau, dans le Loiret, en est un bon exemple : environ 60 % de viande de porc pour 40 % de tripes, cuite au bouillon et mangée chaude, grillée. Certaines spécialités régionales, comme les célèbres andouilles de Guémené et de Vire, sont faites surtout de tripes et de chaudin, fumées et mangées froides en tranches. L'andouillette (Troyes, Lyon) se grille ou se poêle. Bien des charcutiers artisans font leur propre andouille, selon leur recette régionale.
 
 ## muscles-entiers · single
 La coppa, le lonzo ou la bresaola se distinguent du saucisson parce que :
