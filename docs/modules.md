@@ -71,6 +71,10 @@ les autres fichiers inattendus, pour qu'on le supprime.
 ## Dans l'application
 
 - **Installation** : l'import d'un fichier de module l'installe d'un bloc (une sauvegarde automatique est faite avant).
+  Dans l'application, on peut aussi coller l'adresse du fichier (*Administration › Importer*) : `https://` partout,
+  `http://` sur le réseau local seulement (serveur d'établissement), 64 Mo au plus, redirections contrôlées une à une.
+  Le téléchargement part du code Rust (`src-tauri/src/fetch.rs`) : l'interface n'a toujours aucune connexion sortante.
+  Une adresse de page GitHub (`github.com/…/blob/…`) est convertie en adresse du fichier brut.
   Une version plus récente **met à jour** le module ; les tentatives passées restent lisibles grâce à la copie du
   QCM enregistrée au démarrage de chaque tentative.
 - **Contenu protégé** : les QCM d'un module ne se modifient pas sur place. « Dupliquer pour modifier » en crée une

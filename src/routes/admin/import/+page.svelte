@@ -9,6 +9,8 @@
   import { actionsFor, planImport, resolveImport, type PlanItem } from '$lib/interchange/plan';
   import { MODULES_URL, openExternal } from '$lib/links';
   import { PackageError, parsePackage, type MediaFile, type Problem } from '$lib/interchange/qcmPackage';
+  import { fetchPackage, fileNameFromUrl, normalizePackageUrl, RemoteError } from '$lib/interchange/remote';
+  import { isTauri } from '@tauri-apps/api/core';
   import { i18n, t } from '$lib/i18n/index.svelte';
   import type { MessageKey } from '$lib/i18n/fr';
 
@@ -29,6 +31,10 @@
   let modulePlan = $state.raw<ModulePlan | null>(null);
   let requirements = $state.raw<Requirements | null>(null);
   let installed = $state<{ title: string; version: string; quizzes: number } | null>(null);
+  /** Import par adresse : téléchargement côté Rust, donc dans l'application seulement. */
+  const canFetch = isTauri();
+  let address = $state('');
+  let downloading = $state(false);
 
   const lang = $derived(i18n.lang);
   const titleOf = (q: { title: Record<string, string>; languages: string[] }) =>
@@ -54,11 +60,29 @@
     const file = input.files?.[0];
     input.value = '';
     if (!file) return;
+    await load(file.name, () => readPicked(file));
+  }
+
+  async function onAddress(e: SubmitEvent) {
+    e.preventDefault();
+    const url = normalizePackageUrl(address);
+    if (!url) return;
+    address = url;
+    downloading = true;
+    try {
+      await load(fileNameFromUrl(url), () => fetchPackage(url));
+    } finally {
+      downloading = false;
+    }
+  }
+
+  /** Lit un fichier choisi ou téléchargé, puis prépare la revue. */
+  async function load(name: string, read: () => Promise<Uint8Array>) {
     reset();
-    fileName = file.name;
+    fileName = name;
     stage = 'reading';
     try {
-      const bytes = await readPicked(file);
+      const bytes = await read();
       const isZip = bytes[0] === 0x50 && bytes[1] === 0x4b; // « PK »
       if (isZip) {
         const p = await parsePackage(bytes);
@@ -74,7 +98,7 @@
         }
         plan = planImport(p.quizzes, app.quizzes);
       } else {
-        const title = file.name.replace(/\.(gift|txt)$/i, '');
+        const title = name.replace(/\.(gift|txt)$/i, '');
         gift = parseGift(strFromU8(bytes), title, lang);
         plan = gift.quiz.questions.length ? planImport([gift.quiz], app.quizzes) : [];
         categories = [];
@@ -83,12 +107,9 @@
       if (!plan.length) throw new Error(t('import.err.empty'));
       stage = 'review';
     } catch (err) {
-      error =
-        err instanceof PackageError
-          ? t(`import.err.${err.code}` as MessageKey)
-          : err instanceof Error
-            ? err.message
-            : String(err);
+      if (err instanceof PackageError) error = t(`import.err.${err.code}` as MessageKey);
+      else if (err instanceof RemoteError) error = t(`import.url.err.${err.code}` as MessageKey, { status: err.status ?? 0 });
+      else error = err instanceof Error ? err.message : String(err);
       stage = 'pick';
     }
   }
@@ -147,7 +168,28 @@
       {t('import.pick')}
       <input type="file" accept=".qcm,.gift,.txt,application/zip,text/plain" onchange={onFile} disabled={stage === 'reading'} />
     </label>
-    {#if stage === 'reading'}<p aria-busy="true">{t('import.reading')}</p>{/if}
+    {#if canFetch}
+      <form class="address" onsubmit={onAddress}>
+        <label for="import-url">{t('import.url.label')}</label>
+        <div class="row">
+          <input
+            id="import-url"
+            type="url"
+            inputmode="url"
+            autocomplete="url"
+            spellcheck="false"
+            placeholder="https://…/questionnaire.qcm"
+            aria-describedby="import-url-hint"
+            bind:value={address}
+            disabled={stage === 'reading'}
+            required
+          />
+          <button type="submit" disabled={stage === 'reading' || !address.trim()}>{t('import.url.button')}</button>
+        </div>
+        <p id="import-url-hint" class="muted small">{t('import.url.hint')}</p>
+      </form>
+    {/if}
+    {#if stage === 'reading'}<p aria-busy="true">{t(downloading ? 'import.url.downloading' : 'import.reading')}</p>{/if}
     {#if error}<p class="error" role="alert">{error}</p>{/if}
     <p class="get">
       <a href={MODULES_URL} target="_blank" rel="noopener noreferrer" onclick={(e) => openExternal(e, MODULES_URL)}>{t('module.get')}</a>
@@ -284,6 +326,27 @@
   }
   .error {
     color: var(--bad);
+  }
+  .address {
+    margin-block-start: 1.25rem;
+    max-inline-size: 42rem;
+  }
+  .address label {
+    display: block;
+    margin-block-end: 0.35rem;
+  }
+  .address .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .address input {
+    flex: 1 1 16rem;
+    min-inline-size: 0;
+    min-block-size: var(--tap);
+  }
+  .small {
+    font-size: 0.9em;
   }
   .plan {
     inline-size: 100%;
