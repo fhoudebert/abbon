@@ -386,7 +386,7 @@ export const fr = {
   'import.reading': 'Lecture du fichier…',
   'import.url.label': 'Ou coller l’adresse d’un fichier (.qcm, .gift, .txt)',
   'import.url.button': 'Télécharger',
-  'import.url.hint': 'https:// pour un site, ou http:// sur le réseau local (serveur de l’établissement). Seule cette adresse est contactée.',
+  'import.url.hint': 'https:// pour un site, ou http:// sur le réseau local. Seule cette adresse est contactée.',
   'import.url.downloading': 'Téléchargement…',
   'import.url.err.invalid': 'Adresse invalide.',
   'import.url.err.scheme': 'L’adresse doit commencer par https:// (ou http:// sur le réseau local).',

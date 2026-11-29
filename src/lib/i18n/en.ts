@@ -383,7 +383,7 @@ export const en: Messages = {
   'import.reading': 'Reading the file…',
   'import.url.label': 'Or paste the address of a file (.qcm, .gift, .txt)',
   'import.url.button': 'Download',
-  'import.url.hint': 'https:// for a website, or http:// on the local network (school server). Only this address is contacted.',
+  'import.url.hint': 'https:// for a website, or http:// on the local network. Only this address is contacted.',
   'import.url.downloading': 'Downloading…',
   'import.url.err.invalid': 'Invalid address.',
   'import.url.err.scheme': 'The address must start with https:// (or http:// on the local network).',
