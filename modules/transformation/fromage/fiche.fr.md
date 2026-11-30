@@ -34,7 +34,7 @@
 
 ## Les flores de surface
 
-- ***Geotrichum candidum*** (levure) : peau ivoire des crottins de chèvre, du saint-marcellin. Favorisé par le petit-lait ou une saumure légère, un salage tardif, l'humidité, une cave tempérée ; il prend la place de *P. roqueforti*, *B. linens* ou du *Mucor*.
+- ***Geotrichum candidum*** (levure) : peau ivoire des crottins de chèvre, du saint-marcellin. Favorisé par le petit-lait ou une saumure légère, un salage tardif, l'humidité et une température **entre 10 et 20 °C**, où il l'emporte sur les ferments concurrents ; il prend la place de *P. roqueforti*, *B. linens* ou du *Mucor*.
 - ***Penicillium camemberti*** (= *P. candidum*, moisissure) : croûte blanche du brie et du camembert.
 - ***Debaryomyces hansenii*** (levure) : consomme l'acide lactique, fait remonter le pH, arômes ; ouvre la voie aux bactéries.
 - ***Brevibacterium linens*** : orange et odeur des croûtes lavées ; un peu aussi sous la base d'un valençay.

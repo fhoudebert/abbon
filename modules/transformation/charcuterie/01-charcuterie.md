@@ -99,12 +99,14 @@ Comment se conservaient, avant le réfrigérateur, le confit de canard ou les ri
 ## andouille · single
 Quelle est la différence entre une andouille et une andouillette ?
 
-- [x] L'andouille est un boyau de porc rempli de tripes, de viande et de lard de porc, hachés et assaisonnés ; l'andouillette, plus petite, n'est faite que de tripes
-- [ ] L'andouillette est une petite andouille, de même composition
+- [x] L'andouillette est une petite andouille, au contenu plus finement haché ; toutes deux sont des boyaux de porc garnis surtout de tripes
 - [ ] L'andouille est faite de bœuf, l'andouillette de porc
+- [ ] L'andouillette n'est faite que de viande, l'andouille que de tripes
 - [ ] Toutes les andouilles se mangent froides en tranches, toutes les andouillettes chaudes
 
-> C'est la définition traditionnelle du dictionnaire (Trésor de la langue française). L'andouille de Jargeau, dans le Loiret, en est un bon exemple : environ 60 % de viande de porc pour 40 % de tripes, cuite au bouillon et mangée chaude, grillée. Certaines spécialités régionales, comme les célèbres andouilles de Guémené et de Vire, sont faites surtout de tripes et de chaudin, fumées et mangées froides en tranches. L'andouillette (Troyes, Lyon) se grille ou se poêle. Bien des charcutiers artisans font leur propre andouille, selon leur recette régionale.
+> Traditionnellement, l'andouille est un boyau de porc rempli de tripes, de viande et de lard de porc, hachés et assaisonnés (définition du Trésor de la langue française). L'andouille de Jargeau, dans le Loiret, en est un bon exemple : environ 60 % de viande pour 40 % de tripes, cuite au bouillon et mangée chaude, grillée. Mais certaines spécialités régionales n'incluent pas forcément de viande : les célèbres andouilles de Vire et de Guémené sont faites de tripes et de chaudin (le gros intestin), fumées, et se mangent froides en tranches.
+>
+> L'andouillette, comme son nom l'indique, est une petite andouille, dont le contenu est plus finement haché ou coupé ; celles de Troyes ou de Lyon se grillent ou se poêlent. Bien des charcutiers artisans font leur propre andouille, selon leur recette régionale.
 
 ## muscles-entiers · single
 La coppa, le lonzo ou la bresaola se distinguent du saucisson parce que :

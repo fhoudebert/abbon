@@ -21,12 +21,12 @@ Qu'est-ce qui donne au saint-nectaire sa croûte grise et duveteuse, si différe
 ## geotrichum · single
 *Geotrichum candidum* donne la peau fine, blanc ivoire et plissée de nombreux crottins de chèvre et du saint-marcellin. Comment le fromager le favorise-t-il ?
 
-- [x] En frottant la croûte au petit-lait ou à la saumure légère, en salant tard et en gardant un affinage humide et tempéré, pour qu'il prenne la place avant *Penicillium roqueforti* ou *Brevibacterium linens*
+- [x] En frottant la croûte au petit-lait ou à la saumure légère, en salant tard et en affinant en atmosphère humide entre 10 et 20 °C, pour qu'il prenne la place avant *Penicillium roqueforti* ou *Brevibacterium linens*
 - [ ] En perçant le fromage d'aiguilles pour faire entrer l'air
 - [ ] En affinant au réfrigérateur, sous 4 °C
 - [ ] En salant fortement dès le moulage
 
-> *Geotrichum candidum* est une levure à l'allure de moisissure, présente naturellement dans le lait et les fromageries. Il aime l'humidité, un sel modéré et la tiédeur : un ressuyage vers 20 °C, puis une cave tempérée (entre 10 et 20 °C environ). Une fois installé, il occupe le terrain : les flores indésirables, comme le *Mucor*, et les autres flores de croûte trouvent la place prise. Il désacidifie aussi la surface et donne des arômes de champignon frais. Un sel trop fort ou trop précoce le freine.
+> *Geotrichum candidum* est une levure à l'allure de moisissure, présente naturellement dans le lait et les fromageries. Il aime l'humidité, un sel modéré et une température comprise **entre 10 et 20 °C** : c'est dans cette plage qu'il l'emporte sur les ferments en concurrence à la surface du fromage. Une fois installé, il occupe le terrain : les flores indésirables, comme le *Mucor*, et les autres flores de croûte trouvent la place prise. Il désacidifie aussi la surface et donne des arômes de champignon frais. Un sel trop fort ou trop précoce le freine.
 
 ## penicillium-candidum · single
 Quelle moisissure forme la croûte blanche et feutrée, la « fleur », du brie et du camembert ?
