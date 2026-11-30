@@ -4,15 +4,16 @@
 # maladies du frêne et de l'orme, arbustes méconnus). Faits vérifiés en novembre 2026 (Département de la santé
 # des forêts pour la chalarose). Ni arbres d'ornement ni fruitiers de verger (voir le module Jardin).
 # 0.2.0 : biologie des arbres (bois et sève, croissance et saisons, fleurs, fruits et curiosités).
+# 0.3.0 : géologie (roches et minerais ; paysages de la France, temps géologiques et fossiles).
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature
-version: 0.2.0
+version: 0.3.0
 date: 2026-11-30
 title:
   fr: "Nature : le monde sauvage"
 description:
-  fr: "Culture générale sur la nature sauvage et la biologie de tous les jours. Pour commencer : les arbres et arbustes des haies et des forêts (reconnaître les chênes, sureaux, viornes, bourdaine, nerprun, camérisier ; chalarose du frêne et graphiose de l'orme ; dormance et semis ; bois qui résistent dehors) ; la biologie des arbres (tissus du tronc, cambium et greffe, montée de la sève, embolie, mycorhizes, bourgeons et croissance, couleurs d'automne, dormance, pollinisation, fruits, galles et autres curiosités). Avec des fiches de révision."
+  fr: "Culture générale sur la nature sauvage et la biologie de tous les jours. Pour commencer : les arbres et arbustes des haies et des forêts (reconnaître les chênes, sureaux, viornes, bourdaine, nerprun, camérisier ; chalarose du frêne et graphiose de l'orme ; dormance et semis ; bois qui résistent dehors) ; la biologie des arbres (tissus du tronc, cambium et greffe, montée de la sève, embolie, mycorhizes, bourgeons et croissance, couleurs d'automne, dormance, pollinisation, fruits, galles et autres curiosités) ; la géologie (familles de roches, minerais et mines de France, temps géologiques, chaîne hercynienne, lac de Beauce, mer des faluns, Limagne, fossiles). Avec des fiches de révision."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -28,3 +29,5 @@ categories:
     name: { fr: "Arbres des haies et des forêts" }
   - id: biologie-vegetale
     name: { fr: "Biologie des arbres" }
+  - id: geologie
+    name: { fr: "Géologie : roches, paysages et fossiles" }
