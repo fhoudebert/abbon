@@ -50,6 +50,7 @@ abbon/questionnaires/
   fr/culture-generale/  Abbon-culture-generale-…qcm
   fr/jardin/        Abbon-jardin-elevages-…qcm
   fr/cuisine/       Abbon-transformation-…qcm
+  fr/nature/        Abbon-nature-…qcm
   en/languages/     Abbon-french-traps-…qcm, Abbon-word-stories-…qcm   (modules en anglais)
   en/demo/          Abbon-showcase-…qcm
 ```

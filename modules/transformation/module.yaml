@@ -3,16 +3,18 @@
 # Niveau loisir, objectif culinaire. Rédigé à partir de notes de l'auteur (prompt.txt : fermenté ou
 # pas, bactéries et moisissures, pratique de la lactofermentation), complétées et vérifiées en novembre 2026
 # (décret n° 88-1203 sur le yaourt, cahier des charges du comté, Agroscope pour les trous de l'emmental).
+# 0.2.0 (novembre 2026) : flores et affinage du fromage (docs/fromage.txt), cidre et vinaigre (docs/cidre.txt,
+# d'après un ancien manuel de cidrerie fermière), réponse détaillée sur le kéfir.
 # Consigne : rester factuel, pas d'allégations santé.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.transformation
-version: 0.1.1
-date: 2026-11-28
+version: 0.2.0
+date: 2026-11-30
 title:
-  fr: "Transformer et conserver : fermentation, fromage, charcuterie"
+  fr: "Transformer et conserver : fermentation, fromage, charcuterie, cidre"
 description:
-  fr: "Pour le cuisinier amateur : fermenté ou pas (thé, chocolat, cornichons, hareng saur…) ; bactéries lactiques, levures et moisissures ; lactofermenter ses légumes (sel, saumure, bocal, température, acidité) ; le fromage, du caillé à l'affinage ; la charcuterie, du salage au séchage. Avec une fiche de révision par thème."
+  fr: "Pour le cuisinier amateur : fermenté ou pas (thé, chocolat, cornichons, hareng saur…) ; bactéries lactiques, levures et moisissures ; lactofermenter ses légumes (sel, saumure, bocal, température, acidité) ; le fromage, du caillé à l'affinage (croûtes, flores de surface, cendré, pâte filée) ; la charcuterie, du salage au séchage ; cidre, poiré, cormé et vinaigre à la ferme (soutirages, densimètre, mise en bouteilles, mère du vinaigre). Avec une fiche de révision par thème."
 level: loisir
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -32,3 +34,5 @@ categories:
     name: { fr: "Le fromage" }
   - id: charcuterie
     name: { fr: "La charcuterie" }
+  - id: cidre
+    name: { fr: "Cidre, poiré, cormé et vinaigre" }
