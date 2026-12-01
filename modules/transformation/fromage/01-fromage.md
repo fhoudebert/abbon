@@ -102,7 +102,7 @@ Certains fromages ne sont pas caillés à la présure animale. Avec quoi, par ex
 - [ ] Avec de la résine de pin
 - [ ] Avec du jus d'orange
 
-> Le serra da estrela et la torta del casar, en Espagne, sont caillés au chardon (*Cynara cardunculus*) : leur pâte devient coulante et légèrement amère. Ces fromages, comme ceux caillés avec des coagulants microbiens, conviennent aux végétariens qui évitent la présure.
+> Le serra da estrela, au Portugal, et la torta del Casar, en Espagne, sont caillés au chardon (*Cynara cardunculus*) : leur pâte devient coulante et légèrement amère. Ces fromages, comme ceux caillés avec des coagulants microbiens, conviennent aux végétariens qui évitent la présure.
 
 ## fromage-frais · single
 Comment fait-on un fromage blanc ou une faisselle ?

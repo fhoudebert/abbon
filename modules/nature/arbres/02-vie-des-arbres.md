@@ -44,9 +44,9 @@ Pourquoi faut-il souvent « stratifier » des graines d'arbres sauvages avant de
 - [ ] Pour les débarrasser de leurs parasites
 - [ ] Pour les faire grossir avant le semis
 
-> La dormance empêche la graine de germer juste avant l'hiver, quand le jeune plant gèlerait. Couches de sable humide et de graines alternées, en pot ou en caisse : c'est l'origine du mot « stratification ».
+> La dormance empêche la graine de germer juste avant l'hiver, quand le jeune plant gèlerait. Les couches alternées de sable humide et de graines ont donné le mot « stratification ».
 >
-> La dormance varie beaucoup d'une espèce à l'autre : rien ou presque pour le saule ou le peuplier, dont les graines germent aussitôt tombées ; quelques semaines de froid pour l'érable sycomore ou le hêtre ; un été puis un hiver, voire deux hivers, pour le frêne, l'aubépine, le houx, l'if ou le cornouiller, dont la graine a souvent une enveloppe dure à ramollir. Certaines espèces se sèment aussi directement après la récolte, en laissant faire la nature.
+> Elle varie beaucoup selon les espèces : presque rien pour le saule ou le peuplier, qui germent aussitôt tombés ; quelques semaines de froid pour l'érable sycomore ou le hêtre ; jusqu'à deux hivers pour le frêne, l'aubépine, le houx, l'if ou le cornouiller.
 
 ## cornouiller-male · single
 Pour semer le cornouiller mâle, que faut-il faire d'abord avec ses fruits ?
@@ -66,7 +66,7 @@ Quel bois choisir pour des piquets de clôture qui dureront dehors, sans traitem
 - [ ] Le peuplier
 - [ ] Le charme
 
-> Le robinier, venu d'Amérique du Nord au XVIIe siècle et naturalisé depuis, est le plus durable des bois poussant en France en extérieur avec le châtaignier. Le bois de cœur (duramen) des chênes européens est également assez résistant. Hêtre, peuplier, charme et frêne, excellents à l'abri, ne durent pas dehors.
+> Le robinier, venu d'Amérique du Nord au XVIIe siècle et naturalisé depuis, est le plus durable des bois poussant en France en extérieur avec le châtaignier. Le bois de cœur (duramen) du chêne résiste bien, lui aussi ; l'aubier, partie claire sous l'écorce, pourrit vite quelle que soit l'essence. Hêtre, peuplier, charme et frêne, excellents à l'abri, ne durent pas dehors.
 
 ## alisier · single
 Pourquoi l'alisier torminal, arbre discret des chênaies, fait-il parler de lui lors des ventes de bois ?

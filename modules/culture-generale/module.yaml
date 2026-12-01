@@ -5,10 +5,11 @@
 # Les identifiants des trois QCM et catégories de la 1.1.0 sont gardés : la mise à jour les remplace.
 # 3.0.0 (décembre 2026) : volcans, aimants, animaux et bêtes de la litière passent au module Nature ; les questions
 # « ciel et matière » sont réparties entre astronomie et matière ; le corps humain a sa catégorie.
+# 3.0.1 : explication propane-butane raccourcie.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: fr.culture-generale.quiz
-version: 3.0.0
+version: 3.0.1
 date: 2026-12-01
 title:
   fr: "Culture générale"

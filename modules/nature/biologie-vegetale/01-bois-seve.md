@@ -14,7 +14,9 @@ Avec la « croix du bûcheron », deux bâtons de même longueur tenus en équer
 - [ ] On mesure l'ombre du bâton et on la multiplie par dix
 - [ ] On déduit la hauteur de la distance à l'arbre et de la taille de l'observateur, grâce au théorème de Pythagore
 
-> Le bâton horizontal part de l'œil, le vertical est tenu à son bout. Comme ils ont la même longueur, on vise selon un angle de 45° : on forme avec l'arbre un grand triangle rectangle isocèle, dont les deux côtés de l'angle droit sont égaux. Il suffit de compter ses pas jusqu'au tronc… et d'ajouter la hauteur de ses yeux, puisque la visée part de là. Les forestiers emploient aujourd'hui un dendromètre ou un télémètre laser, sur le même principe. Pas besoin de Pythagore, qui demanderait de connaître la longueur de la visée elle-même : c'est l'égalité des deux côtés du triangle (et le théorème de Thalès, pour les triangles semblables) qui fait tout le travail.
+> Le bâton horizontal part de l'œil, le vertical est tenu à son bout. Comme ils ont la même longueur, on vise à 45° : avec l'arbre, on forme un grand triangle rectangle isocèle. Il suffit de compter ses pas jusqu'au tronc, puis d'ajouter la hauteur de ses yeux.
+>
+> Pas besoin de Pythagore, qui demanderait la longueur de la visée : l'égalité des deux côtés (et Thalès) fait tout le travail. Les forestiers utilisent aujourd'hui un dendromètre ou un télémètre laser.
 
 ## tissus · cloze
 Du dehors vers le cœur, remettez les tissus d'un tronc dans l'ordre.
@@ -36,7 +38,7 @@ Comment récolte-t-on le liège des bouchons sans tuer le chêne-liège ?
 ## cernes · single
 Pourquoi voit-on des cernes sur une souche ?
 
-- [x] Au printemps, le cambium fabrique un bois clair à larges vaisseaux pour faire monter beaucoup de sève ; en été, un bois plus dense et plus sombre ; l'hiver, il s'arrête : chaque cerne correspond à une année
+- [x] Le cambium fait un bois clair au printemps, plus dense et sombre en été, puis s'arrête l'hiver : chaque cerne correspond à une année
 - [ ] Ce sont les traces des tempêtes
 - [ ] Chaque cerne correspond à un mois
 - [ ] Ce sont des fentes dues au gel
@@ -61,7 +63,7 @@ Qu'est-ce qui fait monter la sève jusqu'à la cime d'un arbre de 40 m ?
 - [ ] La seule capillarité
 - [ ] La pression de l'air sur les racines
 
-> C'est la théorie de la cohésion-tension (Dixon et Joly, 1894) : l'eau est littéralement aspirée d'en haut, sous une forte dépression, par des tubes de bois très fins. La capillarité ne la ferait monter que de quelques centimètres. La poussée des racines existe aussi : elle explique les « pleurs » de la vigne taillée au printemps, mais ne suffirait pas pour un grand arbre. La limite physique de ce système fixe sans doute à 120-130 m la hauteur maximale des arbres ; les plus hauts séquoias de Californie en approchent.
+> C'est la théorie de la cohésion-tension (Dixon et Joly, 1894) : l'eau est aspirée d'en haut, dans des tubes de bois très fins. La capillarité ne la ferait monter que de quelques centimètres. La poussée des racines existe (les « pleurs » de la vigne taillée), mais ne suffirait pas. Cette mécanique limiterait la hauteur des arbres à 120-130 m ; les plus hauts séquoias en approchent.
 
 ## circulation · single
 Comment circulent les deux sèves ?
@@ -76,12 +78,14 @@ Comment circulent les deux sèves ?
 ## embolie · single
 Lors d'une forte sécheresse, que se passe-t-il dans les vaisseaux du bois ?
 
-- [x] La colonne d'eau, trop tirée, se rompt : des bulles d'air (embolies) bloquent les vaisseaux, qui ne conduisent plus ; au-delà d'un certain seuil, branches puis arbre meurent de soif, et ces dégâts ne sont pas réversibles
+- [x] Trop tirée, la colonne d'eau se rompt : des bulles d'air (embolies) bloquent les vaisseaux, de façon irréversible ; au-delà d'un seuil, branches puis arbre meurent de soif
 - [ ] La sève gèle
 - [ ] Les vaisseaux grossissent pour stocker l'eau
 - [ ] Rien : l'arbre ferme ses racines
 
-> Un vaisseau embolisé est perdu pour de bon : la pluie revenue ne le remet pas en eau, et seul le bois neuf des années suivantes peut prendre le relais. Une sécheresse laisse ainsi des séquelles durables, et un arbre très embolisé dépérit parfois plusieurs années après. Ces ruptures produisent de petits claquements, que les chercheurs enregistrent avec des capteurs à ultrasons. Pour limiter les dégâts, l'arbre ferme les stomates de ses feuilles, puis peut perdre ses feuilles en plein été. Les espèces diffèrent beaucoup par leur résistance à l'embolie : c'est un critère étudié pour choisir les essences des forêts de demain.
+> Un vaisseau embolisé est perdu pour de bon : la pluie revenue ne le remet pas en eau, seul le bois neuf des années suivantes prend le relais. Un arbre très touché dépérit parfois plusieurs années après la sécheresse.
+>
+> Pour limiter les dégâts, l'arbre ferme ses stomates, puis peut perdre ses feuilles en plein été. Les ruptures font de petits claquements, que l'on enregistre aux ultrasons. La résistance à l'embolie sert à choisir les essences des forêts de demain.
 
 ## resine · single
 D'où vient la résine qui coule d'une blessure de pin ?
@@ -96,12 +100,12 @@ D'où vient la résine qui coule d'une blessure de pin ?
 ## photosynthese · single
 Dans une feuille, où se fait surtout la photosynthèse ?
 
-- [x] Dans le parenchyme palissadique, des cellules allongées et serrées sous la face supérieure, bourrées de chloroplastes ; dessous, le parenchyme lacuneux laisse circuler les gaz vers les stomates
+- [x] Dans le parenchyme palissadique : des cellules allongées, serrées sous la face supérieure et bourrées de chloroplastes
 - [ ] Dans les nervures
 - [ ] Dans la cuticule cireuse
 - [ ] Uniquement dans les cellules des stomates
 
-> La photosynthèse fabrique des sucres à partir du gaz carbonique de l'air et de l'eau, grâce à la lumière, et rejette de l'oxygène. Le carbone du bois vient donc de l'air : un arbre est, pour moitié environ de sa masse sèche, du carbone tiré du CO₂. Les stomates, surtout sur la face inférieure, s'ouvrent pour laisser entrer le CO₂… et sortir l'eau.
+> Dessous, le parenchyme lacuneux, plein d'espaces, laisse circuler les gaz vers les stomates. La photosynthèse fabrique des sucres à partir du gaz carbonique de l'air et de l'eau, grâce à la lumière, et rejette de l'oxygène. Le carbone du bois vient donc de l'air : un arbre est, pour moitié environ de sa masse sèche, du carbone tiré du CO₂. Les stomates, surtout sur la face inférieure, s'ouvrent pour laisser entrer le CO₂… et sortir l'eau.
 
 ## mycorhizes · single
 Qu'est-ce qu'une mycorhize ?
@@ -111,7 +115,7 @@ Qu'est-ce qu'une mycorhize ?
 - [ ] Un engrais minéral complet NPK (azote, phosphore, potassium)
 - [ ] Un champignon qui décompose les arbres morts
 
-> La plupart des arbres en dépendent. Les filaments du champignon explorent un volume de sol bien plus grand que les racines. Cèpes, girolles, amanites ou truffes sont les fructifications de ces partenaires : c'est pourquoi on cherche les cèpes sous les chênes, les hêtres ou les épicéas, et pourquoi on vend des chênes truffiers, inoculés. Un même réseau de champignons peut relier plusieurs arbres ; l'importance des échanges entre eux par ce réseau reste débattue.
+> La plupart des arbres en dépendent : les filaments du champignon explorent bien plus de sol que les racines. Cèpes, girolles ou truffes sont les fructifications de ces partenaires : d'où les cèpes sous les chênes ou les hêtres, et les chênes truffiers vendus inoculés. Un même réseau de champignons peut relier plusieurs arbres ; l'importance des échanges entre eux reste débattue.
 
 ## totipotence · single
 Pourquoi peut-on obtenir un arbre entier à partir d'une simple bouture de saule, ou même de quelques cellules cultivées en laboratoire ?

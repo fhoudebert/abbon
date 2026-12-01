@@ -11,7 +11,7 @@ Pourquoi une méduse ou une anémone de mer pique-t-elle ?
 
 - [x] Ses tentacules sont garnis de cellules urticantes, les cnidocytes, qui projettent au moindre contact un minuscule harpon creux injectant du venin
 - [ ] Elle a des dents microscopiques
-- [ ] Elle est couverte d’un mucus très acide
+- [ ] Elle est couverte d'un mucus très acide
 - [ ] Elle produit de l'électricité
 
 > Le déclenchement est l'un des plus rapides du monde vivant. Méduses, anémones, coraux et physalies forment l'embranchement des cnidaires, du grec *knidê*, l'ortie. Après une piqûre, on rince à l'eau de mer, jamais à l'eau douce, qui fait éclater les cellules restées sur la peau.
@@ -22,7 +22,7 @@ En 1963, le paléontologue américain John Wells compte les fines stries de croi
 - [x] Qu'il y a 380 millions d'années, l'année comptait environ 400 jours, plus courts (environ 22 heures) : la rotation de la Terre ralentit peu à peu
 - [ ] Que les coraux ne grandissent que pendant la nuit
 - [ ] Que l'année durait plus longtemps, car la Terre était plus loin du Soleil
-- [ ] Que ses fossiles étaient mal datés et que cela remettait en cause la datation de l'extinction massive du Permien-Trias
+- [ ] Que ses fossiles étaient mal datés, ce qui remettait en cause la date de la grande extinction du Permien-Trias
 
 > Un corail ajoute chaque jour une fine couche à son squelette, et sa croissance varie avec les saisons : il enregistre à la fois les jours et les années. La durée de l'année a peu changé, mais les jours s'allongent : les marées dues à la Lune freinent la rotation de la Terre, et la Lune s'éloigne. En prolongeant sa courbe, Wells estimait à environ 424 jours d'à peu près 21 heures l'année du début du Cambrien.
 
@@ -76,10 +76,10 @@ La « groseille de mer », petite boule transparente à deux longs tentacules, q
 ## panier-venus · single
 L'éponge « panier de Vénus », au squelette de verre en forme de fine dentelle tubulaire, abrite souvent un couple de petites crevettes. Pourquoi l'offre-t-on en cadeau de mariage au Japon ?
 
-- [x] Entrées jeunes dans l'éponge, les crevettes y grandissent, profitent du plancton qu'elle brasse, et ne peuvent plus en sortir adultes : elles y restent ensemble jusqu'à la mort, symbole du lien entre les époux
+- [x] Entrées jeunes dans l'éponge, les crevettes y grandissent et ne peuvent plus en sortir : elles y vivent ensemble jusqu'à la mort, symbole du lien entre époux
 - [ ] Parce qu'elle porte bonheur aux pêcheurs
-- [ ] Parce qu'elle est peut contenir une petite perle en nacre présage de prospérité
-- [ ] Parce qu'elle symbolise la propreté d’un foyer bien tenu
+- [ ] Parce qu'elle peut contenir une petite perle de nacre, présage de prospérité
+- [ ] Parce qu'elle symbolise la propreté d'un foyer bien tenu
 
 > L'éponge (*Euplectella*) vit dans les grandes profondeurs ; son squelette est fait de fines aiguilles de silice, du verre, dont certaines conduisent la lumière comme des fibres optiques. Les crevettes (*Spongicola*) vivent de son surplus de nourriture et la nettoient.
 

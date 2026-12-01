@@ -54,11 +54,11 @@ Les « grains » de kéfir, qu'on met dans du lait, sont :
 - [ ] Des grains de riz fermentés
 - [ ] Des cristaux de sucre
 
-> Un grain de kéfir est une **symbiose stable et variée** : des dizaines d'espèces de bactéries lactiques, de bactéries acétiques et de levures, tenues ensemble par un gel de polysaccharide (le kéfirane) qu'elles fabriquent elles-mêmes. Les bactéries acidifient, les levures donnent un peu de gaz et une trace d'alcool : le kéfir est légèrement pétillant.
+> Un grain de kéfir est une **symbiose stable et variée** de bactéries lactiques, de bactéries acétiques et de levures, tenues ensemble par un gel qu'elles fabriquent. Le kéfir obtenu est acide et un peu pétillant.
 >
-> Les grains de kéfir de lait viennent du Caucase, aux portes de l'Asie centrale, où l'on en fait depuis des siècles. Ils sont **polyvalents et durables** : bien nourris de lait frais, ils se gardent indéfiniment, grossissent et se partagent. On peut en obtenir facilement par don ou par **troc** entre amateurs : ils se transmettent de cuisine en cuisine.
+> Venus du Caucase, aux portes de l'Asie centrale, les grains sont **polyvalents et durables** : bien nourris, ils se gardent indéfiniment et se partagent. On en obtient facilement par don ou par **troc**.
 >
-> Le kéfir sert aussi de **levain** : quelques cuillerées dans le lait amorcent l'acidification de nombreux fromages maison, des fromages frais aux pâtes affinées. Sa flore dense et son acidité occupent le terrain et freinent les germes pathogènes ou indésirables ; sa diversité donne des goûts plus riches qu'un ferment d'une ou deux souches. Le kéfir de fruits utilise d'autres grains, dans de l'eau sucrée.
+> C'est aussi un bon **levain** pour amorcer de nombreux fromages maison. Sa flore dense freine les germes indésirables et donne des goûts plus riches qu'un ferment d'une ou deux souches.
 
 ## moisissures-air · single
 Pourquoi pique-t-on de longues aiguilles dans les fromages persillés, comme le roquefort ?

@@ -29,17 +29,17 @@ Pourquoi les graines d'aubépine germent-elles mieux après être passées par l
 ## gui · single
 Comment le gui arrive-t-il sur les branches des pommiers ou des peupliers ?
 
-- [x] Par les oiseaux, la grive draine surtout, qui mangent ses baies : les graines, entourées d'une glu (la viscine), restent collées sur les branches, rejetées dans les fientes ou essuyées par le bec
+- [x] Par les oiseaux, surtout la grive draine, qui mangent ses baies : les graines gluantes restent collées aux branches, dans les fientes ou essuyées par le bec
 - [ ] Par le vent, qui porte ses graines ailées
 - [ ] Par les racines de l'arbre, qui le font pousser
 - [ ] Il pousse d'abord au sol, puis grimpe
 
-> Le gui est un hémiparasite : ses feuilles vertes font leur propre photosynthèse, mais il plonge un suçoir dans le bois de son hôte pour lui prendre eau et sels minéraux. Abondant, il affaiblit l'arbre. La glu de ses baies servait autrefois à fabriquer la glu des oiseleurs.
+> La glu qui entoure les graines s'appelle la viscine. Le gui est un hémiparasite : ses feuilles vertes font leur propre photosynthèse, mais il plonge un suçoir dans le bois de son hôte pour lui prendre eau et sels minéraux. Abondant, il affaiblit l'arbre. La glu de ses baies servait autrefois à fabriquer la glu des oiseleurs.
 
 ## fruits · cloze
 Botaniquement, chaque fruit a son nom.
 
-= La châtaigne est un {akène ~drupe ~graine} comme en témoigne sa «houpette» (reste des stigmates du pistil), c'est un fruit sec qui ne s'ouvre pas, enfermé dans une bogue. Le marron d'Inde, lui, est une {graine ~akène ~drupe}, libérée par une capsule épineuse qui s'ouvre. L'érable et l'orme ont des {samares ~drupes ~cônes}, fruits secs munis d'ailes. La cerise et l'olive sont des {drupes ~akènes ~samares}, fruits charnus à noyau. Les pins et les sapins portent leurs graines nues sur les écailles d'un {cône ~akène ~drupe}.
+= La châtaigne est un {akène ~drupe ~graine}, fruit sec qui ne s'ouvre pas, enfermé dans une bogue ; sa « houpette », reste des styles de la fleur, montre que c'est bien un fruit. Le marron d'Inde, lui, est une {graine ~akène ~drupe}, libérée par une capsule épineuse qui s'ouvre. L'érable et l'orme ont des {samares ~drupes ~cônes}, fruits secs munis d'ailes. La cerise et l'olive sont des {drupes ~akènes ~samares}, fruits charnus à noyau. Les pins et les sapins portent leurs graines nues sur les écailles d'un {cône ~akène ~drupe}.
 
 > Ces deux « marrons » ne se ressemblent donc que de loin : la châtaigne est un fruit entier, le marron d'Inde la graine d'un fruit. Le gland est aussi un akène, posé dans sa cupule. La samare de l'érable tourne en tombant comme une hélice d'hélicoptère, celle de l'orme est ronde avec la graine au centre. Un cône n'est pas un fruit : les conifères n'ont pas d'ovaire pour envelopper leurs graines.
 
@@ -58,7 +58,7 @@ Que sont les petites boules rondes, parfois rougeâtres, qu'on trouve sur les fe
 
 - [x] Des galles : l'arbre fabrique ces excroissances sous l'action d'un insecte, souvent un petit hyménoptère, le cynips, qui y pond et dont la larve s'y nourrit à l'abri
 - [ ] Des fruits du chêne
-- [ ] Des cocons de la Processionnaire du chêne. Thaumetopoea processionea répartit délibérément ses cocons sur différentes feuilles de l’arbre afin de limiter les pertes en cas de prédation.
+- [ ] Des cocons de la processionnaire du chêne
 - [ ] Des boules de résine
 
 > L'insecte détourne la croissance de l'arbre à son profit. Riches en tanins, les « noix de galle » servaient à fabriquer l'encre noire ferro-gallique des manuscrits du Moyen Âge, avec du sulfate de fer. Les galles du cynips du châtaignier, venu de Chine, ont été combattues par un autre petit insecte, son parasite.
@@ -87,16 +87,16 @@ Pourquoi l'écorce du bouleau verruqueux est-elle blanche ?
 Comment les pins et les houx gardent-ils leurs feuilles en hiver sans geler ni se dessécher ?
 
 - [x] Leurs feuilles sont épaisses, couvertes d'une cuticule cireuse, avec peu de stomates enfoncés dans la feuille, et leurs cellules se chargent de sucres qui agissent comme un antigel
-- [ ] Les feuilles sont en hibernation ; elles reprendront leur fonction au printemps.
-- [ ] Ils ne font jamais de photosynthèse mais tirent leur carbone de l'humus du sol.
-- [ ] Leurs feuilles sont mortes, mais restent accrochées jusqu'à ce que les nouvelles feuilles les remplacent au printemps.
+- [ ] Leurs feuilles hibernent et ne reprennent leur activité qu'au printemps
+- [ ] Ils ne font jamais de photosynthèse et tirent leur carbone de l'humus du sol
+- [ ] Leurs feuilles sont mortes, mais restent accrochées jusqu'aux nouvelles pousses du printemps
 
 > Une aiguille de pin vit plusieurs années ; elle tombe pourtant un jour, mais jamais toutes en même temps. Le mélèze, lui, est un conifère qui perd ses aiguilles chaque automne, après les avoir fait virer à l'or.
 
 ## age · single
 Comment estimer l'âge d'un arbre sans le couper ?
 
-- [x] Par un sondage à la tarière de Pressler, qui extrait une fine carotte de bois où l'on compte les cernes ; ou, plus grossièrement, d'après la circonférence du tronc, selon l'espèce et le milieu
+- [x] Avec une tarière de Pressler, qui extrait une fine carotte de bois où l'on compte les cernes ; ou, en gros, d'après la circonférence du tronc
 - [ ] En comptant ses branches
 - [ ] D'après sa hauteur seulement
 - [ ] En comptant les feuilles d'une branche
@@ -111,19 +111,18 @@ Au Jardin des Plantes de Paris, un robinier porte une étiquette « planté en 1
 - [ ] Les robiniers poussent si lentement qu'un tronc de 400 ans reste mince
 - [ ] On a semé une graine de l'arbre de 1636 à la même place
 
-> Jean Robin, arboriste d'Henri IV, aurait semé vers 1601, sur l'île de la Cité, l'un des premiers robiniers venus d'Amérique ; son fils Vespasien en planta des rejets en 1636 au jardin du Roi, l'actuel Jardin des Plantes. Linné a nommé le genre *Robinia* en leur honneur. Le robinier du square René-Viviani, en face de Notre-Dame, garde au contraire un vieux tronc, soutenu par des béquilles : c'est le plus vieil arbre de Paris.
+> Jean Robin, arboriste d'Henri IV, sème vers 1601, sur l'île de la Cité, l'un des premiers robiniers venus d'Amérique ; son fils Vespasien en plante des rejets en 1636 au jardin du Roi, l'actuel Jardin des Plantes. Linné a nommé le genre *Robinia* en leur honneur.
 >
-> Les troncs actuels sont des tissus neufs, mais génétiquement c'est le même individu, un clone : rien à voir avec un arbre issu d'une graine, qui serait un nouvel individu. La disparition du premier tronc (casse, dépérissement ou coupe) n'a pas mis fin à la vie de la plante. Beaucoup d'arbres drageonnent ainsi : peuplier tremble, orme, cerisier, robinier.
+> Les troncs actuels sont neufs, mais c'est le même individu, un clone, et non un arbre né d'une graine. Le robinier du square René-Viviani, lui, a gardé son vieux tronc : c'est le plus vieil arbre de Paris.
 
 ## fougere-aigle · single
 Le botaniste Francis Hallé qualifie la fougère aigle de « potentiellement immortelle ». Pourquoi ?
 
-- [x] Son rhizome souterrain s'allonge et se ramifie sans cesse pendant que ses parties les plus anciennes meurent : le même individu, un clone, peut ainsi se perpétuer pendant des siècles, voire un millénaire
+- [x] Son rhizome s'allonge et se ramifie sans cesse, tandis que ses parties les plus vieilles meurent : le même individu peut durer des siècles, voire un millénaire
 - [ ] Parce que ses feuilles restent vertes toute l'année, sans jamais tomber
 - [ ] Parce qu'aucun animal ne la mange
 - [ ] Parce que ses spores sont immortelles
 
-> La fougère aigle (*Pteridium aquilinum*) est l'un des meilleurs exemples de longévité clonale chez les plantes. En Finlande, le forestier Eino Oinonen a estimé l'âge de grands clones d'après leur étendue et leur vitesse de croissance : plusieurs siècles, jusqu'à un millénaire et plus. Les parties qui se détachent en mourant forment des clones séparés.
+> La fougère aigle (*Pteridium aquilinum*) est l'un des meilleurs exemples de longévité clonale. En Finlande, le forestier Eino Oinonen a estimé l'âge de grands clones d'après leur étendue : plusieurs siècles, jusqu'à un millénaire et plus. Ses frondes, elles, meurent chaque hiver.
 >
-> Francis Hallé, spécialiste de l'architecture des arbres, souligne que ce qui vieillit et meurt, chez de nombreuses plantes, ce sont les parties, pas forcément l'individu : la question de l'âge d'une plante est plus subtile que celle d'un animal. Ses frondes, elles, meurent chaque hiver.
-
+> Francis Hallé le souligne : chez bien des plantes, ce sont les parties qui vieillissent et meurent, pas forcément l'individu.

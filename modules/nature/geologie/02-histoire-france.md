@@ -34,12 +34,12 @@ Le Massif armoricain, le Massif central, les Vosges et les Ardennes ont une orig
 - [ ] Ce sont des morceaux des Alpes déplacés
 - [ ] Ils sont nés en même temps que les Pyrénées
 
-> Cette chaîne, dite aussi varisque, est née de la collision de continents qui ont formé la Pangée, il y a environ 350 à 300 millions d’années. Elle a pu atteindre l'altitude de grandes chaînes de montagneuses actuelles. Des centaines de millions d'années d'érosion l'ont arasée : il en reste des « massifs anciens » aux reliefs arrondis, faits de granites et de roches métamorphiques. Les forêts du Carbonifère qui poussaient à ses pieds ont donné le charbon.
+> Cette chaîne, dite aussi varisque, est née de la collision des continents qui ont formé la Pangée. Elle a pu atteindre l'altitude des grandes chaînes actuelles. Des centaines de millions d'années d'érosion l'ont arasée : il en reste des « massifs anciens » aux reliefs arrondis, faits de granites et de roches métamorphiques. Les forêts du Carbonifère qui poussaient à ses pieds ont donné le charbon.
 
 ## alpes-pyrenees · single
 Pourquoi les Alpes et les Pyrénées ont-elles des sommets aigus, alors que le Massif central a des formes arrondies ?
 
-- [x] Parce qu'elles sont jeunes : elles se sont surtout soulevées au cours des derniers 50 millions d'années, sous la poussée de l'Afrique et de l'Ibérie vers l'Europe, et l'érosion n'a pas encore eu le temps de les user
+- [x] Parce qu'elles sont jeunes : soulevées surtout depuis 50 millions d'années par la poussée de l'Afrique et de l'Ibérie, l'érosion ne les a pas encore usées
 - [ ] Parce qu'elles sont faites d'une roche plus dure que toutes les autres
 - [ ] Parce qu'elles sont volcaniques
 - [ ] Parce que les glaciers les ont fait grandir
@@ -50,7 +50,7 @@ Pourquoi les Alpes et les Pyrénées ont-elles des sommets aigus, alors que le M
 Le Bassin parisien est souvent comparé à une pile d'assiettes. Pourquoi ?
 
 - [x] Des couches de sédiments déposées par les mers successives s'y empilent en cuvette : les plus récentes au centre, vers Paris, les plus anciennes affleurant sur les bords
-- [ ] Parce que les couches de roches sont empilées horizontalement et ont toutes la même épaisseur.
+- [ ] Parce que ses couches de roches sont horizontales et ont toutes la même épaisseur
 - [ ] Parce que son sous-sol est fait de granite en plaques
 - [ ] Parce qu'il est formé de volcans aplatis par l'érosion
 
@@ -79,7 +79,7 @@ En Touraine et en Anjou, les « faluns » sont des sables remplis de coquilles. 
 ## limagne · single
 La plaine de la Limagne, autour de Clermont-Ferrand, s'étend au pied de la chaîne des Puys. Comment s'est-elle formée ?
 
-- [x] C'est un fossé d'effondrement : il y a environ 30 millions d'années, la croûte terrestre s'est étirée et ce compartiment s'est affaissé le long de grandes failles, puis s'est rempli de sédiments
+- [x] C'est un fossé d'effondrement : il y a environ 30 millions d'années, la croûte s'est étirée et ce bloc s'est affaissé le long de failles, puis rempli de sédiments
 - [ ] C'est le cratère d'un volcan géant
 - [ ] C'est un ancien glacier fondu
 - [ ] Elle a été creusée par l'Allier en quelques milliers d'années
@@ -110,9 +110,9 @@ Pourquoi les géologues apprécient-ils tant les ammonites ?
 Les pierres des pyramides de Gizeh, et de bien des maisons du Sud-Ouest de la France, contiennent de petits disques fossiles qui ressemblent à des pièces de monnaie. Que sont-ils ?
 
 - [x] Des nummulites, organismes marins unicellulaires à coquille calcaire, qui pouvaient atteindre plusieurs centimètres
-- [ ] Des fragments de coraux fossilisés, polis par l'érosion.
-- [ ] Des restes de petits crustacés fossilisés appelés trilobites.
-- [ ] Des cristaux de pyrite ayant pris une forme arrondie
+- [ ] Des fragments de coraux fossiles, polis par l'érosion
+- [ ] Des trilobites fossiles enroulés
+- [ ] Des cristaux de pyrite arrondis
 
 > Leur nom vient du latin *nummulus*, petite pièce. Le géographe grec Strabon, voyant ces disques au pied des pyramides, pensait qu'il s'agissait de lentilles pétrifiées, restes des repas des ouvriers ! Elles ont proliféré dans les mers chaudes d'il y a 50 à 35 millions d'années.
 

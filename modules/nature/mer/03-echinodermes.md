@@ -19,12 +19,12 @@ Ophiures, crinoïdes (lys de mer), étoiles de mer, oursins et holothuries (conc
 ## estomac · single
 Comment une étoile de mer mange-t-elle une moule ou une coquille Saint-Jacques ?
 
-- [x] Elle tire patiemment sur les valves avec ses pieds, puis fait sortir son estomac, qu'elle glisse par une fente de quelques dixièmes de millimètre : elle digère la proie à l'intérieur de sa propre coquille
+- [x] Elle écarte un peu les valves avec ses pieds, puis glisse son estomac retourné par la fente : elle digère la proie dans sa propre coquille
 - [ ] Elle casse la coquille avec ses bras
 - [ ] Elle avale la coquille entière
 - [ ] Elle perce la coquille avec une dent
 
-> Redoutable prédateur des parcs à moules et à huîtres, l'étoile de mer commune est chassée par les conchyliculteurs. La coquille Saint-Jacques, qui la détecte à l'odeur, s'enfuit en nageant par à-coups, en claquant ses valves.
+> Une fente de quelques dixièmes de millimètre lui suffit. Redoutable prédateur des parcs à moules et à huîtres, l'étoile de mer commune est chassée par les conchyliculteurs. La coquille Saint-Jacques, qui la détecte à l'odeur, s'enfuit en nageant par à-coups, en claquant ses valves.
 
 ## ambulacraire · single
 Comment avancent une étoile de mer ou un oursin ?
@@ -114,4 +114,4 @@ Quel échinoderme menace les récifs de corail, quand il pullule ?
 - [ ] L'ophiure noire
 - [ ] Le concombre de mer
 
-> Elle digère les coraux, comme les moules, en sortant son estomac. Ses pullulations qui ravagent la Grande Barrière de corail, peuvent-être favorisées par des engrais lessivés vers la mer et la pêche de ses prédateurs, comme le triton géant.
+> Elle digère les coraux, comme les moules, en sortant son estomac. Ses pullulations, qui ravagent la Grande Barrière de corail, pourraient être favorisées par des engrais lessivés vers la mer et la pêche de ses prédateurs, comme le triton géant.

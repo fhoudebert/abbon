@@ -14,19 +14,19 @@ Qu'est-ce qui donne au saint-nectaire sa croûte grise et duveteuse, si différe
 - [ ] Une couche de cendre de bois appliquée au démoulage
 - [ ] Une cire grise posée en fin d'affinage
 
-> Les trois sont des fromages d'affinage, mais leurs croûtes n'ont rien en commun. Le saint-nectaire (pâte pressée non cuite) a une croûte naturelle grise, où le *Mucor* est remarquable ; on la frotte, on retourne les fromages, on la lave à l'occasion. Le reblochon (pâte pressée non cuite lui aussi) reçoit des soins de croûte qui donnent une flore mixte, blanche, rosée ou orangée, à la fois lavée et fleurie. Le munster (pâte molle) est lavé régulièrement : ses bactéries corynéformes le colorent d'orange à rougeâtre.
+> Le saint-nectaire a une croûte naturelle grise, où le *Mucor* est remarquable ; on la frotte, on retourne les fromages, on la lave à l'occasion. Le reblochon reçoit des soins qui donnent une flore mixte, blanche, rosée ou orangée, à la fois lavée et fleurie. Le munster, lavé régulièrement, est coloré d'orange à rougeâtre par ses bactéries.
 >
-> Le *Mucor*, recherché ici, est en revanche un indésirable sur la plupart des fromages de chèvre.
+> Le *Mucor*, recherché ici, est en revanche indésirable sur la plupart des fromages de chèvre.
 
 ## geotrichum · single
 *Geotrichum candidum* donne la peau fine, blanc ivoire et plissée de nombreux crottins de chèvre et du saint-marcellin. Comment le fromager le favorise-t-il ?
 
-- [x] En frottant la croûte au petit-lait ou à la saumure légère, en salant tard et en affinant en atmosphère humide entre 10 et 20 °C, pour qu'il prenne la place avant *Penicillium roqueforti* ou *Brevibacterium linens*
+- [x] En frottant la croûte au petit-lait ou à la saumure légère, en salant tard et en affinant à l'humidité, entre 10 et 20 °C, pour qu'il s'installe avant ses concurrents
 - [ ] En perçant le fromage d'aiguilles pour faire entrer l'air
 - [ ] En affinant au réfrigérateur, sous 4 °C
 - [ ] En salant fortement dès le moulage
 
-> *Geotrichum candidum* est une levure à l'allure de moisissure, présente naturellement dans le lait et les fromageries. Il aime l'humidité, un sel modéré et une température comprise **entre 10 et 20 °C** : c'est dans cette plage qu'il l'emporte sur les ferments en concurrence à la surface du fromage. Une fois installé, il occupe le terrain : les flores indésirables, comme le *Mucor*, et les autres flores de croûte trouvent la place prise. Il désacidifie aussi la surface et donne des arômes de champignon frais. Un sel trop fort ou trop précoce le freine.
+> *Geotrichum candidum*, levure à l'allure de moisissure, vit naturellement dans le lait et les fromageries. Il aime l'humidité, un sel modéré et une température **entre 10 et 20 °C** : dans cette plage, il l'emporte sur les ferments concurrents. Installé, il occupe le terrain face au *Mucor*, à *Penicillium roqueforti* ou à *Brevibacterium linens*. Il désacidifie la surface et donne des arômes de champignon frais. Un sel trop fort ou trop précoce le freine.
 
 ## penicillium-candidum · single
 Quelle moisissure forme la croûte blanche et feutrée, la « fleur », du brie et du camembert ?
@@ -101,7 +101,7 @@ Comment obtient-on la pâte « filée », élastique, de la mozzarella ?
 ## presure-ogm · single
 Un fromage est caillé avec de la chymosine produite par un micro-organisme génétiquement modifié. Faut-il l'indiquer sur l'étiquette, en France ?
 
-- [x] Non : c'est un auxiliaire technologique, qui ne figure pas dans la liste des ingrédients, et le fromage n'est pas un OGM ; ce coagulant est en revanche interdit en bio et dans les appellations d'origine
+- [x] Non : c'est un auxiliaire technologique, absent de la liste des ingrédients, et le fromage n'est pas un OGM ; mais il est interdit en bio et en AOP
 - [ ] Oui, la mention « OGM » est obligatoire
 - [ ] Oui, il doit être nommé « présure » dans les ingrédients
 - [ ] Ce coagulant est interdit en France

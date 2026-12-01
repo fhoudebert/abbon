@@ -44,7 +44,7 @@ Quel rôle jouaient le wampum, perles taillées dans des coquillages, chez les p
 - [ ] On les mangeait lors des fêtes
 - [ ] Ils servaient de lest aux canots
 
-> Les perles blanches venaient de buccins, les violettes, plus précieuses, d'une palourde, le quahog. Ailleurs, en Afrique et en Asie, de petits coquillages, les cauris, ont servi de monnaie pendant des siècles : l'un d'eux s'appelle d'ailleurs *Monetaria moneta*. La Monnaie caraïbe (Gyphoma gibbosum) a servi de monnaie dans les antilles du XVIIe au XIXe siècle.
+> Les perles blanches venaient de buccins, les violettes, plus précieuses, d'une palourde, le quahog. Ailleurs, en Afrique et en Asie, de petits coquillages, les cauris, ont servi de monnaie pendant des siècles : l'un d'eux s'appelle d'ailleurs *Monetaria moneta*. Aux Antilles, une cousine des porcelaines, *Cyphoma gibbosum*, porte le nom de « monnaie caraïbe ».
 
 ## grande-nacre · single
 La grande nacre, le plus grand coquillage de Méditerranée, qui peut dépasser un mètre, était autrefois recherchée pour :
@@ -69,20 +69,20 @@ Certaines limaces de mer, les nudibranches, aux couleurs éclatantes, se nourris
 ## cone · single
 Pourquoi les collectionneurs de coquillages se méfient-ils du cône textile, au joli dessin en écailles ?
 
-- [x] C'est un escargot de mer venimeux : il chasse avec une dent en forme de harpon qui injecte un venin puissant, capable de tuer un humain.
-- [ ] Parce que sa coquille est très fragile et se brise facilement lorsqu'on la manipule.
-- [ ] Il est très recherché par les collectioneurs au point de mettre l’espèce en danger. Son ramassage est interdit et soumis à des sanctions.
-- [ ] Il coupe comme un rasoir.
+- [x] C'est un escargot de mer venimeux : il chasse avec une dent en forme de harpon, qui injecte un venin capable de tuer un humain
+- [ ] Sa coquille, très fragile, se brise facilement quand on la manipule.
+- [ ] Il est si recherché par les collectionneurs que l'espèce est menacée : son ramassage est interdit et puni.
+- [ ] Il coupe comme un rasoir
 
 > Le cône se saisit de petits poissons ou d'autres escargots, paralysés en un instant. Il ne faut jamais prendre en main un cône vivant. Son venin, un cocktail de centaines de petites molécules, a donné un médicament contre les douleurs les plus rebelles, le ziconotide, tiré d'une autre espèce, *Conus magus*.
 
 ## ascidie · single
 L'ascidie, petit sac fixé aux rochers qui filtre l'eau de mer, est une proche parente des vertébrés. Pourquoi ?
 
-- [x] Sa larve, en forme de têtard, nage avec une corde dorsale et un tube nerveux comme un embryon de vertébré ; elle se fixe ensuite par la tête et résorbe sa queue et une bonne part de son système nerveux
+- [x] Sa larve, en forme de têtard, a une corde dorsale et un tube nerveux comme un embryon de vertébré ; fixée, elle résorbe sa queue et une partie de son système nerveux
 - [ ] Parce qu'elle possède un squelette interne constitué d'os, comme les vertébrés
 - [ ] Parce qu'elle nourrit ses juvéniles avec une substance nutritive qui évoque une lactation
-- [ ] Parce qu'elle possède des branchies qui lui permettent de respirer sous l'eau
+- [ ] Parce qu'elle respire avec des poumons, comme les vertébrés terrestres
 
 > On résume la scène en disant que l'ascidie « mange son cerveau » une fois installée : elle n'en a plus besoin pour une vie de filtreur immobile. Les ascidies, salpes et pyrosomes forment les tuniciers, ou urocordés, enveloppés d'une tunique qui contient de la cellulose, chose rarissime chez un animal.
 
@@ -99,9 +99,9 @@ Les salpes, petits tonneaux transparents de la haute mer, sont :
 ## pyrosome · single
 Qu'est-ce qu'un pyrosome, ce long tube translucide qui brille dans la nuit marine ?
 
-- [x] Une colonie de milliers de petits tuniciers, chacun filtrant l'eau ; ils produisent leur propre lumière, d'où leur nom, « corps de feu »
+- [x] Une colonie de milliers de petits tuniciers qui filtrent l'eau et produisent leur propre lumière, d'où leur nom, « corps de feu »
 - [ ] Un ver géant
 - [ ] Une méduse en forme de tube
-- [ ] Un symbiose entre plusieurs cténaires d'espèces différentes
+- [ ] Une association de plusieurs cténaires d'espèces différentes
 
-> Le tube est ouvert à un bout : l'eau rejetée par tous les individus le fait avancer lentement. Certaines espèces forment des colonies de plusieurs mètres, assez grandes pour qu'un plongeur y glisse le bras. Chaque individu, appelé zoïde, a une organisation propre et peut remplir un rôle différent au sein de la colonie. Certains zoïdes peuvent être spécialisés dans la reproduction, tandis que d'autres assurent principalement la nutrition et le fonctionnement collectif. Ils sont néanmoins reliés entre eux et fonctionnent ensemble, ce qui permet à la colonie de se déplacer, de se nourrir et de produire de la lumière. Toucher un pyrosome déclenche une onde de lumière qui se propage le long de la colonie.
+> Chaque individu, ou zoïde, filtre l'eau et la rejette à l'intérieur du tube, ouvert à un bout : la colonie avance ainsi lentement. Contrairement aux siphonophores, dont les individus se partagent les tâches, ceux du pyrosome sont presque tous semblables. Certaines colonies mesurent plusieurs mètres, assez pour qu'un plongeur y glisse le bras. Toucher un pyrosome déclenche une onde de lumière qui parcourt toute la colonie.

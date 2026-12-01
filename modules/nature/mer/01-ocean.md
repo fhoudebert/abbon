@@ -76,12 +76,12 @@ De quels ancêtres descendent les baleines et les dauphins ?
 ## bernard-lhermite · single
 Pourquoi certains bernard-l'hermite portent-ils une anémone de mer sur leur coquille ?
 
-- [x] Pour se protéger : les tentacules urticants de l'anémone repoussent les poulpes ; en échange, elle profite des restes de leurs repas. Certains la transfèrent avec soin quand ils changent de coquille
+- [x] Pour se protéger : les tentacules urticants de l'anémone repoussent les poulpes ; en échange, elle profite des restes de ses repas
 - [ ] Par hasard : l'anémone s'est fixée sans qu'il s'en aperçoive
 - [ ] Pour la manger plus tard
 - [ ] Pour attirer une femelle
 
-> Le bernard-l'hermite protège son abdomen mou dans une coquille vide d'escargot de mer, qu'il quitte pour une plus grande en grandissant. Chez *Pagurus prideaux*, l'anémone *Adamsia* enveloppe la coquille et grandit avec lui, si bien qu'il n'a plus besoin d'en changer. C'est une association à bénéfice mutuel.
+> Le bernard-l'hermite protège son abdomen mou dans une coquille vide d'escargot de mer, qu'il quitte pour une plus grande en grandissant. Chez *Pagurus prideaux*, l'anémone *Adamsia* enveloppe la coquille et grandit avec lui, si bien qu'il n'a plus besoin d'en changer. Certains bernard-l'hermite transfèrent avec soin leur anémone quand ils changent de coquille. C'est une association à bénéfice mutuel.
 
 ## crabe-boxeur · single
 Le crabe boxeur, de l'océan Indien et du Pacifique, tient en permanence dans ses pinces :

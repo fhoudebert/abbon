@@ -49,12 +49,12 @@ On plante un clou dans un tronc à 1 m du sol. Dix ans plus tard, où est-il ?
 ## racines · single
 Comment poussent les racines d'un arbre ?
 
-- [x] Par leur extrémité, protégée par une coiffe qui avance dans le sol ; juste derrière, les poils absorbants (et les mycorhizes) puisent l'eau ; la plupart restent dans les 50 premiers centimètres et s'étendent bien au-delà du houppier
+- [x] Par leur pointe, protégée par une coiffe ; la plupart restent dans les 50 premiers centimètres du sol, mais s'étendent bien au-delà du houppier
 - [ ] Par leur base, en poussant toute la racine vers le bas
 - [ ] Elles plongent toujours aussi profond que l'arbre est haut
 - [ ] Elles ne poussent que pendant la jeunesse de l'arbre
 
-> L'image de la racine pivotante enfoncée comme un miroir de l'arbre est fausse pour la plupart des arbres adultes. C'est pourquoi tasser le sol ou bitumer au pied d'un arbre lui fait plus de mal qu'on ne croit : ses racines fines ont besoin d'air et d'eau en surface.
+> Juste derrière la pointe, les poils absorbants, aidés des mycorhizes, puisent l'eau. L'image de la racine pivotante enfoncée comme un miroir de l'arbre est fausse pour la plupart des arbres adultes. C'est pourquoi tasser le sol ou bitumer au pied d'un arbre lui fait plus de mal qu'on ne croit : ses racines fines ont besoin d'air et d'eau en surface.
 
 ## pomme-pin · single
 Sur une pomme de pin vue par-dessous, les écailles dessinent des spirales tournant dans les deux sens. Qu'ont de remarquable leurs nombres ?
@@ -69,9 +69,9 @@ Sur une pomme de pin vue par-dessous, les écailles dessinent des spirales tourn
 ## automne · single
 D'où viennent les couleurs des feuilles en automne ?
 
-- [x] L'arbre démonte et récupère sa chlorophylle verte : les pigments jaunes et orangés (caroténoïdes), présents depuis le printemps, apparaissent ; certains arbres fabriquent en plus des pigments rouges (anthocyanes)
+- [x] L'arbre démonte sa chlorophylle verte : apparaissent alors les pigments jaunes et orangés (caroténoïdes), déjà là ; certains font en plus des pigments rouges (anthocyanes)
 - [ ] Le gel brûle les feuilles
-- [ ] Les pigments verts sont dénaturés par l'action conjuguée du froid et du faible rayonnement : ainsi déformée, la chlorophylle capte une autre longueur d'onde et renvoie une autre palette de couleurs
+- [ ] Le froid et le faible ensoleillement dénaturent la chlorophylle : déformée, elle capte d'autres longueurs d'onde et renvoie d'autres couleurs
 - [ ] Des champignons colorent les feuilles
 
 > La chlorophylle ne change pas de couleur : elle est démontée, et c'est sa disparition qui laisse voir les autres pigments. Cette sénescence est un recyclage : l'azote et d'autres éléments précieux sont rapatriés dans les rameaux avant la chute. Les rouges sont plus vifs après des journées ensoleillées et des nuits fraîches, qui favorisent les anthocyanes : d'où les automnes flamboyants du Canada, plus pâles quand l'automne est doux et gris.

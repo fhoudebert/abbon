@@ -11,10 +11,11 @@
 # volcans, des aimants et boussoles (en géologie), des animaux étonnants et des bêtes de la litière (catégorie
 # Animaux), rédigés d'après les dossiers pédagogiques de science-ecole.fr (Alain Robert, Jeannette Jarlan,
 # Raymond Piolat, licence CC BY-NC-SA 2.0 FR) ; quatre questions d'animaux ajoutées.
+# 0.5.1 : relecture (orthographe, exactitude), explications et réponses raccourcies pour l'écran du téléphone.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature
-version: 0.5.0
+version: 0.5.1
 date: 2026-12-01
 title:
   fr: "Nature : le monde sauvage"

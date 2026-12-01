@@ -6,12 +6,13 @@
 # 0.2.0 (novembre 2026) : flores et affinage du fromage (docs/fromage.txt), cidre et vinaigre (docs/cidre.txt,
 # d'après un ancien manuel de cidrerie fermière), réponse détaillée sur le kéfir.
 # 0.2.1 : Geotrichum (10-20 °C), andouille et andouillette précisées.
+# 0.2.2 : relecture, explications et réponses raccourcies pour l'écran du téléphone.
 # Consigne : rester factuel, pas d'allégations santé.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.transformation
-version: 0.2.1
-date: 2026-11-30
+version: 0.2.2
+date: 2026-12-01
 title:
   fr: "Transformer et conserver : fermentation, fromage, charcuterie, cidre"
 description:
