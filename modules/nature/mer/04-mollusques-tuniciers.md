@@ -44,7 +44,7 @@ Quel rôle jouaient le wampum, perles taillées dans des coquillages, chez les p
 - [ ] On les mangeait lors des fêtes
 - [ ] Ils servaient de lest aux canots
 
-> Les perles blanches venaient de buccins, les violettes, plus précieuses, d'une palourde, le quahog. Ailleurs, en Afrique et en Asie, de petits coquillages, les cauris, ont servi de monnaie pendant des siècles : l'un d'eux s'appelle d'ailleurs *Monetaria moneta*. Aux Antilles, une cousine des porcelaines, *Cyphoma gibbosum*, porte le nom de « monnaie caraïbe ».
+> Les perles blanches venaient de buccins, les violettes, plus précieuses, d'une palourde, le quahog. Ailleurs, en Afrique et en Asie, de petits coquillages, les cauris, ont servi de monnaie pendant des siècles : l'un d'eux s'appelle d'ailleurs *Monetaria moneta*. Aux Antilles, la « monnaie caraïbe » (*Cyphoma gibbosum*) a servi d'équivalent de monnaie entre populations autochtones du XVIIe au XIXe siècle.
 
 ## grande-nacre · single
 La grande nacre, le plus grand coquillage de Méditerranée, qui peut dépasser un mètre, était autrefois recherchée pour :
