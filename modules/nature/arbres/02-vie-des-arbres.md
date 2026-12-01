@@ -34,7 +34,7 @@ Au printemps, un fusain d'Europe se retrouve sans une feuille, couvert de toiles
 - [ ] Il est mort de froid
 - [ ] C'est sa floraison normale
 
-> Spectaculaire mais rarement mortel. Le fusain, aux fruits rose vif en « bonnet d'évêque », est toxique pour nous ; son bois, très fin, donnait le fusain des dessinateurs, réduit en charbon.
+> Spectaculaire mais rarement mortel. Le fusain, aux fruits rose vif en « bonnet d'évêque », est toxique pour nous ; son bois, très fin (réduit en charbon), donnait le fusain des dessinateurs.
 
 ## dormance · single
 Pourquoi faut-il souvent « stratifier » des graines d'arbres sauvages avant de les semer ?
@@ -44,7 +44,9 @@ Pourquoi faut-il souvent « stratifier » des graines d'arbres sauvages avant de
 - [ ] Pour les débarrasser de leurs parasites
 - [ ] Pour les faire grossir avant le semis
 
-> La dormance empêche la graine de germer juste avant l'hiver, quand le jeune plant gèlerait. Couches de sable humide et de graines alternées, en pot ou en caisse : c'est l'origine du mot « stratification ». Certaines espèces se sèment aussi directement après la récolte, en laissant faire la nature.
+> La dormance empêche la graine de germer juste avant l'hiver, quand le jeune plant gèlerait. Couches de sable humide et de graines alternées, en pot ou en caisse : c'est l'origine du mot « stratification ».
+>
+> La dormance varie beaucoup d'une espèce à l'autre : rien ou presque pour le saule ou le peuplier, dont les graines germent aussitôt tombées ; quelques semaines de froid pour l'érable sycomore ou le hêtre ; un été puis un hiver, voire deux hivers, pour le frêne, l'aubépine, le houx, l'if ou le cornouiller, dont la graine a souvent une enveloppe dure à ramollir. Certaines espèces se sèment aussi directement après la récolte, en laissant faire la nature.
 
 ## cornouiller-male · single
 Pour semer le cornouiller mâle, que faut-il faire d'abord avec ses fruits ?
@@ -57,14 +59,14 @@ Pour semer le cornouiller mâle, que faut-il faire d'abord avec ses fruits ?
 > On récolte les cornouilles mûres, on retire la chair, et on sème vite. Graines stockées : tremper 24 h, puis stratifier environ 180 jours au chaud et 90 jours au froid, avant un semis en avril. La levée de dormance prend donc huit à dix mois. Le cornouiller mâle fleurit en jaune dès février, avant ses feuilles.
 
 ## bois-exterieur · single
-Parmi les bois indigènes, lequel choisir pour des piquets de clôture qui dureront dehors, sans traitement ?
+Quel bois choisir pour des piquets de clôture qui dureront dehors, sans traitement ?
 
-- [x] Le cœur (duramen) du chêne ou du châtaignier
+- [x] Le robinier (faux acacia) ou le châtaignier : c'est le choix courant, la norme pour les piquets de clôture et de vigne
 - [ ] Le hêtre
 - [ ] Le peuplier
 - [ ] Le charme
 
-> Le duramen, le bois de cœur, plus sombre, est imprégné de tanins qui découragent champignons et insectes ; l'aubier, la partie claire sous l'écorce, pourrit vite, quelle que soit l'essence. Hêtre, peuplier, charme et frêne, excellents à l'abri, ne durent pas au contact du sol. Le robinier (faux acacia), venu d'Amérique du Nord, fait encore mieux : c'est le piquet de vigne par excellence.
+> Leur bois de cœur (duramen), imprégné de substances qui découragent champignons et insectes, résiste des décennies au contact du sol. Le robinier, venu d'Amérique du Nord au XVIIe siècle et naturalisé depuis, est le plus durable des bois poussant en France ; le châtaignier, avec le cœur de chêne, est la référence parmi les bois anciennement présents. L'aubier, la partie claire sous l'écorce, pourrit vite quelle que soit l'essence : on l'écorce et, au besoin, on l'enlève. Hêtre, peuplier, charme et frêne, excellents à l'abri, ne durent pas dehors.
 
 ## alisier · single
 Pourquoi l'alisier torminal, arbre discret des chênaies, fait-il parler de lui lors des ventes de bois ?
@@ -92,7 +94,7 @@ Le cytise, aux longues grappes de fleurs jaunes (« pluie d'or »), pousse à l'
 - [x] Toutes ses parties, surtout les graines en gousses, sont très toxiques
 - [ ] Ses fleurs se mangent en beignets, comme celles du robinier
 - [ ] Ses gousses donnent des haricots comestibles
-- [ ] Il est sans danger
+- [ ] Il est très parfumé, c'est pourquoi on le plante souvent dans les jardins publics
 
 > Il contient de la cytisine, un alcaloïde dangereux, notamment pour les enfants qui prennent ses gousses pour des petits pois. Ne pas le confondre avec le robinier, aux fleurs blanches comestibles. Son bois, très sombre au cœur, était appelé « faux ébénier ».
 

@@ -71,10 +71,10 @@ D'où viennent les couleurs des feuilles en automne ?
 
 - [x] L'arbre démonte et récupère sa chlorophylle verte : les pigments jaunes et orangés (caroténoïdes), présents depuis le printemps, apparaissent ; certains arbres fabriquent en plus des pigments rouges (anthocyanes)
 - [ ] Le gel brûle les feuilles
-- [ ] Les feuilles se remplissent de terre
+- [ ] Les pigments verts sont dénaturés par l'action conjuguée du froid et du faible rayonnement : ainsi déformée, la chlorophylle capte une autre longueur d'onde et renvoie une autre palette de couleurs
 - [ ] Des champignons colorent les feuilles
 
-> Cette sénescence est un recyclage : l'azote et d'autres éléments précieux sont rapatriés dans les rameaux avant la chute. Les rouges sont plus vifs après des journées ensoleillées et des nuits fraîches, qui favorisent les anthocyanes : d'où les automnes flamboyants du Canada, plus pâles quand l'automne est doux et gris.
+> La chlorophylle ne change pas de couleur : elle est démontée, et c'est sa disparition qui laisse voir les autres pigments. Cette sénescence est un recyclage : l'azote et d'autres éléments précieux sont rapatriés dans les rameaux avant la chute. Les rouges sont plus vifs après des journées ensoleillées et des nuits fraîches, qui favorisent les anthocyanes : d'où les automnes flamboyants du Canada, plus pâles quand l'automne est doux et gris.
 
 ## chute-feuilles · single
 Comment une feuille se détache-t-elle à l'automne ?

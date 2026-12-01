@@ -28,8 +28,8 @@
 
 ## Semer et utiliser
 
-- **Dormance** levée par la **stratification** (substrat humide, chaud puis froid selon l'espèce).
+- **Dormance** levée par la **stratification** (substrat humide, chaud puis froid) ; très variable selon les espèces (nulle pour le saule, deux hivers pour l'aubépine ou l'if).
 - **Cornouiller mâle** : dépulper (inhibiteurs) ; 180 j au chaud + 90 j au froid ; semis en avril.
-- **Bois durables dehors** : cœur de chêne, de châtaignier (robinier, introduit, encore mieux). L'aubier ne dure jamais. Hêtre, charme, peuplier, frêne : à l'abri seulement.
+- **Piquets de clôture** : robinier (faux acacia) ou châtaignier, la norme ; aussi cœur de chêne. L'aubier ne dure jamais. Hêtre, charme, peuplier, frêne : à l'abri seulement.
 - **Alisier torminal** : bois précieux (« poirier suisse »). **Cormier** : bois très dur (vis de pressoir, rabots), cormes et cormé.
 - **Saule marsault** : premiers chatons, premier pollen pour les abeilles.

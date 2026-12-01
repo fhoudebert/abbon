@@ -102,3 +102,28 @@ Comment estimer l'âge d'un arbre sans le couper ?
 - [ ] En comptant les feuilles d'une branche
 
 > La petite plaie laissée par la tarière se referme. Les estimations par la circonférence sont trompeuses : un arbre isolé, bien éclairé, grossit bien plus vite qu'un arbre de forêt du même âge. Les plus vieux arbres de France, ifs ou chênes, ont sans doute un millénaire ou plus ; leur cœur, souvent creux, a disparu avec ses cernes, ce qui rend leur âge incertain.
+
+## robinier-robin · single
+Au Jardin des Plantes de Paris, un robinier porte une étiquette « planté en 1636 ». Pourtant, ses troncs ne semblent pas si vieux. Comment comprendre ?
+
+- [x] Le tronc d'origine a disparu ; ceux qu'on voit sont des rejets de souche, partis des racines du même individu : l'arbre a survécu en se renouvelant par voie végétative
+- [ ] C'est une erreur d'étiquette : l'arbre a été replanté au XXe siècle
+- [ ] Les robiniers poussent si lentement qu'un tronc de 400 ans reste mince
+- [ ] On a semé une graine de l'arbre de 1636 à la même place
+
+> Jean Robin, arboriste d'Henri IV, aurait semé vers 1601, sur l'île de la Cité, l'un des premiers robiniers venus d'Amérique ; son fils Vespasien en planta des rejets en 1636 au jardin du Roi, l'actuel Jardin des Plantes. Linné a nommé le genre *Robinia* en leur honneur. Le robinier du square René-Viviani, en face de Notre-Dame, garde au contraire un vieux tronc, soutenu par des béquilles : c'est le plus vieil arbre de Paris.
+>
+> Les troncs actuels sont des tissus neufs, mais génétiquement c'est le même individu, un clone : rien à voir avec un arbre issu d'une graine, qui serait un nouvel individu. La disparition du premier tronc (casse, dépérissement ou coupe) n'a pas mis fin à la vie de la plante. Beaucoup d'arbres drageonnent ainsi : peuplier tremble, orme, cerisier, robinier.
+
+## fougere-aigle · single
+Le botaniste Francis Hallé qualifie la fougère aigle de « potentiellement immortelle ». Pourquoi ?
+
+- [x] Son rhizome souterrain s'allonge et se ramifie sans cesse pendant que ses parties les plus anciennes meurent : le même individu, un clone, peut ainsi se perpétuer pendant des siècles, voire un millénaire
+- [ ] Parce que ses feuilles restent vertes toute l'année, sans jamais tomber
+- [ ] Parce qu'aucun animal ne la mange
+- [ ] Parce que ses spores sont immortelles
+
+> La fougère aigle (*Pteridium aquilinum*) est l'un des meilleurs exemples de longévité clonale chez les plantes. En Finlande, le forestier Eino Oinonen a estimé l'âge de grands clones d'après leur étendue et leur vitesse de croissance : plusieurs siècles, jusqu'à un millénaire et plus. Les parties qui se détachent en mourant forment des clones séparés.
+>
+> Francis Hallé, spécialiste de l'architecture des arbres, souligne que ce qui vieillit et meurt, chez de nombreuses plantes, ce sont les parties, pas forcément l'individu : la question de l'âge d'une plante est plus subtile que celle d'un animal. Ses frondes, elles, meurent chaque hiver.
+

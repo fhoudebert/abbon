@@ -5,11 +5,12 @@
 # des forêts pour la chalarose). Ni arbres d'ornement ni fruitiers de verger (voir le module Jardin).
 # 0.2.0 : biologie des arbres (bois et sève, croissance et saisons, fleurs, fruits et curiosités).
 # 0.3.0 : géologie (roches et minerais ; paysages de la France, temps géologiques et fossiles).
+# 0.4.0 : longévité clonale (robinier de Jean Robin, fougère aigle) ; leurres et explications revus.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature
-version: 0.3.0
-date: 2026-11-30
+version: 0.4.0
+date: 2026-12-01
 title:
   fr: "Nature : le monde sauvage"
 description:

@@ -12,9 +12,9 @@ Avec la « croix du bûcheron », deux bâtons de même longueur tenus en équer
 - [x] On recule jusqu'à viser le pied et la cime de l'arbre par les deux extrémités du bâton vertical : la hauteur est alors égale à la distance qui nous sépare du tronc
 - [ ] On compte le nombre de bâtons qu'il faudrait empiler jusqu'à la cime
 - [ ] On mesure l'ombre du bâton et on la multiplie par dix
-- [ ] On fait le tour du tronc avec les bâtons
+- [ ] On déduit la hauteur de la distance à l'arbre et de la taille de l'observateur, grâce au théorème de Pythagore
 
-> Le bâton horizontal part de l'œil, le vertical est tenu à son bout. Comme ils ont la même longueur, on vise selon un angle de 45° : on forme avec l'arbre un grand triangle rectangle isocèle, dont les deux côtés de l'angle droit sont égaux. Il suffit de compter ses pas jusqu'au tronc… et d'ajouter la hauteur de ses yeux, puisque la visée part de là. Les forestiers emploient aujourd'hui un dendromètre ou un télémètre laser, sur le même principe.
+> Le bâton horizontal part de l'œil, le vertical est tenu à son bout. Comme ils ont la même longueur, on vise selon un angle de 45° : on forme avec l'arbre un grand triangle rectangle isocèle, dont les deux côtés de l'angle droit sont égaux. Il suffit de compter ses pas jusqu'au tronc… et d'ajouter la hauteur de ses yeux, puisque la visée part de là. Les forestiers emploient aujourd'hui un dendromètre ou un télémètre laser, sur le même principe. Pas besoin de Pythagore, qui demanderait de connaître la longueur de la visée elle-même : c'est l'égalité des deux côtés du triangle (et le théorème de Thalès, pour les triangles semblables) qui fait tout le travail.
 
 ## tissus · cloze
 Du dehors vers le cœur, remettez les tissus d'un tronc dans l'ordre.
@@ -49,9 +49,9 @@ Pourquoi, en greffant, faut-il mettre en contact les zones de cambium du greffon
 - [x] Parce que seul le cambium, tissu qui se divise, peut former le bourrelet de soudure (le cal) puis de nouveaux vaisseaux communs aux deux parties
 - [ ] Parce que la sève brute ne passe que par l'écorce
 - [ ] Parce que le duramen est collant
-- [ ] Ce n'est pas nécessaire : il suffit de bien serrer la ligature
+- [ ] Pour éviter un rejet : le cambium est chargé de l'immunité de la plante, qui pourrait attaquer un greffon étranger
 
-> En écusson, on glisse l'œil sous l'écorce, contre le cambium ; en fente, on aligne au moins un côté du greffon avec le bord du porte-greffe. Il faut aussi une parenté suffisante : un poirier se greffe sur cognassier, pas sur chêne. Les greffes spontanées, quand deux branches ou deux racines frottent puis se soudent, s'appellent des anastomoses.
+> En écusson, on glisse l'œil sous l'écorce, contre le cambium ; en fente, on aligne au moins un côté du greffon avec le bord du porte-greffe. Les plantes n'ont pas de système immunitaire qui rejette les tissus étrangers, comme chez l'animal ; mais il faut une parenté suffisante : un poirier se greffe sur cognassier, pas sur chêne. Les greffes spontanées, quand deux branches ou deux racines frottent puis se soudent, s'appellent des anastomoses.
 
 ## montee-seve · single
 Qu'est-ce qui fait monter la sève jusqu'à la cime d'un arbre de 40 m ?
@@ -76,12 +76,12 @@ Comment circulent les deux sèves ?
 ## embolie · single
 Lors d'une forte sécheresse, que se passe-t-il dans les vaisseaux du bois ?
 
-- [x] La colonne d'eau, trop tirée, se rompt : des bulles d'air (embolies) bloquent les vaisseaux, qui ne conduisent plus ; au-delà d'un certain seuil, branches puis arbre meurent de soif
+- [x] La colonne d'eau, trop tirée, se rompt : des bulles d'air (embolies) bloquent les vaisseaux, qui ne conduisent plus ; au-delà d'un certain seuil, branches puis arbre meurent de soif, et ces dégâts ne sont pas réversibles
 - [ ] La sève gèle
 - [ ] Les vaisseaux grossissent pour stocker l'eau
 - [ ] Rien : l'arbre ferme ses racines
 
-> Ces ruptures produisent de petits claquements, que les chercheurs enregistrent avec des capteurs à ultrasons. Pour limiter les dégâts, l'arbre ferme les stomates de ses feuilles, puis peut perdre ses feuilles en plein été. Les espèces diffèrent beaucoup par leur résistance à l'embolie : c'est un critère étudié pour choisir les essences des forêts de demain.
+> Un vaisseau embolisé est perdu pour de bon : la pluie revenue ne le remet pas en eau, et seul le bois neuf des années suivantes peut prendre le relais. Une sécheresse laisse ainsi des séquelles durables, et un arbre très embolisé dépérit parfois plusieurs années après. Ces ruptures produisent de petits claquements, que les chercheurs enregistrent avec des capteurs à ultrasons. Pour limiter les dégâts, l'arbre ferme les stomates de ses feuilles, puis peut perdre ses feuilles en plein été. Les espèces diffèrent beaucoup par leur résistance à l'embolie : c'est un critère étudié pour choisir les essences des forêts de demain.
 
 ## resine · single
 D'où vient la résine qui coule d'une blessure de pin ?
@@ -108,7 +108,7 @@ Qu'est-ce qu'une mycorhize ?
 
 - [x] Une association entre les racines et un champignon : le champignon apporte eau et sels minéraux, notamment du phosphore, et reçoit en échange des sucres
 - [ ] Une maladie des racines
-- [ ] Une racine qui pousse en l'air
+- [ ] Un engrais minéral complet NPK (azote, phosphore, potassium)
 - [ ] Un champignon qui décompose les arbres morts
 
 > La plupart des arbres en dépendent. Les filaments du champignon explorent un volume de sol bien plus grand que les racines. Cèpes, girolles, amanites ou truffes sont les fructifications de ces partenaires : c'est pourquoi on cherche les cèpes sous les chênes, les hêtres ou les épicéas, et pourquoi on vend des chênes truffiers, inoculés. Un même réseau de champignons peut relier plusieurs arbres ; l'importance des échanges entre eux par ce réseau reste débattue.

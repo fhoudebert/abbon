@@ -16,7 +16,7 @@
 ## Eau, sève, lumière
 
 - **Montée de la sève** : transpiration des feuilles + cohésion de l'eau (cohésion-tension) ; poussée racinaire secondaire (pleurs de la vigne). Limite ≈ 120-130 m.
-- **Embolie** : en sécheresse, des bulles d'air rompent les colonnes d'eau ; vaisseaux hors service, dépérissement.
+- **Embolie** : en sécheresse, des bulles d'air rompent les colonnes d'eau ; vaisseaux hors service pour de bon (dégâts irréversibles), dépérissement.
 - **Canaux résinifères** : pins, épicéas, mélèzes (pas le sapin, ni l'if). Gemmage : térébenthine, colophane ; ambre = résine fossile.
 - **Photosynthèse** : CO₂ + eau + lumière → sucres + O₂ ; parenchyme **palissadique** (dessus), **lacuneux** et stomates (dessous).
 - **Mycorhizes** : champignon ↔ racines ; eau et phosphore contre sucres (cèpes, truffes).
@@ -45,4 +45,5 @@
 | Cône (graines nues) | pin, sapin, épicéa |
 
 - **Gui** : hémiparasite. **Lierre** : pas parasite. **Galles** : cynips du chêne (noix de galle → encre), bédégar de l'églantier.
+- **Longévité clonale** : robinier de 1636 du Jardin des Plantes (rejets de souche du même individu) ; fougère aigle « potentiellement immortelle » (Francis Hallé), clones de plusieurs siècles.
 - **Bouleau** blanc : bétuline. **Persistants** : cuticule cireuse, sucres antigel ; le mélèze, lui, perd ses aiguilles.
