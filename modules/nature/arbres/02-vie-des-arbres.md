@@ -66,7 +66,7 @@ Quel bois choisir pour des piquets de clôture qui dureront dehors, sans traitem
 - [ ] Le peuplier
 - [ ] Le charme
 
-> Leur bois de cœur (duramen), imprégné de substances qui découragent champignons et insectes, résiste des décennies au contact du sol. Le robinier, venu d'Amérique du Nord au XVIIe siècle et naturalisé depuis, est le plus durable des bois poussant en France ; le châtaignier, avec le cœur de chêne, est la référence parmi les bois anciennement présents. L'aubier, la partie claire sous l'écorce, pourrit vite quelle que soit l'essence : on l'écorce et, au besoin, on l'enlève. Hêtre, peuplier, charme et frêne, excellents à l'abri, ne durent pas dehors.
+> Le robinier, venu d'Amérique du Nord au XVIIe siècle et naturalisé depuis, est le plus durable des bois poussant en France en extérieur avec le châtaignier. Le bois de cœur (duramen) des chênes européens est également assez résistant. Hêtre, peuplier, charme et frêne, excellents à l'abri, ne durent pas dehors.
 
 ## alisier · single
 Pourquoi l'alisier torminal, arbre discret des chênaies, fait-il parler de lui lors des ventes de bois ?

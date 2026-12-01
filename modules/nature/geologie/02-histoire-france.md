@@ -34,7 +34,7 @@ Le Massif armoricain, le Massif central, les Vosges et les Ardennes ont une orig
 - [ ] Ce sont des morceaux des Alpes déplacés
 - [ ] Ils sont nés en même temps que les Pyrénées
 
-> Cette chaîne, dite aussi varisque, est née de la collision de continents qui ont formé la Pangée ; elle a pu atteindre l'altitude de grandes chaînes actuelles. Des centaines de millions d'années d'érosion l'ont arasée : il en reste des « massifs anciens » aux reliefs arrondis, faits de granites et de roches métamorphiques. Les forêts du Carbonifère qui poussaient à ses pieds ont donné le charbon.
+> Cette chaîne, dite aussi varisque, est née de la collision de continents qui ont formé la Pangée, il y a environ 350 à 300 millions d’années. Elle a pu atteindre l'altitude de grandes chaînes de montagneuses actuelles. Des centaines de millions d'années d'érosion l'ont arasée : il en reste des « massifs anciens » aux reliefs arrondis, faits de granites et de roches métamorphiques. Les forêts du Carbonifère qui poussaient à ses pieds ont donné le charbon.
 
 ## alpes-pyrenees · single
 Pourquoi les Alpes et les Pyrénées ont-elles des sommets aigus, alors que le Massif central a des formes arrondies ?
@@ -50,9 +50,9 @@ Pourquoi les Alpes et les Pyrénées ont-elles des sommets aigus, alors que le M
 Le Bassin parisien est souvent comparé à une pile d'assiettes. Pourquoi ?
 
 - [x] Des couches de sédiments déposées par les mers successives s'y empilent en cuvette : les plus récentes au centre, vers Paris, les plus anciennes affleurant sur les bords
-- [ ] Parce que la porcelaine y est fabriquée
+- [ ] Parce que les couches de roches sont empilées horizontalement et ont toutes la même épaisseur.
 - [ ] Parce que son sous-sol est fait de granite en plaques
-- [ ] Parce qu'il est formé de volcans aplatis
+- [ ] Parce qu'il est formé de volcans aplatis par l'érosion
 
 > En allant de Paris vers l'est, on franchit les bords relevés de ces couches : ce sont les côtes, ou cuestas, de l'Île-de-France, de Champagne, de Meuse et de Moselle. Leurs talus, bien exposés, portent souvent des vignobles, comme la Côte des Blancs en Champagne.
 
@@ -110,9 +110,9 @@ Pourquoi les géologues apprécient-ils tant les ammonites ?
 Les pierres des pyramides de Gizeh, et de bien des maisons du Sud-Ouest de la France, contiennent de petits disques fossiles qui ressemblent à des pièces de monnaie. Que sont-ils ?
 
 - [x] Des nummulites, organismes marins unicellulaires à coquille calcaire, qui pouvaient atteindre plusieurs centimètres
-- [ ] Des pièces de monnaie égyptiennes pétrifiées
-- [ ] Des œufs de poissons
-- [ ] Des grains de sable
+- [ ] Des fragments de coraux fossilisés, polis par l'érosion.
+- [ ] Des restes de petits crustacés fossilisés appelés trilobites.
+- [ ] Des cristaux de pyrite ayant pris une forme arrondie
 
 > Leur nom vient du latin *nummulus*, petite pièce. Le géographe grec Strabon, voyant ces disques au pied des pyramides, pensait qu'il s'agissait de lentilles pétrifiées, restes des repas des ouvriers ! Elles ont proliféré dans les mers chaudes d'il y a 50 à 35 millions d'années.
 

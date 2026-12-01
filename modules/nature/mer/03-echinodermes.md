@@ -114,4 +114,4 @@ Quel échinoderme menace les récifs de corail, quand il pullule ?
 - [ ] L'ophiure noire
 - [ ] Le concombre de mer
 
-> Elle digère les coraux, comme les moules, en sortant son estomac. Ses pullulations, peut-être favorisées par les engrais lessivés vers la mer et la pêche de ses prédateurs, comme le triton géant, ravagent la Grande Barrière de corail.
+> Elle digère les coraux, comme les moules, en sortant son estomac. Ses pullulations qui ravagent la Grande Barrière de corail, peuvent-être favorisées par des engrais lessivés vers la mer et la pêche de ses prédateurs, comme le triton géant.

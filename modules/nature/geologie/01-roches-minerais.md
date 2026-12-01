@@ -97,11 +97,11 @@ Quels gisements ont fait la sidérurgie de la Lorraine et du Nord au XIXe et au 
 Pourquoi Limoges est-elle devenue la capitale française de la porcelaine ?
 
 - [x] Parce qu'on a découvert à Saint-Yrieix-la-Perche, au XVIIIe siècle, un gisement de kaolin, l'argile blanche indispensable à la porcelaine dure
-- [ ] Parce qu'on y trouvait du sable de mer
-- [ ] Parce que la ville avait les plus grands fours du monde
-- [ ] Par décision royale, sans raison géologique
+- [ ] Parce qu'on y trouvait des carrières de quartz contenant la bonne proportion de feldspath. 
+- [ ] Parce que la proximité de la grande forêt du plateau des mille vaches permettait d'alimenter les fours en bois à un prix compétitif
+- [ ] Par décision royale, pour réduire les importations de porcelaine chinoise et fournir une reconversion aux artisans de la dinanderie qui traversait une crise
 
-> Le kaolin naît de l'altération des feldspaths du granite, abondant dans le Limousin. Avant cette découverte, vers 1768, les Européens cherchaient en vain à imiter la porcelaine chinoise. Le sous-sol limousin a aussi livré de l'uranium, exploité jusqu'en 2001.
+> Le kaolin résulte de l’altération des feldspaths présents dans le granite, une roche particulièrement abondante dans le Limousin. Sa découverte, vers 1768, marque un tournant. Jusqu’alors, les Européens cherchaient en vain à reproduire la finesse et la blancheur de la porcelaine chinoise, faute notamment de disposer de gisements de kaolin en quantité suffisante. La composition traditionnelle de la pâte de porcelaine de Limoges repose sur trois matières minérales : 50 % de kaolin, 25 % de quartz et 25 % de feldspath. Le quartz contribue à la solidité, à la dureté et à la translucidité de la porcelaine. Le feldspath, quant à lui, joue le rôle de fondant : sous l'effet de la cuisson à haute température, il favorise la vitrification de la pâte. Le sous-sol limousin recèle d’autres richesses minérales, notamment l’uranium, dont l’exploitation dans la région s’est poursuivie jusqu’en 2001.
 
 ## sel-potasse · single
 Que tirait-on des mines de potasse d'Alsace, fermées au début des années 2000 ?
@@ -117,8 +117,8 @@ Que tirait-on des mines de potasse d'Alsace, fermées au début des années 2000
 Pourquoi parle-t-on beaucoup d'un granite de l'Allier, à Échassières ?
 
 - [x] Il contient du lithium, métal des batteries de voitures électriques, qu'un projet prévoit d'extraire à partir de la fin des années 2020
-- [ ] Il renferme le plus gros diamant d'Europe
+- [ ] Parce qu'il contient d'importantes réserves de cobalt et de nickel, deux métaux essentiels à la fabrication des batteries.
 - [ ] On y a trouvé du pétrole
-- [ ] C'est une météorite géante
+- [ ] Parce que ce granite serait issu des débris d’une météorite qui aurait frappé la Terre au Jurassique, il y a environ 150 millions d’années.
 
 > Une carrière de kaolin y fonctionne depuis plus d'un siècle. Le projet relance la question des mines en France, fermées les unes après les autres depuis les années 1980 : besoin de métaux pour la transition énergétique d'un côté, consommation d'eau et traces laissées par les anciennes mines (comme l'arsenic autour de la mine d'or de Salsigne, dans l'Aude) de l'autre.

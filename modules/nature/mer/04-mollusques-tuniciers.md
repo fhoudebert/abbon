@@ -44,7 +44,7 @@ Quel rôle jouaient le wampum, perles taillées dans des coquillages, chez les p
 - [ ] On les mangeait lors des fêtes
 - [ ] Ils servaient de lest aux canots
 
-> Les perles blanches venaient de buccins, les violettes, plus précieuses, d'une palourde, le quahog. Ailleurs, en Afrique et en Asie, de petits coquillages, les cauris, ont servi de monnaie pendant des siècles : l'un d'eux s'appelle d'ailleurs *Monetaria moneta*.
+> Les perles blanches venaient de buccins, les violettes, plus précieuses, d'une palourde, le quahog. Ailleurs, en Afrique et en Asie, de petits coquillages, les cauris, ont servi de monnaie pendant des siècles : l'un d'eux s'appelle d'ailleurs *Monetaria moneta*. La Monnaie caraïbe (Gyphoma gibbosum) a servi de monnaie dans les antilles du XVIIe au XIXe siècle.
 
 ## grande-nacre · single
 La grande nacre, le plus grand coquillage de Méditerranée, qui peut dépasser un mètre, était autrefois recherchée pour :
@@ -69,10 +69,10 @@ Certaines limaces de mer, les nudibranches, aux couleurs éclatantes, se nourris
 ## cone · single
 Pourquoi les collectionneurs de coquillages se méfient-ils du cône textile, au joli dessin en écailles ?
 
-- [x] C'est un escargot de mer venimeux : il chasse avec une dent en forme de harpon qui injecte un venin puissant, capable de tuer un humain chez certaines espèces de cônes
-- [ ] Sa coquille est radioactive
-- [ ] Il est protégé et son ramassage est puni de prison partout
-- [ ] Il coupe comme un rasoir
+- [x] C'est un escargot de mer venimeux : il chasse avec une dent en forme de harpon qui injecte un venin puissant, capable de tuer un humain.
+- [ ] Parce que sa coquille est très fragile et se brise facilement lorsqu'on la manipule.
+- [ ] Il est très recherché par les collectioneurs au point de mettre l’espèce en danger. Son ramassage est interdit et soumis à des sanctions.
+- [ ] Il coupe comme un rasoir.
 
 > Le cône se saisit de petits poissons ou d'autres escargots, paralysés en un instant. Il ne faut jamais prendre en main un cône vivant. Son venin, un cocktail de centaines de petites molécules, a donné un médicament contre les douleurs les plus rebelles, le ziconotide, tiré d'une autre espèce, *Conus magus*.
 
@@ -80,9 +80,9 @@ Pourquoi les collectionneurs de coquillages se méfient-ils du cône textile, au
 L'ascidie, petit sac fixé aux rochers qui filtre l'eau de mer, est une proche parente des vertébrés. Pourquoi ?
 
 - [x] Sa larve, en forme de têtard, nage avec une corde dorsale et un tube nerveux comme un embryon de vertébré ; elle se fixe ensuite par la tête et résorbe sa queue et une bonne part de son système nerveux
-- [ ] Parce qu'elle a des os
-- [ ] Parce qu'elle allaite ses petits
-- [ ] Parce qu'elle a des poumons
+- [ ] Parce qu'elle possède un squelette interne constitué d'os, comme les vertébrés
+- [ ] Parce qu'elle nourrit ses juvéniles avec une substance nutritive qui évoque une lactation
+- [ ] Parce qu'elle possède des branchies qui lui permettent de respirer sous l'eau
 
 > On résume la scène en disant que l'ascidie « mange son cerveau » une fois installée : elle n'en a plus besoin pour une vie de filtreur immobile. Les ascidies, salpes et pyrosomes forment les tuniciers, ou urocordés, enveloppés d'une tunique qui contient de la cellulose, chose rarissime chez un animal.
 
@@ -102,6 +102,6 @@ Qu'est-ce qu'un pyrosome, ce long tube translucide qui brille dans la nuit marin
 - [x] Une colonie de milliers de petits tuniciers, chacun filtrant l'eau ; ils produisent leur propre lumière, d'où leur nom, « corps de feu »
 - [ ] Un ver géant
 - [ ] Une méduse en forme de tube
-- [ ] Un filet de pêche phosphorescent
+- [ ] Un symbiose entre plusieurs cténaires d'espèces différentes
 
-> Le tube est ouvert à un bout : l'eau rejetée par tous les individus le fait avancer lentement. Certaines espèces forment des colonies de plusieurs mètres, assez grandes pour qu'un plongeur y glisse le bras. Toucher un pyrosome déclenche une onde de lumière qui se propage le long de la colonie.
+> Le tube est ouvert à un bout : l'eau rejetée par tous les individus le fait avancer lentement. Certaines espèces forment des colonies de plusieurs mètres, assez grandes pour qu'un plongeur y glisse le bras. Chaque individu, appelé zoïde, a une organisation propre et peut remplir un rôle différent au sein de la colonie. Certains zoïdes peuvent être spécialisés dans la reproduction, tandis que d'autres assurent principalement la nutrition et le fonctionnement collectif. Ils sont néanmoins reliés entre eux et fonctionnent ensemble, ce qui permet à la colonie de se déplacer, de se nourrir et de produire de la lumière. Toucher un pyrosome déclenche une onde de lumière qui se propage le long de la colonie.

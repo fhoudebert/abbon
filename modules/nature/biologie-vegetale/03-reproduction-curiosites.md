@@ -39,7 +39,7 @@ Comment le gui arrive-t-il sur les branches des pommiers ou des peupliers ?
 ## fruits · cloze
 Botaniquement, chaque fruit a son nom.
 
-= La châtaigne est un {akène ~drupe ~graine}, fruit sec qui ne s'ouvre pas, enfermé dans une bogue. Le marron d'Inde, lui, est une {graine ~akène ~drupe}, libérée par une capsule épineuse qui s'ouvre. L'érable et l'orme ont des {samares ~drupes ~cônes}, fruits secs munis d'ailes. La cerise et l'olive sont des {drupes ~akènes ~samares}, fruits charnus à noyau. Les pins et les sapins portent leurs graines nues sur les écailles d'un {cône ~akène ~drupe}.
+= La châtaigne est un {akène ~drupe ~graine} comme en témoigne sa «houpette» (reste des stigmates du pistil), c'est un fruit sec qui ne s'ouvre pas, enfermé dans une bogue. Le marron d'Inde, lui, est une {graine ~akène ~drupe}, libérée par une capsule épineuse qui s'ouvre. L'érable et l'orme ont des {samares ~drupes ~cônes}, fruits secs munis d'ailes. La cerise et l'olive sont des {drupes ~akènes ~samares}, fruits charnus à noyau. Les pins et les sapins portent leurs graines nues sur les écailles d'un {cône ~akène ~drupe}.
 
 > Ces deux « marrons » ne se ressemblent donc que de loin : la châtaigne est un fruit entier, le marron d'Inde la graine d'un fruit. Le gland est aussi un akène, posé dans sa cupule. La samare de l'érable tourne en tombant comme une hélice d'hélicoptère, celle de l'orme est ronde avec la graine au centre. Un cône n'est pas un fruit : les conifères n'ont pas d'ovaire pour envelopper leurs graines.
 
@@ -58,7 +58,7 @@ Que sont les petites boules rondes, parfois rougeâtres, qu'on trouve sur les fe
 
 - [x] Des galles : l'arbre fabrique ces excroissances sous l'action d'un insecte, souvent un petit hyménoptère, le cynips, qui y pond et dont la larve s'y nourrit à l'abri
 - [ ] Des fruits du chêne
-- [ ] Des œufs d'oiseaux
+- [ ] Des cocons de la Processionnaire du chêne. Thaumetopoea processionea répartit délibérément ses cocons sur différentes feuilles de l’arbre afin de limiter les pertes en cas de prédation.
 - [ ] Des boules de résine
 
 > L'insecte détourne la croissance de l'arbre à son profit. Riches en tanins, les « noix de galle » servaient à fabriquer l'encre noire ferro-gallique des manuscrits du Moyen Âge, avec du sulfate de fer. Les galles du cynips du châtaignier, venu de Chine, ont été combattues par un autre petit insecte, son parasite.
@@ -87,9 +87,9 @@ Pourquoi l'écorce du bouleau verruqueux est-elle blanche ?
 Comment les pins et les houx gardent-ils leurs feuilles en hiver sans geler ni se dessécher ?
 
 - [x] Leurs feuilles sont épaisses, couvertes d'une cuticule cireuse, avec peu de stomates enfoncés dans la feuille, et leurs cellules se chargent de sucres qui agissent comme un antigel
-- [ ] Ils les remplacent chaque nuit
-- [ ] Ils ne font jamais de photosynthèse
-- [ ] Leurs feuilles sont mortes, mais restent accrochées
+- [ ] Les feuilles sont en hibernation ; elles reprendront leur fonction au printemps.
+- [ ] Ils ne font jamais de photosynthèse mais tirent leur carbone de l'humus du sol.
+- [ ] Leurs feuilles sont mortes, mais restent accrochées jusqu'à ce que les nouvelles feuilles les remplacent au printemps.
 
 > Une aiguille de pin vit plusieurs années ; elle tombe pourtant un jour, mais jamais toutes en même temps. Le mélèze, lui, est un conifère qui perd ses aiguilles chaque automne, après les avoir fait virer à l'or.
 
@@ -104,7 +104,7 @@ Comment estimer l'âge d'un arbre sans le couper ?
 > La petite plaie laissée par la tarière se referme. Les estimations par la circonférence sont trompeuses : un arbre isolé, bien éclairé, grossit bien plus vite qu'un arbre de forêt du même âge. Les plus vieux arbres de France, ifs ou chênes, ont sans doute un millénaire ou plus ; leur cœur, souvent creux, a disparu avec ses cernes, ce qui rend leur âge incertain.
 
 ## robinier-robin · single
-Au Jardin des Plantes de Paris, un robinier porte une étiquette « planté en 1636 ». Pourtant, ses troncs ne semblent pas si vieux. Comment comprendre ?
+Au Jardin des Plantes de Paris, un robinier porte une étiquette « planté en 1636 ». Pourtant, ses troncs ne semblent pas si vieux. Comment expliquer cela ?
 
 - [x] Le tronc d'origine a disparu ; ceux qu'on voit sont des rejets de souche, partis des racines du même individu : l'arbre a survécu en se renouvelant par voie végétative
 - [ ] C'est une erreur d'étiquette : l'arbre a été replanté au XXe siècle
