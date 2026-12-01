@@ -1,7 +1,7 @@
 ---
 id: elements-chimiques
 title: { fr: "Les éléments chimiques à travers l'histoire" }
-description: { fr: "Métaux de l'Antiquité, bronze et fer, symboles latins, aluminium, radium, gallium et francium, éléments artificiels" }
+description: { fr: "Métaux de l'Antiquité, bronze et fer, symboles latins, aluminium, radium, gallium et francium, éléments artificiels, le symbole du sodium" }
 level: bases
 tags: [culture générale, sciences, chimie, histoire des sciences]
 ---
@@ -103,3 +103,10 @@ Jusqu'à quel élément trouve-t-on des atomes dans la nature, en quantité nota
 - [ ] Jusqu'au carbone, numéro 6
 
 > Au-delà, les éléments sont instables et se désintègrent vite : il n'en reste que des traces (neptunium, plutonium), et les autres ont été fabriqués dans des réacteurs ou des accélérateurs de particules.
+
+## sodium · short · case-sensitive
+Quel est le symbole chimique du sodium ? (respectez les majuscules)
+
+= Na
+
+> Na vient de *natrium*, nom latin savant tiré du natron, un sel naturel. Le sel de cuisine est du chlorure de sodium, NaCl.

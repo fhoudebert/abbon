@@ -6,15 +6,20 @@
 # 0.2.0 : biologie des arbres (bois et sève, croissance et saisons, fleurs, fruits et curiosités).
 # 0.3.0 : géologie (roches et minerais ; paysages de la France, temps géologiques et fossiles).
 # 0.4.0 : longévité clonale (robinier de Jean Robin, fougère aigle) ; leurres et explications revus.
+# 0.5.0 (décembre 2026) : la mer (plancton et chaînes alimentaires, cnidaires, cténaires et éponges,
+# échinodermes, mollusques et tuniciers), d'après des notes de l'auteur ; reprise du module Culture générale des
+# volcans, des aimants et boussoles (en géologie), des animaux étonnants et des bêtes de la litière (catégorie
+# Animaux), rédigés d'après les dossiers pédagogiques de science-ecole.fr (Alain Robert, Jeannette Jarlan,
+# Raymond Piolat, licence CC BY-NC-SA 2.0 FR) ; quatre questions d'animaux ajoutées.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature
-version: 0.4.0
+version: 0.5.0
 date: 2026-12-01
 title:
   fr: "Nature : le monde sauvage"
 description:
-  fr: "Culture générale sur la nature sauvage et la biologie de tous les jours. Pour commencer : les arbres et arbustes des haies et des forêts (reconnaître les chênes, sureaux, viornes, bourdaine, nerprun, camérisier ; chalarose du frêne et graphiose de l'orme ; dormance et semis ; bois qui résistent dehors) ; la biologie des arbres (tissus du tronc, cambium et greffe, montée de la sève, embolie, mycorhizes, bourgeons et croissance, couleurs d'automne, dormance, pollinisation, fruits, galles et autres curiosités) ; la géologie (familles de roches, minerais et mines de France, temps géologiques, chaîne hercynienne, lac de Beauce, mer des faluns, Limagne, fossiles). Avec des fiches de révision."
+  fr: "Culture générale sur la nature sauvage et la biologie de tous les jours : les arbres et arbustes des haies et des forêts (reconnaître les chênes, sureaux, viornes, bourdaine, nerprun, camérisier ; chalarose du frêne et graphiose de l'orme ; dormance et semis ; bois qui résistent dehors) ; la biologie des arbres (tissus du tronc, cambium et greffe, montée de la sève, embolie, mycorhizes, bourgeons et croissance, couleurs d'automne, dormance, pollinisation, fruits, galles et autres curiosités) ; la géologie (familles de roches, minerais et mines de France, temps géologiques, chaîne hercynienne, lac de Beauce, mer des faluns, Limagne, fossiles ; volcans ; aimants et boussoles) ; les animaux étonnants et les petites bêtes de la litière ; la mer (plancton, chaînes alimentaires, méduses, coraux, cténaires, éponges, étoiles de mer et oursins, seiches et cônes, ascidies, salpes et pyrosomes). Avec des fiches de révision. Volcans, aimants et litière d'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat)."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -31,4 +36,8 @@ categories:
   - id: biologie-vegetale
     name: { fr: "Biologie des arbres" }
   - id: geologie
-    name: { fr: "Géologie : roches, paysages et fossiles" }
+    name: { fr: "La Terre : roches, paysages, fossiles, volcans et magnétisme" }
+  - id: vivant
+    name: { fr: "Animaux étonnants et petites bêtes" }
+  - id: mer
+    name: { fr: "La mer et ses habitants" }

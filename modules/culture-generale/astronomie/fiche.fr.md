@@ -19,3 +19,11 @@
 - **Étoile du Berger** : la planète Vénus. **Étoile filante** : grain de poussière qui se volatilise vers 100 km d'altitude (Perséides : comète Swift-Tuttle, mi-août).
 - **Exoplanètes** : première autour d'une étoile comme le Soleil en 1995 (Mayor et Queloz) ; 6 000 confirmées en 2025.
 - **Fin des étoiles** : supernova pour les plus massives (étoile à neutrons ou trou noir) ; naine blanche pour le Soleil. Trous noirs photographiés : M87 (2019), Sagittarius A\* (2022).
+
+## Le système solaire et la lumière
+
+- **Système solaire** : 8 planètes (Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune) ; Pluton est une planète naine depuis 2006. Mercure est la plus proche du Soleil, Vénus la plus chaude.
+- **Soleil** : plus de 99,8 % de la masse du système solaire. **Mars** rouge (oxydes de fer) ; **Saturne** moins dense que l'eau ; sur **Vénus**, le jour (243 j) dure plus que l'année (225 j) ; ceinture d'astéroïdes entre Mars et Jupiter (Cérès).
+- **Lumière** : environ **300 000 km/s** dans le vide ; elle met **8 min 20 s** à venir du Soleil.
+- **Lune en plein jour** : elle renvoie la lumière du Soleil et reste souvent au-dessus de l'horizon le jour.
+

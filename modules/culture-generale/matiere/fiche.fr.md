@@ -24,3 +24,13 @@
 - **1898** : Marie et Pierre Curie découvrent le polonium et le radium.
 - **Noms** : gallium (la Gaule, 1875), francium (1939), lutécium (Paris), germanium (l'Allemagne).
 - **118 éléments** aujourd'hui, jusqu'à l'oganesson ; dans la nature, jusqu'à l'uranium (92) ; le technétium (1937) est le premier élément artificiel.
+
+## Physique et chimie de tous les jours
+
+- L'eau bout à **100 °C** au niveau de la mer, moins en altitude (pression plus faible).
+- **Na** : sodium (*natrium*) ; le sel est du chlorure de sodium, NaCl.
+- **Hertz (Hz)** : unité de fréquence, nombre de répétitions par seconde.
+- **Ciel bleu** : l'air diffuse bien plus le bleu que le rouge (diffusion de Rayleigh) ; au couchant, la lumière traverse plus d'air et rougit.
+- **Oignon** : couper ses cellules libère un gaz soufré qui irrite les yeux.
+- **Glace** : 9 % moins dense que l'eau, elle flotte. **Sel** : l'eau salée gèle plus bas (routes, jusqu'à ≈ −10 °C). **Cocotte-minute** : pression → eau à ≈ 120 °C.
+- **Micro-ondes** : agitent les molécules d'eau. **Métal** « froid » : il conduit mieux la chaleur. **Arc-en-ciel** : Soleil dans le dos, gouttes devant.
