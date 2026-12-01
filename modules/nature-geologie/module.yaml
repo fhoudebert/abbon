@@ -1,0 +1,27 @@
+# Module « Nature : géologie ».
+# Issu du module « Nature » (org.abbon.nature, 0.1.0 à 0.5.2, novembre-décembre 2026), éclaté en quatre modules
+# en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
+# Volcans, aimants et boussoles : d'après les dossiers pédagogiques de science-ecole.fr (Alain Robert,
+# Jeannette Jarlan, Raymond Piolat, licence CC BY-NC-SA 2.0 FR), repris du module Culture générale.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.nature-geologie
+version: 0.6.0
+date: 2026-12-01
+title:
+  fr: "Nature : géologie"
+description:
+  fr: "Culture générale sur la Terre : familles de roches (marbre, ardoise, craie, gypse, argile…), minerais et mines de France ; temps géologiques et paysages de la France (chaîne hercynienne, Alpes et Pyrénées, Bassin parisien, lac de Beauce, mer des faluns, Limagne) ; fossiles ; volcans ; aimants et boussoles. Avec une fiche de révision. Volcans et aimants d'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat)."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: geologie
+    name: { fr: "La Terre : roches, paysages, fossiles, volcans et magnétisme" }

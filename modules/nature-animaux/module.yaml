@@ -1,0 +1,28 @@
+# Module « Nature : animaux étonnants ».
+# Issu du module « Nature » (org.abbon.nature, 0.1.0 à 0.5.2, novembre-décembre 2026), éclaté en quatre modules
+# en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
+# Animaux étonnants et bêtes de la litière : repris du module Culture générale (litière d'après les dossiers de
+# science-ecole.fr : Alain Robert, Jeannette Jarlan, Raymond Piolat, licence CC BY-NC-SA 2.0 FR) ; quatre questions
+# ajoutées en décembre 2026 (musaraigne étrusque, sommeil du canard, faucon pèlerin, régénération).
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.nature-animaux
+version: 0.6.0
+date: 2026-12-01
+title:
+  fr: "Nature : animaux étonnants"
+description:
+  fr: "Culture générale sur les animaux : records, gestation, mammifère qui pond, koala, poulpe, musaraigne étrusque, sommeil du canard, faucon pèlerin, régénération ; les petites bêtes de la litière. Avec une fiche de révision. Litière d'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat)."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: vivant
+    name: { fr: "Animaux étonnants et petites bêtes" }

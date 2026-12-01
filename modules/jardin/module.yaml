@@ -1,0 +1,30 @@
+# Module « Jardin : vigne et potager ».
+# Issu du module « Jardin et petits élevages » (org.abbon.jardin-elevages, 0.1.0 à 0.3.1), éclaté en trois
+# modules en décembre 2026 : élevage, jardin, verger. Rédigé à partir de notes de l'auteur (apiculture.txt,
+# vergerInsolite.txt, oeufs.txt, prompt.txt) ; niveau loisir : rusticité et qualité plutôt que productivité.
+# Pas de démarches administratives ni d'allégations santé.
+# Les questions sur les cépages résistants viennent du module Culture générale 2.2.0.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.jardin
+version: 0.4.0
+date: 2026-12-01
+title:
+  fr: "Jardin : vigne et potager"
+description:
+  fr: "Pour le jardinier amateur : la vigne (cépages résistants, phylloxéra, hybrides interdits) ; la photosynthèse C3 et C4 au potager. Avec une fiche de révision par thème."
+level: loisir
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: vigne
+    name: { fr: "La vigne" }
+  - id: plantes
+    name: { fr: "Photosynthèse C3 et C4" }
