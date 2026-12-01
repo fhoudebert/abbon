@@ -4,12 +4,14 @@
 # (apiculture.txt, vergerInsolite.txt, oeufs.txt, prompt.txt), faits vérifiés en novembre 2026
 # (MNHN pour le frelon asiatique, INRAE pour le cynips du châtaignier, pépiniéristes pour les rusticités).
 # Les questions sur les cépages résistants et la couvaison de la cane viennent du module Culture générale 2.2.0.
+# 0.3.0 (décembre 2026) : verger, asiminier qui ne donne pas de fruits, jujubier.
+# 0.3.1 : asiminier et jujubier reformulés.
 # Pas de démarches administratives ni d'allégations santé.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.jardin-elevages
-version: 0.2.1
-date: 2026-11-28
+version: 0.3.1
+date: 2026-12-01
 title:
   fr: "Jardin et petits élevages"
 description:

@@ -1,7 +1,7 @@
 ---
 id: verger-01
 title: { fr: "Un verger insolite : quels fruitiers ?" }
-description: { fr: "Lire son terrain, asiminier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier" }
+description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier" }
 level: bases
 tags: [verger, arboriculture, fruitiers, rusticité, permaculture]
 ---
@@ -35,6 +35,26 @@ L'asiminier (*Asimina triloba*), venu d'Amérique du Nord, est étonnant parce q
 - [ ] Il ne pousse que dans les régions méditerranéennes
 
 > C'est le plus rustique des Annonacées, la famille du corossol et de la chérimole. Il aime un sol frais, profond, plutôt acide à neutre ; dans le Midi, il préfère la mi-ombre. Ses fleurs brun-pourpre sont pollinisées surtout par des mouches : planter deux variétés améliore la fructification. Les fruits mûrs s'abîment vite et se voyagent mal, d'où leur rareté dans le commerce.
+
+## asiminier-fruits · single
+J'ai planté trois asiminiers, il y a plusieurs années ; ils fleurissent, mais ne donnent jamais de fruits. Quelle est la cause la plus probable ?
+
+- [x] L'asiminier (le *pawpaw* des Américains) n'est pas autofertile : mes trois arbres sont peut-être le même clone (drageons ou greffes de la même variété)
+- [ ] Il lui faut des abeilles domestiques, absentes de mon jardin
+- [ ] Il ne fructifie qu'en plein soleil dès la plantation
+- [ ] Ses fruits mûrissent sous terre
+
+> Il faut au moins deux variétés différentes, ou des plants issus de semis distincts. Ses fleurs, à l'odeur discrète de viande, attirent des mouches peu assidues : on peut poser une charogne près des arbres, ou polliniser au pinceau. Le jeune plant craint le plein soleil (ombrage les premières années) et a des racines fragiles : on évite de le déplacer. Délicieux, le fruit ne se garde que quelques jours.
+
+## jujubier · single
+Que faut-il savoir au sujet du jujubier, la « datte de Chine » ?
+
+- [x] Facile à cultiver, il supporte la sécheresse, échappe aux gelées tardives et a peu de maladies
+- [ ] Toutes ses variétés sont autofertiles
+- [ ] Ses fruits sont toxiques crus
+- [ ] Il est sans épines
+
+> Ses fruits d'automne croquent comme une petite pomme ; en vieillissant, ils se rident comme des dattes. Il fleurit tard, en juin, à l'abri des gelées de printemps. Beaucoup de jujubiers ont des épines, et toutes les variétés ne sont pas autofertiles : on choisit des variétés autofertiles et peu épineuses, ou l'on en plante deux. Au nord de la Loire, préférer une variété précoce, en plein soleil.
 
 ## camerisier · single
 Le camérisier (*Lonicera caerulea*), ou « baie de mai », est un chèvrefeuille à fruits bleus comestibles. Pourquoi convient-il aux régions froides ?

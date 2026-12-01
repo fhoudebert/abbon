@@ -8,7 +8,8 @@
 | Fruitier | Rusticité (ordre de grandeur) | À retenir |
 | --- | --- | --- |
 | Camérisier (baie de mai) | −40 °C | fleurs résistantes, fruits dès mai |
-| Asiminier | −25 °C | goût banane-mangue, mi-ombre dans le Midi |
+| Asiminier | −25 °C | goût banane-mangue ; pas autofertile (deux variétés), pollinisé par les mouches ; ombre et racines fragiles quand il est jeune ; fruit vite abîmé |
+| Jujubier (« datte de Chine ») | froids d'hiver bien supportés | sec et gelées tardives supportés, peu de maladies ; épines selon les variétés ; pas toujours autofertile |
 | Yuzu | −10 à −12 °C | agrume le plus rustique à fruits comestibles |
 | Feijoa | −10 à −12 °C | « goyavier du Brésil », fruits en novembre |
 | Oponce | variable | sol drainant, pas d'humidité l'hiver |
