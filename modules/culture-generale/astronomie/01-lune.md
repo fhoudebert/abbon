@@ -1,7 +1,7 @@
 ---
 id: astronomie-lune
 title: { fr: "La Lune, un satellite pas si banal" }
-description: { fr: "La coïncidence des éclipses, une Lune trop grosse et trop légère, la face cachée, les mascons et les tourbillons lunaires, la glace des pôles, les séismes lunaires, une Lune qui s'éloigne" }
+description: { fr: "La coïncidence des éclipses, une Lune trop grosse et trop légère, la face cachée, les mascons et les tourbillons lunaires, la glace des pôles, les séismes lunaires, une Lune qui s'éloigne, la Lune en plein jour" }
 level: bases
 tags: [culture générale, astronomie, Lune, curiosités]
 ---
@@ -123,3 +123,13 @@ Les sismomètres déposés par Apollo ont montré que la Lune « sonne » longte
 - [ ] Ses océans souterrains font des vagues
 
 > Une vibration peut y durer plus d'une heure, contre quelques minutes sur Terre. La Lune se refroidit et se contracte encore lentement : sa croûte se plisse en escarpements, et certains séismes lunaires peu profonds en sont probablement la trace.
+
+## lune-jour · single
+Pourquoi peut-on parfois voir la Lune en plein jour ?
+
+- [x] Elle renvoie la lumière du Soleil, et elle est souvent au-dessus de l'horizon pendant la journée
+- [ ] Elle produit sa propre lumière
+- [ ] L'atmosphère la rend lumineuse
+- [ ] Elle se rapproche de la Terre certains jours
+
+> La Lune est visible le jour environ la moitié du mois, surtout autour du premier et du dernier quartier. Seule la pleine Lune se lève au coucher du Soleil et se couche à son lever.

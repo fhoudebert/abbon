@@ -4,6 +4,7 @@
 //! (`src/lib/domain`). Ici on enregistre les plugins et les migrations SQLite.
 
 mod batch;
+mod fetch;
 mod update;
 
 use tauri_plugin_sql::{Migration, MigrationKind};
@@ -94,6 +95,7 @@ pub fn run() {
         )
         .invoke_handler(tauri::generate_handler![
             batch::run_batch,
+            fetch::fetch_package,
             update::update_support,
             update::fetch_release,
             update::platform::check_update,

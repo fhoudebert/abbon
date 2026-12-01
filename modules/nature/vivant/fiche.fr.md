@@ -3,6 +3,7 @@
 - **Ornithorynque** et échidnés : mammifères qui pondent des œufs (monotrèmes).
 - **Records** : gestation de l'éléphante, environ 22 mois ; plus grand oiseau, l'autruche ; le koala dort jusqu'à 20 heures par jour et a des empreintes digitales semblables aux nôtres.
 - **Poulpe** : trois cœurs, sang bleu (hémocyanine, à base de cuivre). **Écrevisse** : décapode, 10 pattes.
+- **Records** (suite) : musaraigne étrusque ≈ 2 g (une pièce de 1 centime) ; faucon pèlerin, plus de 300 km/h en piqué ; le canard dort un œil ouvert, d'un hémisphère à la fois (comme le dauphin) ; étoile de mer et axolotl régénèrent leurs membres.
 - **Ver de terre** : respire par la peau ; cinq paires d'arcs contractiles (« cœurs ») ; sang rouge (hémoglobine).
 
 ## Les petites bêtes de la litière

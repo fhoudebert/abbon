@@ -43,7 +43,8 @@ Linux, Windows, macOS and Android; no account, no data sent anywhere.
   `.exe`, `.dmg`, `.apk`); Linux and Windows for Intel/AMD (x86-64) and ARM64 (Raspberry Pi 4/5, Snapdragon…),
   macOS for Apple silicon and Intel. The app tells you when a new version is out.
 - Quizzes: [catalogue](https://fhoudebert.github.io/abbon/questionnaires/), or from the app (About → Quizzes),
-  then Admin → Import.
+  then Admin → Import: choose the downloaded file, or paste its address (`https://`, or `http://` on the local
+  network). The app connects only when you ask it to.
 
 ### Keyboard shortcuts (taking a quiz)
 

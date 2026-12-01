@@ -14,4 +14,5 @@
 
 - **Yaourt** (décret de 1988) : *Streptococcus thermophilus* et *Lactobacillus bulgaricus* seulement, vivants.
 - Choucroute : *Leuconostoc* d'abord, lactobacilles ensuite.
+- **Kéfir de lait** (Caucase) : grains = symbiose stable de bactéries et de levures dans un gel (kéfirane). Durables, ils se partagent et s'échangent ; ils servent aussi de levain pour amorcer des fromages, avec une flore variée qui occupe le terrain face aux germes indésirables.
 - Moisissure duveteuse colorée sur un bocal : on jette ; voile blanc plat de levures : on retire.

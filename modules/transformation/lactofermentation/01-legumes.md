@@ -9,7 +9,7 @@ tags: [lactofermentation, légumes, conservation, cuisine]
 ## principe · single
 Comment des légumes crus, du sel et de l'eau, enfermés dans un bocal, se conservent-ils des mois sans cuisson ?
 
-- [x] Les bactéries lactiques, naturellement présentes sur les légumes, se multiplient à l'abri de l'air et produisent de l'acide lactique ; l'acidité et le sel empêchent les microbes de la pourriture de se développer
+- [x] Les bactéries lactiques des légumes se multiplient à l'abri de l'air et produisent de l'acide lactique ; acidité et sel bloquent les microbes de la pourriture
 - [ ] Le sel tue tous les micro-organismes, comme une stérilisation
 - [ ] Le bocal fermé crée un vide d'air qui stérilise les légumes
 - [ ] L'eau froide empêche toute transformation

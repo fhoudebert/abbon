@@ -14,7 +14,7 @@ Pourquoi privilégie-t-on le propane plutôt que le butane pour une bouteille de
 - [ ] Parce que le butane est toxique à basse température
 - [ ] Parce que le propane ne nécessite pas de précautions de stockage
 
-> Dans la bouteille, le gaz est liquide et doit se vaporiser pour sortir. Le propane se vaporise jusqu'à environ −42 °C ; le butane, vers −0,5 °C, ne donne presque plus de gaz quand la température approche 0 °C. Le propane, bien plus sous pression (environ 7 bars contre 1,7 à 20 °C), se stocke dehors : c'est obligatoire au-delà d'environ 3 kg. Le butane convient à l'intérieur, dans une pièce aérée et jamais en sous-sol, pour la cuisine et les petits appareils. Les deux gaz sont plus lourds que l'air (une fuite s'accumule au sol) et fournissent presque la même énergie par kilogramme. En résumé : propane pour le froid et l'extérieur, butane à l'abri quand il fait doux.
+> Dans la bouteille, le gaz est liquide et doit se vaporiser pour sortir. Le propane se vaporise jusqu'à environ −42 °C ; le butane, vers −0,5 °C, ne donne presque plus de gaz près de 0 °C. Le propane, plus sous pression, se stocke dehors (obligatoire au-delà d'environ 3 kg). Le butane va à l'intérieur, dans une pièce aérée, jamais en sous-sol. Plus lourds que l'air, les deux s'accumulent au sol en cas de fuite.
 
 ## givre · single
 Pourquoi une bouteille de gaz se couvre-t-elle parfois de givre quand on l'utilise longtemps à fort débit ?

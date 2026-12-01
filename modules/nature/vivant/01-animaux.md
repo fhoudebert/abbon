@@ -1,7 +1,7 @@
 ---
 id: animaux
 title: { fr: "Animaux étonnants" }
-description: { fr: "Gestation, mammifère qui pond, records, koala, écrevisse, poulpe, mouche, ver de terre" }
+description: { fr: "Gestation, mammifère qui pond, records, koala, écrevisse, poulpe, mouche, ver de terre, musaraigne étrusque, sommeil du canard, faucon pèlerin, régénération" }
 level: bases
 tags: [culture générale, sciences, animaux]
 ---
@@ -105,3 +105,43 @@ Comment respire et fait circuler son sang un ver de terre ?
 - [ ] Il a des branchies, comme les poissons
 
 > L'oxygène traverse sa peau, couverte de mucus : c'est pourquoi il fuit le soleil et remonte quand le sol est gorgé d'eau. Son sang est rouge, grâce à une hémoglobine dissoute. Darwin a consacré son dernier livre (1881) aux vers de terre et à leur rôle dans la formation du sol.
+
+## musaraigne · single
+La musaraigne étrusque, l'un des plus petits mammifères du monde, présente dans le Midi de la France, pèse à peu près autant que :
+
+- [x] Une pièce de 1 centime d'euro
+- [ ] Une pièce de 2 euros
+- [ ] Un œuf de poule
+- [ ] Une pomme
+
+> Environ 2 grammes adulte (1,5 à 2,5 g), quand la pièce de 1 centime pèse 2,3 g, celle de 2 euros 8,5 g. Si petite, elle perd très vite sa chaleur : son cœur peut battre plus de 1 000 fois par minute, et elle doit manger chaque jour plus que son propre poids d'insectes. La chauve-souris bourdon de Thaïlande lui dispute le titre du plus petit mammifère.
+
+## un-oeil-ouvert · single
+Quel animal peut dormir en gardant un œil ouvert ?
+
+- [x] Le canard
+- [ ] Le panda
+- [ ] Le koala
+- [ ] Le cheval
+
+> Il dort d'une moitié du cerveau à la fois : la moitié éveillée garde ouvert l'œil opposé. Dans un groupe de canards au repos, ceux qui sont en bordure gardent l'œil tourné vers l'extérieur ouvert, pour guetter les prédateurs. Les dauphins dorment aussi d'un hémisphère à la fois, ce qui leur permet de remonter respirer ; on a observé de jeunes crocodiles garder un œil ouvert.
+
+## faucon · single
+Quel est l'oiseau le plus rapide en piqué ?
+
+- [x] Le faucon pèlerin
+- [ ] L'aigle royal
+- [ ] L'autruche
+- [ ] Le martinet
+
+> Il fond sur ses proies, d'autres oiseaux, à plus de 300 km/h, ailes repliées : c'est l'animal le plus rapide du monde. L'aigle royal pique aussi très vite, un peu moins. L'autruche est la plus rapide à la course chez les oiseaux, le martinet l'un des plus rapides en vol battu, qui passe presque toute sa vie en l'air. Disparu de nombreuses régions à cause des pesticides, le faucon pèlerin revient, jusque sur les cathédrales.
+
+## regeneration · multiple
+Quels animaux peuvent régénérer une partie de leur corps, comme une patte ou un bras ? (plusieurs réponses)
+
+- [x] L'étoile de mer
+- [x] L'axolotl
+- [ ] La tortue
+- [ ] Le flamant rose
+
+> L'étoile de mer refait un bras perdu ; chez certaines espèces, un bras détaché avec un morceau du disque central reforme un animal entier. L'axolotl, salamandre du Mexique qui reste toute sa vie à l'état de larve, régénère pattes, queue, et même une partie de son cœur ou de son cerveau : il est très étudié par les chercheurs. Le lézard, qui abandonne sa queue, n'en refait qu'une version simplifiée.
