@@ -20,7 +20,7 @@ echo "Java : ${JAVA_HOME:-$(command -v java || echo absent)}"
 # « tauri android init » ne réécrit PAS un projet existant : généré par une version plus ancienne du
 # CLI, il fait échouer le build (« Could not find the Android debug build type… », le CLI récent
 # cherchant un bloc getByName("debug") dans app/build.gradle.kts). Un projet périmé est donc mis
-# de côté puis régénéré ; rien n'y est personnalisé (les icônes viennent de src-tauri/icons/android).
+# de côté puis régénéré ; seules les icônes du lanceur y sont ajoutées (assets/res, voir icons.sh).
 gen=src-tauri/gen/android
 gradle=$gen/app/build.gradle.kts
 if [ -d "$gen" ] && ! grep -Eq 'getByName\([[:space:]]*"debug"[[:space:]]*\)[[:space:]]*\{|(^|[^[:alnum:]_])debug[[:space:]]*\{' "$gradle" 2>/dev/null; then
@@ -29,6 +29,7 @@ if [ -d "$gen" ] && ! grep -Eq 'getByName\([[:space:]]*"debug"[[:space:]]*\)[[:s
   mv "$gen" "$gen.bak"
 fi
 [ -d "$gen" ] || npx tauri android init
+bash scripts/android/icons.sh
 
 npx tauri android build --apk "$@"
 bash scripts/android/sign-apk.sh

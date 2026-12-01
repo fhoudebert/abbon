@@ -94,6 +94,15 @@ npm run tauri build -- --target universal-apple-darwin --bundles app,dmg   # mac
 
 GitHub n'affiche le bouton *Run workflow* que si le workflow est présent sur la branche par défaut du dépôt.
 
+### Icône de l'APK
+
+`tauri android init` crée le projet Android (`src-tauri/gen/android`, non versionné) avec les icônes par défaut de
+Tauri. Le workflow et `npm run android:apk` les remplacent ensuite par celles de `assets/res`
+(`scripts/android/icons.sh`) : icône adaptative (`mipmap-anydpi-v26`, fond dans `drawable/`, avant-plan
+`ic_launcher_foreground` en `mipmap-*dpi`) et icônes carrée et ronde pour Android 7. Pour les refaire avec Android
+Studio (*New › Image Asset*), garder le dessin dans la zone sûre (cercle central de 66 dp sur 108 : le lanceur
+découpe le reste) et ne copier dans `assets/res` que ces fichiers `ic_launcher*`.
+
 ### Signature de l'APK
 
 L'APK est distribué directement (hors Play Store). Toutes les versions doivent être signées **avec la même clé**,

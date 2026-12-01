@@ -246,6 +246,9 @@ jobs:
       - run: npm ci
       - name: Projet Android
         run: npx tauri android init --ci
+      # « init » pose les icônes par défaut de Tauri : on les remplace par celles du dépôt (assets/res).
+      - name: Icônes du lanceur
+        run: bash scripts/android/icons.sh
       # Comme dans le workflow Android de mogichex : le secret est lu dans une étape (et non dans
       # l'environnement du job), puis le résultat est transmis aux étapes suivantes.
       - name: Clé de signature
