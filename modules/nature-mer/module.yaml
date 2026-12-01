@@ -1,0 +1,26 @@
+# Module « Nature : la mer ».
+# Issu du module « Nature » (org.abbon.nature, 0.1.0 à 0.5.2, novembre-décembre 2026), éclaté en quatre modules
+# en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
+# La mer : d'après des notes de l'auteur.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.nature-mer
+version: 0.6.0
+date: 2026-12-01
+title:
+  fr: "Nature : la mer"
+description:
+  fr: "Culture générale sur la mer et ses habitants : plancton, chaînes alimentaires, méduses, coraux, cténaires, éponges, étoiles de mer et oursins, seiches et cônes, ascidies, salpes et pyrosomes, drôles d'alliances. Avec une fiche de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: mer
+    name: { fr: "La mer et ses habitants" }

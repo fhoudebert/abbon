@@ -1,0 +1,31 @@
+# Module « Petits élevages : ruche et basse-cour ».
+# Issu du module « Jardin et petits élevages » (org.abbon.jardin-elevages, 0.1.0 à 0.3.1), éclaté en trois
+# modules en décembre 2026 : élevage, jardin, verger. Rédigé à partir de notes de l'auteur (apiculture.txt,
+# vergerInsolite.txt, oeufs.txt, prompt.txt) ; niveau loisir : rusticité et qualité plutôt que productivité.
+# Pas de démarches administratives ni d'allégations santé.
+# Faits vérifiés en novembre 2026 (MNHN pour le frelon asiatique). La couvaison de la cane vient du module
+# Culture générale 2.2.0.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.elevage
+version: 0.4.0
+date: 2026-12-01
+title:
+  fr: "Petits élevages : ruche et basse-cour"
+description:
+  fr: "Pour l'éleveur amateur : la vie de la ruche (reine, ouvrières, varroa, frelon asiatique, du nectar au miel) ; poules et canes pondeuses (couvaison, poussins, ponte, parasites). Avec une fiche de révision par thème."
+level: loisir
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: abeilles
+    name: { fr: "Abeilles et rucher" }
+  - id: basse-cour
+    name: { fr: "Poules et canes pondeuses" }

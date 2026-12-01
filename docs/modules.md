@@ -48,9 +48,10 @@ abbon/questionnaires/
                     Abbon-energie-nucleaire-…qcm
   fr/technologie/   Abbon-informatique-…qcm, Abbon-sciences-ingenieur-…qcm
   fr/culture-generale/  Abbon-culture-generale-…qcm
-  fr/jardin/        Abbon-jardin-elevages-…qcm
+  fr/jardin/        Abbon-elevage-…qcm, Abbon-jardin-…qcm, Abbon-verger-…qcm
   fr/cuisine/       Abbon-transformation-…qcm
-  fr/nature/        Abbon-nature-…qcm
+  fr/nature/        Abbon-nature-arbres-…qcm, Abbon-nature-geologie-…qcm, Abbon-nature-mer-…qcm,
+                    Abbon-nature-animaux-…qcm
   en/languages/     Abbon-french-traps-…qcm, Abbon-word-stories-…qcm   (modules en anglais)
   en/demo/          Abbon-showcase-…qcm
 ```

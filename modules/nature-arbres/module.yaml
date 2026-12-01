@@ -1,0 +1,30 @@
+# Module « Nature : arbres et haies ».
+# Issu du module « Nature » (org.abbon.nature, 0.1.0 à 0.5.2, novembre-décembre 2026), éclaté en quatre modules
+# en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
+# Arbres et arbustes indigènes des haies et des forêts (docs/arbre.txt, notes de l'auteur), biologie des arbres.
+# Faits vérifiés en 2026 (Département de la santé des forêts pour la chalarose ; Jardin des Plantes pour le
+# robinier de Jean Robin). Ni arbres d'ornement ni fruitiers de verger (voir le module Verger).
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.nature-arbres
+version: 0.6.0
+date: 2026-12-01
+title:
+  fr: "Nature : arbres et haies"
+description:
+  fr: "Culture générale sur les arbres : reconnaître les arbres et arbustes des haies et des forêts (chênes, sureaux, viornes, bourdaine, nerprun, camérisier ; chalarose du frêne et graphiose de l'orme ; dormance et semis ; bois qui résistent dehors) ; la biologie des arbres (tissus du tronc, cambium et greffe, montée de la sève, embolie, mycorhizes, bourgeons et croissance, couleurs d'automne, dormance, pollinisation, fruits, galles, longévité). Avec des fiches de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: arbres
+    name: { fr: "Arbres des haies et des forêts" }
+  - id: biologie-vegetale
+    name: { fr: "Biologie des arbres" }

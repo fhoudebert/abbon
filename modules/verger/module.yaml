@@ -1,0 +1,28 @@
+# Module « Un verger insolite ».
+# Issu du module « Jardin et petits élevages » (org.abbon.jardin-elevages, 0.1.0 à 0.3.1), éclaté en trois
+# modules en décembre 2026 : élevage, jardin, verger. Rédigé à partir de notes de l'auteur (apiculture.txt,
+# vergerInsolite.txt, oeufs.txt, prompt.txt) ; niveau loisir : rusticité et qualité plutôt que productivité.
+# Pas de démarches administratives ni d'allégations santé.
+# Faits vérifiés en novembre 2026 (INRAE pour le cynips du châtaignier, pépiniéristes pour les rusticités).
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.verger
+version: 0.4.0
+date: 2026-12-01
+title:
+  fr: "Un verger insolite"
+description:
+  fr: "Pour le jardinier amateur : un verger insolite (asiminier, jujubier, camérisier, yuzu, feijoa, grenadier…), figuier et son blastophage, fruits sauvages comestibles, zones de rusticité. Avec une fiche de révision."
+level: loisir
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: verger
+    name: { fr: "Un verger insolite" }
