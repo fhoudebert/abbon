@@ -50,6 +50,10 @@ describe('catalogue des questionnaires', () => {
     expect(langues).toContain('href="Abbon-anglais.qcm" download');
     expect(langues).toContain('href="../../">Questionnaires</a>');
     expect(langues).toContain('Pour &lt;réviser&gt;');
+    // Bouton « Copier le lien » : adresse du fichier relative à la page, script seulement là où il y a des fichiers.
+    expect(langues).toContain('<button type="button" class="copy" data-file="Abbon-anglais.qcm"');
+    expect(langues).toContain("navigator.clipboard.writeText");
+    expect(fr).not.toContain('<script>');
     // Nouvelle exécution : les pages produites sont réécrites.
     expect(writeCatalogue(root, 'Questionnaires', 'd').written).toBe(3);
   });
