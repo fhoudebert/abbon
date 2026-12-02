@@ -13,7 +13,7 @@
 
 ## Anecdotes
 
-- **Léry** : mélodies tupinambas notées ; siège de Sancerre (1573), on mange le cuir. **France antarctique** (1555-1560), baie de Rio.
-- **Thevet**, cosmographe du roi, critiqué pour ses fables. **Malintzin** (la Malinche), interprète de Cortés. **Noche Triste** (30 juin-1er juillet 1520).
+- **Léry** : effrayé par une cérémonie qu'il compare au sabbat des sorcières, puis ravi par les chants ; mélodies tupinambas notées ; siège de Sancerre (1573), on mange le cuir. **France antarctique** (1555-1560), baie de Rio.
+- **Thevet**, cosmographe du roi, critiqué pour ses fables. **Malintzin** (la Malinche), interprète de Cortés. **Noche Triste** (30 juin-1er juillet 1520). **Catapulte de Sotelo** (1521) : la pierre retombe sur la machine ; Cortés maquille l'échec.
 - **Cabeza de Vaca** : le bison, « vaches bossues ». **Cieza** : la coca. **Garcilaso** : Cuzco, « nombril ». **Pedro Sancho** : Sacsayhuamán.
 - Mots venus du taïno : ouragan, hamac, canot, maïs, savane.

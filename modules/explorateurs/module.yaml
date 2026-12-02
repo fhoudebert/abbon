@@ -4,10 +4,12 @@
 # Ton : factuel, sans jugement anachronique ; on rappelle quand un récit est contesté ou exagéré.
 # 0.2.0 (décembre 2026) : un second questionnaire par région (Ruggieri, Pantoja, Aleni, Gaubil, Ibn Battûta au Mali et
 # aux Maldives, Sancerre, Malinche, Relations des jésuites, Dampier, Malouines, Fuégiens…).
+# 0.3.0 : compléments de l'auteur (Léry et la « sorcellerie », catapulte de Sotelo) ; leurres rallongés pour qu'on ne
+# devine plus la bonne réponse à sa longueur.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.explorateurs
-version: 0.2.0
+version: 0.3.0
 date: 2026-12-02
 title:
   fr: "Histoire : récits de voyageurs et d'explorateurs"
