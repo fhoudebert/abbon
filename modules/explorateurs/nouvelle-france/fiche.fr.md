@@ -11,3 +11,10 @@
 | 1682 | Cavelier de La Salle | embouchure du Mississippi, « Louisiane » ; assassiné en 1687 |
 | 1683, 1697 | Louis Hennepin | chutes du Niagara ; prétentions contestées |
 | 1720-1722, 1744 | Charlevoix | des Grands Lacs à La Nouvelle-Orléans ; grande *Histoire* |
+
+## Anecdotes
+
+- **1534** : croix de Gaspé ; **Donnacona** en France (1536), le « royaume du Saguenay ».
+- **1603** : tabagie de Tadoussac, alliance avec les Innus. Champlain : plus de vingt traversées.
+- **Sagamité**, bouillie de maïs ; les « trois sœurs ». **Relations des jésuites** (1632-1673). **Sainte-Marie-au-pays-des-Hurons** brûlée en 1649.
+- **Le Griffon** (1679), disparu. **Hennepin** captif des Dakotas, chutes Saint-Anthony. **Charlevoix** : lettres à la duchesse de Lesdiguières.

@@ -10,3 +10,10 @@
 | Cieza de León | *Chronique du Pérou* (1553) | la pomme de terre, le *chuño* |
 | Garcilaso de la Vega | *Commentaires royaux* (1609) | métis, « l'Inca » ; les quipus |
 | Anonyme de Carpentras | *Relation d'un voyage infortuné…* (1618-1620) | flibustiers du capitaine Fleury ; un an chez les Caraïbes de Martinique |
+
+## Anecdotes
+
+- **Léry** : mélodies tupinambas notées ; siège de Sancerre (1573), on mange le cuir. **France antarctique** (1555-1560), baie de Rio.
+- **Thevet**, cosmographe du roi, critiqué pour ses fables. **Malintzin** (la Malinche), interprète de Cortés. **Noche Triste** (30 juin-1er juillet 1520).
+- **Cabeza de Vaca** : le bison, « vaches bossues ». **Cieza** : la coca. **Garcilaso** : Cuzco, « nombril ». **Pedro Sancho** : Sacsayhuamán.
+- Mots venus du taïno : ouragan, hamac, canot, maïs, savane.

@@ -14,3 +14,11 @@
 | François-Xavier d'Entrecolles | 1712, 1722 | secret de la porcelaine (kaolin, *petuntse*) |
 
 - Les *Lettres édifiantes et curieuses* (1702-1776) : lettres de missionnaires du monde entier, lues par les philosophes des Lumières.
+
+## Anecdotes
+
+- **Ruggieri** : premier livre en chinois par un Européen (1584). **Pantoja** : horloges et clavecin pour Wanli (1601).
+- **Aleni**, « Confucius d'Occident » : géographie du monde en chinois (1623). **Schall** : éclipse du 1er septembre 1644, calendrier des Qing.
+- **Gaubil** : astronomie et chronologie chinoises. **Le Comte** condamné par la Sorbonne (1700) : querelle des rites.
+- **Jartoux** (1711) → **Lafitau** trouve le ginseng au Canada (1716). **D'Entrecolles** (1726) : inoculation de la variole.
+- **Castiglione, Benoist** : palais européens du Yuanmingyuan, détruits en 1860.
