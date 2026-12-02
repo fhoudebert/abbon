@@ -51,7 +51,7 @@ abbon/questionnaires/
   fr/jardin/        Abbon-elevage-…qcm, Abbon-jardin-…qcm, Abbon-verger-…qcm
   fr/cuisine/       Abbon-transformation-…qcm
   fr/nature/        Abbon-nature-arbres-…qcm, Abbon-nature-geologie-…qcm, Abbon-nature-mer-…qcm,
-                    Abbon-nature-animaux-…qcm
+                    Abbon-nature-animaux-…qcm, Abbon-nature-invasives-…qcm
   en/languages/     Abbon-french-traps-…qcm, Abbon-word-stories-…qcm   (modules en anglais)
   en/demo/          Abbon-showcase-…qcm
 ```

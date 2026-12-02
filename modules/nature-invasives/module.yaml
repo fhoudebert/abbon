@@ -1,0 +1,30 @@
+# Module « Nature : espèces invasives » — culture générale. Espèces exotiques envahissantes de France (et des
+# Antilles pour le poisson-lion), choisies pour les histoires qu'on peut en raconter ; on précise aussi leurs
+# intérêts éventuels (bois, miel, fourrage, cuisine). Périmètre et notes de l'auteur (décembre 2026) ; faits vérifiés
+# (INPN, Centre de ressources EEE) pour le raton laveur, la grenouille taureau et la renouée du Japon.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.nature-invasives
+version: 0.1.0
+date: 2026-12-02
+title:
+  fr: "Nature : espèces invasives"
+description:
+  fr: "Culture générale sur les espèces exotiques envahissantes et leurs histoires : frelon asiatique, moustique tigre, coccinelle asiatique, punaise diabolique, pyrale du buis ; ragondin, raton laveur, vison d'Amérique, perruche à collier, tortue de Floride, grenouille taureau, poissons et écrevisses américains, poisson-lion, caulerpe ; renouée du Japon, berce du Caucase, ailante, ambroisie, balsamine, jussie, laurier-cerise, herbe de la pampa, robinier et buddleia. Avec leurs intérêts éventuels et une fiche de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: insectes
+    name: { fr: "Insectes venus d'ailleurs" }
+  - id: animaux
+    name: { fr: "Mammifères, oiseaux, reptiles et animaux d'eau" }
+  - id: plantes
+    name: { fr: "Plantes envahissantes" }
