@@ -1,0 +1,30 @@
+# Module « Histoire des sciences : grandes découvertes et inventions » — culture générale. Savants et ingénieurs,
+# de l'Antiquité aux IA génératives, à travers des anecdotes. Périmètre proposé par l'auteur (liste de découvertes et
+# d'inventions, question sur la naissance du système solaire moderne), élargi. Légendes signalées comme telles.
+# Évite de reprendre les questions déjà posées ailleurs (Mendeleïev : Culture générale ; date de la pénicilline :
+# Histoire). Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.sciences-histoire
+version: 0.1.0
+date: 2026-12-02
+title:
+  fr: "Histoire des sciences : grandes découvertes et inventions"
+description:
+  fr: "Culture générale : savants et ingénieurs, d'Ératosthène aux IA génératives, et les anecdotes de leurs découvertes. De l'Antiquité à la révolution scientifique ; vapeur, électricité et vie aux XVIIIe et XIXe siècles ; atome, ADN, informatique et Web aux XXe et XXIe siècles. Avec des fiches de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: antiquite-renaissance
+    name: { fr: "De l'Antiquité à la révolution scientifique" }
+  - id: xviiie-xixe
+    name: { fr: "XVIIIe et XIXe siècles : vapeur, électricité, vie" }
+  - id: xxe-xxie
+    name: { fr: "XXe et XXIe siècles : atome, ADN, numérique" }

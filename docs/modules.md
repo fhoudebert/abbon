@@ -41,7 +41,8 @@ l'interface, puis par rubrique :
 abbon/questionnaires/
   fr/langues/       Abbon-anglais-verbes-…qcm, Abbon-anglais-grammaire-…qcm, Abbon-espagnol-…qcm,
                     Abbon-etymologie-…qcm
-  fr/histoire/      Abbon-histoire-…qcm, Abbon-histoire-terminale-…qcm, Abbon-explorateurs-…qcm
+  fr/histoire/      Abbon-histoire-…qcm, Abbon-histoire-terminale-…qcm, Abbon-explorateurs-…qcm,
+                    Abbon-sciences-histoire-…qcm
   fr/philosophie/   Abbon-philosophie-…qcm
   fr/sciences/      Abbon-maths-specialite-…qcm, Abbon-maths-expertes-…qcm, Abbon-physique-chimie-…qcm,
                     Abbon-enseignement-scientifique-…qcm, Abbon-svt-…qcm,
