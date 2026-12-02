@@ -41,20 +41,20 @@ L'asiminier (*Asimina triloba*), venu d'Amérique du Nord, est étonnant parce q
 ## asiminier-fruits · single
 J'ai planté trois asiminiers, il y a plusieurs années ; ils fleurissent, mais ne donnent jamais de fruits. Quelle est la cause la plus probable ?
 
-- [x] L'asiminier (le *pawpaw* des Américains) n'est pas autofertile : mes trois arbres sont peut-être le même clone (drageons ou greffes de la même variété)
-- [ ] Il lui faut des abeilles domestiques, absentes de mon jardin
-- [ ] Il ne fructifie qu'en plein soleil dès la plantation
-- [ ] Ses fruits mûrissent sous terre
+- [x] L'asiminier n'est pas autofertile : mes trois arbres sont peut-être un même clone (drageons ou greffes)
+- [ ] Il lui faut des abeilles domestiques, absentes de mon jardin, pour polliniser ses fleurs
+- [ ] Il ne fructifie qu'après vingt ans, quand le tronc a atteint son diamètre adulte
+- [ ] Ses fruits tombent dès la floraison si on ne taille pas l'arbre chaque hiver
 
-> Il faut au moins deux variétés différentes, ou des plants issus de semis distincts. Ses fleurs, à l'odeur discrète de viande, attirent des mouches peu assidues : on peut poser une charogne près des arbres, ou polliniser au pinceau. Le jeune plant craint le plein soleil (ombrage les premières années) et a des racines fragiles : on évite de le déplacer. Délicieux, le fruit ne se garde que quelques jours.
+> Il faut au moins deux variétés différentes, ou des plants issus de semis distincts. Ses fleurs, à l'odeur discrète de viande, attirent des mouches peu assidues : on peut poser une charogne près des arbres, ou polliniser au pinceau. Le jeune plant craint le plein soleil (ombrage les premières années) et a des racines fragiles : on évite de le déplacer. Délicieux, le fruit ne se garde que quelques jours. C'est le *pawpaw* des Américains.
 
 ## jujubier · single
 Que faut-il savoir au sujet du jujubier, la « datte de Chine » ?
 
 - [x] Facile à cultiver, il supporte la sécheresse, échappe aux gelées tardives et a peu de maladies
-- [ ] Toutes ses variétés sont autofertiles
-- [ ] Ses fruits sont toxiques crus
-- [ ] Il est sans épines
+- [ ] Toutes ses variétés sont autofertiles, et il fructifie dès la première année
+- [ ] Ses fruits sont toxiques crus, et doivent être séchés avant d'être mangés
+- [ ] Il est sans épines, ce qui en fait une bonne haie pour les enfants
 
 > Ses fruits d'automne croquent comme une petite pomme ; en vieillissant, ils se rident comme des dattes. Il fleurit tard, en juin, à l'abri des gelées de printemps. Beaucoup de jujubiers ont des épines, et toutes les variétés ne sont pas autofertiles : on choisit des variétés autofertiles et peu épineuses, ou l'on en plante deux. Au nord de la Loire, préférer une variété précoce, en plein soleil.
 
@@ -62,9 +62,9 @@ Que faut-il savoir au sujet du jujubier, la « datte de Chine » ?
 Le camérisier (*Lonicera caerulea*), ou « baie de mai », est un chèvrefeuille à fruits bleus comestibles. Pourquoi convient-il aux régions froides ?
 
 - [x] L'arbuste supporte environ −40 °C et ses fleurs résistent à quelques gelées, pour des fruits mûrs dès mai ou juin
-- [ ] Il ne fleurit qu'après les dernières gelées, en juillet
-- [ ] Il doit être rentré en hiver dans toute la France
-- [ ] Il ne fructifie qu'en climat méditerranéen
+- [ ] Il ne fleurit qu'après les dernières gelées, en juillet, et donne des fruits à l'automne
+- [ ] Il doit être rentré en hiver dans toute la France, car il gèle à −5 °C
+- [ ] Il ne fructifie qu'en climat méditerranéen, où il trouve assez de chaleur
 
 > Originaire de Sibérie et du Kamtchatka, il fleurit tôt (mars) et ses fleurs supportent environ −7 °C. Ses baies, au goût entre myrtille et cassis, sont souvent les premiers fruits de l'année. Deux variétés différentes sont conseillées pour la pollinisation.
 
@@ -82,9 +82,9 @@ Le yuzu (*Citrus junos*) est réputé pour être l'un des agrumes les plus rusti
 Peut-on cultiver une sorte de « goyave » en climat tempéré ?
 
 - [x] Oui : le feijoa (*Acca sellowiana*), « goyavier du Brésil », de la même famille que la goyave, supporte environ −10 à −12 °C
-- [ ] Non : toutes les plantes de cette famille sont tropicales
-- [ ] Oui, la vraie goyave, à condition de la tailler court
-- [ ] Seulement en serre chauffée
+- [ ] Non : toutes les plantes de cette famille sont tropicales, et gèlent dès 0 °C
+- [ ] Oui, la vraie goyave, à condition de la tailler court et de pailler le pied
+- [ ] Seulement en serre chauffée, comme les bananiers et les papayers
 
 > Arbuste persistant de la famille des Myrtacées, il pousse bien en Bretagne et sur toute la façade atlantique. Ses fleurs aux pétales charnus, sucrés, se mangent aussi. Ses fruits mûrissent tard, en novembre : il faut un automne doux.
 
@@ -92,19 +92,19 @@ Peut-on cultiver une sorte de « goyave » en climat tempéré ?
 L'oponce, ou figuier de Barbarie, peut vivre dehors dans bien des régions de France. Quel est le facteur le plus important en climat tempéré humide ?
 
 - [x] Un sol très drainant et un emplacement qui limite l'humidité de l'hiver
-- [ ] Un sol humide toute l'année
-- [ ] Un emplacement à l'ombre
-- [ ] Un arrosage quotidien en hiver
+- [ ] Un sol humide toute l'année, comme celui des prairies où il pousse au Mexique
+- [ ] Un emplacement à l'ombre, à l'abri du soleil brûlant d'été
+- [ ] Un arrosage régulier en hiver, pour que les raquettes ne se dessèchent pas
 
 > Certaines espèces supportent des froids marqués s'ils sont secs ; c'est l'humidité hivernale qui fait pourrir les raquettes. On mange les fruits, débarrassés de leurs fines épines, et les jeunes raquettes (*nopales* au Mexique). Comme d'autres plantes grasses, l'oponce ouvre ses stomates la nuit pour économiser l'eau.
 
 ## grenadier · single
 Vous habitez hors de la zone traditionnelle du grenadier. Comment mettre les chances de votre côté ?
 
-- [x] Choisir avant tout une variété précoce, dont les fruits mûrissent avant l'hiver ; celles d'Asie centrale résistent en plus mieux au froid
-- [ ] Choisir les variétés les plus tardives, qui ont plus de temps pour mûrir
-- [ ] Le planter en plein vent, pour l'endurcir
-- [ ] Le tailler au ras du sol chaque automne
+- [x] Choisir une variété précoce, dont les fruits mûrissent avant l'hiver ; celles d'Asie centrale résistent mieux au froid
+- [ ] Choisir les variétés les plus tardives, qui ont plus de temps pour mûrir leurs fruits
+- [ ] Le planter en plein vent, loin des murs, pour l'endurcir dès sa jeunesse
+- [ ] Le tailler au ras du sol chaque automne, pour qu'il repousse vigoureusement
 
 > Hors du Midi, l'arbre lui-même risque peu de geler, surtout avec des variétés du Turkménistan ou de Russie (« Kazake », « Salavatski »…) ; et même gelé jusqu'au sol, un grenadier installé repart de ses racines. Le vrai problème est la maturité : les fruits d'une variété tardive n'ont pas le temps de mûrir avant le froid. D'où les variétés précoces (« Sverkhrannyi », « Sogdiana »…), un mur ensoleillé et un abri contre les vents d'hiver.
 
@@ -112,18 +112,18 @@ Vous habitez hors de la zone traditionnelle du grenadier. Comment mettre les cha
 Quel avocatier a le plus de chances de passer l'hiver dans les régions françaises les plus fraîches où on le tente ?
 
 - [x] Une variété à dominante du groupe mexicain, dont les feuilles froissées sentent souvent l'anis
-- [ ] La variété « Hass » du commerce, semée à partir d'un noyau
-- [ ] Une variété antillaise, à gros fruits
-- [ ] Aucun : un avocatier gèle dès 0 °C
+- [ ] La variété « Hass » du commerce, semée à partir d'un noyau d'avocat acheté
+- [ ] Une variété antillaise, à gros fruits, adaptée aux climats humides
+- [ ] Aucun : tous les avocatiers gèlent dès 0 °C, même plantés contre un mur
 
 > Le groupe mexicain (*Persea americana* var. *drymifolia*) est le plus résistant au froid, avec des fruits souvent petits, riches en huile et crémeux. Les variétés antillaises sont les plus frileuses. Même rustique, l'avocatier reste une plante de climat doux, à réserver aux sites abrités.
 
 ## bananier · single
 Peut-on cultiver un bananier en pleine terre en France pour en manger les bananes ?
 
-- [x] Oui, avec des variétés choisies (« Himalayan Fruit », « Himalayan Mountain », « Dajiao »…), dont la souche supporte environ −8 à −10 °C et qui peuvent fructifier dehors dans bien des régions ; le choix s'élargit sur les côtes et en région méditerranéenne
-- [ ] Non, car les bananiers ne supportent pas les climats européens
+- [x] Oui, avec des variétés choisies (« Himalayan Fruit », « Dajiao »…), dont la souche supporte −8 à −10 °C
+- [ ] Non : les bananiers ne supportent aucun climat européen, même en Corse
 - [ ] Oui, partout et sans protection, avec la banane Cavendish du commerce
-- [ ] Oui, le bananier du Japon (*Musa basjoo*) donne les meilleures bananes
+- [ ] Oui, et le bananier du Japon (*Musa basjoo*) donne les meilleures bananes
 
-> Ces variétés demandent un sol bien drainé, un plant bien développé et une protection hivernale de la souche ; la récolte n'est pas garantie, car le régime met de longs mois à mûrir. Là où il gèle rarement, des variétés comme « Dwarf Namwah », « Orinoco » ou « Ice Cream » deviennent possibles. La Cavendish du commerce reste une plante tropicale. Le bananier du Japon, très rustique, donne de petits fruits pleins de graines dures, immangeables : il est surtout décoratif.
+> Il leur faut un sol drainant, un plant bien développé et une souche protégée l'hiver ; la récolte n'est pas garantie, car le régime met des mois à mûrir. Là où il gèle rarement, sur les côtes et dans le Midi, « Dwarf Namwah » ou « Ice Cream » deviennent possibles. La Cavendish reste tropicale. Le bananier du Japon, très rustique, donne de petits fruits pleins de graines dures, immangeables.

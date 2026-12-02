@@ -99,10 +99,10 @@ Quel est le seul mammifère capable de voler vraiment, en battant des ailes ?
 ## ver-de-terre · single
 Comment respire et fait circuler son sang un ver de terre ?
 
-- [x] Il respire par la peau, qui doit rester humide, et son sang est poussé par cinq paires d'arcs contractiles, souvent appelés ses « cœurs »
-- [ ] Il a des poumons minuscules, un dans chaque anneau
-- [ ] Il respire par la bouche et n'a pas de sang
-- [ ] Il a des branchies, comme les poissons
+- [x] Il respire par la peau, qui doit rester humide, et son sang est poussé par cinq paires d'arcs, ses « cœurs »
+- [ ] Il a de minuscules poumons, un dans chaque anneau, qui s'ouvrent par des pores sur le côté
+- [ ] Il respire par la bouche en avalant la terre, et n'a pas de sang mais un liquide incolore
+- [ ] Il a des branchies sous la peau, comme les poissons : c'est pourquoi il sort quand il pleut
 
 > L'oxygène traverse sa peau, couverte de mucus : c'est pourquoi il fuit le soleil et remonte quand le sol est gorgé d'eau. Son sang est rouge, grâce à une hémoglobine dissoute. Darwin a consacré son dernier livre (1881) aux vers de terre et à leur rôle dans la formation du sol.
 

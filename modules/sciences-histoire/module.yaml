@@ -6,7 +6,8 @@
 # Histoire). Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.sciences-histoire
-version: 0.2.0
+# 0.2.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
+version: 0.2.1
 date: 2026-12-02
 title:
   fr: "Histoire des sciences : grandes découvertes et inventions"

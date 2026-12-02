@@ -9,20 +9,20 @@ tags: [verger, botanique, figuier, fruits sauvages, lutte biologique]
 ## figue-blastophage · single
 Certaines variétés de figuier, dites de type « Smyrne », ne gardent leurs figues que si un petit insecte, le blastophage, les a visitées. Quel est son rôle ?
 
-- [x] Il transporte le pollen du caprifiguier, un figuier « sauvage » aux fruits immangeables, jusqu'aux fleurs cachées à l'intérieur des figues
-- [ ] Il perce la peau des figues pour les faire mûrir plus vite
-- [ ] Il protège le figuier des pucerons
-- [ ] Il dissémine les graines en mangeant les figues
+- [x] Il porte le pollen du caprifiguier, figuier aux fruits immangeables, jusqu'aux fleurs cachées dans la figue
+- [ ] Il perce la peau des figues pour y pondre, ce qui les fait mûrir plus vite
+- [ ] Il protège le figuier des pucerons, dont il mange les larves sur les jeunes feuilles
+- [ ] Il dissémine les graines en mangeant les figues tombées, puis en les rejetant plus loin
 
-> La figue est un faux fruit : une urne charnue, ouverte par un petit orifice, l'ostiole, et tapissée de centaines de minuscules fleurs. Le blastophage femelle pond dans les figues du caprifiguier ; ses petits en sortent couverts de pollen. Dans les figues domestiques, il ne peut pas pondre. Les figuiers « communs », la grande majorité des variétés de nos jardins, se passent de lui : leurs figues se développent sans fécondation. C'est heureux dans le Nord, où l'insecte est absent.
+> La figue est un faux fruit : une urne charnue, ouverte par un petit orifice, l'ostiole, et tapissée de minuscules fleurs. Le blastophage pond dans les figues du caprifiguier ; ses petits en sortent couverts de pollen. Dans les figues domestiques, il ne peut pas pondre. La plupart des figuiers de nos jardins se passent de lui : leurs figues se forment sans fécondation, heureusement dans le Nord, où il est absent.
 
 ## bifere · single
 Un figuier « bifère » donne deux récoltes. D'où viennent les premières figues, les « figues-fleurs » de juillet ?
 
-- [x] Elles se sont formées à l'automne sur le bois de l'année précédente et ont passé l'hiver sous forme de petits bourgeons
-- [ ] Elles poussent sur les rameaux de l'année, comme celles de septembre
-- [ ] Ce sont des fleurs de caprifiguier greffées
-- [ ] Ce sont des figues de l'année précédente, restées sur l'arbre
+- [x] Elles se sont formées à l'automne sur le bois de l'année précédente, et ont passé l'hiver en petits bourgeons
+- [ ] Elles poussent sur les rameaux de l'année, comme celles de septembre, mais plus vite
+- [ ] Ce sont des fleurs de caprifiguier, greffées sur l'arbre par les pépiniéristes
+- [ ] Ce sont des figues de l'année précédente, restées sur l'arbre et mûries au printemps
 
 > La seconde récolte, en fin d'été, pousse sur les rameaux de l'année. Un figuier « unifère » ne donne que celle-ci. Les figues-fleurs gèlent facilement en hiver dans le Nord : on y choisit souvent des variétés unifères ou dont les figues d'automne mûrissent bien. Attention au latex du figuier : au soleil, il peut provoquer des brûlures de la peau.
 
@@ -62,20 +62,20 @@ Pour avoir des fruits, lesquelles de ces plantes demandent un pied mâle et un p
 ## glands · single
 Peut-on manger des glands ?
 
-- [x] Oui, surtout les glands doux des chênes verts de la péninsule Ibérique, comme le chêne ballote ; les autres demandent de longs lavages pour enlever leur amertume
-- [ ] Non, tous les glands sont toxiques pour l'homme
-- [ ] Oui, ceux de tous les chênes, crus, sans préparation
-- [ ] Seulement ceux du chêne pédonculé, le chêne de nos forêts
+- [x] Oui, surtout les glands doux du chêne ballote, en Espagne ; les autres demandent de longs lavages
+- [ ] Non : tous les glands sont toxiques pour l'homme, même cuits
+- [ ] Oui, ceux de tous les chênes, crus, sans préparation, comme des noisettes
+- [ ] Seulement ceux du chêne pédonculé, le chêne de nos forêts, une fois grillés
 
-> Les glands contiennent des tanins, amers et astringents, en quantité très variable selon l'espèce et l'arbre. Le chêne ballote (*Quercus rotundifolia*) domine, avec le chêne-liège, les *dehesas* d'Espagne et les *montados* du Portugal, prairies boisées où pâturent les porcs ibériques. Au Portugal, la *bolota* se mange encore (farine, pain, liqueur) ; les glands du chêne-liège, moins doux, servent surtout à nourrir les porcs. Des projets relancent aujourd'hui des filières de farine de gland, par exemple dans les Pyrénées-Orientales.
+> Les glands contiennent des tanins, amers et astringents, en quantité très variable ; de longs lavages les éliminent. Le chêne ballote domine, avec le chêne-liège, les *dehesas* d'Espagne et les *montados* du Portugal, où pâturent les porcs ibériques. Au Portugal, la *bolota* se mange encore (farine, pain, liqueur). Des projets relancent des filières de farine de gland, par exemple dans les Pyrénées-Orientales.
 
 ## marrons · single
 Peut-on manger les marrons tombés d'un marronnier d'Inde ?
 
 - [x] Non : ils sont toxiques ; les « marrons » qu'on mange sont de grosses châtaignes, non cloisonnées
-- [ ] Oui, grillés comme les châtaignes
-- [ ] Oui, à condition de les faire bouillir longtemps
-- [ ] Oui, ce sont les mêmes fruits que les châtaignes
+- [ ] Oui, grillés comme les châtaignes, mais pas crus
+- [ ] Oui, à condition de les faire bouillir longtemps pour enlever l'amertume
+- [ ] Oui, ce sont les mêmes fruits que les châtaignes, d'une autre variété
 
 > Le marronnier d'Inde (*Aesculus hippocastanum*), venu des Balkans malgré son nom, n'est pas parent du châtaignier : il lui doit seulement la ressemblance de ses graines. Les marrons glacés sont faits avec des variétés de châtaignes dont le fruit n'est pas divisé en plusieurs parties. On distingue les deux bogues : très piquante chez le châtaignier, à piquants épars chez le marronnier.
 
@@ -88,17 +88,17 @@ Lesquels de ces fruits sauvages sont comestibles, au moins après préparation ?
 - [ ] Les fruits du cornouiller sanguin
 - [ ] Les fruits du fusain d'Europe
 
-> Les cornouilles se mangent crues ou en confiture ; des variétés à gros fruits ont été sélectionnées en Europe de l'Est. Les baies de sureau noir crues peuvent donner des troubles digestifs : on les cuit en confiture ou en coulis. Le cornouiller sanguin a des fruits amers, non comestibles. Le fusain, aux jolis fruits roses et orange, est toxique. On peut ajouter à la liste nèfles blettes, cénelles d'aubépine, cormes, sorbes, arbouses, argouses, mûres et épine-vinette.
+> Les cornouilles se mangent crues ou en confiture. Les baies de sureau noir crues peuvent donner des troubles digestifs : on les cuit en confiture ou en coulis. Le cornouiller sanguin a des fruits amers, non comestibles. Le fusain, aux jolis fruits roses et orange, est toxique. On peut ajouter à la liste nèfles blettes, cénelles d'aubépine, cormes, sorbes, arbouses, argouses, mûres et épine-vinette.
 
 ## cynips · single
 Le cynips du châtaignier, petite guêpe venue de Chine, provoque des galles qui font chuter la récolte. À partir de 2010, on a lâché en France un autre petit insecte, *Torymus sinensis*. Ces lâchers sont aujourd'hui terminés. Pourquoi ?
 
-- [x] Parce qu'ils ont réussi : le *Torymus*, parasite naturel du cynips, s'est installé et se maintient seul ; ses larves se développent dans les galles et tuent celles du cynips, régulé sans traitement
-- [ ] Parce que le cynips a été éradiqué par des insecticides
-- [ ] Parce que le *Torymus* s'est révélé inefficace
-- [ ] Parce que les châtaigniers sont devenus résistants par sélection
+- [x] Parce qu'ils ont réussi : le *Torymus*, parasite du cynips, s'est installé et le régule seul
+- [ ] Parce que le cynips a été éradiqué par des insecticides, épandus par hélicoptère
+- [ ] Parce que le *Torymus* s'est révélé inefficace, et qu'on a renoncé à le lâcher
+- [ ] Parce que les châtaigniers sont devenus résistants, grâce à la sélection des pépinières
 
-> C'est la lutte biologique « classique » : introduire l'ennemi naturel d'un ravageur venu d'ailleurs. Le cynips peut faire perdre 60 à 80 % de la récolte, et prive aussi les abeilles de la floraison du châtaignier. Après une phase où le *Torymus* s'est multiplié, les deux populations ont baissé ensemble : un équilibre s'est installé, sans éradication, et l'insecte a colonisé de lui-même les châtaigneraies bien au-delà des sites de lâcher.
+> C'est la lutte biologique « classique » : introduire l'ennemi naturel d'un ravageur venu d'ailleurs. Le cynips peut faire perdre 60 à 80 % de la récolte. Les larves du *Torymus* se développent dans les galles et tuent celles du cynips. Les deux populations ont ensuite baissé ensemble : un équilibre s'est installé, sans éradication, et l'insecte a gagné seul les châtaigneraies bien au-delà des lâchers.
 
 ## carat · numeric
 Le carat des pierres précieuses vient du nom de la graine du caroubier, arbre méditerranéen. Combien pèse un carat, en grammes ?

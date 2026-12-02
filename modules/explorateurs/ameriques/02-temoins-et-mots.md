@@ -66,6 +66,27 @@ Bernal Díaz raconte la « Noche Triste », la nuit du 30 juin au 1er juillet 15
 
 > Beaucoup se noient, entraînés par le poids de leur butin. Cortés aurait pleuré sous un arbre, toujours montré à Mexico. Il reprend la ville l'année suivante, après un long siège, aidé par ses alliés tlaxcaltèques et par une épidémie de variole.
 
+## brigantins · single
+Pour prendre Tenochtitlan, ville bâtie au milieu d'un lac à plus de 2 000 m d'altitude, Cortés se dote en 1521 d'une flotte de treize brigantins. Comment l'obtient-il, si loin de la mer ?
+
+- [x] Ils sont taillés à Tlaxcala, avec les ferrures et les voiles des navires sabordés sur la côte, puis portés en pièces jusqu'au lac
+- [ ] Il fait traîner sur des rondins, à travers les montagnes, les navires qu'il avait gardés intacts dans le port de Veracruz
+- [ ] Il les fait venir de Cuba en pièces détachées, débarquées à Veracruz puis chargées à dos de cheval jusqu'à Texcoco
+- [ ] Il s'empare de la flotte de grandes pirogues de Moctezuma, qu'il fait ponter et armer de canons par ses charpentiers
+
+> Le charpentier de marine Martín López lance le chantier à Tlaxcala dès l'automne 1520. En février 1521, des milliers de porteurs tlaxcaltèques, sous escorte, portent les pièces sur près de 80 km jusqu'à Texcoco, où on les remonte. Pour gagner le lac, 8 000 hommes creusent pendant 50 jours un canal d'une demi-lieue : la flotte est lancée le 28 avril 1521. Un exploit, vu les moyens, souvent oublié au profit des seuls conquistadors.
+
+## brigantins-siege · multiple
+À quoi servent les brigantins de Cortés pendant le siège de Tenochtitlan (mai-août 1521) ?
+
+- [x] À disperser les flottilles de pirogues aztèques, qui ne résistent pas aux canons
+- [x] À couper la ville de ses vivres et de son eau, en interceptant les canots qui la ravitaillent
+- [x] À appuyer l'avance des fantassins sur les chaussées, en tirant sur les défenseurs depuis le lac
+- [ ] À évacuer les blessés espagnols jusqu'à la mer, par la rivière qui relie le lac au golfe du Mexique
+- [ ] À transporter les chevaux de Cortés, qu'on fait charger depuis le pont des navires dans les rues de la ville
+
+> Chaque brigantin porte un petit canon à la proue, des arbalétriers, des arquebusiers et une douzaine de rameurs. La flotte bat d'abord des centaines de pirogues, puis tient le lac : la ville, affamée et privée d'eau douce par la coupure de l'aqueduc de Chapultepec, tombe le 13 août 1521. Le lac n'a pas d'issue vers la mer.
+
 ## catapulte · single
 Pendant le siège de Tenochtitlan, en 1521, un soldat nommé Sotelo, qui dit connaître les machines de siège d'Italie, convainc Cortés de construire une grande catapulte sur la place de Tlatelolco. Qu'arrive-t-il ?
 
