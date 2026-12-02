@@ -14,7 +14,8 @@ Le protestant Jean de Léry vit en 1557-1558 chez les Tupinambas du Brésil, peu
 - [ ] Il propose de les réduire en esclavage
 - [ ] Il les décrit comme des créatures sans langue
 
-> Léry fait partie de la colonie de la « France antarctique », fondée par Villegagnon dans la baie de Rio. Il décrit avec sympathie la vie, les fêtes et la langue des Tupinambas. Montaigne développe la même idée dans son essai *Des cannibales*. Claude Lévi-Strauss appelait ce livre le « bréviaire de l'ethnologue ».
+> Léry fait partie de la colonie de la « France antarctique », fondée par Villegagnon dans la baie de Rio de 1557 à 1558 auprès des Tupinambas. Il décrit avec sympathie la vie, les fêtes et la langue des Tupinambas. Montaigne développe la même idée dans son essai *Des cannibales*. Claude Lévi-Strauss appelait ce livre le « bréviaire de l'ethnologue ». Il évoque aussi les pratiques rituelles établit notamment un rapprochement entre certaines cérémonies tupinambas et les pratiques de sorcellerie et de possession démoniaque telles qu'elles étaient imaginées en Europe au XVIe siècle.
+
 
 ## thevet-tabac · single
 Dans *Les Singularitez de la France antarctique* (1557), le moine André Thevet décrit une plante que les Indiens du Brésil fument, le « pétun ». Laquelle ?
@@ -90,11 +91,11 @@ Fils d'un conquistador et d'une princesse inca, Garcilaso de la Vega explique da
 Qu'est-ce que l'« Anonyme de Carpentras » ?
 
 - [x] Le récit d'un voyage de flibustiers aux Antilles en 1618-1620, écrit par un membre de l'équipage resté anonyme, retrouvé en 1987 dans une bibliothèque de Carpentras
-- [ ] Un tableau représentant Christophe Colomb
-- [ ] Un pirate jamais identifié qui pillait la Provence
-- [ ] Une carte des Antilles signée par Champlain
+- [ ] Un tableau représentant une scène de caouinage d'indiens caraïbes
+- [ ] Un pirate jamais identifié qui pillait les isles sous le vent
+- [ ] L'esclave du chef caraïbe Martiniquais Pilote 
 
-> Le capitaine Fleury et ses hommes, après bien des déboires, vivent environ un an en Martinique, chez les Caraïbes (Kalinagos), en 1619-1620. Le manuscrit, conservé à la bibliothèque Inguimbertine, est l'un des plus anciens témoignages sur la Martinique et ses habitants, avant la colonisation française de 1635.
+> Le capitaine Fleury et ses hommes, après bien des déboires, vivent environ un an en Martinique, chez les Caraïbes (Kalinagos), en 1619-1620. Le manuscrit, conservé à la bibliothèque Inguimbertine, est l'un des plus anciens témoignages sur la Martinique et ses habitants, avant la colonisation française de 1635. D’une lecture agréable, son intérêt principal réside dans ses descriptions des populations amérindiennes de Martinique, de leurs coutumes, de leur alimentation, de leurs techniques artisanales, de leurs embarcations et de leurs loisirs.
 
 ## sancho-cuzco · single
 Pedro Sancho de la Hoz, secrétaire de Pizarro, décrit en 1534 la capitale inca, Cuzco. Qu'est-ce qui l'émerveille dans la forteresse de Sacsayhuamán qui la domine ?

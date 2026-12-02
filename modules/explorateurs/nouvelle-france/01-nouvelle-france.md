@@ -40,9 +40,9 @@ D'où vient l'expression « faux comme un diamant du Canada » ?
 Samuel de Champlain fonde Québec en 1608. Que se passe-t-il pendant le premier hiver ?
 
 - [x] Le scorbut et la dysenterie emportent la plupart des hommes : sur vingt-huit, huit seulement voient le printemps
-- [ ] Les colons repartent en France dès l'automne
-- [ ] L'hiver est si doux qu'on y cultive du blé
-- [ ] La ville est entièrement détruite par un incendie
+- [ ] Les colons repartent en France dès l'automne découragé par le climat
+- [ ] Les colons abandonnent le site attiré par la vie libre des courreurs des bois
+- [ ] La ville est entièrement détruite par un incendie lors d’une incursion Iroquoise
 
 > Champlain, dessinateur et cartographe, publie ses voyages avec des cartes précises. En 1609, avec des alliés hurons et algonquins, il affronte les Iroquois sur le lac qui porte aujourd'hui son nom : ses arquebuses font forte impression. Il meurt à Québec en 1635.
 
@@ -70,9 +70,9 @@ Qu'a fait l'avocat Marc Lescarbot à Port-Royal en novembre 1606 ?
 Le frère récollet Gabriel Sagard, qui vécut chez les Hurons-Wendats en 1623-1624, ajouta à son *Grand Voyage du pays des Hurons* (1632) :
 
 - [x] Un dictionnaire de la langue huronne, pour aider les futurs voyageurs et missionnaires
-- [ ] Un livre de recettes françaises
+- [ ] Un livre de recettes de breuvages pour les rituels chamaniques
 - [ ] Une carte de l'Europe pour les Hurons
-- [ ] Le récit de sa conversion à leur religion
+- [ ] La description détaillée de la mythologie et la cosmologie des Hurons
 
 > Le dictionnaire, classé par thèmes, est un précieux témoignage sur une langue aujourd'hui en cours de revitalisation. Sagard décrit aussi les maisons longues, les cultures de maïs, de courges et de haricots, et la vie quotidienne d'un peuple décimé peu après par les épidémies et la guerre.
 
@@ -81,8 +81,8 @@ On attribue au jésuite Jean de Brébeuf, missionnaire chez les Hurons-Wendats, 
 
 - [x] *Jesous Ahatonhia*, chant de Noël en langue wendat, appelé aujourd'hui le *Huron Carol*
 - [ ] *Ô Canada*, l'hymne national
-- [ ] *À la claire fontaine*
-- [ ] *Alouette*
+- [ ] *Il faut suivre la voie vers Lachine*
+- [ ] *Je me souviens de ces temps là*
 
 > Brébeuf, qui parlait couramment le wendat, en rédigea une grammaire et des écrits pour les *Relations des jésuites*, rapports annuels publiés en France. Il fut tué en 1649 lors de la destruction de la Huronie par les Iroquois. Le chant, transmis oralement, aurait été composé vers 1642.
 

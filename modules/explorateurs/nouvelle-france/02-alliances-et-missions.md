@@ -20,9 +20,9 @@ Que fait Jacques Cartier à Gaspé, en juillet 1534 ?
 Emmené en France par Cartier en 1536, le chef Donnacona parle au roi François Ier d'un pays fabuleux. Lequel ?
 
 - [x] Le « royaume du Saguenay », riche en or, en rubis et en hommes blancs, qui pousse le roi à financer une nouvelle expédition
-- [ ] L'Eldorado d'Amazonie
-- [ ] Les sept cités de Cibola
-- [ ] Le royaume du Prêtre Jean
+- [ ] L'Eldorado : une cité mystérieuse où l'or et les pierres précieuses seraient abondants
+- [ ] Les sept cités de Cibola : villes fabuleusement riches, construites en or, en argent et en pierres précieuses
+- [ ] Le royaume du Prêtre Jean :qui aurait été à la fois roi et chef religieux chrétien
 
 > Donnacona, qui veut sans doute rentrer chez lui, raconte ce que ses hôtes espèrent entendre. Il meurt en France vers 1539, avec la plupart des Iroquoiens emmenés, sans revoir son pays. Le « royaume » ne sera jamais trouvé ; le Saguenay est aujourd'hui une région du Québec.
 
@@ -54,7 +54,7 @@ Gabriel Sagard partage chez les Hurons-Wendats leur plat quotidien, la sagamité
 - [ ] Une soupe de riz sauvage
 - [ ] Un ragoût de pommes de terre
 
-> Les Hurons cultivaient les « trois sœurs » : maïs, haricot et courge, plantés ensemble, les haricots grimpant sur le maïs. Sagard trouve la sagamité fade au début, puis s'y habitue. Il note aussi le partage de la nourriture et l'accueil des étrangers.
+> Les Hurons cultivaient les « trois sœurs » : le maïs, le haricot et la courge, plantés ensemble, les haricots grimpant sur les tiges de maïs tandis que les courges couvraient le sol. Leur alimentation reposait principalement sur ces cultures, complétées par la chasse, la pêche et la cueillette. Ils consommaient également de la viande, notamment du gibier et du chien, qui pouvait être servi lors de certains repas ou occasions particulières. Dans son récit, le missionnaire Gabriel Sagard explique que la sagamité, une bouillie à base de maïs, lui paraît fade au début, mais qu'il finit par s'y habituer. Il souligne aussi l'importance du partage de la nourriture, de l'hospitalité et de l'accueil des étrangers dans la société huronne.
 
 ## relations-jesuites · single
 Que sont les *Relations des jésuites*, publiées chaque année à Paris de 1632 à 1673 ?
@@ -81,7 +81,7 @@ En 1679, Cavelier de La Salle fait construire le *Griffon*. Qu'a ce navire de re
 
 - [x] C'est le premier grand voilier à naviguer sur les Grands Lacs, au-delà des chutes du Niagara ; il disparaît la même année, avec sa cargaison de fourrures
 - [ ] Il traverse l'Atlantique en dix jours
-- [ ] Il est entièrement en fer
+- [ ] C'est canoë géant qui permet d'embarquer des canons
 - [ ] Il descend le Mississippi jusqu'à la mer
 
 > Construit au-dessus des chutes, il navigue jusqu'au lac Michigan, puis repart chargé de fourrures et n'est jamais revu : tempête, naufrage ou pillage ? Son épave reste l'un des grands mystères des Grands Lacs, régulièrement « retrouvée » sans preuve.

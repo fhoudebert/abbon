@@ -54,7 +54,7 @@ Comment Cortés pouvait-il dialoguer avec Moctezuma ?
 - [ ] Par gestes uniquement
 - [ ] Grâce à un dictionnaire imprimé
 
-> Offerte aux Espagnols en 1519, Malintzin, baptisée Marina, apprend vite l'espagnol et devient indispensable : Bernal Díaz la décrit avec respect. Au Mexique, son nom désigne parfois la trahison (le « malinchisme »), mais beaucoup voient aujourd'hui en elle une figure complexe, mère symbolique du métissage.
+> Esclave offerte aux Espagnols en 1519, Malintzin, baptisée Doña Marina, apprend vite l'espagnol et devient indispensable : Bernal Díaz la décrit avec respect. Au Mexique, son nom désigne parfois la trahison (le « malinchisme »), mais beaucoup voient aujourd'hui en elle une figure complexe, mère symbolique du métissage.
 
 ## noche-triste · single
 Bernal Díaz raconte la « Noche Triste », la nuit du 30 juin au 1er juillet 1520. Que s'est-il passé ?
@@ -70,9 +70,9 @@ Bernal Díaz raconte la « Noche Triste », la nuit du 30 juin au 1er juillet 15
 Parmi les premiers Européens à décrire le bison d'Amérique, Cabeza de Vaca l'appelle :
 
 - [x] Des « vaches » bossues, au poil laineux, dont les autochtones font des couvertures et des chaussures
-- [ ] Un ours à cornes
+- [ ] Un Élan à cornes
 - [ ] Un chameau des prairies
-- [ ] Une licorne noire
+- [ ] Un Renne laineux
 
 > Il en mange la viande et en voit les peaux, plus qu'il n'en croise vivants. Les immenses troupeaux, des dizaines de millions de bêtes, faisaient vivre les peuples des Plaines. Le bison fut presque exterminé au XIXe siècle.
 
@@ -82,7 +82,7 @@ Pedro Cieza de León décrit l'habitude andine de mâcher des feuilles de coca. 
 - [x] Qu'en les gardant dans la bouche avec un peu de chaux, les Indiens disent ne plus sentir la faim ni la fatigue, et que leur commerce enrichit déjà des Espagnols
 - [ ] Qu'elles servent à teindre les étoffes en bleu
 - [ ] Qu'on les fume dans des pipes
-- [ ] Qu'elles sont réservées aux lamas
+- [ ] Qu'elles sont réservées aux prêtres de Viracocha
 
 > La coca, plante sacrée réservée à l'élite sous les Incas, se répand après la conquête, notamment chez les mineurs de Potosí. Mâchée, elle n'a rien à voir avec la cocaïne, isolée en Europe en 1860. Elle reste une plante traditionnelle des Andes.
 
