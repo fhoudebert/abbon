@@ -514,6 +514,24 @@ class AppState {
   }
 
   /**
+   * Module installé, réexporté tel quel (.qcm de module, avec corrigés, fiches et images) : on peut l'héberger
+   * ailleurs et l'installer depuis son adresse. Les QCM dupliqués pour être modifiés n'en font plus partie.
+   */
+  async exportModule(id: string): Promise<Uint8Array> {
+    const installed = this.moduleOf(id);
+    if (!installed) throw new Error(`module ${id} non installé`);
+    const repo = await this.repo();
+    const ids = new Set((await repo.listQuizzes()).filter((q) => q.moduleId === id).map((q) => q.id));
+    const order = installed.manifest.quizzes.filter((q) => ids.has(q));
+    const quizzes = (await Promise.all(order.map((q) => repo.getQuiz(q)))).filter((q): q is Quiz => !!q);
+    const media = await this.#media([...new Set([...quizMedia(quizzes), ...sheetMedia([installed.manifest])])]);
+    return buildPackage(
+      { quizzes, categories: await repo.listCategories(), media, module: { ...installed.manifest, quizzes: quizzes.map((q) => q.id) } },
+      { kind: 'content', solutions: true, appVersion: __APP_VERSION__ },
+    );
+  }
+
+  /**
    * Site web (.zip) : lecteur embarqué (web/, construit par `npm run build`) et contenus des QCM choisis,
    * avec les fiches de leurs modules.
    */

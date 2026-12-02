@@ -3,8 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { DEMO_SVG, DEMO_SVG_HASH, demoCategories, demoModule, demoQuizzes } from '$lib/data/seed';
 import type { InstalledModule, ModuleManifest } from '$lib/domain/types';
 import { ManifestSchema } from './format';
-import { checkRequirements, modulePrefix, ModuleSchema, planModule } from './module';
-import { buildPackage, parsePackage, sha256Hex } from './qcmPackage';
+import { checkRequirements, moduleFileName, modulePrefix, ModuleSchema, planModule } from './module';
+import { buildPackage, parsePackage, quizMedia, sha256Hex, sheetMedia } from './qcmPackage';
 
 const PNG = Uint8Array.from(
   atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='),
@@ -139,3 +139,37 @@ describe('fichier .qcm de module', () => {
     expect(p.categories.filter((c) => c.moduleId).map((c) => c.id)).toEqual(['cat-lang']);
   });
 });
+
+describe('export d\'un module installé', () => {
+  it('nom de fichier comme celui des modules publiés', () => {
+    expect(moduleFileName({ id: 'org.abbon.nature-arbres', version: '0.6.0' })).toBe('Abbon-nature-arbres-0.6.0.qcm');
+    expect(moduleFileName({ id: 'fr.exemple.Mon_Module', version: '1.0.0-beta.1' })).toBe('Abbon-mon-module-1.0.0-beta.1.qcm');
+  });
+
+  it('le fichier réexporté se réinstalle à l\'identique', async () => {
+    // Installation, puis export à partir de l'état installé (manifeste enregistré, QCM avec moduleId).
+    const first = await parsePackage(pack(manifest()));
+    const plan = planModule(first.module!, first, nothing);
+    const exported = buildPackage(
+      { quizzes: plan.quizzes, categories: plan.categories, media: first.media, module: plan.manifest },
+      { kind: 'content', solutions: true, appVersion: '1.1.3' },
+    );
+    const again = await parsePackage(exported);
+    expect(again.problems).toEqual([]);
+    expect(again.module).toEqual(plan.manifest);
+    // Seules les images des QCM du module et de ses fiches sont reprises.
+    const used = [...new Set([...quizMedia(plan.quizzes), ...sheetMedia([plan.manifest])])].filter((h) => first.media.has(h));
+    expect([...again.media.keys()].sort()).toEqual(used.sort());
+    const replan = planModule(again.module!, again, {
+      modules: [{ manifest: plan.manifest, installedAt: 'x', updatedAt: 'x' }],
+      quizzes: plan.quizzes.map((q) => ({ id: q.id, moduleId: q.moduleId })),
+      categories: plan.categories.map((c) => ({ id: c.id, moduleId: c.moduleId })),
+    });
+    expect(replan.status).toBe('same');
+    expect(replan.conflicts).toEqual([]);
+    expect(replan.missing).toEqual([]);
+    const strip = (qs: typeof plan.quizzes) => qs.map(({ updatedAt: _u, ...q }) => q);
+    expect(strip(replan.quizzes)).toEqual(strip(plan.quizzes));
+  });
+});
+

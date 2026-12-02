@@ -507,6 +507,8 @@ export const fr = {
   'module.installed': 'Module « {title} » installé (version {version}) : {quizzes} QCM.',
   'module.none': 'Aucun QCM de ce module ne peut être installé.',
   'module.duplicateToEdit': 'Dupliquer pour modifier',
+  'module.export': 'Exporter',
+  'module.export.hint': 'Enregistrer le module complet (.qcm), pour le partager ou l’héberger ailleurs',
   'module.uninstall': 'Désinstaller',
   'module.uninstall.title': 'Désinstaller « {title} » ?',
   'module.uninstall.body':

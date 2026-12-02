@@ -84,6 +84,11 @@ les autres fichiers inattendus, pour qu'on le supprime.
 - **Désinstallation** (*Administration › Modules*) : QCM, fiches, catégories devenues vides et images inutilisées
   sont retirés. L'historique des tentatives est, au choix, supprimé ou mis de côté ; mis de côté, il revient si le
   module est réinstallé (les identifiants sont stables).
+- **Export** (*Administration › Modules › Exporter*) : réenregistre le module installé en fichier `.qcm` complet
+  (corrigés, fiches, images, licence et auteurs), nommé comme les modules publiés (`Abbon-<nom>-<version>.qcm`).
+  On peut l'héberger ailleurs (site d'établissement, serveur local) et l'installer depuis son adresse. Seuls la date
+  d'export et la version d'Abbon diffèrent du fichier d'origine ; les copies « Dupliquer pour modifier » n'en font
+  pas partie (export de QCM ordinaire).
 - **Fiche de révision** : bouton « Fiche de révision » sur la page d'un QCM et dans le corrigé, quand la catégorie
   en a une.
 - **Prérequis** : un module peut demander une version minimale d'Abbon ou des fonctions de rendu (`math`, `svg`…).
