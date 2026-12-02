@@ -1,0 +1,12 @@
+## Les témoins
+
+| Auteur | Récit | À retenir |
+| --- | --- | --- |
+| Jean de Léry | *Histoire d'un voyage faict en la terre du Brésil* (1578) | Tupinambas ; les Européens pires que les « cannibales » ; « bréviaire de l'ethnologue » |
+| André Thevet | *Les Singularitez de la France antarctique* (1557) | le tabac (« pétun », « herbe angoumoisine ») |
+| Hernán Cortés | *Lettres* à Charles Quint | Tenochtitlan, marché de Tlatelolco |
+| Bernal Díaz del Castillo | *Histoire véridique de la conquête de la Nouvelle-Espagne* | le point de vue du soldat ; cacao de Moctezuma |
+| Cabeza de Vaca | *Naufrages* (1542) | huit ans à pied, guérisseur ; Estebanico |
+| Cieza de León | *Chronique du Pérou* (1553) | la pomme de terre, le *chuño* |
+| Garcilaso de la Vega | *Commentaires royaux* (1609) | métis, « l'Inca » ; les quipus |
+| Anonyme de Carpentras | *Relation d'un voyage infortuné…* (1618-1620) | flibustiers du capitaine Fleury ; un an chez les Caraïbes de Martinique |
