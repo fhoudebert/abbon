@@ -7,7 +7,8 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature-arbres
-version: 0.6.0
+# 0.6.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
+version: 0.6.1
 date: 2026-12-01
 title:
   fr: "Nature : arbres et haies"
