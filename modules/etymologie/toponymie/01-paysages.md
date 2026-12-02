@@ -30,29 +30,29 @@ Les Essarts-le-Roi (Yvelines), Les Essarts (Vendée) : que rappelle ce nom ?
 La Ferté-sous-Jouarre, La Ferté-Bernard, La Ferté-Macé : que signifie « Ferté » ?
 
 - [x] Une forteresse, du latin *firmitas*, « fermeté, place forte »
-- [ ] Une ferme, exploitation agricole
-- [ ] Une foire, lieu de marché
-- [ ] Une terre fertile
+- [ ] Une ferme, exploitation agricole du seigneur
+- [ ] Une foire, lieu de marché régulier
+- [ ] Une terre fertile, au bord d'une rivière
 
 > Le second nom désigne souvent le seigneur qui tenait la place, comme à La Ferté-Bernard. *Firmitas* a aussi donné « fermeté » et, plus tard, « fortification » est venu d'une autre famille, celle de *fortis*.
 
 ## mesnil · single
 Le Mesnil-Saint-Denis, Ménilmontant, Blanc-Mesnil : qu'était un « mesnil » ?
 
-- [x] Une petite demeure avec ses terres, une ferme isolée (bas latin *mansionile*, de *mansio*, la maison)
-- [ ] Un moulin à vent
-- [ ] Une mesure de terre
-- [ ] Un ermitage
+- [x] Une petite demeure avec ses terres, une ferme isolée, du bas latin *mansionile*
+- [ ] Un moulin à vent, bâti sur une butte
+- [ ] Une mesure de terre, ce qu'on labourait en un jour
+- [ ] Un ermitage, où vivait un moine à l'écart
 
-> *Mansio* a aussi donné « maison », « manoir » et « ménage ». Ménilmontant serait le « mesnil montant », la maison sur la pente de la colline de Belleville.
+> *Mansio* a aussi donné « maison », « manoir » et « ménage ». Ménilmontant serait le « mesnil montant », la maison sur la pente de la colline de Belleville. *Mansionile* vient de *mansio*, la maison.
 
 ## villefranche · single
 Villefranche-sur-Saône, Villefranche-de-Rouergue, Villeneuve, Sauveterre : que promettaient ces noms aux habitants du Moyen Âge ?
 
-- [x] Des avantages : franchises fiscales, protection, terre à cultiver, pour attirer des habitants dans une ville nouvelle
-- [ ] Des villes sans seigneur, gouvernées par les Francs
-- [ ] Des villes réservées aux étrangers
-- [ ] Des villes détruites puis reconstruites
+- [x] Des avantages : franchises fiscales, protection, terre à cultiver, pour attirer des habitants
+- [ ] Des villes sans seigneur, gouvernées directement par les Francs
+- [ ] Des villes réservées aux étrangers et aux marchands de passage
+- [ ] Des villes détruites par la guerre, puis reconstruites
 
 > Les seigneurs et les rois fondaient des villes neuves pour peupler leurs terres. La « sauveté » était un territoire sous la protection de l'Église, où l'on ne pouvait pas être poursuivi. Dans le Sud-Ouest, les bastides, au plan en damier, répondent au même projet.
 
@@ -69,20 +69,20 @@ Castelnau-de-Médoc, Castelnau-le-Lez, Châteauneuf-du-Pape, Newcastle : quel es
 ## acum · single
 Cognac, Aurillac, Fleury, Orly : que cachent ces noms, en apparence sans rapport ?
 
-- [x] Un ancien domaine gallo-romain, nommé d'après son propriétaire avec le suffixe *-acum* : devenu -ac au sud (Cognac, Aurillac), -ay ou -y au nord (Fleury, de *Floriacum*, le domaine de Florus ; Orly, d'*Aureliacum*)
-- [ ] Un gué, en gaulois
-- [ ] Une source sacrée
-- [ ] Un camp de légionnaires romains
+- [x] Un ancien domaine gallo-romain, nommé d'après son propriétaire avec le suffixe *-acum*
+- [ ] Un gué, en gaulois, où l'on traversait la rivière
+- [ ] Une source sacrée, dédiée à une divinité gauloise
+- [ ] Un camp de légionnaires romains, devenu village
 
-> Aurillac et Orly sont le même nom, *Aureliacum*, le domaine d'Aurelius, l'un prononcé à l'occitane, l'autre à la française. Ce suffixe est l'un des meilleurs indices de la frontière entre langue d'oc et langue d'oïl : -ac au sud, -ay, -y ou -é au nord.
+> Aurillac et Orly sont le même nom, *Aureliacum*, le domaine d'Aurelius, l'un prononcé à l'occitane, l'autre à la française. Ce suffixe est l'un des meilleurs indices de la frontière entre langue d'oc et langue d'oïl : -ac au sud, -ay, -y ou -é au nord. Il est devenu -ac au sud (Cognac, Aurillac), -ay ou -y au nord : Fleury vient de *Floriacum*, le domaine de Florus ; Orly, d'*Aureliacum*.
 
 ## puy · single
 Le Puy-en-Velay, le puy de Dôme, Pech-Merle, les nombreux « puech » du Sud-Ouest : que désignent ces mots ?
 
 - [x] Une hauteur, une colline ou un sommet, du latin *podium*, « estrade, socle »
-- [ ] Un puits, du latin *puteus*
-- [ ] Un volcan, en langue gauloise
-- [ ] Un lieu de pèlerinage
+- [ ] Un puits, du latin *puteus*, creusé au sommet des collines
+- [ ] Un volcan, en langue gauloise, comme ceux d'Auvergne
+- [ ] Un lieu de pèlerinage, en occitan, souvent sur une hauteur
 
 > *Podium* a donné « puy » au nord, « puech » et « pech » en occitan, « pueyo » en espagnol. Le « podium » des sportifs est le même mot, revenu par la voie savante. Attention au faux ami : le « puits » vient d'un autre mot latin, *puteus*.
 
@@ -99,20 +99,20 @@ Aux Antilles, Morne-Rouge, Morne-à-l'Eau, le morne Larcher : qu'est-ce qu'un «
 ## basse-terre · single
 En Guadeloupe, l'île de Basse-Terre est la plus montagneuse, avec le volcan de la Soufrière. Pourquoi l'appelle-t-on « basse » ?
 
-- [x] En langage de marin, la « basse-terre » est la côte sous le vent, à l'abri des alizés ; la côte exposée au vent s'appelait « cabesterre », d'où Capesterre
-- [ ] Parce qu'elle a été colonisée la dernière
-- [ ] Parce qu'on y cultivait les basses terres de canne
+- [x] Pour les marins, la « basse-terre » est la côte sous le vent, à l'abri des alizés
+- [ ] Parce qu'elle a été colonisée la dernière, après Grande-Terre
+- [ ] Parce qu'on y cultivait la canne dans les basses terres
 - [ ] À cause d'une erreur des premiers cartographes
 
-> L'opposition se retrouve en Martinique (Basse-Pointe, la côte de Capesterre) et à Saint-Christophe, dont la capitale s'appelle Basseterre. Grande-Terre, l'autre île de la Guadeloupe, est au contraire plate : les noms décrivaient la navigation, pas le relief.
+> L'opposition se retrouve en Martinique (Basse-Pointe, la côte de Capesterre) et à Saint-Christophe, dont la capitale s'appelle Basseterre. Grande-Terre, l'autre île de la Guadeloupe, est au contraire plate : les noms décrivaient la navigation, pas le relief. La côte au vent s'appelait « cabesterre », d'où Capesterre.
 
 ## paris · single
 D'où vient le nom de Paris ?
 
 - [x] Du peuple gaulois des Parisii, installé sur les bords de la Seine ; la ville romaine s'appelait Lutèce
-- [ ] De Pâris, le prince troyen
-- [ ] D'un mot latin signifiant « égaux »
-- [ ] Du nom d'un roi franc
+- [ ] De Pâris, le prince troyen, ancêtre légendaire des rois francs
+- [ ] D'un mot latin signifiant « égaux », pour une cité sans seigneur
+- [ ] Du nom d'un roi franc, Parisius, qui en fit sa capitale
 
 > À la fin de l'Empire romain, beaucoup de villes ont pris le nom du peuple dont elles étaient le chef-lieu : Reims (Rèmes), Amiens (Ambiens), Bourges (Bituriges), Poitiers (Pictons), Chartres (Carnutes). La légende troyenne de Paris a bien circulé au Moyen Âge, mais elle est inventée. Le nom des Parisii, lui, reste obscur : on a proposé d'y voir un mot gaulois signifiant « chaudron », sans certitude.
 
@@ -141,9 +141,9 @@ Les peuples gaulois marquaient leurs frontières : le mot gaulois *equoranda*, �
 La table de Peutinger, copie médiévale d'une carte des routes romaines, place une étape *Fines* sur la route d'Orléans (*Cenabum*) à Sens (*Agedincum*). Quel lieu porte aujourd'hui ce nom, sous sa forme gauloise ?
 
 - [x] Ingrannes, dans le Loiret, à la lisière est de la forêt d'Orléans, limite des Carnutes et des Sénons
-- [ ] Fins, dans la Somme
-- [ ] Le Finistère
-- [ ] Pithiviers
+- [ ] Fins, dans la Somme, au bord de la route de Saint-Quentin
+- [ ] Le Finistère, la « fin des terres », à la pointe de la Bretagne
+- [ ] Pithiviers, sur la route de Sens, aux confins de la Beauce
 
 > Les Romains écrivaient *Fines* sur leurs cartes, mais les habitants ont gardé le nom gaulois, *equoranda*, devenu Ingrannes : l'historien Jacques Soyer y a placé cette étape, au prix d'une correction de distance de la Table. De même, l'étape *Fines* entre Poitiers et Argenton est aujourd'hui Ingrandes (Indre). Le Finistère, lui, est le *finis terrae*, le « bout de la terre », et non une frontière entre peuples.
 
@@ -172,8 +172,8 @@ En Alsace, Molsheim, Mulhouse… et Ingersheim, Bergheim : que signifie la termi
 Que désigne une « calanque », comme celles de Sormiou ou d'En-Vau, près de Marseille ?
 
 - [x] Une crique étroite aux parois rocheuses abruptes, une vallée envahie par la mer
-- [ ] Une source d'eau douce jaillissant en mer
-- [ ] Un port de pêche fortifié
-- [ ] Une grotte sous-marine
+- [ ] Une source d'eau douce qui jaillit en mer, au pied des falaises
+- [ ] Un port de pêche fortifié, au fond d'une baie
+- [ ] Une grotte sous-marine, creusée par les vagues
 
 > Le mot vient du provençal *calanco*, d'une racine très ancienne, antérieure au latin, *cala*, l'abri ou la pente raide, qu'on retrouve dans les *calas* de Majorque et de Catalogne. La grotte Cosquer, ornée il y a plus de 30 000 ans, s'ouvre sous l'eau dans la calanque de la Triperie.

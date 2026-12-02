@@ -40,19 +40,19 @@ Meung-sur-Loire et Mehun-sur-Yèvre s'appelaient tous deux *Magdunum* au Moyen �
 Milan, Châteaumeillant (Cher), Saintes et Évreux se sont tous appelés *Mediolanum*. Que signifie ce nom gaulois ?
 
 - [x] « Au milieu de la plaine » (*medio-*, milieu ; *lano-*, plaine), peut-être un lieu central, voire consacré
-- [ ] « La ville du miel »
-- [ ] « Le mille romain »
-- [ ] « Le moulin du lac »
+- [ ] « La ville du miel » (*medu-*, miel), réputée pour ses ruches
+- [ ] « Le mille romain » (*mille*), borne des grandes routes
+- [ ] « Le moulin du lac » (*molina*), bâti au bord de l'eau
 
 > On connaît plusieurs dizaines de *Mediolanum* en Gaule : Mâlain (Côte-d'Or) ou Meilhan-sur-Garonne en sont d'autres descendants. Comme le sens de « plaine » ne convient pas toujours au terrain, des savants y voient un « lieu du milieu », un centre religieux ou politique d'un territoire. Milan est le *Mediolanum* des Insubres, Gaulois installés en Italie du Nord.
 
 ## durum · single
 Nanterre (*Nemetodurum*), Auxerre, Briare (*Brivodurum*), Issoire, Jouarre : que désignait le gaulois *duron*, latinisé en *durum* ?
 
-- [x] D'abord la porte, puis l'enclos, la place, le bourg fermé : souvent traduit par « forum » ou « marché »
-- [ ] Un cours d'eau
-- [ ] Une hauteur rocheuse
-- [ ] Une forêt de chênes
+- [x] D'abord la porte, puis l'enclos, le bourg fermé, souvent traduit par « forum » ou « marché »
+- [ ] Un cours d'eau, puis le village bâti sur ses rives
+- [ ] Une hauteur rocheuse, puis la forteresse qui la couronne
+- [ ] Une forêt de chênes, puis le sanctuaire qui s'y trouvait
 
 > Le mot est de la même famille que l'anglais *door* et le breton *dor*, la porte. Bayeux s'appelait *Augustodurum*, « le forum d'Auguste ». Il a donné -erre et -eure au nord (Auxerre, Tonnerre, Yzeure), -oire au sud (Issoire). Ne pas le confondre avec le gaulois *dubron*, l'eau, ni avec *dunum*, la forteresse de hauteur.
 
@@ -71,7 +71,7 @@ Nanteuil, Mareuil, Vineuil, Bonneuil, Argenteuil, Rueil : que cache la terminais
 
 - [x] Le gaulois *ialo-*, la clairière, puis le lieu défriché, le village
 - [ ] Un œil, une source qui jaillit
-- [ ] Le seuil d'une maison
+- [ ] Le seuil d'une maison, puis le village
 - [ ] Un écureuil, animal emblème
 
 > Nanteuil est la « clairière du val » (*nanto-*), Mareuil la « grande clairière » (*maro-*, grand), Vineuil celle des vignes. Verneuil est la clairière des vernes (les aulnes), Auteuil la clairière haute. Le mot rappelle que les villages se sont installés dans des clairières ouvertes dans la forêt.
@@ -111,9 +111,9 @@ Les Gaulois nommaient souvent un lieu d'après ses arbres. Quels rapprochements 
 Arles (*Arelate*) et l'Armorique (*Aremorica*) ont en commun le préfixe gaulois *are-*. Que signifie-t-il ?
 
 - [x] Devant, auprès de : Arles est « devant le marais », l'Armorique « le pays devant la mer »
-- [ ] Le roi
-- [ ] La pierre
-- [ ] L'ours
+- [ ] Le roi : Arles est « la ville du roi », l'Armorique « le royaume de la mer »
+- [ ] La pierre : Arles est « la ville de pierre », l'Armorique « la côte rocheuse »
+- [ ] L'ours : Arles est « la ville de l'ours », l'Armorique « le pays des ours de mer »
 
 > *Mor* (la mer) se retrouve dans le breton *mor* et dans le nom des Morins, peuple de la côte de la Manche. Arles dominait les marais du delta du Rhône, la Camargue. L'ours, lui, se dit *artos* en gaulois : il est dans le nom du roi Arthur, selon une hypothèse, et dans celui de la déesse Artio.
 
@@ -151,8 +151,8 @@ D'où viendrait le nom de la Beauce, la grande plaine à blé entre Paris et Orl
 Sur la table de Peutinger, *Aquis Segeste* (les eaux de Segeta) se trouvait à Sceaux-du-Gâtinais (Loiret), où ses vestiges ont été fouillés. Qui était Segeta ?
 
 - [x] Une déesse gauloise des eaux guérisseuses, honorée dans un grand sanctuaire avec thermes et théâtre
-- [ ] Une impératrice romaine
-- [ ] Une sainte chrétienne martyre
-- [ ] La rivière qui traverse Montargis
+- [ ] Une impératrice romaine, épouse de Septime Sévère
+- [ ] Une sainte chrétienne martyre, honorée par une source
+- [ ] La rivière qui traverse Montargis, le Loing
 
 > Une dédicace à Segeta, trouvée en 1972-1973, a confirmé l'identification proposée en 1917 par l'archiviste Jacques Soyer, celui-là même qui a placé à Ingrannes l'étape *Fines*. Le sanctuaire, à son apogée au IIe siècle, était l'une des villes d'eau de l'Empire. D'autres eaux divinisées ont laissé leur nom : Beaune (le dieu Belenos), Bellême (la déesse Belisama).

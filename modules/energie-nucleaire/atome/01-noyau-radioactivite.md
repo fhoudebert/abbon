@@ -10,9 +10,9 @@ tags: [nucléaire, atome, radioactivité, physique]
 De quoi le noyau d'un atome est-il fait ?
 
 - [x] De protons, chargés positivement, et de neutrons, sans charge
-- [ ] De protons et d'électrons
-- [ ] D'électrons et de neutrons
-- [ ] Uniquement de protons
+- [ ] De protons et d'électrons, qui s'attirent
+- [ ] D'électrons et de neutrons, sans charge
+- [ ] Uniquement de protons, tassés les uns contre les autres
 
 > Protons et neutrons (les nucléons), environ 2 000 fois plus lourds que les électrons, sont liés par l'interaction forte. Les électrons, eux, forment un nuage autour du noyau. Le nombre de protons, $Z$, définit l'élément chimique ; le nombre total de nucléons, $A$, est le nombre de masse.
 
@@ -27,9 +27,9 @@ Le noyau de thorium 232 compte 90 protons. Combien a-t-il de neutrons ?
 Le deutérium et le tritium sont des isotopes de l'hydrogène. Qu'ont-ils de différent de l'hydrogène ordinaire ?
 
 - [x] Le nombre de neutrons de leur noyau : un pour le deutérium, deux pour le tritium
-- [ ] Le nombre de protons
+- [ ] Le nombre de protons, qui en fait d'autres éléments
 - [ ] Le nombre d'électrons, qui les rend chargés
-- [ ] Rien : ce sont deux noms du même atome
+- [ ] Rien : ce sont deux noms anciens du même atome
 
 > Des isotopes ont le même nombre de protons (c'est le même élément, avec la même chimie) mais pas le même nombre de neutrons. Le deutérium est stable ; le tritium est radioactif (demi-vie d'environ 12,3 ans). Ces deux isotopes sont le combustible des réacteurs de fusion.
 
@@ -94,12 +94,12 @@ Quelle part de l'uranium naturel est de l'uranium 235, l'isotope fissile ?
 ## energie-liaison · single
 D'où vient l'énergie libérée par la fission d'un noyau lourd ?
 
-- [x] Les fragments sont plus fortement liés : leur masse totale est légèrement inférieure à celle du noyau de départ, et cette masse perdue devient de l'énergie ($E = mc^2$)
-- [ ] De la combustion du métal dans l'oxygène
-- [ ] Des électrons arrachés à l'atome
+- [x] Les fragments sont plus fortement liés : leur masse totale est un peu plus faible, et la masse perdue devient énergie
+- [ ] De la combustion du métal dans l'oxygène, comme pour un feu de magnésium
+- [ ] Des électrons arrachés à l'atome, qui libèrent leur énergie en se recombinant
 - [ ] De l'énergie apportée par le neutron incident, simplement restituée
 
-> Les noyaux de masse moyenne (autour du fer) sont les plus liés. Couper un noyau lourd ou assembler deux noyaux légers rapproche du sommet de la courbe d'énergie de liaison : c'est pourquoi la fission comme la fusion libèrent de l'énergie. Une fission d'uranium libère environ 200 MeV, des dizaines de millions de fois plus qu'une réaction chimique (quelques eV par molécule).
+> Les noyaux de masse moyenne (autour du fer) sont les plus liés. Couper un noyau lourd ou assembler deux noyaux légers rapproche du sommet de la courbe d'énergie de liaison : c'est pourquoi la fission comme la fusion libèrent de l'énergie. Une fission d'uranium libère environ 200 MeV, des dizaines de millions de fois plus qu'une réaction chimique (quelques eV par molécule). C'est la relation $E = mc^2$.
 
 ## unites · single
 Que mesure le becquerel ?
@@ -115,9 +115,9 @@ Que mesure le becquerel ?
 D'où vient une grande partie de la chaleur interne de la Terre, celle qu'exploite la géothermie ?
 
 - [x] De la désintégration de noyaux radioactifs naturels : uranium, thorium et potassium 40
-- [ ] De réactions de fusion au centre de la Terre
-- [ ] Du rayonnement solaire stocké dans les roches
-- [ ] Des frottements des marées seulement
+- [ ] De réactions de fusion au centre de la Terre, comme dans le Soleil
+- [ ] Du rayonnement solaire stocké dans les roches depuis des millions d'années
+- [ ] Des frottements des marées seulement, qui chauffent le manteau
 
 > Avec la chaleur héritée de la formation de la planète, la radioactivité naturelle des roches entretient la chaleur interne. En ce sens, la géothermie est aussi d'origine nucléaire : le mot « nucléaire » recouvre des réalités très différentes (fission, fusion, radioactivité naturelle).
 
