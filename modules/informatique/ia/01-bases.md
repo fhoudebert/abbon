@@ -9,10 +9,10 @@ tags: [ia, apprentissage-automatique]
 ## supervise · single
 Qu'est-ce que l'apprentissage supervisé ?
 
-- [x] Apprendre à partir d'exemples dont on connaît la bonne réponse, par exemple des photos étiquetées « chat » ou « chien »
-- [ ] Apprendre sous la surveillance permanente d'un humain qui valide chaque calcul
-- [ ] Regrouper des données sans aucune étiquette
-- [ ] Apprendre uniquement par essais et erreurs dans un jeu
+- [x] Apprendre à partir d'exemples dont on connaît la bonne réponse, comme des photos étiquetées
+- [ ] Apprendre sous la surveillance d'un humain qui valide chaque calcul
+- [ ] Regrouper des données sans aucune étiquette, selon leurs ressemblances
+- [ ] Apprendre uniquement par essais et erreurs, avec des récompenses
 
 > Le modèle ajuste ses paramètres pour reproduire les étiquettes des exemples, puis prédit celles de nouvelles données. Regrouper des données sans étiquettes est de l'apprentissage non supervisé ; apprendre par récompenses, de l'apprentissage par renforcement.
 
@@ -40,8 +40,8 @@ Un modèle obtient 99 % de bonnes réponses sur ses données d'entraînement et 
 Que calcule un neurone artificiel ?
 
 - [x] Une somme pondérée de ses entrées, à laquelle il applique une fonction d'activation
-- [ ] Le maximum de ses entrées
-- [ ] Une recherche dans une base de données
+- [ ] Le maximum de ses entrées, transmis au neurone suivant
+- [ ] Une recherche dans une base de données d'exemples
 - [ ] Une fonction choisie au hasard à chaque appel
 
 > Chaque entrée est multipliée par un poids, on ajoute un biais, puis une fonction non linéaire (ReLU, sigmoïde…) donne la sortie. L'apprentissage ajuste les poids, par descente de gradient, pour réduire l'erreur du réseau.
@@ -49,10 +49,10 @@ Que calcule un neurone artificiel ?
 ## llm · single
 Comment un grand modèle de langage produit-il un texte ?
 
-- [x] Il prédit, à partir du texte déjà écrit, une suite probable d'un élément de texte (*token*), puis recommence
-- [ ] Il recopie des phrases d'une base de textes vérifiés
-- [ ] Il cherche la réponse sur Internet à chaque question
-- [ ] Il applique des règles de grammaire écrites à la main
+- [x] Il prédit, à partir du texte déjà écrit, un élément de texte (*token*) probable, puis recommence
+- [ ] Il recopie des phrases d'une base de textes vérifiés, choisies selon la question
+- [ ] Il cherche la réponse sur Internet à chaque question, puis la résume
+- [ ] Il applique des règles de grammaire écrites à la main par des linguistes
 
 > Entraîné sur de très grands corpus, le modèle a appris des régularités de la langue. Il peut ainsi produire des affirmations plausibles mais fausses (« hallucinations ») : ses réponses se vérifient, surtout les faits, les chiffres et les sources.
 
@@ -70,9 +70,9 @@ Un modèle de tri de CV a été entraîné sur les recrutements passés d'une en
 Un test de dépistage d'une maladie rare (1 personne sur 1 000) répond toujours « pas malade ». Que vaut sa précision globale (*accuracy*), et qu'en penser ?
 
 - [x] 99,9 % : un chiffre trompeur, puisque le test ne détecte aucun malade
-- [ ] 0 % : il se trompe toujours
-- [ ] 50 % : il a une chance sur deux
-- [ ] 99,9 % : c'est un excellent test
+- [ ] 0 % : il se trompe toujours, puisqu'il ne détecte rien
+- [ ] 50 % : il a une chance sur deux de tomber juste
+- [ ] 99,9 % : c'est un excellent test, à généraliser
 
 > Sur des classes déséquilibrées, la précision globale ne suffit pas. On regarde aussi le rappel (la part des malades détectés, ici 0 %) et la précision positive. La matrice de confusion montre toutes ces erreurs.
 
@@ -89,10 +89,10 @@ Quel texte européen encadre la collecte et l'utilisation des données personnel
 ## ai-act · single
 Sur quel principe repose le règlement européen sur l'IA (*AI Act*) ?
 
-- [x] Des obligations proportionnées au risque : certains usages interdits, des exigences fortes pour les systèmes à haut risque
-- [ ] L'interdiction de toute intelligence artificielle en Europe
-- [ ] Aucune règle : seule l'autorégulation des entreprises
-- [ ] Un permis individuel pour chaque utilisateur d'IA
+- [x] Des obligations proportionnées au risque : usages interdits, exigences fortes pour le haut risque
+- [ ] L'interdiction de toute intelligence artificielle générative en Europe
+- [ ] Aucune règle contraignante : seule l'autorégulation des entreprises
+- [ ] Un permis individuel obligatoire pour chaque utilisateur d'IA
 
 > Adopté en 2024, il interdit par exemple la notation sociale des citoyens, impose des exigences aux systèmes à haut risque (recrutement, éducation, santé…) et des obligations de transparence, comme signaler qu'un contenu a été généré ou qu'on parle à une IA.
 

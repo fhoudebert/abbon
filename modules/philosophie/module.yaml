@@ -2,7 +2,8 @@
 # (BO spécial n° 8 du 25 juillet 2019). Format des sources : docs/modules.md.
 
 id: org.abbon.philosophie
-version: 0.1.0
+# 0.1.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
+version: 0.1.1
 date: 2026-11-22
 title:
   fr: "Philosophie, terminale générale"

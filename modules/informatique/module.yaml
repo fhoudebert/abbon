@@ -2,7 +2,8 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.informatique
-version: 0.3.0
+# 0.3.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
+version: 0.3.1
 date: 2026-11-28
 title:
   fr: "Informatique"

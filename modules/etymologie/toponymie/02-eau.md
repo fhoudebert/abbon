@@ -10,27 +10,27 @@ tags: [étymologie, toponymie, culture générale, français]
 Aigues-Mortes, en Camargue : que veut dire son nom ?
 
 - [x] « Les eaux mortes » : les eaux stagnantes des étangs et des marais qui l'entourent
-- [ ] « La source des morts », lieu d'une bataille
-- [ ] « Les aigles morts », en occitan
-- [ ] « La mer aiguë », pour ses vagues
+- [ ] « La source des morts », en souvenir d'une bataille contre les Sarrasins
+- [ ] « Les aigles morts », en occitan, d'après les armes d'un seigneur
+- [ ] « La mer aiguë », pour ses vagues hachées et dangereuses
 
 > L'occitan *aiga*, du latin *aqua*, a donné bien des noms : Aiguebelle (belle eau), Chaudes-Aigues (eaux chaudes, dans le Cantal). Louis IX fit d'Aigues-Mortes son port pour partir aux croisades, en 1248 et 1270  ; la mer en est aujourd'hui plus éloignée.
 
 ## aix · single
 Aix-en-Provence, Aix-les-Bains : que rappelle le nom « Aix » ?
 
-- [x] Des eaux : *Aquae*, sources thermales ; Aix-en-Provence est *Aquae Sextiae*, « les eaux de Sextius », le consul romain qui fonda la ville en 122 av. J.-C.
-- [ ] Une hache, en latin *ascia*
-- [ ] Un axe, une grande route romaine
-- [ ] Un peuple gaulois, les Aixois
+- [x] Des eaux : *Aquae*, sources thermales ; Aix-en-Provence est *Aquae Sextiae*, « les eaux de Sextius »
+- [ ] Une hache, en latin *ascia*, symbole de la ville
+- [ ] Un axe, une grande route romaine qui la traversait
+- [ ] Un peuple gaulois, les Aixois, qui y avait sa capitale
 
-> Aix-la-Chapelle, en Allemagne (*Aachen*), capitale de Charlemagne, a la même origine : ses eaux chaudes étaient réputées. Les noms en Aix, Ax ou Aigues jalonnent les sources thermales.
+> Aix-la-Chapelle, en Allemagne (*Aachen*), capitale de Charlemagne, a la même origine : ses eaux chaudes étaient réputées. Les noms en Aix, Ax ou Aigues jalonnent les sources thermales. Ce consul romain fonda la ville en 122 av. J.-C.
 
 ## dax · single
 Comment la ville thermale de Dax, dans les Landes, a-t-elle reçu son nom ?
 
-- [x] Elle s'appelait *Aquae*, puis Acqs ; on disait « la ville d'Acqs », et la préposition s'est soudée au nom : D'Acqs, Dax
-- [ ] Du nom d'un chef gaulois, Daxos
+- [x] Elle s'appelait *Aquae*, puis Acqs ; la préposition de « la ville d'Acqs » s'est soudée au nom
+- [ ] Du nom d'un chef gaulois, Daxos, vaincu par César
 - [ ] D'un mot basque signifiant « marais »
 - [ ] D'une abréviation administrative du XIXe siècle
 
@@ -40,9 +40,9 @@ Comment la ville thermale de Dax, dans les Landes, a-t-elle reçu son nom ?
 Bagnères-de-Bigorre, Bagnoles-de-l'Orne, Bagnols-sur-Cèze : que désignent ces noms ?
 
 - [x] Des bains, du latin *balneum* : des eaux où l'on se baignait, souvent thermales
-- [ ] Des bagnes, lieux de détention
-- [ ] Des bannières, lieux de rassemblement
-- [ ] Des bancs de sable
+- [ ] Des bagnes, lieux de détention où l'on envoyait les forçats
+- [ ] Des bannières, lieux de rassemblement des troupes du seigneur
+- [ ] Des bancs de sable, au bord des rivières, où l'on tirait les barques
 
 > *Balneum* a aussi donné « bain » et, par l'italien *bagno*, le « bagne » : celui de Livourne était installé dans d'anciens bains. Bagnolet, aux portes de Paris, serait un « petit bain ».
 
@@ -59,22 +59,22 @@ Que désigne le nom des nombreux Fontenay, Fontenoy et Fontanet ?
 ## font-romeu · single
 Font-Romeu, dans les Pyrénées catalanes : que signifie son nom ?
 
-- [x] « La fontaine du pèlerin » : *font* est la fontaine, et *romeu*, en catalan, le pèlerin (à l'origine, celui qui allait à Rome)
-- [ ] « Le pont romain »
-- [ ] « La fonte des neiges »
-- [ ] « Le fort de Roméo »
+- [x] « La fontaine du pèlerin » : *romeu*, en catalan, est le pèlerin, à l'origine celui qui allait à Rome
+- [ ] « Le pont romain » : *font* est le pont, sur le chemin de Rome
+- [ ] « La fonte des neiges », qui alimente la source au printemps
+- [ ] « Le fort de Roméo », seigneur catalan qui tenait le col
 
 > Une source y était réputée miraculeuse, près d'un ermitage marial. Le « romieu » était le pèlerin en ancien occitan ; le nom de famille Roumieu en garde la trace.
 
 ## caudebec · single
 Caudebec-en-Caux, Bolbec, Houlbec : que veut dire « -bec » en Normandie ?
 
-- [x] Un ruisseau, du vieux norrois *bekkr* ; Caudebec est « le ruisseau froid » (*kaldr*, froid)
+- [x] Un ruisseau, du vieux norrois *bekkr* : Caudebec est « le ruisseau froid »
 - [ ] Un bec de terre entre deux rivières
-- [ ] Un port de pêche
-- [ ] Une hauteur rocheuse
+- [ ] Un port de pêche, abrité dans une crique
+- [ ] Une hauteur rocheuse, au-dessus de la Seine
 
-> Les Vikings installés en Normandie au Xe siècle ont laissé des centaines de noms. Le même mot germanique a donné l'allemand *Bach* (ruisseau) et l'anglais dialectal *beck* : Caudebec est l'équivalent exact de l'allemand *kalter Bach*. Le pays de Caux tient son nom des Calètes, un peuple gaulois.
+> Les Vikings installés en Normandie au Xe siècle ont laissé des centaines de noms. Le même mot germanique a donné l'allemand *Bach* (ruisseau) et l'anglais dialectal *beck* : Caudebec est l'équivalent exact de l'allemand *kalter Bach*. Le pays de Caux tient son nom des Calètes, un peuple gaulois. *Kaldr* veut dire froid.
 
 ## normandie · multiple
 Quels éléments de noms de lieux normands sont d'origine scandinave ?
@@ -91,9 +91,9 @@ Quels éléments de noms de lieux normands sont d'origine scandinave ?
 Honfleur, Harfleur, Barfleur : ces noms n'ont rien à voir avec les fleurs. Que désigne « -fleur » ?
 
 - [x] Un cours d'eau, un estuaire ou une crique, d'un mot scandinave ou saxon
-- [ ] Un phare
-- [ ] Un champ de lin en fleurs
-- [ ] Une église dédiée à une sainte
+- [ ] Un phare, bâti à l'entrée du port, d'un mot normand
+- [ ] Un champ de lin en fleurs, culture des plateaux normands
+- [ ] Une église dédiée à une sainte, d'un mot latin
 
 > Les trois ports sont sur la côte ou à l'embouchure d'un fleuve, là où les navires s'abritaient. L'anglais *fleet* (dans *Fleet Street*, à Londres, du nom d'une rivière couverte) est apparenté.
 
@@ -111,28 +111,28 @@ Azay-le-Rideau et Azay-sur-Indre sur l'Indre, Azay-sur-Cher, Azé sur la Mayenne
 Brive-la-Gaillarde, Briare, Brioude, et Amiens, qui s'appelait *Samarobriva* : quel mot gaulois ont-elles en commun ?
 
 - [x] *Briva*, le pont : Samarobriva était « le pont sur la Somme » (*Samara*)
-- [ ] *Briva*, la colline
-- [ ] *Briva*, le marché
-- [ ] *Briva*, le temple
+- [ ] *Briva*, la colline : Samarobriva était « la colline au-dessus de la Somme »
+- [ ] *Briva*, le marché : Samarobriva était « le marché de la Somme »
+- [ ] *Briva*, le temple : Samarobriva était « le sanctuaire de la Somme »
 
 > Briare viendrait de *Brivodurum*, « la forteresse du pont ». Ces noms montrent que les Gaulois franchissaient les rivières sur des ponts bien avant la conquête romaine. Amiens, comme Paris, a ensuite pris le nom de son peuple, les Ambiens.
 
 ## gue · single
 Chambord (*Camboritum*) et Niort (*Novioritum*) cachent le même mot gaulois, *ritu*. Que signifie-t-il ?
 
-- [x] Un gué, un passage à pied dans une rivière ; Chambord serait « le gué du méandre », Niort « le nouveau gué »
-- [ ] Une forteresse
-- [ ] Un rite, une cérémonie religieuse
-- [ ] Une rive
+- [x] Un gué, un passage à pied dans une rivière : Niort serait « le nouveau gué »
+- [ ] Une forteresse, bâtie sur une hauteur : Niort serait « le nouveau fort »
+- [ ] Un rite, une cérémonie religieuse : Niort serait « le nouveau sanctuaire »
+- [ ] Une rive : Niort serait « la nouvelle rive »
 
-> Pour Chambord, *cambo-* est la courbe, comme celle du Cosson : une carte de la toponymie gauloise relève une douzaine de lieux du même nom, comme Chambourg-sur-Indre ou Chamboret (Haute-Vienne). Le gaulois *ritu* est de la même famille que l'anglais *ford*, le gué d'Oxford (« le gué des bœufs ») et le latin *portus*, le passage, puis le port.
+> Pour Chambord, *cambo-* est la courbe, comme celle du Cosson : une carte de la toponymie gauloise relève une douzaine de lieux du même nom, comme Chambourg-sur-Indre ou Chamboret (Haute-Vienne). Le gaulois *ritu* est de la même famille que l'anglais *ford*, le gué d'Oxford (« le gué des bœufs ») et le latin *portus*, le passage, puis le port. Chambord serait « le gué du méandre ».
 
 ## condate · single
 Avant de s'appeler Rennes, la ville se nommait *Condate*. Que désignait ce mot gaulois ?
 
 - [x] Un confluent : Rennes est au confluent de l'Ille et de la Vilaine
-- [ ] Un comté
-- [ ] Un camp militaire
+- [ ] Un comté, territoire d'un comte
+- [ ] Un camp militaire romain
 - [ ] Une côte rocheuse
 
 > Les Condé, Condat et Candes de France sont presque toujours à la rencontre de deux cours d'eau, comme Candes-Saint-Martin, au confluent de la Vienne et de la Loire. Rennes, elle, a pris le nom de son peuple gaulois, les Riedones.
@@ -150,7 +150,7 @@ Gave de Pau, gave d'Oloron, gave de Gavarnie : qu'est-ce qu'un « gave » ?
 ## anse · single
 Grande-Anse, Les Anses-d'Arlet, Anse-Bertrand : une anse est une petite baie arrondie. Quel rapport avec l'anse d'une tasse ?
 
-- [x] C'est le même mot, du latin *ansa*, la poignée : la courbe de la côte rappelle celle d'une anse
+- [x] C'est le même mot, du latin *ansa*, la poignée : la courbe de la côte rappelle une anse
 - [ ] Aucun : l'anse marine vient d'un mot caraïbe
 - [ ] Les marins y attachaient leurs bateaux comme à une poignée
 - [ ] Les anses étaient creusées à la main

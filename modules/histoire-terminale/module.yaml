@@ -3,7 +3,8 @@
 # Format des sources : docs/modules.md.
 
 id: org.abbon.histoire-terminale
-version: 0.1.0
+# 0.1.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
+version: 0.1.1
 date: 2026-11-22
 title:
   fr: "Histoire, terminale générale"

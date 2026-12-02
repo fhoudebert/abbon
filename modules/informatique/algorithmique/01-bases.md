@@ -62,9 +62,9 @@ def somme(n):
 ```
 
 - [x] Un cas de base, par exemple `if n == 0: return 0`, qui arrête les appels
-- [ ] Une boucle `for`
-- [ ] Une variable globale
-- [ ] Rien : elle calcule correctement $1 + 2 + \dots + n$
+- [ ] Une boucle `for` qui parcourt les entiers de 1 à `n` avant l'appel
+- [ ] Une variable globale qui garde la somme entre deux appels
+- [ ] Rien : elle calcule correctement $1 + 2 + \dots + n$ pour tout `n`
 
 > Sans cas de base, la fonction s'appelle indéfiniment ; Python s'arrête avec une `RecursionError` quand la pile d'appels est pleine. Toute fonction récursive doit avoir un cas qui ne s'appelle pas, et chaque appel doit s'en rapprocher.
 

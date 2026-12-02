@@ -50,9 +50,9 @@ Que désignait l'arabe *az-zahr*, à l'origine du mot « hasard » ?
 Quel lien unit les mots « zéro » et « chiffre » ?
 
 - [x] C'est le même mot arabe, *ṣifr* (« vide »), arrivé deux fois en Europe par deux chemins différents
-- [ ] « Chiffre » est un ancien pluriel de « zéro »
-- [ ] Les deux viennent du grec *kephalê*, la tête
-- [ ] Aucun : ce n'est qu'une coïncidence
+- [ ] « Chiffre » est un ancien pluriel de « zéro », en vieux français
+- [ ] Les deux viennent du grec *kephalê*, la tête, le premier signe
+- [ ] Aucun : ce n'est qu'une coïncidence de sens
 
 > *Ṣifr* traduit le sanskrit *śūnya* (le vide). Le latin médiéval l'a rendu par *cifra*, qui a donné « chiffre », d'abord au sens de zéro ; l'italien *zefiro*, puis *zero*, a donné « zéro ». « Chiffre » a pris le sens de signe numérique, puis de code secret (« chiffrer » un message).
 
@@ -90,9 +90,9 @@ Que cache le mot anglais *tennis* ?
 D'où vient le « vasistas », petite fenêtre qui s'ouvre dans une porte ou une fenêtre ?
 
 - [x] De l'allemand *Was ist das?*, « Qu'est-ce que c'est ? », la question posée à travers ce guichet
-- [ ] Du latin *vas* (le vase) et *sistere* (poser)
-- [ ] Du nom de Vasistas, vitrier de Strasbourg
-- [ ] Du provençal *vasta*, l'ouverture
+- [ ] Du latin *vas* (le vase) et *sistere* (poser) : on y posait les pots
+- [ ] Du nom de Vasistas, vitrier de Strasbourg qui l'aurait inventé
+- [ ] Du provençal *vasta*, l'ouverture, passé dans le français du Midi
 
 > On l'explique par la question qu'on posait par cette ouverture aux visiteurs, sans ouvrir la porte. Le mot apparaît en français au XVIIIe siècle. L'orthographe a francisé la phrase au point de la rendre méconnaissable.
 
@@ -109,10 +109,10 @@ Que signifie littéralement le japonais *karaoke* ?
 ## tabou · single
 Comment le mot « tabou » est-il arrivé dans les langues européennes ?
 
-- [x] Par le récit du navigateur James Cook, qui le relève aux îles Tonga en 1777, où *tapu* désigne ce qui est sacré et interdit
-- [ ] Par le latin *tabula*, la table des lois interdites
-- [ ] Par l'arabe, au temps des croisades
-- [ ] Par une tribu d'Afrique de l'Ouest dont il est le nom
+- [x] Par le récit de James Cook, qui le relève aux Tonga en 1777, où *tapu* désigne le sacré et l'interdit
+- [ ] Par le latin *tabula*, la table où étaient gravées les lois interdites
+- [ ] Par l'arabe, au temps des croisades, avec d'autres mots religieux
+- [ ] Par une tribu d'Afrique de l'Ouest dont c'est le nom, à l'époque coloniale
 
 > Le mot polynésien (*tapu*, *kapu* à Hawaï) désigne ce qui est mis à part, à la fois sacré et dangereux à toucher. Il est passé en anglais (*taboo*), puis en français, avant que les ethnologues et Freud (*Totem et Tabou*, 1913) ne le rendent courant.
 

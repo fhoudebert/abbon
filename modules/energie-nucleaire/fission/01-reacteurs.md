@@ -19,22 +19,22 @@ Pourquoi la fission de l'uranium 235 peut-elle entretenir une réaction en chaî
 ## criticite · single
 Un réacteur est dit « critique » quand le facteur de multiplication $k$ des neutrons vaut 1. Que signifie cet état ?
 
-- [x] Fonctionnement normal et stable : chaque génération de fissions produit autant de fissions que la précédente
-- [ ] Un accident est en cours
-- [ ] Le réacteur est à l'arrêt
-- [ ] La puissance double à chaque seconde
+- [x] Fonctionnement normal et stable : chaque génération de fissions en produit autant que la précédente
+- [ ] Un accident est en cours : la réaction échappe au contrôle des opérateurs
+- [ ] Le réacteur est à l'arrêt : il n'y a plus assez de neutrons pour la réaction
+- [ ] La puissance double à chaque seconde, jusqu'à l'arrêt d'urgence
 
 > $k = 1$ : régime stable. $k < 1$ (sous-critique) : la réaction s'éteint. $k > 1$ (surcritique) : la puissance augmente. Le mot « critique » n'a donc rien d'alarmant ici. Une petite fraction des neutrons, dits retardés, n'apparaît qu'au bout de quelques secondes : c'est ce délai qui laisse le temps de piloter le réacteur avec les barres de contrôle.
 
 ## moderateur · single
 Dans un réacteur à eau pressurisée, quel est le rôle de l'eau, en plus de transporter la chaleur ?
 
-- [x] Ralentir les neutrons (modérateur), car les neutrons lents provoquent bien plus facilement la fission de l'uranium 235
-- [ ] Absorber tous les neutrons pour arrêter la réaction
-- [ ] Fournir l'hydrogène qui fusionne dans le cœur
-- [ ] Dissoudre le combustible
+- [x] Ralentir les neutrons, car les neutrons lents provoquent bien plus facilement la fission de l'uranium 235
+- [ ] Absorber tous les neutrons, pour arrêter la réaction en cas d'incident
+- [ ] Fournir l'hydrogène qui fusionne dans le cœur et complète la fission
+- [ ] Dissoudre le combustible, qui circule ensuite dans les tuyaux
 
-> En rebondissant sur les noyaux d'hydrogène de l'eau, les neutrons perdent leur vitesse : on parle de neutrons thermiques. Un réacteur sans modérateur fonctionne avec des neutrons rapides, moins efficaces pour la fission de l'uranium 235 mais capables de transformer davantage d'uranium 238 en plutonium.
+> En rebondissant sur les noyaux d'hydrogène de l'eau, les neutrons perdent leur vitesse : on parle de neutrons thermiques. Un réacteur sans modérateur fonctionne avec des neutrons rapides, moins efficaces pour la fission de l'uranium 235 mais capables de transformer davantage d'uranium 238 en plutonium. On dit que l'eau sert de modérateur.
 
 ## pression-rep · single
 Pourquoi l'eau du circuit primaire d'un réacteur à eau pressurisée est-elle maintenue à environ 155 bars ?
@@ -50,21 +50,21 @@ Pourquoi l'eau du circuit primaire d'un réacteur à eau pressurisée est-elle m
 Que contient, en masse, le combustible usé d'un réacteur à eau pressurisée à sa sortie du réacteur ?
 
 - [x] Environ 95 % d'uranium, 1 % de plutonium et 4 % de produits de fission et d'actinides mineurs
-- [ ] Uniquement des déchets sans aucune valeur
-- [ ] Surtout du plutonium
-- [ ] Environ 50 % d'uranium et 50 % de thorium
+- [ ] Uniquement des déchets sans valeur, à stocker tels quels
+- [ ] Surtout du plutonium, formé à partir de l'uranium pendant le séjour en réacteur
+- [ ] Environ 50 % d'uranium et 50 % de produits de fission, très radioactifs
 
 > Seule une petite partie du combustible a été consommée : c'est pourquoi on parle de « matières » valorisables (uranium et plutonium, recyclés en partie en France dans le combustible MOX) et de déchets ultimes (produits de fission, actinides mineurs comme l'américium et le curium, responsables de la radiotoxicité à long terme).
 
 ## cigeo · single
 Quelle solution la France a-t-elle retenue pour les déchets de haute activité à vie longue ?
 
-- [x] Un stockage géologique profond, le projet Cigéo, dans une couche d'argile à environ 500 m de profondeur près de Bure (Meuse et Haute-Marne)
-- [ ] Leur envoi dans l'espace
-- [ ] Leur immersion dans l'océan
+- [x] Un stockage géologique profond, le projet Cigéo, dans une couche d'argile à 500 m sous terre, près de Bure
+- [ ] Leur envoi dans l'espace, par fusées, vers le Soleil
+- [ ] Leur immersion dans l'océan, dans des conteneurs de béton
 - [ ] Leur stockage définitif en surface, sur les sites des centrales
 
-> L'argile, très peu perméable, doit confiner les radioéléments pendant des centaines de milliers d'années. Les réacteurs de quatrième génération et la transmutation visent à réduire la quantité et la durée de vie de ces déchets, sans supprimer le besoin d'un stockage. L'immersion en mer est interdite depuis 1993.
+> L'argile, très peu perméable, doit confiner les radioéléments pendant des centaines de milliers d'années. Les réacteurs de quatrième génération et la transmutation visent à réduire la quantité et la durée de vie de ces déchets, sans supprimer le besoin d'un stockage. L'immersion en mer est interdite depuis 1993. Bure est à la limite de la Meuse et de la Haute-Marne.
 
 ## generations · multiple
 Lesquelles de ces filières font partie des six technologies retenues par le Forum international Génération IV ?
@@ -80,22 +80,22 @@ Lesquelles de ces filières font partie des six technologies retenues par le For
 ## neutrons-rapides · single
 Quel était le principal intérêt de Superphénix, réacteur à neutrons rapides ?
 
-- [x] Transformer l'uranium 238, abondant et inutilisé dans les réacteurs à eau, en plutonium 239 fissile (surgénération)
-- [ ] Produire de l'électricité par fusion du deutérium et du tritium
-- [ ] Fonctionner avec du thorium dissous dans un sel
-- [ ] Ne produire aucun déchet radioactif
+- [x] Transformer l'uranium 238, abondant et inutilisé, en plutonium 239 fissile : la surgénération
+- [ ] Produire de l'électricité par la fusion du deutérium et du tritium
+- [ ] Fonctionner avec du thorium dissous dans un sel fondu
+- [ ] Ne produire aucun déchet radioactif, grâce au sodium
 
-> Un surgénérateur produit plus de matière fissile qu'il n'en consomme. Avec l'uranium appauvri déjà stocké, la France disposerait ainsi de combustible pour des siècles. Les réacteurs à neutrons rapides peuvent aussi brûler du plutonium et une partie des actinides mineurs.
+> Un surgénérateur produit plus de matière fissile qu'il n'en consomme. Avec l'uranium appauvri déjà stocké, la France disposerait ainsi de combustible pour des siècles. Les réacteurs à neutrons rapides peuvent aussi brûler du plutonium et une partie des actinides mineurs. L'uranium 238 ne sert presque pas dans les réacteurs à eau.
 
 ## ralentir-ou-pas · single
 Dans un réacteur à eau, il faut ralentir les neutrons pour entretenir la réaction ; un réacteur à neutrons rapides s'en passe. Comment est-ce possible ?
 
-- [x] Son combustible est bien plus riche en noyaux fissiles (environ 15 à 25 % de plutonium, contre 3 à 5 % d'uranium 235) : des neutrons rapides, moins efficaces à chaque rencontre, trouvent quand même assez de cibles
+- [x] Son combustible est bien plus riche en noyaux fissiles : les neutrons rapides trouvent quand même assez de cibles
 - [ ] Les neutrons rapides provoquent bien plus facilement la fission que les neutrons lents
 - [ ] On ralentit les neutrons dans un réacteur à eau pour éviter de produire du plutonium
 - [ ] Il utilise un autre combustible, le thorium, qui fissionne sans neutrons
 
-> Un neutron lent a des centaines de fois plus de chances de faire fissionner un noyau d'uranium 235 qu'un neutron rapide : avec un combustible peu enrichi, il faut donc un modérateur. Le réacteur à eau produit d'ailleurs lui aussi du plutonium (environ 1 % de son combustible usé) : ralentir ne sert pas à l'éviter. Sans modérateur, il faut beaucoup de matière fissile, mais chaque fission de plutonium par un neutron rapide libère plus de neutrons : il en reste assez pour transformer l'uranium 238 qui entoure le cœur. C'est la **surgénération** : plus de plutonium produit que consommé.
+> Un neutron lent a des centaines de fois plus de chances de faire fissionner un noyau d'uranium 235 qu'un neutron rapide : avec un combustible peu enrichi, il faut donc un modérateur. Le réacteur à eau produit d'ailleurs lui aussi du plutonium (environ 1 % de son combustible usé) : ralentir ne sert pas à l'éviter. Sans modérateur, il faut beaucoup de matière fissile (15 à 25 % de plutonium, contre 3 à 5 % d'uranium 235), mais chaque fission de plutonium par un neutron rapide libère plus de neutrons : il en reste assez pour transformer l'uranium 238 qui entoure le cœur. C'est la **surgénération** : plus de plutonium produit que consommé.
 
 ## superphenix-bilan · multiple
 Que retenir de Superphénix ? Cochez les affirmations exactes.
@@ -132,7 +132,7 @@ Pourquoi refroidir un réacteur à neutrons rapides au sodium liquide ? Cochez l
 Qu'était le projet ASTRID, mené par le CEA de 2010 à 2019 ?
 
 - [x] Les études d'un démonstrateur industriel de réacteur à neutrons rapides refroidi au sodium, de quatrième génération
-- [ ] Un tokamak de fusion construit à Cadarache
+- [ ] Un tokamak de fusion construit à Cadarache, à côté d'ITER
 - [ ] Un réacteur à eau bouillante destiné à l'exportation
 - [ ] Le premier réacteur au thorium à sels fondus d'Europe
 
@@ -142,8 +142,8 @@ Qu'était le projet ASTRID, mené par le CEA de 2010 à 2019 ?
 Quel est le principe de Natrium, le réacteur de TerraPower dont la construction a commencé en 2026 à Kemmerer (Wyoming) ?
 
 - [x] Un réacteur à neutrons rapides refroidi au sodium, associé à un stockage de chaleur dans des sels fondus
-- [ ] Un réacteur à fusion refroidi à l'hélium
-- [ ] Un réacteur à eau pressurisée couplé à des batteries
+- [ ] Un réacteur à fusion refroidi à l'hélium, couplé à une turbine
+- [ ] Un réacteur à eau pressurisée couplé à de grandes batteries
 - [ ] Un réacteur à sels fondus fonctionnant uniquement au thorium
 
 > Le réacteur (345 MW électriques) chauffe en continu des sels stockés dans de grands réservoirs ; on y puise selon la demande, ce qui peut porter la puissance à 500 MW pendant quelques heures, en complément du solaire et de l'éolien. En mars 2026, l'autorité de sûreté américaine (NRC) a délivré son premier permis de construire pour un réacteur commercial qui n'est pas refroidi à l'eau.

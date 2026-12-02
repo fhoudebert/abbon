@@ -41,7 +41,8 @@ l'interface, puis par rubrique :
 abbon/questionnaires/
   fr/langues/       Abbon-anglais-verbes-…qcm, Abbon-anglais-grammaire-…qcm, Abbon-espagnol-…qcm,
                     Abbon-etymologie-…qcm
-  fr/histoire/      Abbon-histoire-…qcm, Abbon-histoire-terminale-…qcm
+  fr/histoire/      Abbon-histoire-…qcm, Abbon-histoire-terminale-…qcm, Abbon-explorateurs-…qcm,
+                    Abbon-sciences-histoire-…qcm
   fr/philosophie/   Abbon-philosophie-…qcm
   fr/sciences/      Abbon-maths-specialite-…qcm, Abbon-maths-expertes-…qcm, Abbon-physique-chimie-…qcm,
                     Abbon-enseignement-scientifique-…qcm, Abbon-svt-…qcm,
@@ -51,7 +52,7 @@ abbon/questionnaires/
   fr/jardin/        Abbon-elevage-…qcm, Abbon-jardin-…qcm, Abbon-verger-…qcm
   fr/cuisine/       Abbon-transformation-…qcm
   fr/nature/        Abbon-nature-arbres-…qcm, Abbon-nature-geologie-…qcm, Abbon-nature-mer-…qcm,
-                    Abbon-nature-animaux-…qcm
+                    Abbon-nature-animaux-…qcm, Abbon-nature-invasives-…qcm
   en/languages/     Abbon-french-traps-…qcm, Abbon-word-stories-…qcm   (modules en anglais)
   en/demo/          Abbon-showcase-…qcm
 ```
@@ -84,6 +85,11 @@ les autres fichiers inattendus, pour qu'on le supprime.
 - **Désinstallation** (*Administration › Modules*) : QCM, fiches, catégories devenues vides et images inutilisées
   sont retirés. L'historique des tentatives est, au choix, supprimé ou mis de côté ; mis de côté, il revient si le
   module est réinstallé (les identifiants sont stables).
+- **Export** (*Administration › Modules › Exporter*) : réenregistre le module installé en fichier `.qcm` complet
+  (corrigés, fiches, images, licence et auteurs), nommé comme les modules publiés (`Abbon-<nom>-<version>.qcm`).
+  On peut l'héberger ailleurs (site d'établissement, serveur local) et l'installer depuis son adresse. Seuls la date
+  d'export et la version d'Abbon diffèrent du fichier d'origine ; les copies « Dupliquer pour modifier » n'en font
+  pas partie (export de QCM ordinaire).
 - **Fiche de révision** : bouton « Fiche de révision » sur la page d'un QCM et dans le corrigé, quand la catégorie
   en a une.
 - **Prérequis** : un module peut demander une version minimale d'Abbon ou des fonctions de rendu (`math`, `svg`…).

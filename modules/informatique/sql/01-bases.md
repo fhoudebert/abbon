@@ -19,10 +19,10 @@ Quelle clause ne garde que les lignes qui vérifient une condition ?
 ## cle-primaire · single
 Qu'est-ce qu'une clé primaire ?
 
-- [x] Une colonne (ou un groupe de colonnes) dont la valeur identifie chaque ligne de façon unique, sans valeur `NULL`
-- [ ] La première colonne de la table
-- [ ] Une colonne chiffrée
-- [ ] Une colonne qui renvoie vers une autre table
+- [x] Une colonne (ou un groupe) dont la valeur identifie chaque ligne de façon unique, sans `NULL`
+- [ ] La première colonne de la table, quel que soit son contenu
+- [ ] Une colonne chiffrée, qui protège les données sensibles
+- [ ] Une colonne qui renvoie vers la clé d'une autre table
 
 > La clé primaire distingue chaque ligne : deux lignes ne peuvent pas avoir la même, et elle ne peut pas être vide. Une colonne qui renvoie vers une autre table est une clé étrangère.
 

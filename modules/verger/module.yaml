@@ -4,11 +4,13 @@
 # vergerInsolite.txt, oeufs.txt, prompt.txt) ; niveau loisir : rusticité et qualité plutôt que productivité.
 # Pas de démarches administratives ni d'allégations santé.
 # Faits vérifiés en novembre 2026 (INRAE pour le cynips du châtaignier, pépiniéristes pour les rusticités).
+# 0.4.1 : toxicité de l'asiminier (toute la plante sauf la pulpe mûre ; attention au bétail).
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.verger
-version: 0.4.0
-date: 2026-12-01
+# 0.4.2 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
+version: 0.4.2
+date: 2026-12-02
 title:
   fr: "Un verger insolite"
 description:

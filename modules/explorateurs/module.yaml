@@ -1,0 +1,39 @@
+# Module « Histoire : récits de voyageurs et d'explorateurs » — culture générale. Des récits qui font voyager dans
+# l'espace et dans le temps, et font connaître des mondes aujourd'hui disparus. Périmètre proposé par l'auteur
+# (liste de voyageurs et d'ouvrages du XIIIe au XIXe siècle) ; anecdotes vérifiées en décembre 2026.
+# Ton : factuel, sans jugement anachronique ; on rappelle quand un récit est contesté ou exagéré.
+# 0.2.0 (décembre 2026) : un second questionnaire par région (Ruggieri, Pantoja, Aleni, Gaubil, Ibn Battûta au Mali et
+# aux Maldives, Sancerre, Malinche, Relations des jésuites, Dampier, Malouines, Fuégiens…).
+# 0.3.0 : compléments de l'auteur (Léry et la « sorcellerie », catapulte de Sotelo) ; leurres rallongés pour qu'on ne
+# devine plus la bonne réponse à sa longueur.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.explorateurs
+# 0.4.0 : flotte de brigantins de Cortés (construction et rôle pendant le siège de Tenochtitlan).
+version: 0.4.0
+date: 2026-12-02
+title:
+  fr: "Histoire : récits de voyageurs et d'explorateurs"
+description:
+  fr: "Culture générale : les grands récits de voyage, de Marco Polo et Ibn Battûta à Darwin, et leurs anecdotes. Afrique et Asie ; conquête espagnole, Brésil et Antilles ; Nouvelle-France ; jésuites en Chine ; tours du monde et Pacifique. Deux questionnaires par région. Avec des fiches de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: afrique-asie
+    name: { fr: "Afrique et Asie, de Marco Polo à Caillié" }
+  - id: ameriques
+    name: { fr: "Amériques : conquête espagnole, Brésil et Antilles" }
+  - id: nouvelle-france
+    name: { fr: "La Nouvelle-France" }
+  - id: chine
+    name: { fr: "Les jésuites en Chine" }
+  - id: tour-du-monde
+    name: { fr: "Tours du monde et Pacifique" }

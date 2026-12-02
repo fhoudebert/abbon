@@ -53,6 +53,16 @@ export const ModuleSchema = z.object({
 /** Préfixe commun des identifiants de QCM et de catégories d'un module : « org.abbon.x » → « org-abbon-x_ ». */
 export const modulePrefix = (moduleId: string) => `${moduleId.replaceAll('.', '-')}_`;
 
+/**
+ * Nom du fichier d'un module exporté, comme celui des modules publiés : « org.abbon.nature-arbres » en 0.6.0
+ * → « Abbon-nature-arbres-0.6.0.qcm » (dernier segment de l'identifiant).
+ */
+export function moduleFileName(m: Pick<ModuleManifest, 'id' | 'version'>): string {
+  const slug = (m.id.split('.').pop() ?? '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '') || 'module';
+  const version = m.version.replace(/[^\w.+-]+/g, '-');
+  return `Abbon-${slug}-${version}.qcm`;
+}
+
 // ---- Prérequis ---------------------------------------------------------------
 
 export interface Requirements {

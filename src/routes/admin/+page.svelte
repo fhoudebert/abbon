@@ -6,6 +6,8 @@
   import ExportDialog from '$lib/components/ExportDialog.svelte';
   import { localize } from '$lib/domain/text';
   import type { InstalledModule, QuizSummary } from '$lib/domain/types';
+  import { saveFile } from '$lib/files';
+  import { moduleFileName } from '$lib/interchange/module';
   import { fmtDate, i18n, t } from '$lib/i18n/index.svelte';
 
   let toDelete = $state<QuizSummary | null>(null);
@@ -47,6 +49,23 @@
 
   const moduleTitle = (m: InstalledModule | undefined | null) => (m ? localize(m.manifest.title, lang) || m.manifest.id : '');
   const countOf = (m: InstalledModule) => app.quizzes.filter((q) => q.moduleId === m.manifest.id);
+
+  let moduleMessage = $state<string | null>(null);
+  let exporting = $state<string | null>(null);
+
+  async function exportModule(m: InstalledModule) {
+    exporting = m.manifest.id;
+    moduleMessage = null;
+    try {
+      const bytes = await app.exportModule(m.manifest.id);
+      const path = await saveFile(moduleFileName(m.manifest), bytes, [{ name: 'Abbon', extensions: ['qcm'] }]);
+      if (path) moduleMessage = t('io.saved', { path });
+    } catch (e) {
+      moduleMessage = t('common.error', { error: e instanceof Error ? e.message : String(e) });
+    } finally {
+      exporting = null;
+    }
+  }
 
   function askUninstall(m: InstalledModule) {
     toUninstall = m;
@@ -99,11 +118,15 @@
             </div>
             <span class="status module">{t('module.badge')}</span>
             <div class="actions">
+              <button class="ghost" disabled={exporting === m.manifest.id} title={t('module.export.hint')} onclick={() => exportModule(m)}
+                >{t('module.export')}</button
+              >
               <button class="ghost danger" onclick={() => askUninstall(m)}>{t('module.uninstall')}</button>
             </div>
           </li>
         {/each}
       </ul>
+      {#if moduleMessage}<p role="status">{moduleMessage}</p>{/if}
     </section>
   {/if}
 

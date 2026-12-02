@@ -19,10 +19,10 @@ Pourquoi privilégie-t-on le propane plutôt que le butane pour une bouteille de
 ## givre · single
 Pourquoi une bouteille de gaz se couvre-t-elle parfois de givre quand on l'utilise longtemps à fort débit ?
 
-- [x] En se vaporisant, le gaz liquide absorbe de la chaleur et refroidit la bouteille, au point de geler l'humidité de l'air
-- [ ] Le gaz qui fuit est glacé
-- [ ] La bouteille est presque vide
-- [ ] Le froid vient du détendeur, qui comprime le gaz
+- [x] En se vaporisant, le gaz liquide absorbe de la chaleur et refroidit la bouteille, au point de geler l'humidité
+- [ ] Le gaz qui fuit autour du robinet est glacé, et se dépose en givre
+- [ ] La bouteille est presque vide, et le gaz restant se transforme en glace
+- [ ] Le froid vient du détendeur, qui comprime le gaz avant de le laisser passer
 
 > Passer de liquide à gaz demande de l'énergie, prise à la bouteille et à l'air autour : c'est le même phénomène que la sueur qui nous rafraîchit en s'évaporant. Une bouteille trop froide fournit moins de gaz, surtout le butane.
 
@@ -30,9 +30,9 @@ Pourquoi une bouteille de gaz se couvre-t-elle parfois de givre quand on l'utili
 Pourquoi certaines casseroles, en aluminium, en cuivre ou en inox « 18/10 », ne chauffent-elles pas sur une plaque à induction ?
 
 - [x] L'induction ne chauffe que les fonds attirés par un aimant, en fer ou en acier ferromagnétique
-- [ ] Ces métaux conduisent mal la chaleur
-- [ ] Elles sont trop légères
-- [ ] Il faut d'abord les mouiller
+- [ ] Ces métaux conduisent mal la chaleur, qui reste dans la plaque
+- [ ] Elles sont trop légères, et la plaque ne les détecte pas
+- [ ] Il faut d'abord les mouiller pour que le courant passe
 
 > Sous la plaque, une bobine crée un champ magnétique variable qui fait naître des courants électriques dans le fond de la casserole : c'est lui qui chauffe, pas la plaque. Le test est simple : un aimant doit coller au fond.
 
@@ -50,9 +50,9 @@ Qu'est-ce qu'une calorie ?
 En peinture, comment obtenir du jaune en mélangeant d'autres couleurs ?
 
 - [x] On ne peut pas : le jaune est une couleur primaire, qui ne s'obtient pas par mélange
-- [ ] En mélangeant du rouge et du vert
-- [ ] En mélangeant du bleu et de l'orange
-- [ ] En mélangeant du blanc et du rouge
+- [ ] En mélangeant du rouge et du vert, comme sur un écran
+- [ ] En mélangeant du bleu et de l'orange, deux couleurs complémentaires
+- [ ] En mélangeant du blanc et de l'orange, pour éclaircir la teinte
 
 > Les couleurs primaires de la peinture et de l'imprimerie sont le jaune, le magenta et le cyan : mélangées, elles donnent toutes les autres. Sur un écran, qui additionne des lumières, le rouge et le vert donnent bien du jaune ; mais pas avec des pigments.
 
@@ -70,19 +70,19 @@ Quelle épice est la plus chère du monde au poids ?
 Quel est l'ingrédient essentiel du chocolat ?
 
 - [x] Le cacao : pâte et beurre de cacao, tirés des fèves fermentées et torréfiées
-- [ ] Le lait
-- [ ] Le sucre
-- [ ] La vanille
+- [ ] Le lait, sans lequel il n'y a pas de chocolat
+- [ ] Le sucre, qui en fait plus de la moitié
+- [ ] La vanille, qui lui donne son goût
 
 > Un chocolat noir en contient souvent 50 à 85 %. Le chocolat blanc ne contient que du beurre de cacao, sans pâte : d'où sa couleur.
 
 ## the · single
 D'où viennent le thé vert et le thé noir ?
 
-- [x] Des feuilles d'une même plante, le théier ; le thé noir est oxydé, le thé vert ne l'est presque pas
-- [ ] De deux plantes différentes
-- [ ] Le thé vert est fait de feuilles, le thé noir de graines
-- [ ] Le thé noir est du thé vert torréfié comme le café
+- [x] Des feuilles d'une même plante, le théier : le thé noir est oxydé, le vert presque pas
+- [ ] De deux plantes différentes, cultivées l'une en Chine, l'autre en Inde
+- [ ] Le thé vert est fait de feuilles, le thé noir des graines du théier
+- [ ] Le thé noir est du thé vert torréfié, comme le café
 
 > Le théier (*Camellia sinensis*) est un camélia. Une « tisane » de rooibos ou de menthe ne contient pas de thé.
 
@@ -126,9 +126,9 @@ Dans quelle région demande-t-on plutôt « une cruche d'eau » à table ?
 ## carafe-broc · single
 Hors des usages régionaux, qu'est-ce qui distingue, dans les dictionnaires, une carafe d'un broc ?
 
-- [x] La carafe est un récipient de verre, à large base et col étroit, souvent sans anse ; le broc, plus grand, a une anse et un bec évasé, pour transporter et verser l'eau
-- [ ] La carafe sert au vin, le broc au lait
-- [ ] La carafe est en terre cuite, le broc en cristal
-- [ ] Il n'y a aucune différence
+- [x] La carafe, en verre, a une large base et un col étroit ; le broc, plus grand, a une anse et un bec
+- [ ] La carafe sert au vin et à l'eau, le broc au lait et à la toilette
+- [ ] La carafe est en terre cuite, le broc en verre ou en cristal
+- [ ] Il n'y a aucune différence : ce sont deux noms régionaux du même objet
 
-> Le pichet est un petit broc, en terre, en grès ou en métal, à anse et à bec, qui sert aussi pour le vin ou le cidre. Le mot « carafe » vient de l'italien, lui-même de l'arabe *gharrâfa*, « récipient à puiser » ; « pichet » de l'ancien français *pichier*, de même famille que *bicchiere*, le verre en italien.
+> Le pichet est un petit broc, en terre, en grès ou en métal, à anse et à bec, qui sert aussi pour le vin ou le cidre. Le mot « carafe » vient de l'italien, lui-même de l'arabe *gharrâfa*, « récipient à puiser » ; « pichet » de l'ancien français *pichier*, de même famille que *bicchiere*, le verre en italien. Le broc sert à transporter et à verser l'eau ; la carafe est souvent sans anse.

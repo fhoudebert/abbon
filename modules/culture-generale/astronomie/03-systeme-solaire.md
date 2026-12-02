@@ -58,9 +58,9 @@ Quelle part de la masse du système solaire le Soleil représente-t-il ?
 Pourquoi Mars est-elle rouge ?
 
 - [x] Son sol est riche en oxydes de fer, de la rouille en somme, dont la poussière colore aussi le ciel
-- [ ] Elle est très chaude
-- [ ] Elle est couverte de lave
-- [ ] Elle reflète la lumière de Jupiter
+- [ ] Elle est très chaude, et ses roches rougeoient
+- [ ] Elle est couverte de lave, qui brille dans la nuit
+- [ ] Elle reflète la lumière de Jupiter, plus rouge que celle du Soleil
 
 > Mars est en réalité froide : en moyenne vers −60 °C. Ses calottes polaires sont faites de glace d'eau et de dioxyde de carbone gelé. Elle abrite le plus haut volcan connu du système solaire, Olympus Mons, environ 22 km au-dessus des plaines voisines.
 
@@ -68,9 +68,9 @@ Pourquoi Mars est-elle rouge ?
 Quelle planète flotterait sur l'eau, si l'on trouvait une baignoire assez grande ?
 
 - [x] Saturne, dont la densité moyenne est inférieure à celle de l'eau
-- [ ] Mercure
-- [ ] La Terre
-- [ ] Mars
+- [ ] Mercure, la plus petite des planètes
+- [ ] La Terre, couverte d'eau aux trois quarts
+- [ ] Mars, dont le sol est plein de bulles
 
 > Saturne est une géante faite surtout d'hydrogène et d'hélium : densité d'environ 0,7, quand celle de l'eau est 1 et celle de la Terre 5,5. Ses anneaux, larges de centaines de milliers de kilomètres, n'ont souvent que quelques dizaines de mètres d'épaisseur.
 
@@ -78,9 +78,9 @@ Quelle planète flotterait sur l'eau, si l'on trouvait une baignoire assez grand
 Sur Vénus, qu'est-ce qui est plus long : un jour ou une année ?
 
 - [x] Un jour : Vénus tourne sur elle-même en 243 jours terrestres, et autour du Soleil en 225
-- [ ] Une année, comme sur la Terre
-- [ ] Ils durent exactement le même temps
-- [ ] Vénus ne tourne pas sur elle-même
+- [ ] Une année, comme sur la Terre et les autres planètes
+- [ ] Ils durent exactement le même temps, comme pour la Lune
+- [ ] Vénus ne tourne pas sur elle-même, et n'a donc pas de jour
 
 > Elle tourne en plus à l'envers des autres planètes, ou presque : le Soleil s'y lève à l'ouest. Son atmosphère de gaz carbonique, très dense, produit un effet de serre qui porte le sol à environ 460 °C.
 

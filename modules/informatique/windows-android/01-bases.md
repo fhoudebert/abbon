@@ -30,9 +30,9 @@ Qu'est-ce que le Registre de Windows ?
 Qu'est-ce qui distingue PowerShell d'un interpréteur de commandes classique ?
 
 - [x] Ses commandes s'échangent des objets structurés, pas seulement du texte
-- [ ] Il ne fonctionne que sous Linux
-- [ ] Il n'accepte aucun script
-- [ ] Il ne peut pas lancer de programmes
+- [ ] Il ne fonctionne que sous Linux, depuis sa version open source
+- [ ] Il n'accepte aucun script, seulement des commandes tapées
+- [ ] Il ne peut pas lancer de programmes extérieurs à Windows
 
 > `Get-Process | Where-Object CPU -gt 100` filtre des objets processus sur leur propriété `CPU`, sans découper du texte. PowerShell est libre et existe aussi pour Linux et macOS.
 
@@ -71,8 +71,8 @@ Une application Android de lampe de poche demande l'accès aux contacts. Que fai
 
 - [x] Refuser : cette permission n'a aucun rapport avec la fonction de l'application
 - [ ] Accepter : sinon la lampe ne s'allumera pas
-- [ ] Accepter : les permissions ne servent à rien
-- [ ] Redémarrer le téléphone
+- [ ] Accepter : les permissions n'ont aucun effet réel
+- [ ] Redémarrer le téléphone, puis accepter
 
 > Depuis Android 6, les permissions sensibles se donnent à l'exécution, une par une, et se retirent dans les réglages. Une demande sans rapport avec la fonction annoncée est un signal d'alerte : collecte de données, voire logiciel malveillant.
 
@@ -80,9 +80,9 @@ Une application Android de lampe de poche demande l'accès aux contacts. Que fai
 Qu'est-ce qu'un fichier APK ?
 
 - [x] Le paquet d'installation d'une application Android, signé par son développeur
-- [ ] Une sauvegarde complète du téléphone
-- [ ] Un fichier de configuration du réseau
-- [ ] Le système Android lui-même
+- [ ] Une sauvegarde complète du téléphone et de ses données
+- [ ] Un fichier de configuration du réseau mobile
+- [ ] Le système Android lui-même, à installer sur un téléphone
 
 > Un APK est une archive ZIP qui contient le code compilé, les ressources et le manifeste de l'application. Sa signature garantit que les mises à jour viennent du même auteur. Installer un APK de source inconnue contourne les vérifications du magasin d'applications.
 

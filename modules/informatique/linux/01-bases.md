@@ -30,9 +30,9 @@ Dans quel répertoire se trouvent la plupart des fichiers de configuration du sy
 Que signifient les droits `rwxr-x---` sur un fichier ?
 
 - [x] Le propriétaire peut lire, écrire et exécuter ; le groupe lire et exécuter ; les autres rien
-- [ ] Tout le monde peut lire, écrire et exécuter
+- [ ] Tout le monde peut lire, écrire et exécuter le fichier
 - [ ] Le propriétaire peut lire ; le groupe écrire ; les autres exécuter
-- [ ] Le fichier est un répertoire
+- [ ] Le fichier est un répertoire que seul le propriétaire voit
 
 > Les neuf caractères vont par trois : propriétaire, groupe, autres ; `r` lecture, `w` écriture, `x` exécution, `-` droit absent. En notation octale, `rwxr-x---` s'écrit 750.
 
@@ -47,9 +47,9 @@ Quel nombre octal donner à `chmod` pour obtenir les droits `rw-r--r--` ?
 À quoi sert `sudo` devant une commande ?
 
 - [x] À l'exécuter avec les droits d'un autre utilisateur, en général l'administrateur `root`
-- [ ] À l'exécuter en arrière-plan
-- [ ] À l'exécuter plus vite
-- [ ] À l'exécuter dans un nouveau terminal
+- [ ] À l'exécuter en arrière-plan, sans bloquer le terminal
+- [ ] À l'exécuter plus vite, en priorité sur les autres
+- [ ] À l'exécuter dans un nouveau terminal, détaché
 
 > `sudo apt install paquet` demande les droits d'administration pour cette seule commande, après vérification que l'utilisateur y est autorisé. Travailler en utilisateur ordinaire et n'élever ses droits que ponctuellement limite les dégâts d'une erreur.
 

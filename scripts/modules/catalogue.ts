@@ -77,6 +77,29 @@ export function readQcm(bytes: Uint8Array, file: string): QcmInfo {
   };
 }
 
+/**
+ * Bouton « Copier le lien » : copie l'adresse complète du fichier, à coller dans Abbon (Administration › Importer).
+ * Repli sans API presse-papiers (page ouverte hors HTTPS) : sélection d'un champ temporaire et execCommand.
+ */
+const COPY_SCRIPT = `<script>
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  const url = new URL(b.dataset.file, location.href).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  b.textContent = ok ? 'Lien copié' : 'Copie impossible';
+  setTimeout(() => { b.textContent = 'Copier le lien'; }, 2000);
+  if (!ok) window.prompt('Adresse du fichier :', url);
+});
+</script>`;
+
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const size = (b: number) => (b < 1024 * 1024 ? `${Math.max(1, Math.round(b / 1024))} Ko` : `${(b / 1024 / 1024).toFixed(1).replace('.', ',')} Mo`);
 const plural = (n: number, one: string, many: string) => `${n} ${n > 1 ? many : one}`;
@@ -123,7 +146,10 @@ export function indexPage(opts: { title: string; trail: string[]; dirs: DirEntry
     ${f.description ? `<p>${esc(f.description)}</p>` : ''}
     <p class="muted">${meta.join(' · ')}</p>
   </div>
-  <a class="get" href="${encodeURIComponent(f.file)}" download>Télécharger <span class="muted-on-button">${size(f.bytes)}</span></a>
+  <div class="actions">
+    <a class="get" href="${encodeURIComponent(f.file)}" download>Télécharger <span class="muted-on-button">${size(f.bytes)}</span></a>
+    <button type="button" class="copy" data-file="${esc(encodeURIComponent(f.file))}" aria-label="Copier le lien de ${esc(f.title)}">Copier le lien</button>
+  </div>
 </li>`;
         })
         .join('\n')}\n</ul>`
@@ -155,6 +181,9 @@ ${GENERATED}
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -169,8 +198,10 @@ ${
 ${dirList}
 ${fileList}
 ${!dirs.length && !files.length ? '<p class="muted">Aucun questionnaire pour l’instant.</p>' : ''}
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
 Mis à jour le ${esc(opts.date)}.</footer>
+${files.length ? COPY_SCRIPT : ''}
 </body>
 </html>
 `;

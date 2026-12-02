@@ -504,6 +504,8 @@ export const en: Messages = {
   'module.installed': 'Module “{title}” installed (version {version}): {quizzes} quizzes.',
   'module.none': 'No quiz from this module can be installed.',
   'module.duplicateToEdit': 'Duplicate to edit',
+  'module.export': 'Export',
+  'module.export.hint': 'Save the whole module (.qcm), to share it or host it elsewhere',
   'module.uninstall': 'Uninstall',
   'module.uninstall.title': 'Uninstall “{title}”?',
   'module.uninstall.body':

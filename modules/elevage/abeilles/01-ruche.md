@@ -34,12 +34,12 @@ Complétez la carrière d'une ouvrière d'été.
 ## hiver · single
 Pourquoi les abeilles nées à l'automne vivent-elles environ cinq à six mois, contre cinq à sept semaines l'été ?
 
-- [x] Elles ne butinent presque pas : en grappe, elles maintiennent la chaleur du nid jusqu'au printemps, et leurs réserves corporelles sont plus importantes
-- [ ] Ce sont des abeilles d'une autre espèce, plus résistante
-- [ ] Elles hibernent, comme les marmottes
-- [ ] Elles sont nourries de gelée royale toute leur vie
+- [x] Elles ne butinent presque pas : en grappe, elles chauffent le nid jusqu'au printemps, avec plus de réserves
+- [ ] Ce sont des abeilles d'une autre race, plus résistante, que la reine pond à l'automne
+- [ ] Elles hibernent comme les marmottes, sans bouger ni manger jusqu'au printemps
+- [ ] Elles sont nourries de gelée royale toute leur vie, comme la reine
 
-> L'hiver, les abeilles se serrent en grappe et font vibrer leurs muscles alaires : au moins 13 °C au cœur de la grappe sans couvain, souvent 20 à 25 °C. Dès que la reine reprend la ponte, il faut 34 à 35 °C sur le couvain. Ces abeilles d'hiver élèvent les premières générations du printemps.
+> L'hiver, les abeilles se serrent en grappe et font vibrer leurs muscles alaires : au moins 13 °C au cœur de la grappe sans couvain, souvent 20 à 25 °C. Dès que la reine reprend la ponte, il faut 34 à 35 °C sur le couvain. Ces abeilles d'hiver élèvent les premières générations du printemps. Leurs réserves corporelles sont plus importantes.
 
 ## couvain-temperature · numeric
 À quelle température les abeilles maintiennent-elles le couvain, en degrés Celsius ?
@@ -122,9 +122,9 @@ Le nectar contient environ 60 % d'eau. Quelle est la teneur en eau d'un miel mû
 L'hydroxyméthylfurfural (HMF) est dosé dans les miels. Qu'indique-t-il ?
 
 - [x] La fraîcheur du miel : il se forme lentement avec le temps et beaucoup plus vite si le miel a été chauffé
-- [ ] La présence de pesticides
-- [ ] La région où les abeilles ont butiné
-- [ ] La quantité de pollen
+- [ ] La présence de pesticides dans les fleurs butinées par les abeilles
+- [ ] La région où les abeilles ont butiné, grâce aux traces de minéraux
+- [ ] La quantité de pollen, qui donne au miel sa couleur et son goût
 
 > Il vient de la dégradation du fructose. La réglementation fixe un maximum (40 mg/kg en général) pour le miel vendu. Un miel se garde mieux au sec, à une température stable, idéalement autour de 14 °C.
 
@@ -144,7 +144,7 @@ Qu'est-ce que la propolis, et à quoi sert-elle dans la ruche ?
 
 - [x] Un mastic fait de résines récoltées sur les bourgeons et les écorces, qui sert à boucher les fentes et à assainir les cellules
 - [ ] La cire produite par les jeunes ouvrières pour bâtir les rayons
-- [ ] Le pollen mélangé de miel stocké pour les larves
-- [ ] Une sécrétion de la reine qui maintient la cohésion de la colonie
+- [ ] Le pollen mélangé de miel, stocké dans les alvéoles pour les larves
+- [ ] Une sécrétion de la reine, qui maintient la cohésion de la colonie
 
 > Peuplier, bouleau, aulne, marronnier, pin… Sa consistance varie avec la température. Les abeilles en enduisent les cellules avant la ponte. L'apiculteur peut en récolter de 100 à 300 g par ruche et par an, par grattage ou avec une grille. La cire, elle, est produite par des glandes de l'abdomen des ouvrières ; le pollen stocké s'appelle le pain d'abeille.

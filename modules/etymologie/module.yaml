@@ -4,7 +4,8 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.etymologie
-version: 0.5.3
+# 0.5.4 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
+version: 0.5.4
 date: 2026-11-28
 title:
   fr: "Étymologie : curiosités méconnues"

@@ -49,12 +49,12 @@ Un microcontrôleur lit un capteur de température qui fournit une tension varia
 ## microcontroleur · single
 Qu'est-ce qui distingue un microcontrôleur (Arduino, micro:bit) d'un ordinateur comme le Raspberry Pi ?
 
-- [x] Il réunit sur une puce processeur, mémoire et entrées-sorties, et exécute un seul programme, sans système d'exploitation complet
-- [ ] Il est toujours plus puissant
-- [ ] Il ne peut lire aucun capteur
-- [ ] Il ne se programme qu'en assembleur
+- [x] Il réunit processeur, mémoire et entrées-sorties sur une puce, et exécute un seul programme
+- [ ] Il est toujours plus puissant, car il n'a pas de système d'exploitation à faire tourner
+- [ ] Il ne peut lire aucun capteur sans une carte d'extension spécialisée
+- [ ] Il ne se programme qu'en assembleur, faute de mémoire pour un autre langage
 
-> Peu gourmand et réactif, le microcontrôleur pilote capteurs et moteurs dans les objets du quotidien. Le Raspberry Pi est un vrai ordinateur sous Linux, plus puissant mais plus gourmand. Les microcontrôleurs se programment en C, C++, MicroPython ou Rust.
+> Peu gourmand et réactif, le microcontrôleur pilote capteurs et moteurs dans les objets du quotidien. Le Raspberry Pi est un vrai ordinateur sous Linux, plus puissant mais plus gourmand. Les microcontrôleurs se programment en C, C++, MicroPython ou Rust. Il n'a pas de système d'exploitation complet.
 
 ## contraste · single
 Selon les règles d'accessibilité WCAG (niveau AA), quel contraste minimal doit avoir un texte de taille normale avec son fond ?
@@ -70,9 +70,9 @@ Selon les règles d'accessibilité WCAG (niveau AA), quel contraste minimal doit
 Un formulaire signale les champs en erreur uniquement par une bordure rouge. Pourquoi est-ce insuffisant ?
 
 - [x] Une personne daltonienne, ou utilisant un lecteur d'écran, ne perçoit pas l'information
-- [ ] Le rouge est une couleur réservée aux liens
+- [ ] Le rouge est une couleur réservée aux liens visités
 - [ ] Les bordures ne s'affichent pas sur téléphone
-- [ ] Ce n'est pas insuffisant
+- [ ] Ce n'est pas insuffisant : le rouge est universel
 
 > Une information ne doit jamais reposer sur la couleur seule. On ajoute un message en texte (« Adresse invalide »), une icône, et on relie le message au champ pour qu'il soit annoncé (`aria-describedby`).
 
@@ -80,18 +80,18 @@ Un formulaire signale les champs en erreur uniquement par une bordure rouge. Pou
 Qu'est-ce que le RGAA ?
 
 - [x] Le référentiel français d'accessibilité numérique, fondé sur les WCAG, obligatoire pour les services publics
-- [ ] Un règlement sur les cartes graphiques
-- [ ] Une norme de câblage réseau
-- [ ] Un logiciel de retouche d'image
+- [ ] Un règlement sur la consommation électrique des cartes graphiques
+- [ ] Une norme française de câblage des réseaux d'entreprise
+- [ ] Un guide de bonnes pratiques pour la retouche d'images
 
 > Le Référentiel général d'amélioration de l'accessibilité décline les WCAG en critères vérifiables. Les sites publics, et ceux des grandes entreprises, doivent publier une déclaration d'accessibilité.
 
 ## design-system · single
 Qu'apporte un *design system* à une équipe qui conçoit une interface ?
 
-- [x] Une bibliothèque commune de composants, de couleurs et de règles, pour une interface cohérente et plus rapide à construire
-- [ ] Un logiciel qui génère l'interface tout seul
-- [ ] Un système d'exploitation dédié au design
-- [ ] Le logo de l'entreprise
+- [x] Une bibliothèque commune de composants, couleurs et règles, pour une interface cohérente
+- [ ] Un logiciel qui génère l'interface tout seul à partir d'une maquette
+- [ ] Un système d'exploitation dédié aux graphistes et aux designers
+- [ ] La charte du logo de l'entreprise, avec ses couleurs officielles
 
-> Boutons, champs, typographie, espacements et règles d'usage sont définis une fois, documentés et réutilisés. L'accessibilité y est intégrée dès le départ. Exemples publics : le Système de design de l'État (DSFR), Material Design.
+> Boutons, champs, typographie, espacements et règles d'usage sont définis une fois, documentés et réutilisés. L'accessibilité y est intégrée dès le départ. Exemples publics : le Système de design de l'État (DSFR), Material Design. Elle se construit aussi plus vite.

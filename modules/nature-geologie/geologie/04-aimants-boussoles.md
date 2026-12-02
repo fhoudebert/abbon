@@ -40,9 +40,9 @@ On approche deux aimants l'un de l'autre. Que se passe-t-il ?
 L'aiguille d'une boussole est un petit aimant dont le pôle nord pointe vers le nord. Que peut-on en déduire du « grand aimant » qu'est la Terre ?
 
 - [x] Près du pôle Nord géographique se trouve un pôle sud magnétique, puisque des pôles différents s'attirent
-- [ ] Près du pôle Nord géographique se trouve un pôle nord magnétique
-- [ ] La Terre n'a pas de pôles magnétiques
-- [ ] L'aiguille est attirée par l'étoile Polaire
+- [ ] Près du pôle Nord géographique se trouve un pôle nord magnétique, qui attire l'aiguille
+- [ ] La Terre n'a pas de pôles magnétiques : l'aiguille s'aligne sur sa rotation
+- [ ] L'aiguille est attirée par l'étoile Polaire, toujours au-dessus du pôle Nord
 
 > Par convention, on parle quand même du « pôle Nord magnétique ». Le champ de la Terre est produit par les mouvements du fer et du nickel liquides de son noyau externe.
 
@@ -60,9 +60,9 @@ Comment appelle-t-on l'angle entre la direction du nord géographique et celle q
 Les roches anciennes ont gardé la trace du champ magnétique de leur époque. Que révèlent-elles ?
 
 - [x] Les pôles magnétiques de la Terre se sont inversés de nombreuses fois, la dernière il y a environ 780 000 ans
-- [ ] Le champ magnétique n'a jamais changé
-- [ ] La Terre n'avait pas de champ magnétique avant l'homme
-- [ ] Les pôles magnétiques s'inversent chaque siècle
+- [ ] Le champ magnétique n'a jamais changé depuis la formation de la Terre
+- [ ] La Terre n'avait pas de champ magnétique avant l'apparition des continents
+- [ ] Les pôles magnétiques s'inversent tous les siècles, à un an près
 
 > Ces inversions se produisent à intervalles très irréguliers. Les roches volcaniques, en refroidissant, figent l'orientation du champ comme autant de petites boussoles.
 
@@ -70,9 +70,9 @@ Les roches anciennes ont gardé la trace du champ magnétique de leur époque. Q
 En quoi le champ magnétique de la Terre nous protège-t-il ?
 
 - [x] Il dévie la plupart des particules énergétiques venues du Soleil, le vent solaire
-- [ ] Il retient l'oxygène de l'air
-- [ ] Il empêche les météorites de tomber
-- [ ] Il bloque les rayons ultraviolets
+- [ ] Il retient l'oxygène de l'air, qui sinon s'échapperait dans l'espace
+- [ ] Il empêche les météorites de tomber, en les déviant vers les pôles
+- [ ] Il bloque les rayons ultraviolets, comme la couche d'ozone
 
 > Une partie de ces particules est guidée vers les régions polaires, où elle illumine la haute atmosphère : ce sont les aurores boréales et australes. Les ultraviolets, eux, sont arrêtés par la couche d'ozone.
 
@@ -91,9 +91,9 @@ Quels matériaux sont attirés par un aimant ?
 Comment fonctionne un électro-aimant ?
 
 - [x] Un courant électrique qui circule dans une bobine de fil autour d'un noyau de fer l'aimante, tant que le courant passe
-- [ ] Un aimant naturel est chauffé par l'électricité
-- [ ] Le courant rend le fil de cuivre magnétique pour toujours
-- [ ] Il ne fonctionne qu'avec des piles
+- [ ] Un aimant naturel est chauffé par le courant, ce qui renforce son pouvoir
+- [ ] Le courant rend le fil de cuivre magnétique pour toujours, même coupé
+- [ ] Il ne fonctionne qu'avec des piles, jamais avec le courant du secteur
 
 > On choisit un fer « doux », qui perd son aimantation dès qu'on coupe le courant. Électro-aimants et aimants sont partout : moteurs électriques, haut-parleurs, électrovannes de lave-linge, grues des ferrailleurs.
 
@@ -111,8 +111,8 @@ Pourquoi le compas d'un navire est-il monté sur cardan, un support articulé ?
 Avec une carte et une boussole, que désigne l'azimut d'un point ?
 
 - [x] L'angle, compté en degrés depuis le nord dans le sens des aiguilles d'une montre, de la direction de ce point
-- [ ] Son altitude
-- [ ] Sa distance en kilomètres
-- [ ] Le nom de la carte où il figure
+- [ ] Son altitude, comptée en mètres au-dessus du niveau de la mer
+- [ ] Sa distance en kilomètres, mesurée à vol d'oiseau sur la carte
+- [ ] Le numéro de la carte et du carroyage où il figure
 
 > Est = 90°, sud = 180°, ouest = 270°. En visant deux ou trois points repérables et en traçant leurs directions sur la carte, on retrouve sa propre position à leur croisement : c'est la triangulation.

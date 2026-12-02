@@ -109,10 +109,10 @@ Pourquoi dit-on « faire grève » ?
 ## chomage · single
 Quel est le point de départ du mot « chômage » ?
 
-- [x] La chaleur : le latin tardif *caumare*, se reposer pendant les fortes chaleurs, vient du grec *kauma*, la brûlure
-- [ ] Le chaume, la paille restée au champ après la moisson
-- [ ] Le chou, nourriture des pauvres sans emploi
-- [ ] Le nom d'un village de Champagne
+- [x] La chaleur : le latin tardif *caumare*, se reposer aux heures chaudes, vient du grec *kauma*, la brûlure
+- [ ] Le chaume, la paille restée au champ, sur laquelle dormaient les journaliers sans ouvrage
+- [ ] Le chou, seule nourriture des pauvres sans emploi, d'où « être dans les choux »
+- [ ] Le nom d'un village de Champagne, dont les tisserands avaient perdu leur travail
 
 > Chômer, c'est d'abord arrêter le travail aux heures les plus chaudes, puis les jours fériés (« fête chômée »). L'idée de manque de travail subi ne s'impose qu'au XIXe siècle. De *kauma* vient aussi le « calme », le repos du vent en pleine chaleur.
 

@@ -20,12 +20,12 @@ Pourquoi ses promoteurs appellent-ils le thorium « l'atome vert » ? Cochez les
 ## fertile · single
 Pourquoi ne peut-on pas faire fonctionner un réacteur avec du thorium seul ?
 
-- [x] Le thorium 232 est fertile, pas fissile : il faut des neutrons d'une autre source (uranium 235, plutonium ou accélérateur) pour le transformer en uranium 233
-- [ ] Il fond à trop basse température
-- [ ] Il est trop rare
-- [ ] Il est interdit par les traités internationaux
+- [x] Le thorium 232 est fertile, pas fissile : il faut des neutrons d'une autre source pour en faire de l'uranium 233
+- [ ] Il fond à trop basse température pour rester dans le cœur
+- [ ] Il est trop rare pour alimenter un réacteur de puissance
+- [ ] Il est interdit par les traités internationaux sur les armes
 
-> Au démarrage, on ajoute une matière fissile (uranium enrichi, plutonium issu des combustibles usés) ou l'on fournit des neutrons par spallation, avec un accélérateur de protons : c'est l'« amplificateur d'énergie » proposé par Carlo Rubbia en 1993. Ensuite, un réacteur bien conçu peut produire lui-même l'uranium 233 dont il a besoin.
+> Au démarrage, on ajoute une matière fissile (uranium enrichi, plutonium issu des combustibles usés) ou l'on fournit des neutrons par spallation, avec un accélérateur de protons : c'est l'« amplificateur d'énergie » proposé par Carlo Rubbia en 1993. Ensuite, un réacteur bien conçu peut produire lui-même l'uranium 233 dont il a besoin. Ces neutrons viennent d'uranium 235, de plutonium ou d'un accélérateur.
 
 ## chaine · cloze
 Complétez la chaîne qui transforme le thorium fertile en uranium fissile.
@@ -62,28 +62,28 @@ Combien de neutrons ($x$) sont libérés ?
 ## abondance · single
 Le thorium est-il plus abondant que l'uranium dans l'écorce terrestre ?
 
-- [x] Oui, plusieurs fois plus (environ 3 à 5 fois selon les estimations), et il est souvent extrait avec les terres rares
-- [ ] Non, il est des milliers de fois plus rare
-- [ ] Ils sont exactement aussi abondants
-- [ ] Le thorium n'existe pas à l'état naturel
+- [x] Oui, plusieurs fois plus, et il est souvent extrait avec les terres rares
+- [ ] Non, il est des milliers de fois plus rare, ce qui limite son usage
+- [ ] Ils sont exactement aussi abondants, car ils se forment ensemble
+- [ ] Le thorium n'existe pas à l'état naturel : on le fabrique en réacteur
 
-> On le trouve surtout dans la monazite, un minerai de terres rares : il en est aujourd'hui un sous-produit encombrant, faute d'usage. Les réserves sont réparties sur plusieurs continents (Inde, Brésil, Australie, États-Unis, Turquie…). L'uranium, lui, n'est pas rare non plus : l'argument de l'abondance compte surtout à très long terme.
+> On le trouve surtout dans la monazite, un minerai de terres rares : il en est aujourd'hui un sous-produit encombrant, faute d'usage. Les réserves sont réparties sur plusieurs continents (Inde, Brésil, Australie, États-Unis, Turquie…). L'uranium, lui, n'est pas rare non plus : l'argument de l'abondance compte surtout à très long terme. Environ 3 à 5 fois plus, selon les estimations.
 
 ## enrichissement · single
 Pourquoi le thorium n'a-t-il pas besoin d'être enrichi, contrairement à l'uranium ?
 
 - [x] Le thorium naturel est presque entièrement du thorium 232, l'isotope qui sert de combustible fertile
-- [ ] Parce qu'il est déjà fissile
+- [ ] Parce qu'il est déjà fissile, comme l'uranium 235
 - [ ] Parce qu'il est livré déjà mélangé à du plutonium
-- [ ] Parce qu'on l'utilise sous forme de gaz
+- [ ] Parce qu'on l'utilise sous forme de gaz, comme l'hexafluorure
 
 > L'uranium naturel ne contient que 0,7 % d'uranium 235 fissile : il faut l'enrichir pour les réacteurs à eau, et une part importante finit en uranium appauvri. Avec le thorium, on économise cette étape, mais pas la fabrication du combustible ni, pour en tirer le meilleur, le retraitement.
 
 ## dechets · single
 Pourquoi le cycle du thorium produit-il beaucoup moins de plutonium et d'actinides mineurs que le cycle de l'uranium ?
 
-- [x] Partant d'un noyau de masse 232 au lieu de 238, il faut beaucoup plus de captures de neutrons successives pour arriver jusqu'au plutonium et au-delà
-- [ ] Parce que sa fission ne produit aucun produit de fission
+- [x] Partant d'un noyau de masse 232, et non 238, il faut bien plus de captures de neutrons pour arriver au plutonium
+- [ ] Parce que sa fission ne produit aucun produit de fission radioactif
 - [ ] Parce que le thorium absorbe la radioactivité des déchets
 - [ ] Parce que les déchets sont immédiatement brûlés dans le cœur, quel que soit le réacteur
 
@@ -92,20 +92,20 @@ Pourquoi le cycle du thorium produit-il beaucoup moins de plutonium et d'actinid
 ## proliferation · single
 Quel phénomène rend l'uranium 233 produit à partir du thorium difficile à manipuler, et donc à détourner vers une arme ?
 
-- [x] Il est accompagné d'uranium 232, dont la chaîne de désintégration émet un rayonnement gamma très intense (thallium 208)
-- [ ] Il n'est pas fissile
+- [x] Il est accompagné d'uranium 232, dont la descendance émet un rayonnement gamma très intense
+- [ ] Il n'est pas fissile, et ne peut donc servir à une arme
 - [ ] Il se transforme en plomb en quelques secondes
 - [ ] Il est trop léger pour former une masse critique
 
-> Ce rayonnement impose des protections épaisses et des manipulations robotisées, et rend une arme facile à détecter. Ce n'est pas une impossibilité : l'uranium 233 pur est utilisable pour une arme (les États-Unis en ont testé une en 1955), et extraire le protactinium avant qu'il ne devienne uranium permettrait d'obtenir de l'uranium 233 presque sans uranium 232. Le thorium réduit le risque de prolifération sans le supprimer.
+> Ce rayonnement, dû au thallium 208, impose des protections épaisses et des manipulations robotisées, et rend une arme facile à détecter. Ce n'est pas une impossibilité : l'uranium 233 pur est utilisable pour une arme (les États-Unis en ont testé une en 1955), et extraire le protactinium avant qu'il ne devienne uranium permettrait d'obtenir de l'uranium 233 presque sans uranium 232. Le thorium réduit le risque de prolifération sans le supprimer.
 
 ## pourquoi-uranium · single
 Le thorium est étudié depuis la fin des années 1940. Pourquoi la filière uranium-plutonium l'a-t-elle emporté ?
 
-- [x] Elle avait pris de l'avance (propulsion navale, réacteurs à eau) et servait aussi à produire le plutonium des armes, dans le contexte de la guerre froide
+- [x] Elle avait de l'avance (propulsion navale, réacteurs à eau) et produisait le plutonium des armes de la guerre froide
 - [ ] Parce que les pays producteurs de thorium en limitaient l'exportation
-- [ ] Parce que les réacteurs au thorium ont tous explosé
-- [ ] Parce que l'uranium ne produit pas de déchets
+- [ ] Parce que les premiers réacteurs au thorium ont explosé, aux États-Unis
+- [ ] Parce que l'uranium ne produit pas de déchets à vie longue
 
 > Les réacteurs à eau pressurisée dérivent de ceux des sous-marins ; l'uranium et le plutonium avaient une infrastructure, militaire puis civile, déjà payée. Le programme américain de réacteurs à sels fondus a été arrêté au début des années 1970 au profit des surgénérateurs au sodium. Les difficultés propres au thorium (retraitement, uranium 232) ont aussi pesé. Le commerce des minerais de thorium est bien surveillé (l'Inde, par exemple, contrôle l'exportation de ses sables à monazite), mais le thorium est répandu sur plusieurs continents : ce n'est pas l'accès à la ressource qui a décidé.
 
