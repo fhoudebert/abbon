@@ -34,7 +34,9 @@ L'asiminier (*Asimina triloba*), venu d'Amérique du Nord, est étonnant parce q
 - [ ] Il produit des fruits secs comparables à des noix
 - [ ] Il ne pousse que dans les régions méditerranéennes
 
-> C'est le plus rustique des Annonacées, la famille du corossol et de la chérimole. Il aime un sol frais, profond, plutôt acide à neutre ; dans le Midi, il préfère la mi-ombre. Ses fleurs brun-pourpre sont pollinisées surtout par des mouches : planter deux variétés améliore la fructification. Les fruits mûrs s'abîment vite et se voyagent mal, d'où leur rareté dans le commerce.
+> C'est le plus rustique des Annonacées, la famille du corossol et de la chérimole. Il aime un sol frais, profond, plutôt acide à neutre ; dans le Midi, la mi-ombre.
+>
+> Seule la pulpe du fruit mûr se mange : toute la plante (branches, feuilles, graines, racines, fruits verts) est toxique, riche en alcaloïdes, en tanins et en acétogénines. Attention au bétail.
 
 ## asiminier-fruits · single
 J'ai planté trois asiminiers, il y a plusieurs années ; ils fleurissent, mais ne donnent jamais de fruits. Quelle est la cause la plus probable ?
