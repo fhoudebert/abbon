@@ -10,9 +10,9 @@ tags: [histoire, sciences, culture générale, astronomie]
 Vers 240 av. J.-C., Ératosthène estime la circonférence de la Terre avec un simple bâton planté au sol, un gnomon. Comment ?
 
 - [x] Au solstice d'été, le Soleil éclaire le fond des puits à Syène (Assouan), mais un bâton fait une ombre à Alexandrie : cet angle et la distance entre les villes donnent la circonférence
-- [ ] Il fait le tour de la Méditerranée en comptant ses pas
-- [ ] Il observe une éclipse depuis le sommet d'une pyramide
-- [ ] Il mesure la hauteur du phare d'Alexandrie
+- [ ] En appliquant le théorème de Thalès sur la distance estimée d’une voile de navire disparaissant à l’horizon
+- [ ] En mesurant un angle entre le sommet d’un gnomon et sa propre ombre et en comparant sa longueur avec celle du sommet de la pyramide de Giseh
+- [ ] En mesurant la durée d’une éclipse depuis le haut du phare d'Alexandrie
 
 > L'ombre fait un angle d'environ 7,2°, soit un cinquantième de cercle. Syène étant à 5 000 stades d'Alexandrie, la Terre mesure 50 × 5 000 = 250 000 stades, soit environ 40 000 km selon la valeur du stade retenue : un résultat remarquablement juste. Les savants grecs savaient depuis longtemps la Terre ronde.
 
@@ -20,9 +20,9 @@ Vers 240 av. J.-C., Ératosthène estime la circonférence de la Terre avec un s
 Selon une anecdote rapportée par l'architecte romain Vitruve, pourquoi Archimède serait-il sorti nu de son bain en criant « Eurêka ! » (« J'ai trouvé ! ») ?
 
 - [x] Il avait compris comment vérifier, sans l'abîmer, si la couronne du roi Hiéron était en or pur : en mesurant le volume d'eau qu'elle déplace
-- [ ] Il avait découvert que l'eau bout à 100 °C
+- [ ] La densité de l’eau variant selon la profondeur, Archimède aurait pu déterminer celle de la couronne du roi grâce à sa flottaison
 - [ ] Il avait trouvé la valeur exacte de π
-- [ ] Il venait d'inventer le savon
+- [ ] Archimède aurait comparé le niveau de flottaison de la couronne à celui d'un morceau d'or de masse équivalente afin d'en déterminer la composition
 
 > À poids égal, l'argent occupe plus de volume que l'or : une couronne mêlée d'argent déplace plus d'eau qu'un lingot d'or de même poids. L'histoire, écrite deux siècles plus tard, est peut-être embellie. Archimède a aussi énoncé le principe de la poussée des fluides, et inventé des machines de guerre pour défendre Syracuse.
 
@@ -88,8 +88,8 @@ Pendant qu'il travaille sur les mouvements des planètes, Johannes Kepler doit m
 
 - [x] Défendre sa mère, accusée de sorcellerie, emprisonnée et menacée de torture ; il obtient sa libération en 1621
 - [ ] Se défendre d'avoir volé les carnets de Galilée
-- [ ] Échapper à un naufrage dans la Baltique
-- [ ] Combattre dans la guerre de Cent Ans
+- [ ] Lutter contre la tuberculose
+- [ ] Combattre dans la guerre de trente Ans
 
 > Katharina Kepler, guérisseuse au caractère vif, fut accusée par une voisine. Kepler, astronome de l'empereur, consacra des années à sa défense. Il a aussi écrit *Le Songe*, récit d'un voyage vers la Lune, souvent considéré comme l'un des premiers textes de science-fiction.
 
@@ -101,7 +101,7 @@ Qui a payé l'impression des *Principia* de Newton (1687), le livre fondateur de
 - [ ] Newton lui-même, devenu riche à la Monnaie
 - [ ] L'Église anglicane
 
-> Halley avait convaincu Newton d'écrire ses résultats. L'histoire de la pomme, Newton l'a lui-même racontée, dans sa vieillesse, à un ami : en voyant tomber une pomme, il se serait demandé si la même force retenait la Lune. Plus tard directeur de la Monnaie royale, il fit pendre des faux-monnayeurs.
+> Halley avait convaincu Newton de publier ses résultats. L'histoire de la pomme, Newton l'a lui-même racontée, dans sa vieillesse, à un ami : en voyant tomber une pomme, il se serait demandé si la même force retenait la Lune. Mais Newton avait aussi une passion secrète pour l'alchimie. Pendant près de quarante ans, il étudia les textes des alchimistes et réalisa de nombreuses expériences dans son laboratoire, cherchant notamment à comprendre comment les métaux pouvaient se transformer les uns en les autres et comment fabriquer de l'or. Il consacra même des milliers de pages à ces recherches. Plus tard directeur de la Monnaie royale, il fit pendre des faux-monnayeurs.
 
 ## harvey · single
 Quelle découverte le médecin anglais William Harvey publie-t-il en 1628 ?

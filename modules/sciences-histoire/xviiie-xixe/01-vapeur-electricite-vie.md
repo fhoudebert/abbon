@@ -61,7 +61,7 @@ Quel est le sort des lois de l'hérédité, publiées en 1865 par le moine Grego
 
 - [x] Elles passent presque inaperçues de son vivant, et ne sont redécouvertes qu'en 1900 par trois botanistes, seize ans après sa mort
 - [ ] Elles lui valent un prix Nobel
-- [ ] Elles sont interdites par l'Église
+- [ ] Elles sont publiées, puis oubliées pendant plusieurs décennies, faute d'avoir été comprises par la communauté scientifique
 - [ ] Elles sont aussitôt enseignées dans toute l'Europe
 
 > Mendel avait compté des milliers de pois lisses ou ridés, jaunes ou verts, et trouvé des proportions constantes, comme 3 pour 1. Devenu abbé de son monastère, il eut peu de temps pour la science. Il est aujourd'hui considéré comme le père de la génétique.
@@ -84,7 +84,7 @@ Qu'appelle-t-on la « guerre des courants », à la fin du XIXe siècle aux Éta
 - [ ] Une rivalité entre deux fabricants de piles
 - [ ] Un conflit sur les droits d'eau des rivières
 
-> Edison mène une campagne pour montrer le danger de l'alternatif, électrocutant des animaux en public. L'alternatif l'emporte : il éclaire l'Exposition de Chicago en 1893, et la centrale des chutes du Niagara, de 1895, alimente la ville de Buffalo. Le moteur à induction de Tesla équipe encore la plupart des machines.
+> Edison mène une campagne pour montrer les dangers du courant alternatif, allant jusqu'à faire électrocuter des animaux en public. Pourtant, l'alternatif l'emporte : il éclaire l'Exposition universelle de Chicago en 1893, et la centrale des chutes du Niagara, mise en service en 1895, alimente notamment la ville de Buffalo. Contrairement au courant continu, qui nécessite des câbles de forte section pour transporter l'électricité sur de longues distances sans pertes excessives, le courant alternatif permet d'élever la tension grâce aux transformateurs et donc de réduire les pertes et la quantité de cuivre nécessaire. Le moteur à induction de Tesla équipe encore aujourd'hui de nombreuses machines.
 
 ## diesel · single
 À l'Exposition universelle de Paris, en 1900, avec quel carburant présente-t-on un moteur Diesel ?
@@ -94,7 +94,7 @@ Qu'appelle-t-on la « guerre des courants », à la fin du XIXe siècle aux Éta
 - [ ] De l'hydrogène
 - [ ] De l'alcool de betterave
 
-> Son moteur, sans bougie, s'allume par la seule compression de l'air, qui chauffe fortement. Diesel disparaît mystérieusement en 1913, tombé d'un paquebot qui traversait la Manche ; son corps est retrouvé en mer quelques jours plus tard. Les causes, accident, suicide ou crime, restent discutées.
+> Son moteur, sans bougie d'allumage, fonctionne par auto-inflammation : l'air est fortement comprimé dans le cylindre, ce qui élève sa température et permet d'enflammer le carburant injecté. Cette invention révolutionne les transports et l'industrie. Plus économique en carburant et particulièrement robuste, le moteur Diesel équipe progressivement les navires, permettant notamment le développement de la propulsion des grands bâtiments de commerce et des navires militaires. Il transforme également les applications militaires terrestres, avec son adoption dans les chars et les véhicules de transport de troupes. Diesel disparaît mystérieusement en 1913, tombé d'un paquebot qui traversait la Manche ; son corps est retrouvé en mer quelques jours plus tard. Les circonstances de sa mort — accident, suicide ou crime — restent discutées.
 
 ## rontgen · single
 Quelle est la première radiographie célèbre, prise en décembre 1895 par Wilhelm Röntgen, découvreur des rayons X ?
