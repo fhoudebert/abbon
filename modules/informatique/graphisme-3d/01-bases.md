@@ -10,9 +10,9 @@ tags: [3d, graphisme, svg]
 Quelle différence entre une image matricielle (PNG, JPEG) et une image vectorielle (SVG) ?
 
 - [x] La matricielle est une grille de pixels ; la vectorielle décrit des formes, et s'agrandit sans perte
-- [ ] La vectorielle est toujours plus lourde
-- [ ] La matricielle ne peut pas contenir de couleurs
-- [ ] Aucune : seul le nom du fichier change
+- [ ] La vectorielle est toujours plus lourde, car elle stocke chaque pixel deux fois
+- [ ] La matricielle ne peut pas contenir de couleurs, seulement des niveaux de gris
+- [ ] Aucune : seule l'extension du fichier change
 
 > Agrandie, une image matricielle devient floue ou « pixelisée ». Une image vectorielle est recalculée à chaque taille : idéale pour les logos, les schémas et les icônes. Une photographie reste matricielle.
 
@@ -47,9 +47,9 @@ Pour une capture d'écran contenant du texte net, quel format choisir ?
 De quoi est fait le maillage d'un objet 3D ?
 
 - [x] De sommets reliés par des arêtes en faces, le plus souvent des triangles
-- [ ] D'une grille de pixels
-- [ ] D'une seule équation mathématique
-- [ ] De photographies de l'objet
+- [ ] D'une grille de pixels en trois dimensions, les voxels
+- [ ] D'une seule équation mathématique qui décrit la surface
+- [ ] De photographies de l'objet, collées sur un cube
 
 > La carte graphique dessine des triangles : toute surface est approchée par des faces planes. Plus il y a de faces, plus la forme est fine, et plus le calcul est lourd.
 
@@ -67,29 +67,29 @@ Dans quel ordre applique-t-on habituellement les transformations d'un objet pour
 Qu'est-ce qu'un *shader* ?
 
 - [x] Un petit programme exécuté par la carte graphique, par exemple pour calculer la couleur de chaque pixel
-- [ ] Un filtre photo réservé aux téléphones
-- [ ] Le fichier qui contient les textures
-- [ ] Un format d'export de Blender
+- [ ] Un filtre photo réservé aux applications de téléphone
+- [ ] Le fichier qui contient les textures d'un objet 3D
+- [ ] Un format d'export de Blender vers les moteurs de jeu
 
 > Le *vertex shader* place chaque sommet à l'écran, le *fragment shader* calcule la couleur de chaque pixel (éclairage, textures, effets). Ils s'exécutent en parallèle sur des milliers de cœurs du processeur graphique.
 
 ## rendu · single
 Quelle est la différence principale entre le rendu en temps réel (jeux vidéo) et le lancer de rayons des films d'animation ?
 
-- [x] Le temps réel doit calculer une image en quelques millisecondes ; le lancer de rayons suit le trajet de la lumière, plus réaliste mais bien plus coûteux
-- [ ] Le lancer de rayons n'affiche pas les couleurs
-- [ ] Le temps réel ne gère pas les ombres
-- [ ] Il n'y a aucune différence de qualité
+- [x] Le temps réel calcule une image en millisecondes ; le lancer de rayons suit la lumière, plus réaliste mais coûteux
+- [ ] Le lancer de rayons n'affiche pas les couleurs, qu'on ajoute après coup
+- [ ] Le temps réel ne gère pas les ombres, faute de temps de calcul
+- [ ] Il n'y a aucune différence de qualité, seulement de format de fichier
 
 > À 60 images par seconde, chaque image dispose d'environ 16 ms. Un film peut passer des minutes, voire des heures, par image. Les cartes graphiques récentes accélèrent le lancer de rayons, ce qui rapproche les deux mondes.
 
 ## gltf · single
 Qu'est-ce que glTF ?
 
-- [x] Un format ouvert d'échange de scènes 3D, publié par le Khronos Group, conçu pour être chargé rapidement
-- [ ] Le format propriétaire d'un seul logiciel
-- [ ] Un format d'image matricielle
-- [ ] Une police de caractères
+- [x] Un format ouvert d'échange de scènes 3D, du Khronos Group, conçu pour être chargé vite
+- [ ] Le format propriétaire d'un seul logiciel, lisible sous licence
+- [ ] Un format d'image matricielle, concurrent du PNG
+- [ ] Une police de caractères pour les interfaces 3D
 
 > Surnommé « le JPEG de la 3D », glTF transporte maillages, matériaux, textures et animations. Il s'exporte depuis Blender et se lit dans les navigateurs (WebGL, WebGPU) comme dans les moteurs de jeu.
 
@@ -97,8 +97,8 @@ Qu'est-ce que glTF ?
 Sur quel langage le format SVG est-il fondé ?
 
 - [x] XML : un fichier SVG est un texte qui décrit les formes avec des balises
-- [ ] JSON
-- [ ] Un format binaire non lisible
-- [ ] CSV
+- [ ] JSON, comme la plupart des formats du Web
+- [ ] Un format binaire non lisible, compressé
+- [ ] CSV, une ligne par forme
 
 > `<circle cx="50" cy="50" r="40" fill="currentColor"/>` dessine un disque. Un SVG s'écrit à la main, se génère par programme et s'anime en CSS. Publié par le W3C, il fait partie des standards du Web.

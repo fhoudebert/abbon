@@ -10,39 +10,39 @@ tags: [philosophie, terminale, bac, repères]
 Une loi votée en bonne et due forme peut être injuste. Quel repère permet de le dire ?
 
 - [x] Légal / légitime : ce qui est conforme à la loi n'est pas forcément conforme au droit ou à la justice
-- [ ] Abstrait / concret
-- [ ] Analyse / synthèse
-- [ ] Médiat / immédiat
+- [ ] Abstrait / concret : la loi est abstraite, la justice concrète
+- [ ] Analyse / synthèse : la loi analyse, la justice rassemble
+- [ ] Médiat / immédiat : la loi passe par l'État, la justice non
 
 > Le légal relève du droit positif (les lois en vigueur), le légitime de ce qui est juste ou fondé en raison. Antigone, qui enterre son frère malgré l'interdit de Créon au nom des « lois non écrites », en est l'exemple classique.
 
 ## persuader-convaincre · single
 Quelle différence fait-on entre persuader et convaincre ?
 
-- [x] Convaincre s'adresse à la raison par des arguments ; persuader agit aussi sur les sentiments et l'imagination
-- [ ] Persuader est vrai, convaincre est faux
-- [ ] Ce sont deux synonymes parfaits
+- [x] Convaincre s'adresse à la raison par des arguments ; persuader agit aussi sur les sentiments
+- [ ] Persuader repose sur le vrai, convaincre sur le faux
+- [ ] Ce sont deux synonymes parfaits, sans nuance
 - [ ] Convaincre se fait par écrit, persuader à l'oral
 
-> Platon reproche aux sophistes de persuader sans souci du vrai (*Gorgias*). On peut persuader quelqu'un d'une erreur ; convaincre suppose des raisons que chacun peut examiner. Le débat porte sur le langage, la politique et la vérité.
+> Platon reproche aux sophistes de persuader sans souci du vrai (*Gorgias*). On peut persuader quelqu'un d'une erreur ; convaincre suppose des raisons que chacun peut examiner. Le débat porte sur le langage, la politique et la vérité. Persuader joue aussi sur l'imagination.
 
 ## obligation-contrainte · single
 Le voleur armé me contraint à donner mon portefeuille ; la loi m'oblige à payer mes impôts. Quel repère éclaire cette différence ?
 
-- [x] Obligation / contrainte : la contrainte s'impose par la force, l'obligation s'adresse à une volonté libre, qui peut reconnaître sa légitimité
-- [ ] Ressemblance / analogie
-- [ ] Genre / espèce / individu
-- [ ] Intuitif / discursif
+- [x] Obligation / contrainte : la contrainte s'impose par la force, l'obligation s'adresse à une volonté libre
+- [ ] Ressemblance / analogie : les deux situations se ressemblent sans être identiques
+- [ ] Genre / espèce / individu : l'impôt est une espèce du genre « vol »
+- [ ] Intuitif / discursif : l'un se comprend d'emblée, l'autre par raisonnement
 
-> Je suis contraint par une force physique ; je suis obligé par une règle que je peux enfreindre, mais à laquelle je reconnais devoir obéir. Rousseau : « la force ne fait pas droit ». Notions liées : le devoir, l'État, la justice.
+> Je suis contraint par une force physique ; je suis obligé par une règle que je peux enfreindre, mais à laquelle je reconnais devoir obéir. Rousseau : « la force ne fait pas droit ». Notions liées : le devoir, l'État, la justice. La volonté libre peut reconnaître la légitimité de l'obligation.
 
 ## fait-droit · single
 « En fait, beaucoup de gens fraudent le fisc ; en droit, c'est interdit. » Que distingue ce repère ?
 
 - [x] Ce qui est (constat) et ce qui doit être ou ce qui est permis (norme, légitimité)
-- [ ] Le passé et le présent
-- [ ] Le concret et l'imaginaire
-- [ ] Ce qui est prouvé et ce qui ne l'est pas
+- [ ] Le passé et le présent : ce qui se faisait autrefois, ce qui se fait aujourd'hui
+- [ ] Le concret et l'imaginaire : ce qu'on voit, ce qu'on se représente
+- [ ] Ce qui est prouvé et ce qui ne l'est pas encore
 
 > Un fait, même très répandu, ne fonde pas un droit : de « ce qui est », on ne peut pas déduire « ce qui doit être » (Hume). Rousseau, dans le *Contrat social*, écarte les arguments de fait pour chercher ce qui est légitime en droit.
 
@@ -59,10 +59,10 @@ Expliquer comment l'État est apparu historiquement, ce n'est pas encore dire ce
 ## croire-savoir · single
 Quelle différence fait-on entre croire et savoir ?
 
-- [x] Savoir, c'est tenir pour vrai avec des raisons suffisantes, objectives ; croire, c'est tenir pour vrai sans preuve suffisante
-- [ ] Croire concerne uniquement la religion
+- [x] Savoir, c'est tenir pour vrai avec des raisons suffisantes ; croire, sans preuve suffisante
+- [ ] Croire concerne uniquement la religion, savoir tout le reste
 - [ ] Savoir est subjectif, croire est objectif
-- [ ] Il n'y a aucune différence
+- [ ] Il n'y a aucune différence : tout savoir est une croyance
 
 > Kant distingue l'opinion (insuffisante subjectivement et objectivement), la croyance (suffisante pour moi, pas objectivement) et le savoir (suffisant des deux côtés). On croit en l'existence de Dieu ; on sait que la Terre tourne autour du Soleil. Notions : la vérité, la religion, la science.
 
@@ -71,28 +71,28 @@ Qu'est-ce qu'un événement contingent ?
 
 - [x] Un événement qui aurait pu ne pas se produire ou se produire autrement
 - [ ] Un événement qui se produit forcément
-- [ ] Un événement impossible
-- [ ] Un événement qui se répète régulièrement
+- [ ] Un événement impossible, contradictoire
+- [ ] Un événement qui se répète à intervalles réguliers
 
 > Le nécessaire ne peut pas ne pas être (la somme des angles d'un triangle plan vaut 180°) ; le contingent peut être ou ne pas être (que je sois né en France). La question de la liberté revient à se demander si nos actes sont contingents ou nécessaires.
 
 ## transcendant-immanent · single
 Que signifie « transcendant » ?
 
-- [x] Qui est extérieur et supérieur à un domaine, qui le dépasse (comme le Dieu créateur par rapport au monde)
+- [x] Qui est extérieur et supérieur à un domaine, qui le dépasse
 - [ ] Qui est intérieur à une chose et en fait partie
-- [ ] Qui est très ancien
-- [ ] Qui est démontré
+- [ ] Qui est très ancien, antérieur à tout
+- [ ] Qui est démontré, au-delà de tout doute
 
-> L'immanent est contenu dans la chose même. Pour Spinoza, Dieu est immanent au monde (« Dieu, c'est-à-dire la Nature ») ; dans les religions du Livre, il le transcende. Une morale transcendante tire ses règles d'une autorité supérieure, une morale immanente de la raison ou de la vie humaine.
+> L'immanent est contenu dans la chose même. Pour Spinoza, Dieu est immanent au monde (« Dieu, c'est-à-dire la Nature ») ; dans les religions du Livre, il le transcende. Une morale transcendante tire ses règles d'une autorité supérieure, une morale immanente de la raison ou de la vie humaine. C'est le cas du Dieu créateur par rapport au monde.
 
 ## acte-puissance · single
 Pour Aristote, le gland est un chêne « en puissance ». Qu'est-ce que cela veut dire ?
 
 - [x] Il a la capacité de devenir un chêne, qui sera le chêne « en acte » quand cette capacité sera réalisée
-- [ ] Il est plus fort qu'un chêne
-- [ ] Il ne deviendra jamais un chêne
-- [ ] Il est déjà un chêne en miniature
+- [ ] Il est plus fort qu'un chêne, car il contient tous les chênes futurs
+- [ ] Il ne deviendra jamais un chêne, faute de terre
+- [ ] Il est déjà un chêne en miniature, qui n'a plus qu'à grossir
 
 > La puissance est une possibilité réelle, orientée vers sa réalisation ; l'acte est cette possibilité accomplie. Le repère sert à penser le changement, la nature, et l'éducation : l'enfant est en puissance un être raisonnable.
 

@@ -20,9 +20,9 @@ Vous recevez un courriel de « votre banque » qui demande de confirmer vos iden
 Comment un site sérieux conserve-t-il les mots de passe de ses utilisateurs ?
 
 - [x] Sous forme d'empreintes calculées par une fonction de hachage lente et salée (Argon2, bcrypt…)
-- [ ] En clair, dans une table protégée par un mot de passe
-- [ ] Chiffrés avec une clé conservée sur le même serveur
-- [ ] Encodés en Base64
+- [ ] En clair, dans une table protégée par un mot de passe d'administrateur
+- [ ] Chiffrés avec une clé AES conservée sur le même serveur
+- [ ] Encodés en Base64, pour qu'ils ne soient pas lisibles à l'œil
 
 > Une fonction de hachage ne se renverse pas : à la connexion, le site hache le mot de passe saisi et compare les empreintes. Le sel (une valeur aléatoire propre à chaque compte) et la lenteur rendent très coûteux de retrouver les mots de passe à partir d'une base volée. Base64 n'est qu'un encodage, réversible par tous.
 
@@ -40,9 +40,9 @@ Lequel de ces choix rend un mot de passe le plus difficile à deviner ?
 Quel est l'intérêt de l'authentification à deux facteurs ?
 
 - [x] Un mot de passe volé ne suffit plus : il faut aussi un second élément (application, clé physique…)
-- [ ] Elle permet d'utiliser un mot de passe plus court
-- [ ] Elle chiffre le disque de l'ordinateur
-- [ ] Elle remplace l'antivirus
+- [ ] Elle permet d'utiliser un mot de passe plus court et plus facile à retenir
+- [ ] Elle chiffre le disque de l'ordinateur à chaque connexion
+- [ ] Elle remplace l'antivirus en bloquant les logiciels inconnus
 
 > On combine quelque chose que l'on sait (mot de passe) et quelque chose que l'on possède (téléphone, clé de sécurité). Les clés physiques et les *passkeys* (FIDO2) résistent même à l'hameçonnage, parce qu'elles vérifient l'adresse du site.
 
@@ -59,20 +59,20 @@ En chiffrement asymétrique, Alice veut envoyer un message que seul Bob pourra l
 ## injection-sql · single
 Quelle est la parade de référence contre l'injection SQL ?
 
-- [x] Les requêtes préparées (paramétrées) : les données de l'utilisateur ne sont jamais interprétées comme du code SQL
-- [ ] Masquer les messages d'erreur de la base de données
-- [ ] Interdire les apostrophes dans tous les formulaires
-- [ ] Utiliser HTTPS
+- [x] Les requêtes préparées : les données de l'utilisateur ne sont jamais interprétées comme du SQL
+- [ ] Masquer les messages d'erreur de la base, pour ne rien révéler de sa structure
+- [ ] Interdire les apostrophes dans tous les champs des formulaires
+- [ ] Utiliser HTTPS, qui chiffre les requêtes envoyées à la base
 
 > L'injection survient quand un programme colle une saisie de l'utilisateur dans le texte d'une requête : la saisie peut alors en changer le sens. Une requête préparée envoie séparément la requête et ses paramètres. Filtrer quelques caractères laisse passer d'autres formes ; HTTPS ne protège que le transport.
 
 ## xss · single
 Qu'est-ce qu'une faille XSS (*cross-site scripting*) ?
 
-- [x] Un site affiche une saisie d'utilisateur sans l'échapper, ce qui permet d'exécuter un script dans le navigateur des autres visiteurs
-- [ ] Une attaque qui sature un serveur de requêtes
-- [ ] Le vol du disque d'un serveur
-- [ ] Une erreur de configuration du DNS
+- [x] Un site affiche une saisie sans l'échapper : un script s'exécute chez les autres visiteurs
+- [ ] Une attaque qui sature un serveur de requêtes venues de toutes parts
+- [ ] Le vol des fichiers d'un serveur par un accès physique à la salle
+- [ ] Une erreur de configuration du DNS, qui envoie les visiteurs ailleurs
 
 > Si un commentaire contenant une balise `<script>` est réaffiché tel quel, ce script s'exécute chez chaque lecteur, avec les droits du site (lecture de la session, actions à sa place). Parades : échapper toute donnée affichée, et limiter les scripts autorisés par une politique de sécurité du contenu (CSP).
 
@@ -80,19 +80,19 @@ Qu'est-ce qu'une faille XSS (*cross-site scripting*) ?
 Que fait un rançongiciel (*ransomware*) ?
 
 - [x] Il chiffre les fichiers de la victime et exige une rançon contre la clé de déchiffrement
-- [ ] Il affiche des publicités
+- [ ] Il affiche des publicités en boucle tant qu'on ne paie pas
 - [ ] Il ralentit volontairement l'ordinateur pour vendre du matériel
-- [ ] Il supprime les fichiers temporaires
+- [ ] Il supprime les fichiers temporaires et les journaux du système
 
 > Les rançongiciels touchent particuliers, entreprises, hôpitaux et collectivités. La meilleure protection est une sauvegarde déconnectée et testée. Les autorités déconseillent de payer : rien ne garantit la remise de la clé, et le paiement finance d'autres attaques. Victime en France : cybermalveillance.gouv.fr.
 
 ## ddos · single
 Qu'est-ce qu'une attaque par déni de service distribué (DDoS) ?
 
-- [x] Saturer un service d'un très grand nombre de requêtes venues de nombreuses machines, pour le rendre indisponible
-- [ ] Voler la base de données d'un site
-- [ ] Deviner un mot de passe en essayant toutes les combinaisons
-- [ ] Intercepter les échanges sur un réseau Wi-Fi public
+- [x] Saturer un service de requêtes venues de nombreuses machines, pour le rendre indisponible
+- [ ] Voler la base de données d'un site en passant par plusieurs serveurs
+- [ ] Deviner un mot de passe en essayant toutes les combinaisons possibles
+- [ ] Intercepter les échanges des utilisateurs d'un réseau Wi-Fi public
 
 > Les requêtes viennent souvent d'un réseau de machines compromises (*botnet*), y compris des objets connectés mal protégés. Le but est l'indisponibilité, pas le vol. On s'en protège par des services de filtrage capables d'absorber de gros volumes.
 

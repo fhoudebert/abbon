@@ -19,10 +19,10 @@ Quel élément HTML convient pour le menu de navigation principal d'un site ?
 ## alt · single
 À quoi sert l'attribut `alt` d'une image ?
 
-- [x] À fournir un texte de remplacement, lu par les lecteurs d'écran et affiché si l'image ne se charge pas
+- [x] À fournir un texte de remplacement, lu par les lecteurs d'écran et affiché si l'image manque
 - [ ] À afficher une bulle quand la souris survole l'image
 - [ ] À donner un autre fichier à charger si le premier manque
-- [ ] À fixer le nom du fichier à l'enregistrement
+- [ ] À fixer le nom du fichier quand on l'enregistre
 
 > Le texte alternatif décrit ce que l'image apporte. Une image purement décorative reçoit `alt=""` pour être ignorée des lecteurs d'écran. La bulle au survol vient de l'attribut `title`.
 
@@ -88,9 +88,9 @@ Que valent `"5" == 5` et `"5" === 5` en JavaScript ?
 Que renvoie `document.querySelector(".menu")` ?
 
 - [x] Le premier élément qui a la classe `menu`, ou `null` s'il n'y en a pas
-- [ ] Tous les éléments qui ont la classe `menu`
-- [ ] Un tableau d'éléments
-- [ ] Le texte du premier élément trouvé
+- [ ] Tous les éléments qui ont la classe `menu`, dans une liste
+- [ ] Un tableau d'éléments, vide s'il n'y en a pas
+- [ ] Le texte du premier élément trouvé, sans ses balises
 
 > `querySelector` renvoie un seul élément, le premier dans l'ordre du document. Pour tous les éléments, `querySelectorAll` renvoie une `NodeList`, que l'on parcourt avec `forEach` ou `for…of`.
 

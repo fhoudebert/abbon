@@ -19,52 +19,52 @@ Dans le *Discours de la méthode* (1637), quelle vérité Descartes tient-il pou
 ## inconscient-freud · single
 Pourquoi Freud dit-il que l'hypothèse de l'inconscient inflige à l'humanité une « blessure narcissique » ?
 
-- [x] Elle montre que « le moi n'est pas maître dans sa propre maison » : une part de notre vie psychique nous échappe
-- [ ] Elle prouve que l'être humain descend de l'animal
-- [ ] Elle montre que la Terre n'est pas au centre de l'univers
-- [ ] Elle établit que la conscience est une illusion totale
+- [x] Elle montre que « le moi n'est pas maître dans sa propre maison » : une part de notre psychisme nous échappe
+- [ ] Elle prouve que l'être humain descend de l'animal, comme l'a montré Darwin
+- [ ] Elle montre que la Terre n'est pas au centre de l'univers, après Copernic
+- [ ] Elle établit que la conscience est une illusion totale, sans aucun pouvoir
 
 > Freud la place après deux autres blessures : Copernic (la Terre n'est pas le centre) et Darwin (l'homme est un animal parmi d'autres). Lapsus, actes manqués, rêves, symptômes sont pour lui des manifestations de désirs refoulés. Notion : **l'inconscient**.
 
 ## epicure · single
 Selon Épicure (*Lettre à Ménécée*), en quoi consiste le bonheur ?
 
-- [x] Dans l'absence de trouble de l'âme (ataraxie) et de douleur du corps, obtenue en limitant ses désirs aux désirs naturels et nécessaires
-- [ ] Dans la recherche de tous les plaisirs, sans limite
-- [ ] Dans l'obéissance à la volonté des dieux
-- [ ] Dans la gloire et la richesse
+- [x] Dans l'absence de trouble de l'âme (ataraxie) et de douleur du corps, en limitant ses désirs
+- [ ] Dans la recherche de tous les plaisirs, sans limite ni mesure
+- [ ] Dans l'obéissance à la volonté des dieux, qui récompensent les justes
+- [ ] Dans la gloire et la richesse, qui libèrent de la crainte du manque
 
-> Épicure distingue les désirs naturels et nécessaires (manger, boire, s'abriter), naturels et non nécessaires (mets raffinés), et vains (richesse, gloire). Le plaisir est le principe du bonheur, mais un plaisir sobre et calculé. Notion : **le bonheur**.
+> Épicure distingue les désirs naturels et nécessaires (manger, boire, s'abriter), naturels et non nécessaires (mets raffinés), et vains (richesse, gloire). Le plaisir est le principe du bonheur, mais un plaisir sobre et calculé. Notion : **le bonheur**. Il s'agit de s'en tenir aux désirs naturels et nécessaires.
 
 ## kant-beau · single
 Comment Kant (*Critique de la faculté de juger*) définit-il le beau ?
 
-- [x] « Ce qui plaît universellement sans concept » : le jugement de goût prétend à l'accord de tous, sans pouvoir le démontrer
-- [ ] Ce qui imite fidèlement la nature
-- [ ] Ce qui est utile et agréable
+- [x] « Ce qui plaît universellement sans concept » : le jugement de goût prétend à l'accord de tous
+- [ ] Ce qui imite fidèlement la nature, selon des règles qu'on peut apprendre
+- [ ] Ce qui est à la fois utile et agréable, comme un bel outil
 - [ ] Ce que chacun trouve beau selon ses goûts, sans discussion possible
 
-> Le jugement « c'est beau » n'est ni une connaissance (pas de concept, pas de preuve), ni un simple agrément personnel (« j'aime ») : il réclame l'adhésion de tous. Le beau plaît aussi de façon désintéressée. Notion : **l'art**.
+> Le jugement « c'est beau » n'est ni une connaissance (pas de concept, pas de preuve), ni un simple agrément personnel (« j'aime ») : il réclame l'adhésion de tous. Le beau plaît aussi de façon désintéressée. Notion : **l'art**. Sans pouvoir le démontrer.
 
 ## platon-art · single
 Pourquoi Platon (*République*, livre X) se méfie-t-il de l'art du peintre ?
 
-- [x] Parce que le tableau n'imite que l'apparence d'un objet, lui-même copie de son Idée : il est éloigné de trois degrés de la vérité
+- [x] Le tableau n'imite que l'apparence d'un objet, lui-même copie de son Idée : il est loin du vrai
 - [ ] Parce que les peintres sont trop pauvres pour être de bons citoyens
-- [ ] Parce que la peinture coûte trop cher à la cité
-- [ ] Parce que l'art est inutile au bonheur
+- [ ] Parce que la peinture coûte trop cher à la cité, qui doit la financer
+- [ ] Parce que l'art est inutile au bonheur, qui ne dépend que de la vertu
 
-> Le lit du menuisier imite l'Idée du lit ; le lit peint imite le lit du menuisier, et seulement sous un angle. L'art d'imitation (mimèsis) produit des illusions et flatte la partie irrationnelle de l'âme. Aristote, à l'inverse, voit dans l'imitation une source de connaissance et de plaisir.
+> Le lit du menuisier imite l'Idée du lit ; le lit peint imite le lit du menuisier, et seulement sous un angle. L'art d'imitation (mimèsis) produit des illusions et flatte la partie irrationnelle de l'âme. Aristote, à l'inverse, voit dans l'imitation une source de connaissance et de plaisir. Il est éloigné de trois degrés de la vérité.
 
 ## langage-descartes · single
 Pour Descartes, qu'est-ce qui distingue le langage humain des cris ou des paroles d'un perroquet ?
 
-- [x] La capacité d'arranger des mots de façon variée pour répondre au sens de tout ce qui se dit : signe d'une pensée
-- [ ] La présence d'organes de la parole
-- [ ] Le fait d'exprimer des émotions
-- [ ] Le fait de pouvoir répéter des mots appris
+- [x] La capacité d'arranger des mots de façon variée pour répondre au sens de ce qui se dit
+- [ ] La présence d'organes de la parole, langue et larynx
+- [ ] Le fait d'exprimer des émotions, joie, peur ou colère
+- [ ] Le fait de pouvoir répéter des mots appris par cœur
 
-> Dans la cinquième partie du *Discours de la méthode*, Descartes note que la pie et le perroquet profèrent des paroles sans pouvoir témoigner qu'ils pensent ce qu'ils disent, alors que même les plus stupides des hommes savent composer un discours adapté. Notion : **le langage**.
+> Dans la cinquième partie du *Discours de la méthode*, Descartes note que la pie et le perroquet profèrent des paroles sans pouvoir témoigner qu'ils pensent ce qu'ils disent, alors que même les plus stupides des hommes savent composer un discours adapté. Notion : **le langage**. C'est le signe d'une pensée.
 
 ## temps-augustin · single
 Qui a écrit : « Qu'est-ce donc que le temps ? Si personne ne me le demande, je le sais ; si je veux l'expliquer à qui me le demande, je ne le sais plus » ?
@@ -79,12 +79,12 @@ Qui a écrit : « Qu'est-ce donc que le temps ? Si personne ne me le demande, je
 ## travail-hegel-marx · single
 Quelle idée Marx reprend-il de Hegel, tout en la critiquant, à propos du **travail** ?
 
-- [x] Le travail transforme la nature et forme l'être humain ; mais dans le salariat capitaliste, il devient aliéné : l'ouvrier ne se reconnaît plus dans ce qu'il produit
+- [x] Le travail forme l'être humain ; mais dans le salariat, il devient aliéné : l'ouvrier ne se reconnaît plus
 - [ ] Le travail est une malédiction divine, qu'il faut réduire au minimum
 - [ ] Le travail est l'activité des esclaves, indigne de l'homme libre
 - [ ] Le travail n'a de valeur que par le salaire qu'il rapporte
 
-> Chez Hegel (dialectique du maître et de l'esclave), l'esclave, en travaillant, se forme et prend conscience de lui-même. Marx (*Manuscrits de 1844*) montre que l'ouvrier dépossédé du produit et du sens de son travail s'y perd au lieu de s'y réaliser. La troisième réponse correspond à la vision antique (Aristote).
+> Chez Hegel (dialectique du maître et de l'esclave), l'esclave, en travaillant, se forme et prend conscience de lui-même. Marx (*Manuscrits de 1844*) montre que l'ouvrier dépossédé du produit et du sens de son travail s'y perd au lieu de s'y réaliser. La troisième réponse correspond à la vision antique (Aristote). En transformant la nature, l'homme se transforme ; l'ouvrier salarié ne se reconnaît plus dans ce qu'il produit.
 
 ## descartes-technique · single
 Quelle formule de Descartes (*Discours de la méthode*, VIe partie) résume l'ambition de la science moderne et de la **technique** ?

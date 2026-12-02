@@ -20,20 +20,20 @@ Quel événement déclenche la crise économique mondiale des années 1930 ?
 ## new-deal · single
 Qu'est-ce que le New Deal de Franklin D. Roosevelt, à partir de 1933 ?
 
-- [x] Une politique d'intervention de l'État fédéral dans l'économie : grands travaux, soutien aux prix agricoles, régulation bancaire, premières assurances sociales
-- [ ] Un traité de paix avec le Japon
+- [x] Une politique d'intervention de l'État fédéral : grands travaux, soutien aux prix, régulation bancaire
+- [ ] Un traité de paix avec le Japon, pour éviter une guerre dans le Pacifique
 - [ ] Un programme de réarmement massif destiné à préparer la guerre
 - [ ] Une réforme électorale qui donne le droit de vote aux femmes
 
-> Le New Deal rompt avec le libéralisme non interventionniste de son prédécesseur, Herbert Hoover. Le *Social Security Act* (1935) crée des pensions de retraite et une assurance chômage. Ses résultats économiques sont discutés, mais il a renforcé la démocratie américaine face à la crise.
+> Le New Deal rompt avec le libéralisme non interventionniste de son prédécesseur, Herbert Hoover. Le *Social Security Act* (1935) crée des pensions de retraite et une assurance chômage. Ses résultats économiques sont discutés, mais il a renforcé la démocratie américaine face à la crise. Il crée aussi les premières assurances sociales.
 
 ## hitler-1933 · single
 Comment Hitler arrive-t-il au pouvoir en Allemagne ?
 
-- [x] Il est nommé chancelier par le président Hindenburg le 30 janvier 1933, puis supprime en quelques mois les libertés et les autres partis
-- [ ] Par un coup d'État militaire réussi en 1923
+- [x] Il est nommé chancelier par Hindenburg le 30 janvier 1933, puis supprime les libertés et les partis
+- [ ] Par un coup d'État militaire réussi à Munich, en 1923
 - [ ] Il est élu président de la République au suffrage universel en 1932
-- [ ] Il est désigné par la Société des Nations
+- [ ] Il est désigné par la Société des Nations, après la crise de 1929
 
 > Arrivé légalement au pouvoir, à la tête du premier parti au Reichstag, Hitler établit la dictature : incendie du Reichstag (février 1933) et suspension des libertés, loi des pleins pouvoirs (mars), interdiction des partis (juillet). Le putsch de Munich (1923) avait échoué.
 
@@ -62,38 +62,38 @@ Quelles mesures sont adoptées en France sous le Front populaire, en 1936 ?
 ## guerre-aneantissement · single
 Pourquoi parle-t-on de « guerre d'anéantissement » à propos de la guerre menée par l'Allemagne nazie à l'Est, à partir de juin 1941 ?
 
-- [x] Parce qu'elle vise non seulement la victoire militaire, mais la destruction de peuples et d'adversaires idéologiques, et vise délibérément les civils
-- [ ] Parce que les deux armées ont été entièrement détruites
+- [x] Elle vise la destruction de peuples et d'adversaires idéologiques, et vise délibérément les civils
+- [ ] Parce que les deux armées ont été entièrement détruites à Stalingrad
 - [ ] Parce qu'on y a utilisé pour la première fois l'arme atomique
-- [ ] Parce qu'elle s'est terminée sans traité de paix
+- [ ] Parce qu'elle s'est terminée sans traité de paix entre les belligérants
 
-> L'invasion de l'URSS (opération Barbarossa, 22 juin 1941) s'accompagne des massacres de Juifs par les *Einsatzgruppen* (« Shoah par balles »), de la mort de millions de prisonniers de guerre soviétiques et de la politique de famine. La Seconde Guerre mondiale fait environ 60 millions de morts, majoritairement civils.
+> L'invasion de l'URSS (opération Barbarossa, 22 juin 1941) s'accompagne des massacres de Juifs par les *Einsatzgruppen* (« Shoah par balles »), de la mort de millions de prisonniers de guerre soviétiques et de la politique de famine. La Seconde Guerre mondiale fait environ 60 millions de morts, majoritairement civils. La victoire militaire n'est pas son seul but.
 
 ## shoah · single
 Que décide la conférence de Wannsee, réunie près de Berlin en janvier 1942 ?
 
-- [x] L'organisation et la coordination, par l'administration du Reich, de la « solution finale », l'extermination des Juifs d'Europe
-- [ ] L'invasion de l'URSS
-- [ ] L'armistice avec la France
-- [ ] La création des premiers camps de concentration
+- [x] La coordination, par l'administration du Reich, de la « solution finale », l'extermination des Juifs
+- [ ] L'invasion de l'URSS, préparée par l'état-major
+- [ ] L'armistice avec la France et le partage de son territoire
+- [ ] La création des premiers camps de concentration en Allemagne
 
 > Les massacres de masse avaient déjà commencé à l'Est depuis 1941. Wannsee coordonne la déportation de tous les Juifs d'Europe vers des centres de mise à mort (Auschwitz-Birkenau, Treblinka, Sobibor…). Environ six millions de Juifs sont assassinés. Les premiers camps de concentration, pour les opposants, datent de 1933 (Dachau).
 
 ## vichy · single
 Que vote l'Assemblée nationale, réunie à Vichy le 10 juillet 1940 ?
 
-- [x] Les pleins pouvoirs au maréchal Pétain pour promulguer une nouvelle Constitution ; la IIIe République disparaît de fait
-- [ ] L'entrée en guerre contre l'Allemagne
+- [x] Les pleins pouvoirs au maréchal Pétain pour une nouvelle Constitution : la IIIe République disparaît
+- [ ] La reprise de la guerre contre l'Allemagne, depuis l'Afrique du Nord
 - [ ] La création du Comité national de la Résistance
-- [ ] Le retour du général de Gaulle
+- [ ] Le rappel du général de Gaulle, depuis Londres
 
 > L'« État français » de Pétain met en place la « Révolution nationale » (Travail, Famille, Patrie), mène une politique de collaboration avec l'occupant et adopte de lui-même des lois antisémites (statut des Juifs d'octobre 1940). La police française organise la rafle du Vélodrome d'Hiver (juillet 1942). Le 18 juin 1940, de Gaulle avait appelé depuis Londres à poursuivre le combat.
 
 ## resistance · single
 Quel est le rôle du Conseil national de la Résistance (CNR), créé en 1943 par Jean Moulin ?
 
-- [x] Unifier les mouvements de résistance, partis et syndicats derrière de Gaulle, et préparer un programme de réformes pour la Libération
-- [ ] Négocier un armistice avec l'Allemagne
+- [x] Unifier mouvements, partis et syndicats derrière de Gaulle, et préparer les réformes de la Libération
+- [ ] Négocier un armistice avec l'Allemagne, à la place de Vichy
 - [ ] Diriger les combats du débarquement de Normandie
 - [ ] Juger les collaborateurs après la guerre
 

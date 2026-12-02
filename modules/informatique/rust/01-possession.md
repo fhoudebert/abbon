@@ -56,9 +56,9 @@ Combien de références mutables (`&mut`) vers une même valeur peuvent exister 
 Comment Rust représente-t-il l'absence éventuelle de valeur ?
 
 - [x] Par le type `Option<T>`, dont la variante `None` signifie « rien »
-- [ ] Par la valeur `null`
-- [ ] Par la valeur `nil`
-- [ ] Par la valeur `-1`
+- [ ] Par la valeur `null`, comme en Java
+- [ ] Par la valeur `nil`, comme en Go
+- [ ] Par la valeur `-1`, comme en C
 
 > Rust n'a pas de `null`. Une valeur qui peut manquer a le type `Option<T>` : `Some(valeur)` ou `None`. Le compilateur oblige à traiter les deux cas (par `match` ou `if let`) avant d'utiliser la valeur.
 
@@ -66,18 +66,18 @@ Comment Rust représente-t-il l'absence éventuelle de valeur ?
 Dans une fonction qui renvoie un `Result`, que fait l'opérateur `?` placé après un appel ?
 
 - [x] Si l'appel a échoué, il renvoie aussitôt l'erreur à l'appelant ; sinon il donne la valeur
-- [ ] Il fait paniquer le programme en cas d'erreur
-- [ ] Il ignore l'erreur et continue
-- [ ] Il transforme le `Result` en `Option`
+- [ ] Il fait paniquer le programme en cas d'erreur, comme `unwrap()`
+- [ ] Il ignore l'erreur et continue avec une valeur par défaut
+- [ ] Il transforme le `Result` en `Option`, en perdant l'erreur
 
 > `let texte = std::fs::read_to_string(chemin)?;` vaut la chaîne lue si tout va bien, et fait sortir de la fonction avec `Err(…)` sinon. C'est `unwrap()` qui panique en cas d'erreur.
 
 ## string-str · single
 Quelle est la différence entre `String` et `&str` ?
 
-- [x] `String` possède son texte, alloué sur le tas, et peut grandir ; `&str` est une vue empruntée sur un texte
-- [ ] `String` est en UTF-16, `&str` en UTF-8
-- [ ] `&str` peut être modifiée, pas `String`
+- [x] `String` possède son texte, alloué sur le tas, et peut grandir ; `&str` est une vue empruntée
+- [ ] `String` est en UTF-16, `&str` en UTF-8, comme en Java
+- [ ] `&str` peut être modifiée sur place, pas `String`
 - [ ] Aucune : `&str` est l'ancien nom de `String`
 
 > Les deux contiennent de l'UTF-8. Une `String` est propriétaire de ses données ; un `&str` désigne un texte qui appartient à quelqu'un d'autre, par exemple une `String` ou un littéral comme `"abc"`. Une fonction qui ne fait que lire un texte prend en général un `&str`.
@@ -115,8 +115,8 @@ fn main() {
 Hors blocs `unsafe`, que garantit le compilateur Rust ?
 
 - [x] Pas d'accès à une mémoire invalide ni d'accès concurrents non synchronisés à une donnée
-- [ ] Pas de fuite de mémoire
-- [ ] Pas de panique à l'exécution
-- [ ] Pas d'erreur de logique
+- [ ] Pas de fuite de mémoire, quel que soit le programme
+- [ ] Pas de panique à l'exécution, même en cas d'erreur
+- [ ] Pas d'erreur de logique, grâce au vérificateur d'emprunts
 
 > La possession et les emprunts excluent, à la compilation, l'usage d'une valeur libérée, la double libération et les accès concurrents non synchronisés (*data races*). Une fuite de mémoire reste possible (cycle de `Rc`, `std::mem::forget`), tout comme une panique (indice hors limites) ou un bug de logique.

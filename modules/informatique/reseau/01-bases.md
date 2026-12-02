@@ -10,9 +10,9 @@ tags: [réseau, tcp-ip]
 Dans le modèle TCP/IP, à quelle couche appartient le protocole IP ?
 
 - [x] La couche réseau (Internet), qui achemine les paquets de proche en proche
-- [ ] La couche application
-- [ ] La couche transport
-- [ ] La couche physique
+- [ ] La couche application, avec HTTP et le DNS
+- [ ] La couche transport, avec TCP et UDP
+- [ ] La couche physique, celle des câbles et des ondes
 
 > IP adresse et achemine les paquets entre réseaux. Au-dessus, la couche transport (TCP, UDP) gère la communication entre deux programmes ; au-dessus encore, la couche application (HTTP, DNS…). En dessous, l'accès au réseau (Ethernet, Wi-Fi).
 
@@ -20,9 +20,9 @@ Dans le modèle TCP/IP, à quelle couche appartient le protocole IP ?
 Qu'apporte TCP par rapport à UDP ?
 
 - [x] Une connexion fiable : les données arrivent toutes, dans l'ordre, ou l'erreur est signalée
-- [ ] Une plus grande vitesse, sans aucun contrôle
-- [ ] Le chiffrement des données
-- [ ] L'adressage des machines
+- [ ] Une plus grande vitesse, sans aucun contrôle des pertes
+- [ ] Le chiffrement des données échangées
+- [ ] L'adressage des machines sur le réseau
 
 > TCP numérote, accuse réception et retransmet ce qui se perd. UDP envoie sans garantie, mais avec moins de délai : on le préfère pour la voix, la vidéo en direct ou le DNS. Ni l'un ni l'autre ne chiffre.
 
@@ -83,10 +83,10 @@ Quel est le numéro de port habituel d'un serveur HTTPS ?
 ## https · single
 Que garantit le cadenas HTTPS dans la barre d'adresse ?
 
-- [x] Les échanges sont chiffrés et le serveur a prouvé qu'il détient le nom de domaine affiché
-- [ ] Le site est honnête et sans danger
-- [ ] Le site appartient à une entreprise connue
-- [ ] L'ordinateur est protégé contre les virus
+- [x] Les échanges sont chiffrés, et le serveur a prouvé qu'il détient le nom de domaine affiché
+- [ ] Le site est honnête et sans danger, vérifié par une autorité
+- [ ] Le site appartient à une entreprise connue, enregistrée
+- [ ] L'ordinateur est protégé contre les virus pendant la visite
 
 > HTTPS protège le trajet (confidentialité et intégrité) et authentifie le nom de domaine. Un site d'hameçonnage peut parfaitement avoir un certificat valide pour son propre nom : le cadenas ne dit rien de ses intentions.
 
@@ -94,8 +94,8 @@ Que garantit le cadenas HTTPS dans la barre d'adresse ?
 Pourquoi a-t-on créé IPv6 ?
 
 - [x] Parce que les quelque 4,3 milliards d'adresses d'IPv4 ne suffisent plus
-- [ ] Parce qu'IPv4 ne fonctionne pas en Wi-Fi
-- [ ] Pour chiffrer toutes les communications
-- [ ] Pour remplacer le DNS
+- [ ] Parce qu'IPv4 ne fonctionne pas en Wi-Fi ni en 4G
+- [ ] Pour chiffrer toutes les communications par défaut
+- [ ] Pour remplacer le DNS par des adresses lisibles
 
 > IPv4 n'offre que $2^{32}$ adresses, épuisées depuis les années 2010 ; on a prolongé sa vie en partageant une adresse publique entre plusieurs machines (NAT). IPv6, sur 128 bits, en offre $2^{128}$ : chaque appareil peut avoir la sienne.

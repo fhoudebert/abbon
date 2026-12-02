@@ -11,8 +11,8 @@ tags: [html, css]
 
 - [x] À faire afficher la page en mode standard (HTML5) plutôt qu'en mode de compatibilité
 - [ ] À charger la bibliothèque HTML5 depuis Internet
-- [ ] À indiquer l'encodage des caractères
-- [ ] Elle est facultative et n'a aucun effet
+- [ ] À indiquer l'encodage des caractères, comme UTF-8
+- [ ] Elle est facultative et n'a aucun effet sur l'affichage
 
 > Sans doctype, les navigateurs passent en mode « quirks », qui imite les bogues des navigateurs des années 1990 (calcul des boîtes différent, par exemple). `<!DOCTYPE html>` est la forme courte de HTML5 ; l'encodage se déclare à part, avec `<meta charset="utf-8">`.
 
@@ -60,10 +60,10 @@ Un article de blog, qui a du sens lu seul (on pourrait le publier ailleurs), doi
 ## titres · single
 Quelle structure de titres est correcte pour une page accessible ?
 
-- [x] Un `<h1>` pour le titre principal, puis des `<h2>`, et des `<h3>` à l'intérieur des `<h2>`, sans sauter de niveau
-- [ ] Des `<h4>` partout, parce qu'ils sont plus petits
-- [ ] Un `<h1>` par paragraphe, pour mettre en valeur
-- [ ] L'ordre des titres n'a pas d'importance
+- [x] Un `<h1>` pour le titre principal, puis des `<h2>`, et des `<h3>` dedans, sans sauter de niveau
+- [ ] Des `<h4>` partout, parce qu'ils sont plus petits et plus discrets
+- [ ] Un `<h1>` par paragraphe, pour mettre en valeur chaque idée
+- [ ] L'ordre des titres n'a pas d'importance, seul leur style compte
 
 > Les lecteurs d'écran proposent de naviguer de titre en titre : la hiérarchie sert de table des matières. La taille d'affichage se règle en CSS, elle ne doit pas guider le choix du niveau.
 
@@ -74,10 +74,10 @@ Que fait ce champ, sans aucune ligne de JavaScript ?
 <input type="email" name="courriel" required>
 ```
 
-- [x] Le navigateur refuse d'envoyer le formulaire si le champ est vide ou ne ressemble pas à une adresse électronique
+- [x] Le navigateur refuse d'envoyer le formulaire si le champ est vide ou n'a pas la forme d'une adresse
 - [ ] Il envoie un courriel de vérification à l'adresse saisie
-- [ ] Rien : la validation exige JavaScript
-- [ ] Il chiffre l'adresse avant l'envoi
+- [ ] Rien : toute validation de formulaire exige JavaScript
+- [ ] Il chiffre l'adresse saisie avant de l'envoyer au serveur
 
 > HTML5 valide de lui-même `required`, les types (`email`, `url`, `number`), `min`, `max`, `minlength` et `pattern`, et affiche un message. Sur téléphone, `type="email"` fait aussi apparaître un clavier avec « @ ». Le serveur doit **toujours** revérifier : la validation du navigateur se contourne facilement.
 
@@ -166,9 +166,9 @@ Pourquoi ne faut-il pas écrire `*:focus { outline: none; }` sans rien prévoir 
 ## sticky · single
 Que fait `position: sticky; top: 0;` sur un en-tête de tableau ?
 
-- [x] L'en-tête défile normalement, puis reste collé en haut de son conteneur quand on fait défiler le contenu
+- [x] L'en-tête défile normalement, puis reste collé en haut de son conteneur
 - [ ] L'en-tête est retiré du flux et fixé au coin de la fenêtre, comme `fixed`
-- [ ] L'en-tête ne peut plus bouger du tout
-- [ ] Rien sans JavaScript
+- [ ] L'en-tête ne peut plus bouger du tout, même avec la page
+- [ ] Rien sans un script qui suit le défilement
 
 > `sticky` se comporte comme `relative`, jusqu'à ce que le seuil (`top: 0`) soit atteint ; il se comporte alors comme `fixed`, dans les limites de son conteneur. Autrefois, il fallait du JavaScript pour cela.
