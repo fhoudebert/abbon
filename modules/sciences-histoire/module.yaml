@@ -1,11 +1,12 @@
 # Module « Histoire des sciences : grandes découvertes et inventions » — culture générale. Savants et ingénieurs,
 # de l'Antiquité aux IA génératives, à travers des anecdotes. Périmètre proposé par l'auteur (liste de découvertes et
 # d'inventions, question sur la naissance du système solaire moderne), élargi. Légendes signalées comme telles.
+# 0.2.0 : compléments de l'auteur (Newton alchimiste, transformateurs, Diesel dans la marine, pilotage des Wright).
 # Évite de reprendre les questions déjà posées ailleurs (Mendeleïev : Culture générale ; date de la pénicilline :
 # Histoire). Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.sciences-histoire
-version: 0.1.0
+version: 0.2.0
 date: 2026-12-02
 title:
   fr: "Histoire des sciences : grandes découvertes et inventions"

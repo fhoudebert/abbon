@@ -24,7 +24,17 @@ Combien de temps dure le premier vol motorisé et contrôlé d'Orville Wright, l
 - [ ] Une heure
 - [ ] Une journée entière
 
-> Les frères Wright, fabricants de bicyclettes, avaient étudié le vol des oiseaux et construit leur propre soufflerie pour tester différentes formes d'ailes. Le 17 décembre 1903, à Kitty Hawk, en Caroline du Nord, ils réalisent les premiers vols motorisés, contrôlés et soutenus d'un appareil plus lourd que l'air. Le quatrième vol, piloté par Wilbur, tient 59 secondes et parcourt 260 mètres. Leur grande innovation ne réside pas seulement dans le moteur, mais surtout dans la maîtrise du pilotage grâce à un système de contrôle des trois axes de l'appareil. En 1908, ils réalisent des démonstrations publiques qui contribuent à convaincre le monde entier du potentiel de l'aviation. En 1909 Louis Blériot traverse la Manche en avion. Rapidement l'avion passe du statut d'exploit sportif à celui de moyen de transport et d'engin militaire, profondément transformé par la Première Guerre mondiale. 
+> Les frères Wright, fabricants de bicyclettes, avaient étudié le vol des oiseaux et construit leur propre soufflerie pour tester des formes d'ailes. Ce 17 décembre 1903, à Kitty Hawk, en Caroline du Nord, ils font les premiers vols motorisés et contrôlés d'un appareil plus lourd que l'air. Le quatrième, piloté par Wilbur, tient 59 secondes sur 260 m.
+
+## wright-controle · single
+Quelle fut la grande innovation des frères Wright, au-delà du moteur ?
+
+- [x] Le pilotage sur les trois axes : monter et descendre, virer, et incliner l'appareil en tordant le bout des ailes, comme un oiseau
+- [ ] Le train d'atterrissage à roues
+- [ ] La cabine fermée et chauffée
+- [ ] L'hélice à réaction
+
+> D'autres pionniers faisaient voler des machines, mais sans pouvoir les diriger. En 1908, Wilbur Wright fait au Mans des démonstrations qui stupéfient l'Europe. En 1909, Louis Blériot traverse la Manche. En quelques années, l'avion passe de l'exploit sportif au moyen de transport et à l'arme de guerre, profondément transformé par la Première Guerre mondiale.
 
 ## fermi · single
 Où fonctionne, le 2 décembre 1942, la première réaction nucléaire en chaîne contrôlée, dirigée par Enrico Fermi ?
@@ -61,8 +71,8 @@ Quel rôle a joué la « photo 51 », un cliché de diffraction aux rayons X pri
 
 - [x] Montrée à James Watson sans l'accord de Franklin, elle lui révèle la forme en hélice de l'ADN, qui permet à Watson et Crick de proposer leur modèle en 1953
 - [ ] Elle prouve l'existence des virus
-- [ ] C'est la première photo d'un atome, ce qui a permis à Rutherford  de proposer le modèle atomique à Niels Bohr en 1953
-- [ ] Elle montre le noyau d'une cellule ouvrant la voie à la physique des particules élémentaires
+- [ ] C'est la première image d'un atome, qui confirme le modèle de Bohr
+- [ ] Elle montre pour la première fois la structure d'une protéine, l'hémoglobine
 
 > Franklin meurt d'un cancer en 1958, à 37 ans. En 1962, le prix Nobel récompense Watson, Crick et Maurice Wilkins ; il n'est pas attribué à titre posthume. Son rôle, longtemps minimisé, est aujourd'hui reconnu : ses données et ses analyses étaient essentielles.
 

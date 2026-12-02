@@ -61,10 +61,10 @@ Quel est le sort des lois de l'hérédité, publiées en 1865 par le moine Grego
 
 - [x] Elles passent presque inaperçues de son vivant, et ne sont redécouvertes qu'en 1900 par trois botanistes, seize ans après sa mort
 - [ ] Elles lui valent un prix Nobel
-- [ ] Elles sont publiées, puis oubliées pendant plusieurs décennies, faute d'avoir été comprises par la communauté scientifique
+- [ ] Darwin les lit et les réfute publiquement
 - [ ] Elles sont aussitôt enseignées dans toute l'Europe
 
-> Mendel avait compté des milliers de pois lisses ou ridés, jaunes ou verts, et trouvé des proportions constantes, comme 3 pour 1. Devenu abbé de son monastère, il eut peu de temps pour la science. Il est aujourd'hui considéré comme le père de la génétique.
+> Mendel avait compté des milliers de pois lisses ou ridés, jaunes ou verts, et trouvé des proportions constantes, comme 3 pour 1. Ses calculs déroutent les naturalistes de son temps, peu habitués aux statistiques ; Darwin, qui cherchait justement à expliquer l'hérédité, ne les a jamais lus. Devenu abbé de son monastère, Mendel eut peu de temps pour la science. Il est aujourd'hui considéré comme le père de la génétique.
 
 ## pasteur-meister · single
 Le 6 juillet 1885, Louis Pasteur tente pour la première fois son vaccin contre la rage sur un être humain. Qui est-ce ?
@@ -84,7 +84,17 @@ Qu'appelle-t-on la « guerre des courants », à la fin du XIXe siècle aux Éta
 - [ ] Une rivalité entre deux fabricants de piles
 - [ ] Un conflit sur les droits d'eau des rivières
 
-> Edison mène une campagne pour montrer les dangers du courant alternatif, allant jusqu'à faire électrocuter des animaux en public. Pourtant, l'alternatif l'emporte : il éclaire l'Exposition universelle de Chicago en 1893, et la centrale des chutes du Niagara, mise en service en 1895, alimente notamment la ville de Buffalo. Contrairement au courant continu, qui nécessite des câbles de forte section pour transporter l'électricité sur de longues distances sans pertes excessives, le courant alternatif permet d'élever la tension grâce aux transformateurs et donc de réduire les pertes et la quantité de cuivre nécessaire. Le moteur à induction de Tesla équipe encore aujourd'hui de nombreuses machines.
+> Edison mène une campagne pour montrer les dangers de l'alternatif, allant jusqu'à faire électrocuter des animaux en public. L'alternatif l'emporte pourtant : il éclaire l'Exposition universelle de Chicago en 1893, et la centrale des chutes du Niagara, mise en service en 1895, alimente notamment la ville de Buffalo. Le moteur à induction de Tesla équipe encore aujourd'hui de nombreuses machines.
+
+## transformateur · single
+Pourquoi le courant alternatif a-t-il gagné la guerre des courants pour transporter l'électricité au loin ?
+
+- [x] Les transformateurs permettent d'élever sa tension pour le transport, ce qui réduit les pertes et la quantité de cuivre nécessaire, puis de l'abaisser près des utilisateurs
+- [ ] Il est moins dangereux que le continu
+- [ ] Il ne produit aucune perte dans les câbles
+- [ ] Il peut être stocké dans des piles
+
+> À puissance égale, une tension plus haute demande moins d'intensité, donc moins d'échauffement des câbles. En courant continu, il aurait fallu des câbles très gros, ou une centrale tous les quelques kilomètres. Nos lignes à très haute tension transportent l'électricité à 400 000 volts ; le courant continu revient aujourd'hui pour certaines liaisons sous-marines, grâce à l'électronique de puissance.
 
 ## diesel · single
 À l'Exposition universelle de Paris, en 1900, avec quel carburant présente-t-on un moteur Diesel ?
@@ -94,7 +104,17 @@ Qu'appelle-t-on la « guerre des courants », à la fin du XIXe siècle aux Éta
 - [ ] De l'hydrogène
 - [ ] De l'alcool de betterave
 
-> Son moteur, sans bougie d'allumage, fonctionne par auto-inflammation : l'air est fortement comprimé dans le cylindre, ce qui élève sa température et permet d'enflammer le carburant injecté. Cette invention révolutionne les transports et l'industrie. Plus économique en carburant et particulièrement robuste, le moteur Diesel équipe progressivement les navires, permettant notamment le développement de la propulsion des grands bâtiments de commerce et des navires militaires. Il transforme également les applications militaires terrestres, avec son adoption dans les chars et les véhicules de transport de troupes. Diesel disparaît mystérieusement en 1913, tombé d'un paquebot qui traversait la Manche ; son corps est retrouvé en mer quelques jours plus tard. Les circonstances de sa mort — accident, suicide ou crime — restent discutées.
+> Son moteur, sans bougie d'allumage, fonctionne par auto-inflammation : l'air, fortement comprimé dans le cylindre, s'échauffe assez pour enflammer le carburant injecté. Diesel disparaît mystérieusement en 1913, tombé d'un paquebot qui traversait la Manche ; son corps est retrouvé en mer quelques jours plus tard. Les circonstances de sa mort, accident, suicide ou crime, restent discutées.
+
+## diesel-navires · single
+Où le moteur Diesel, économe et robuste, s'impose-t-il d'abord, au début du XXe siècle ?
+
+- [x] Dans la marine : en 1912, le *Selandia*, cargo danois, est l'un des premiers grands navires de haute mer propulsés par des moteurs Diesel
+- [ ] Dans les avions de ligne
+- [ ] Dans les voitures de course
+- [ ] Dans les motos
+
+> Il consomme bien moins que la vapeur et ne demande pas de chauffeurs pour charger le charbon. Sous-marins, navires de commerce et de guerre l'adoptent, puis les locomotives, les camions et les tracteurs. Pendant la Seconde Guerre mondiale, des chars, comme le T-34 soviétique, et des véhicules de transport de troupes en sont équipés. La voiture particulière diesel ne se répand qu'après les années 1970.
 
 ## rontgen · single
 Quelle est la première radiographie célèbre, prise en décembre 1895 par Wilhelm Röntgen, découvreur des rayons X ?

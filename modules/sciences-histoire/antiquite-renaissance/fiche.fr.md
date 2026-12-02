@@ -13,4 +13,4 @@
 | 1609-1619 | Kepler | orbites elliptiques ; défend sa mère accusée de sorcellerie |
 | 1628 | Harvey | circulation du sang |
 | 1676 | Leeuwenhoek | premiers micro-organismes observés |
-| 1687 | Newton | *Principia* (payés par Halley) ; gravitation universelle |
+| 1687 | Newton | *Principia* (payés par Halley) ; gravitation universelle ; alchimiste en secret, « le dernier des magiciens » (Keynes) |
