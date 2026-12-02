@@ -30,10 +30,10 @@ De quoi est fait le bronze, qui a donné son nom à l'âge du bronze ?
 ## or-premier · single
 Pourquoi l'or et le cuivre ont-ils été parmi les tout premiers métaux utilisés, dès la préhistoire ?
 
-- [x] On les trouve parfois à l'état pur dans la nature, en pépites, sans avoir besoin de les extraire d'un minerai
-- [ ] Ils fondent à température ambiante
-- [ ] Ils sont les métaux les plus durs
-- [ ] Ils sont attirés par les aimants
+- [x] On les trouve parfois à l'état pur dans la nature, en pépites, sans minerai à traiter
+- [ ] Ils fondent à température ambiante, et se moulent sans feu
+- [ ] Ce sont les métaux les plus durs, parfaits pour les outils
+- [ ] Ils sont attirés par les aimants, ce qui facilite leur récolte
 
 > On les appelle des métaux « natifs ». Le fer, lui, doit être extrait de son minerai à haute température, ce qu'on ne maîtrise qu'à partir de 1200 avant notre ère environ au Proche-Orient, plus tard en Gaule : c'est l'âge du fer. Avant, le seul fer connu venait des météorites.
 
@@ -48,9 +48,9 @@ Les symboles chimiques viennent souvent du nom latin. Complétez.
 Isolé au XIXe siècle, l'aluminium était alors si difficile à produire que…
 
 - [x] Napoléon III réservait des couverts en aluminium à ses invités de marque, plus précieux que l'or
-- [ ] Il servait de monnaie dans tout l'Empire
-- [ ] Il était interdit aux particuliers
-- [ ] On n'en avait produit qu'un seul gramme
+- [ ] Il servait de monnaie dans tout l'Empire, à la place de l'or
+- [ ] Il était interdit aux particuliers, réservé à l'armée
+- [ ] On n'en avait produit qu'un seul gramme, exposé au Louvre
 
 > Il fut longtemps plus cher que l'or. Le procédé d'électrolyse inventé en 1886 (Hall et Héroult) a fait chuter son prix : c'est aujourd'hui le métal le plus utilisé après le fer.
 

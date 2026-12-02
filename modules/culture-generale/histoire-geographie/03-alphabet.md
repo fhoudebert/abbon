@@ -10,29 +10,29 @@ tags: [culture générale, écriture, alphabet, histoire]
 Où a-t-on trouvé, au début du 20e siècle, les plus anciennes inscriptions alphabétiques connues à l'époque, gravées par des ouvriers sémites ?
 
 - [x] Dans le Sinaï, à Serabit el-Khadim, près de mines de turquoise exploitées par les Égyptiens
-- [ ] À Rome, dans les fondations du Capitole
-- [ ] En Mésopotamie, sur des tablettes d'argile cunéiformes
-- [ ] En Crète, dans le palais de Cnossos
+- [ ] À Rome, dans les fondations du Capitole, sur des tablettes de bronze
+- [ ] En Mésopotamie, sur des tablettes d'argile cunéiformes, près d'Ur
+- [ ] En Crète, dans le palais de Cnossos, sur des vases peints
 
 > Flinders Petrie les découvre en 1905, autour d'un temple de la déesse Hathor. Alan Gardiner propose en 1916 de lire le mot *b'lt*, Baalat, « la Dame », nom sémite d'Hathor. D'autres inscriptions, trouvées dans les années 1990 à Wadi el-Hol, en Égypte, remonteraient au 19e ou au 18e siècle avant notre ère.
 
 ## acrophonie · single
 Comment fonctionne ce premier alphabet, qui emprunte des dessins aux hiéroglyphes égyptiens ?
 
-- [x] Chaque dessin représente un objet, et vaut le premier son de son nom dans la langue des scribes, une langue sémitique : la maison, *bet*, vaut « b »
-- [ ] Chaque dessin garde le sens qu'il avait en égyptien
+- [x] Chaque dessin représente un objet, et vaut le premier son de son nom : la maison, *bet*, vaut « b »
+- [ ] Chaque dessin garde le sens qu'il avait en égyptien, comme un idéogramme
 - [ ] Chaque dessin vaut une syllabe complète, comme en japonais
-- [ ] Les signes ont été inventés sans aucun modèle
+- [ ] Les signes ont été inventés sans aucun modèle, par des scribes de Byblos
 
-> C'est le principe de l'**acrophonie**. Les scribes n'ont pas repris les sons égyptiens : le signe égyptien de l'eau, qui se lisait *n*, devient « m » parce que l'eau se dit *mem*. Il suffit alors d'une vingtaine de signes, au lieu de plusieurs centaines de hiéroglyphes.
+> C'est le principe de l'**acrophonie**. Les scribes n'ont pas repris les sons égyptiens : le signe égyptien de l'eau, qui se lisait *n*, devient « m » parce que l'eau se dit *mem*. Il suffit alors d'une vingtaine de signes, au lieu de plusieurs centaines de hiéroglyphes. Ces noms sont ceux d'une langue sémitique, celle des scribes.
 
 ## lettre-a · single
 De quel dessin vient la lettre A ?
 
 - [x] D'une tête de bœuf, *aleph*, dont les deux cornes se retrouvent, renversées, dans les jambes du A
-- [ ] D'une pyramide
-- [ ] D'un compas d'architecte
-- [ ] D'une tente de nomade
+- [ ] D'une pyramide, dont la pointe se retrouve en haut du A
+- [ ] D'un compas d'architecte, ouvert sur ses deux branches
+- [ ] D'une tente de nomade, avec son mât central et ses pans
 
 > Le dessin a pivoté au fil des siècles : la tête de bœuf s'est couchée chez les Phéniciens, puis s'est retournée chez les Grecs. *Aleph* valait une consonne, un coup de glotte ; les Grecs en ont fait la voyelle alpha.
 
@@ -47,22 +47,22 @@ Quel objet chaque lettre dessinait-elle à l'origine ?
 ## abjad · single
 Les Phéniciens, grands marchands de la Méditerranée, ont diffusé cet alphabet vers 1000 avant notre ère. Que lui manquait-il ?
 
-- [x] Les voyelles : il ne notait que les consonnes, comme l'écriture de l'hébreu ou de l'arabe aujourd'hui, le plus souvent
-- [ ] Les consonnes : il ne notait que les voyelles
-- [ ] Le sens de l'écriture : on pouvait écrire dans n'importe quel sens
-- [ ] Les chiffres : il était impossible d'écrire des nombres
+- [x] Les voyelles : il ne notait que les consonnes, comme souvent l'hébreu ou l'arabe aujourd'hui
+- [ ] Les consonnes : il ne notait que les voyelles, comme certaines écritures de l'Inde
+- [ ] Le sens de l'écriture : on pouvait écrire de gauche à droite ou l'inverse
+- [ ] Les chiffres : il était impossible d'écrire des nombres avec ses lettres
 
 > Un alphabet de consonnes s'appelle un **abjad**, mot formé sur ses premières lettres, comme « alphabet » l'est sur *alpha* et *bêta*. Le lecteur rétablit les voyelles grâce au contexte. Les Phéniciens écrivaient de droite à gauche, comme les Hébreux et les Arabes aujourd'hui.
 
 ## voyelles-grecques · single
 Comment les Grecs, au 8e siècle avant notre ère, ont-ils noté les voyelles ?
 
-- [x] En réutilisant des lettres phéniciennes qui notaient des consonnes absentes du grec : *aleph* devient alpha, *ayin* devient omicron
-- [ ] En inventant de nouveaux signes, empruntés aux hiéroglyphes
-- [ ] En ajoutant des points sous les consonnes
-- [ ] En écrivant les voyelles en rouge
+- [x] En réutilisant des lettres phéniciennes notant des consonnes absentes du grec : *aleph* devient alpha
+- [ ] En inventant de nouveaux signes, empruntés aux hiéroglyphes égyptiens
+- [ ] En ajoutant des points sous les consonnes, comme l'hébreu plus tard
+- [ ] En écrivant les voyelles en rouge, et les consonnes en noir
 
-> C'est le premier alphabet notant régulièrement consonnes et voyelles. Les Grecs ont d'abord écrit dans les deux sens, en changeant de direction à chaque ligne comme un bœuf qui laboure (*boustrophédon*), avant de fixer l'écriture de gauche à droite.
+> C'est le premier alphabet notant régulièrement consonnes et voyelles. Les Grecs ont d'abord écrit dans les deux sens, en changeant de direction à chaque ligne comme un bœuf qui laboure (*boustrophédon*), avant de fixer l'écriture de gauche à droite. *Ayin* devient de même omicron.
 
 ## mot-alphabet · single
 D'où vient le mot « alphabet » ?
@@ -77,22 +77,22 @@ D'où vient le mot « alphabet » ?
 ## romains · single
 Par quel chemin l'alphabet grec est-il parvenu aux Romains ?
 
-- [x] Par les colonies grecques d'Italie du Sud, puis les Étrusques, voisins de Rome, qui l'ont adapté à leur langue
-- [ ] Directement d'Égypte, par Cléopâtre
-- [ ] Par les Gaulois, qui l'avaient inventé
+- [x] Par les colonies grecques d'Italie du Sud, puis les Étrusques, qui l'ont adapté à leur langue
+- [ ] Directement d'Égypte, par Cléopâtre, qui l'apprit à César
+- [ ] Par les Gaulois, qui l'avaient inventé et l'enseignaient dans leurs écoles
 - [ ] Par les Phéniciens de Carthage, après les guerres puniques
 
-> Les Grecs d'Eubée ont fondé des colonies, comme Cumes près de Naples, au 8e siècle avant notre ère. L'alphabet grec de l'Ouest, transmis par les Étrusques, explique certaines formes latines : le gamma grec y est devenu C.
+> Les Grecs d'Eubée ont fondé des colonies, comme Cumes près de Naples, au 8e siècle avant notre ère. L'alphabet grec de l'Ouest, transmis par les Étrusques, explique certaines formes latines : le gamma grec y est devenu C. Les Étrusques étaient voisins de Rome.
 
 ## lettre-g · single
 Pourquoi le G ressemble-t-il à un C ?
 
-- [x] Les Romains notaient d'abord les sons « k » et « g » avec la même lettre C ; ils ont créé le G en ajoutant un trait au C, vers le 3e siècle avant notre ère
-- [ ] Le G est un C à l'envers
-- [ ] Les deux lettres viennent du dessin d'un chameau, l'un de face, l'autre de profil
-- [ ] C'est une coïncidence
+- [x] Les Romains notaient « k » et « g » par le même C ; ils ont créé le G en ajoutant un trait au C
+- [ ] Le G est un C retourné, pour distinguer deux sons proches
+- [ ] Les deux lettres viennent du dessin d'un chameau, de face et de profil
+- [ ] C'est une coïncidence : elles viennent de deux alphabets différents
 
-> Le C lui-même vient du gamma grec, qui notait « g » : d'où l'abréviation C. pour le prénom Gaius. Le nouveau G a pris dans l'alphabet la septième place, laissée libre par le Z, alors inutile en latin. Le Z est revenu plus tard, à la fin de l'alphabet, avec le Y, pour écrire les mots grecs.
+> Le C lui-même vient du gamma grec, qui notait « g » : d'où l'abréviation C. pour le prénom Gaius. Le nouveau G a pris dans l'alphabet la septième place, laissée libre par le Z, alors inutile en latin. Le Z est revenu plus tard, à la fin de l'alphabet, avec le Y, pour écrire les mots grecs. C'était vers le IIIe siècle avant notre ère.
 
 ## lettres-recentes · multiple
 Lesquelles de ces lettres n'existaient pas comme lettres distinctes dans l'alphabet latin des Romains ?
