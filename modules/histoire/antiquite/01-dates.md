@@ -16,7 +16,7 @@ Complétez ce texte sur la domestication des animaux.
 = Le chat s'approche des premiers villages du {Proche-Orient ~Égypte ~Japon}, attiré par les souris des greniers : à Chypre, une tombe d'environ 7500 av. J.-C. associe déjà un chat à un humain.
 = La poule descend d'un oiseau sauvage d'{Asie du Sud-Est ~Afrique de l'Ouest ~Europe}, le coq doré, domestiqué vers 1500 av. J.-C. ; le canard domestique descend du colvert, domestiqué en {Chine ~Égypte ~Amérique du Nord}.
 
-> Le chien est domestiqué bien avant l'agriculture, il y a au moins 15 000 ans. Moutons, chèvres, porcs (et bovins) suivent au Néolithique, entre 8500 et 8000 av. J.-C., dans le Croissant fertile. Le chat se domestique en partie lui-même au Proche-Orient, bien avant l'Égypte des pharaons, qui l'a ensuite vénéré. La poule est plus tardive qu'on ne le croyait : des études de 2022 placent sa domestication vers 1500 av. J.-C., en Asie du Sud-Est, liée aux rizières et au millet. Le canard de Barbarie, lui, a été domestiqué en Amérique du Sud.
+> Moutons, chèvres, porcs (et bovins) sont domestiqués au Néolithique, entre 8500 et 8000 av. J.-C., dans le Croissant fertile. Le chat se domestique en partie lui-même au Proche-Orient, bien avant l'Égypte des pharaons. La poule est plus tardive qu'on ne le croyait : des études de 2022 la placent vers 1500 av. J.-C., en Asie du Sud-Est, liée aux rizières et au millet. Le canard de Barbarie a été domestiqué en Amérique du Sud.
 
 ## bronze-1177 · single
 Vers 1177 av. J.-C., quel événement bouleverse le monde méditerranéen à la fin de l'âge du Bronze ?
@@ -32,9 +32,9 @@ Vers 1177 av. J.-C., quel événement bouleverse le monde méditerranéen à la 
 Après la bataille de Qadesh (vers 1274 av. J.-C.), l'Égypte de Ramsès II et l'empire hittite signent vers 1259 av. J.-C. un document exceptionnel. Lequel ?
 
 - [x] Le plus ancien traité de paix dont on connaît le texte, conservé en égyptien et en akkadien
-- [ ] La première carte du monde
-- [ ] Le premier code de lois écrit
-- [ ] La première monnaie commune
+- [ ] La première carte du monde connu, gravée sur une tablette d'argile
+- [ ] Le premier code de lois écrit, affiché dans les deux capitales
+- [ ] La première monnaie commune aux deux empires, en argent pesé
 
 > Le traité égypto-hittite, gravé à Karnak en hiéroglyphes et retrouvé à Hattusa sur tablettes d'argile en akkadien, prévoit la paix, une alliance et l'extradition des fugitifs. Une copie est exposée au siège de l'ONU. Le célèbre code de lois d'Hammourabi, plus ancien, date d'environ 1750 av. J.-C.
 

@@ -21,3 +21,5 @@
 La Hire (cœur), Ogier (pique), Lancelot (trèfle), Hector (carreau).
 
 Les questions sur la monnaie (premier papier-monnaie de 1024, Banque de France) sont dans le module « Histoire de la monnaie ».
+
+- **Bayezid et Tamerlan** (Ankara, 1402) : la cage de fer et le sultan servant de marchepied relèvent de la légende (Ibn Arabshah, chroniques ottomanes) ; d'autres sources n'en parlent pas.

@@ -39,10 +39,10 @@ En quelle année s'achève le premier tour du monde, avec le retour de l'expédi
 ## annee-sans-ete · single
 Qu'est-ce qui a valu à 1816 le surnom d'« année sans été » ?
 
-- [ ] Le début d'une guerre mondiale
+- [ ] Le début d'une guerre mondiale, qui empêche les paysans de moissonner
 - [x] Des températures anormalement basses et de mauvaises récoltes, liées à l'éruption du volcan Tambora en 1815
-- [ ] Une épidémie mondiale de choléra
-- [ ] Une grande famine limitée à la France
+- [ ] Une épidémie mondiale de choléra, venue d'Inde par les routes du commerce
+- [ ] Une grande famine limitée à la France, causée par la sécheresse de l'été
 
 > L'éruption du Tambora, en Indonésie (avril 1815), la plus puissante de l'histoire récente, envoie dans l'atmosphère un voile de particules : neige en juin en Nouvelle-Angleterre, récoltes perdues, famines en Europe. Bloqués par le mauvais temps au bord du lac Léman, Mary Shelley commence *Frankenstein* et John Polidori *Le Vampire*.
 

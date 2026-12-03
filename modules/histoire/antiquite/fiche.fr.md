@@ -24,3 +24,11 @@
 | 330 | Inauguration de Constantinople |
 | 410 | Sac de Rome par les Wisigoths d'Alaric |
 | 476 | Fin de l'Empire romain d'Occident |
+
+## Anecdotes
+
+- **Murs cyclopéens** (Mycènes, Tirynthe, XIIIe s. av. J.-C.) : des blocs si gros qu'on les attribuait aux Cyclopes.
+- Le **Sphinx** (vers 2500 av. J.-C.) était déjà antique pour Thoutmôsis IV (stèle du Rêve, vers 1400 av. J.-C.). **Khâemouaset**, fils de Ramsès II, restaure les monuments de l'Ancien Empire. **Cléopâtre** vit plus près de nous que de la grande pyramide.
+- **Apis**, taureau de Ptah à Memphis : choisi d'après ses marques, inhumé au Sérapéum de Saqqarah (découvert par Mariette en 1850-1851). Cambyse l'aurait poignardé (Hérodote, récit contredit par les documents). Auguste : « adorer des dieux, non du bétail ».
+- **Chat sacré** : Diodore voit la foule lyncher un Romain qui en avait tué un par accident (vers 60-56 av. J.-C.).
+- **Brennus** (vers 390 av. J.-C.) : défaite de l'Allia, sac de Rome, « *Vae victis !* » ; les **oies du Capitole** réveillent Manlius ; Camille et « le fer, non l'or » relèvent de la légende.

@@ -1,7 +1,7 @@
 ---
 id: moyen-age-01
 title: { fr: "Moyen Âge : dates insolites ou méconnues" }
-description: { fr: "Peste de Justinien, sièges de Constantinople et de Paris, bataille de Talas, épopée mongole, La Hire, Jeanne d'Arc" }
+description: { fr: "Peste de Justinien, sièges de Constantinople et de Paris, bataille de Talas, épopée mongole, Tamerlan et Bayezid, La Hire, Jeanne d'Arc" }
 level: bases
 tags: [histoire, culture générale, moyen âge]
 scoring: partial
@@ -51,9 +51,9 @@ Qu'est-ce qui décide de l'issue de la bataille de Talas ?
 Quelle tradition associe-t-on à la bataille de Talas ?
 
 - [x] La transmission du papier au monde musulman, par des prisonniers chinois installés à Samarcande — un lien aujourd'hui débattu
-- [ ] La découverte de la poudre noire par les Arabes
-- [ ] L'introduction du ver à soie à Byzance
-- [ ] L'arrivée du thé en Perse
+- [ ] La découverte de la poudre noire par les Arabes, grâce à des alchimistes chinois capturés
+- [ ] L'introduction du ver à soie à Byzance, par des moines revenus de Chine
+- [ ] L'arrivée du thé en Perse, apportée par les marchands qui suivaient l'armée chinoise
 
 > Selon la tradition, des prisonniers chinois auraient enseigné la fabrication du papier à Samarcande, d'où elle se répand à Bagdad (fin du VIIIe siècle), puis en Occident. Les historiens nuancent : le papier circulait déjà en Asie centrale avant 751. Le ver à soie est arrivé à Byzance vers 552, avec des moines.
 
@@ -80,6 +80,16 @@ Choisissez la bonne date pour chaque étape de l'épopée mongole.
 
 > Moins d'un siècle sépare la proclamation de Gengis Khan (1206) de la conquête complète de la Chine (1279) : l'empire mongol est le plus vaste empire d'un seul tenant de l'histoire. Le Japon repousse deux invasions, en 1274 et 1281, aidé par les typhons. Tamerlan (Timur), turco-mongol, se réclame de l'héritage de Gengis Khan ; sa victoire d'Ankara retarde d'un demi-siècle la chute de Constantinople.
 
+## bayezid-cage · single
+Vaincu par Tamerlan à Ankara en 1402, le sultan ottoman Bayezid Ier meurt captif l'année suivante. Que raconte la légende, popularisée en Europe ?
+
+- [x] Tamerlan l'aurait promené dans une cage de fer et se serait servi de lui comme marchepied pour monter à cheval
+- [ ] Tamerlan l'aurait fait couronner roi de Samarcande, pour l'humilier en l'éloignant de son empire
+- [ ] Bayezid se serait évadé déguisé en marchand, avant de mourir en mer en regagnant Constantinople
+- [ ] Tamerlan l'aurait épargné en échange de la main de sa fille, et ils auraient régné ensemble
+
+> La cage apparaît chez l'historien arabe Ibn Arabshah, hostile à Tamerlan, puis dans des chroniques ottomanes ; d'autres sources du temps n'en disent rien, et le biographe de Tamerlan affirme que Bayezid fut traité avec respect. La « cage » était peut-être une litière grillagée. L'image a inspiré Marlowe (*Tamburlaine*) et l'opéra *Tamerlano* de Haendel.
+
 ## florence-peste · single
 En quelle année Florence subit-elle la grande épidémie de peste qui sert de cadre au *Décaméron* de Boccace ?
 
@@ -99,7 +109,7 @@ En quelle année Florence subit-elle la grande épidémie de peste qui sert de c
 - [x] La bataille de Patay (1429)
 - [x] La bataille de Gerberoy (1435)
 
-> La Hire combat à Baugé (1421), victoire franco-écossaise où meurt le duc de Clarence, frère d'Henri V. Il est aussi à Verneuil (1424), mais c'est une lourde défaite française. Avec Dunois, il délivre Montargis (1427) ; il commande l'avant-garde à Patay (1429), aux côtés de Jeanne d'Arc ; avec Xaintrailles, il bat les Anglais à Gerberoy (1435). Les valets des cartes françaises portent les noms de La Hire (cœur), Ogier (pique), Lancelot (trèfle) et Hector (carreau).
+> Baugé (1421) est une victoire franco-écossaise où meurt le duc de Clarence, frère d'Henri V ; Verneuil (1424), une lourde défaite française. Avec Dunois, La Hire délivre Montargis (1427) ; il commande l'avant-garde à Patay (1429), aux côtés de Jeanne d'Arc ; avec Xaintrailles, il bat les Anglais à Gerberoy (1435). Les valets des cartes françaises : La Hire (cœur), Ogier (pique), Lancelot (trèfle), Hector (carreau).
 
 ## jeanne-arc · single
 En quelle année Jeanne d'Arc est-elle brûlée à Rouen ?

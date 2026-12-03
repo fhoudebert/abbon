@@ -15,3 +15,19 @@
 | 2007 | Premier iPhone |
 
 Les questions sur la monnaie (premier papier-monnaie de 1024, Banque de France) sont dans le module « Histoire de la monnaie ».
+
+## Guerres, traités et chocs des empires
+
+| Date | Événement |
+| --- | --- |
+| 1579, 1581 | Guerres de Tenshō Iga : Nobukatsu repoussé, puis Nobunaga ravage Iga |
+| 23 mai 1618 | Défenestration de Prague : début de la guerre de Trente Ans |
+| 1648 | Traités de Westphalie (Münster, Osnabrück) |
+| 12 septembre 1683 | Vienne : charge des hussards ailés de Jean III Sobieski |
+| 1839-1842 | Première guerre de l'opium ; traité de Nankin, Hong Kong cédé |
+| octobre 1860 | Pillage et incendie du palais d'Été (Yuanmingyuan) |
+
+- **Iga** : confédération autonome (*Iga ikki*) ; Momochi Tamba, chef ninja entre histoire et légende. Le costume noir vient du théâtre.
+- **Westphalie** : « tel prince, telle religion », étendu aux calvinistes ; indépendance des Provinces-Unies et de la Suisse ; l'« ordre westphalien » d'États souverains est en partie une lecture plus tardive.
+- **Vienne 1683** : le croissant né de la victoire et le premier café de Kolschitzky sont des légendes (premier café autorisé : Johannes Diodato, 1685).
+- **Palais d'Été** : incendié sur ordre de lord Elgin ; Victor Hugo dénonce « deux bandits ».
