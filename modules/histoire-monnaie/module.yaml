@@ -1,0 +1,35 @@
+# Module « Histoire de la monnaie » — culture générale. Des pesées d'argent de Mésopotamie aux monnaies numériques
+# de banque centrale. Périmètre proposé par l'auteur (notes prises d'après la série documentaire d'Arte « La
+# fabuleuse histoire de l'argent », 2024, quatre épisodes) ; faits vérifiés et corrigés en décembre 2026
+# (réparations allemandes : 132 milliards de marks-or ; pièces du tombeau de Liu He ; réserve des jiaozi…).
+# Regroupe aussi les deux questions « monnaie » du module Histoire (papier-monnaie de 1024, Banque de France).
+# Évite de reprendre les questions posées ailleurs : étymologie de « monnaie », « pécune » et « banqueroute »
+# (Étymologie) ; papier-monnaie vu par Marco Polo (Explorateurs) ; monnaies-coquillages (Mer).
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.histoire-monnaie
+version: 0.1.0
+date: 2026-12-03
+title:
+  fr: "Histoire de la monnaie"
+description:
+  fr: "Culture générale : comment la monnaie est née et a changé de forme. Pesées d'argent, premières pièces de Lydie, chouettes d'Athènes et mines du Laurion ; de Rome à Charlemagne ; cauris, pièces à trou carré et premiers billets de Chine, argent de Potosí ; banques, assignats, hyperinflation, fin de l'étalon-or et bitcoin. Avec des fiches de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: antiquite
+    name: { fr: "Des pesées d'argent aux chouettes d'Athènes" }
+  - id: rome-moyen-age
+    name: { fr: "De Rome à Charlemagne" }
+  - id: chine
+    name: { fr: "La voie chinoise, des cauris aux billets" }
+  - id: papier-banques
+    name: { fr: "Banques, billets et crises, du XVIIe siècle à nos jours" }

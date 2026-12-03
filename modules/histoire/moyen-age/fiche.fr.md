@@ -8,7 +8,6 @@
 | 751 | Bataille de Talas : Abbassides contre Tang ; papier transmis au monde musulman (tradition débattue) |
 | 885-886 | Siège de Paris par les Vikings ; Eudes roi en 888 |
 | 911 | Rollon reçoit la Normandie (Saint-Clair-sur-Epte) |
-| 1024 | Premier papier-monnaie d'État, Chine des Song |
 | 1206 | Gengis Khan |
 | 1240, 1258, 1279, 1281 | Mongols : Kiev, Bagdad, Chine des Song ; échec au Japon (« kamikaze ») |
 | 1348 | Peste noire à Florence (*Décaméron*) |
@@ -20,3 +19,5 @@
 ## Valets des cartes à jouer françaises
 
 La Hire (cœur), Ogier (pique), Lancelot (trèfle), Hector (carreau).
+
+Les questions sur la monnaie (premier papier-monnaie de 1024, Banque de France) sont dans le module « Histoire de la monnaie ».

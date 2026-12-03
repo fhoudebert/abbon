@@ -1,7 +1,7 @@
 ---
 id: moyen-age-01
 title: { fr: "Moyen Âge : dates insolites ou méconnues" }
-description: { fr: "Peste de Justinien, sièges de Constantinople et de Paris, bataille de Talas, premier papier-monnaie, épopée mongole, La Hire, Jeanne d'Arc" }
+description: { fr: "Peste de Justinien, sièges de Constantinople et de Paris, bataille de Talas, épopée mongole, La Hire, Jeanne d'Arc" }
 level: bases
 tags: [histoire, culture générale, moyen âge]
 scoring: partial
@@ -67,16 +67,6 @@ En novembre 885, des centaines de navires vikings remontent la Seine et assiège
 - [ ] Le chef viking Siegfried devient vassal de l'empereur en échange de terres
 
 > Charles le Gros n'attaque pas : il paie 700 livres d'argent et laisse les Vikings remonter la Seine vers la Bourgogne, révoltée contre lui. Ce marchandage le discrédite : il est déposé en 887. Eudes, héros de la défense avec l'évêque Gozlin, est élu roi en 888 : premier roi de la famille des Robertiens, ancêtres des Capétiens. La terre contre la vassalité, c'est Rollon, en 911 (traité de Saint-Clair-sur-Epte, naissance de la Normandie).
-
-## papier-monnaie · single
-En quelle année le premier papier-monnaie émis par un État est-il officiellement mis en circulation, en Chine, sous la dynastie Song ?
-
-- [ ] 618
-- [ ] 960
-- [x] 1024
-- [ ] 1215
-
-> Les *jiaozi* naissent au Sichuan, où la monnaie de fer est trop lourde : d'abord émis par des marchands, ils sont repris par l'État, qui en fait le premier papier-monnaie officiel en 1024. L'Europe attendra la Suède en 1661. Les autres dates : fondation des Tang (618) et des Song (960), Grande Charte en Angleterre (1215).
 
 ## mongols · cloze
 Choisissez la bonne date pour chaque étape de l'épopée mongole.

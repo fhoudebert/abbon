@@ -1,7 +1,7 @@
 ---
 id: epoque-moderne-01
 title: { fr: "Époques moderne et contemporaine : dates insolites" }
-description: { fr: "Bible de Gutenberg, épidémie de danse, tour du monde, Banque de France, année sans été, tour Eiffel, cinéma, Titanic, téléphone, pénicilline, iPhone" }
+description: { fr: "Bible de Gutenberg, épidémie de danse, tour du monde, année sans été, tour Eiffel, cinéma, Titanic, téléphone, pénicilline, iPhone" }
 level: bases
 tags: [histoire, culture générale, époque moderne, époque contemporaine]
 ---
@@ -35,16 +35,6 @@ En quelle année s'achève le premier tour du monde, avec le retour de l'expédi
 - [ ] 1588
 
 > Partie en 1519 avec cinq navires et environ 240 hommes, l'expédition revient en septembre 1522 avec un seul navire, la *Victoria*, et 18 survivants. Magellan est tué aux Philippines en 1521 ; c'est Juan Sebastián Elcano qui achève le voyage. Bizarrerie notée par le chroniqueur Pigafetta : à l'arrivée, le journal de bord a un jour de retard.
-
-## banque-de-france · single
-Le 18 janvier 1800, quelle institution financière, de capital privé, est créée avec le soutien de Napoléon Bonaparte, alors Premier consul ?
-
-- [ ] La Caisse des dépôts et consignations
-- [x] La Banque de France
-- [ ] La Bourse de Paris
-- [ ] Le Crédit lyonnais
-
-> La Banque de France est fondée par des banquiers, avec l'appui de Bonaparte, qui en devient actionnaire ; elle obtient en 1803 le privilège d'émettre les billets à Paris. Elle devient propriété de l'État le 1er janvier 1946, par sa nationalisation. Depuis 1999, elle fait partie de l'Eurosystème, autour de la Banque centrale européenne.
 
 ## annee-sans-ete · single
 Qu'est-ce qui a valu à 1816 le surnom d'« année sans été » ?
