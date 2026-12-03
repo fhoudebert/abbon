@@ -83,7 +83,7 @@ function report(name: string, c: Compiled): boolean {
 export async function main(argv: string[], root: string): Promise<number> {
   const [command, ...rest] = argv;
   if (command !== 'check' && command !== 'build' && command !== 'site') {
-    console.error('usage : module:check [nom…] | module:build [nom…] | module:site [--entrainement | --examen [--sans-corrige] [--serveur [--corrige-fin]]] [nom…]');
+    console.error('usage : module:check [nom…] | module:build [nom…] | module:site [--entrainement | --examen [--sans-corrige] [--serveur [--corrige-fin]]] [--sans-ceintures] [nom…]');
     return 2;
   }
   // Site web : options, puis lecteur construit par `npm run build:site` (build-site/).
@@ -92,6 +92,8 @@ export async function main(argv: string[], root: string): Promise<number> {
   const modes = server || rest.includes('--examen') ? 'exam' : rest.includes('--entrainement') ? 'training' : 'both';
   // Corrigé : --sans-corrige (jamais), --corrige-fin ; avec --serveur, publié par l'enseignant par défaut.
   const solutions = rest.includes('--sans-corrige') ? 'never' : rest.includes('--corrige-fin') || !rest.includes('--serveur') ? 'end' : 'teacher';
+  // --sans-ceintures : ni ceintures ni points pour les visiteurs (reglages.js, ceintures: "non").
+  const rewards = !rest.includes('--sans-ceintures');
   const names = rest.filter((n) => !n.startsWith('--'));
   const player = join(root, 'build-site');
   if (command === 'site' && !existsSync(join(player, 'files.json'))) {
@@ -161,7 +163,7 @@ export async function main(argv: string[], root: string): Promise<number> {
     }
     if (command === 'site') {
       const title = c.manifest.title.fr ?? Object.values(c.manifest.title)[0] ?? name;
-      const opts = { title, modes, solutions, server } as const;
+      const opts = { title, modes, solutions, server, rewards } as const;
       const installed = [{ manifest: c.manifest, installedAt: now.toISOString(), updatedAt: now.toISOString() }];
       const content = siteContent(back.quizzes, back.categories, installed);
       const data = await siteDataOf(content, back.media, opts, appVersion);

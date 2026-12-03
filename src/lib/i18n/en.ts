@@ -341,6 +341,8 @@ export const en: Messages = {
   'io.site.modes.training': 'Practice only (answers checked after each question, review box)',
   'io.site.modes.exam': 'Exam only',
   'io.site.examOnly.hint': 'No practice and no review box: each quiz is taken in one go and marked at the end.',
+  'io.site.rewards': 'Belts and points for visitors',
+  'io.site.rewards.hint': 'Untick for a site without gamification: no rank, points or belt announcements. Can be changed later in reglages.js (ceintures: "non").',
   'io.site.solutionsAtEnd': 'Show the answers at the end of the exam',
   'io.site.readable': 'Without server grading, the expected answers remain readable in the website files: a mock exam, not a supervised one.',
   'io.site.server': 'Graded by the server (PHP)',

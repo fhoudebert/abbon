@@ -33,17 +33,37 @@ describe('export en site web', () => {
 
   it('modes et corrigé : réglages de l’export, remplacés par reglages.js', () => {
     const data = { modes: 'both', solutions: 'end' } as const;
-    expect(resolveSettings(data)).toEqual({ modes: 'both', solutions: 'end' });
-    expect(resolveSettings(data, { modes: 'examen', corrige: 'jamais' })).toEqual({ modes: 'exam', solutions: 'never' });
-    expect(resolveSettings(data, { modes: ' Entrainement ' })).toEqual({ modes: 'training', solutions: 'end' });
-    expect(resolveSettings(data, { modes: 'n’importe quoi', corrige: 42 })).toEqual(data);
+    const all = { ...data, rewards: true };
+    expect(resolveSettings(data)).toEqual(all);
+    expect(resolveSettings(data, { modes: 'examen', corrige: 'jamais' })).toEqual({ modes: 'exam', solutions: 'never', rewards: true });
+    expect(resolveSettings(data, { modes: ' Entrainement ' })).toEqual({ modes: 'training', solutions: 'end', rewards: true });
+    expect(resolveSettings(data, { modes: 'n’importe quoi', corrige: 42, ceintures: 'peut-être' })).toEqual(all);
     // Premiers exports : examOnly seulement.
-    expect(resolveSettings({ examOnly: true })).toEqual({ modes: 'exam', solutions: 'end' });
-    expect(resolveSettings(null)).toEqual({ modes: 'both', solutions: 'end' });
+    expect(resolveSettings({ examOnly: true })).toEqual({ modes: 'exam', solutions: 'end', rewards: true });
+    expect(resolveSettings(null)).toEqual(all);
+  });
+
+  it('ceintures et points : choix de l’export, remplacé par reglages.js ; jamais dans un examen corrigé par le serveur', async () => {
+    expect(resolveSettings({ modes: 'both', rewards: false }).rewards).toBe(false);
+    expect(resolveSettings({ modes: 'both', rewards: false }, { ceintures: ' Oui ' }).rewards).toBe(true);
+    expect(resolveSettings({ modes: 'both' }, { ceintures: 'non' }).rewards).toBe(false);
+    expect(resolveSettings({ modes: 'exam', server: true }, { ceintures: 'oui' }).rewards).toBe(false);
+    const content = siteContent(inModule, demoCategories, installed);
+    const off = await siteDataOf(content, new Map(), { ...opts, modes: 'both', solutions: 'end', rewards: false }, '0.2.0');
+    expect(off.rewards).toBe(false);
+    expect('rewards' in (await siteDataOf(content, new Map(), { ...opts, modes: 'both', solutions: 'end' }, '0.2.0'))).toBe(false);
+    const files = unzipSync(zipSite('site', {}, off));
+    expect(strFromU8(files['site/reglages.js'])).toContain('ceintures: "non"');
+    expect(strFromU8(files['site/LISEZMOI.txt'])).toContain('ceintures: "non"');
+    expect(settingsScript({ modes: 'exam', solutions: 'teacher' }, true)).not.toContain('ceintures:');
   });
 
   it('reglages.js produit est relu à l’identique', () => {
-    for (const s of [{ modes: 'both', solutions: 'end' }, { modes: 'training', solutions: 'end' }, { modes: 'exam', solutions: 'never' }] as const) {
+    for (const s of [
+      { modes: 'both', solutions: 'end', rewards: true },
+      { modes: 'training', solutions: 'end', rewards: false },
+      { modes: 'exam', solutions: 'never', rewards: true },
+    ] as const) {
       const w: { ABBON_SITE_SETTINGS?: unknown } = {};
       new Function('window', settingsScript(s))(w);
       expect(resolveSettings({ modes: 'both', solutions: 'end' }, w.ABBON_SITE_SETTINGS)).toEqual(s);

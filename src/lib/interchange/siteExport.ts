@@ -85,7 +85,8 @@ export async function siteDataOf(
     title: opts.title,
     modes: opts.server ? 'exam' : opts.modes,
     solutions: opts.solutions,
-    ...(opts.server ? { server: true } : {}),
+    // Sans ceintures ni points : noté seulement quand on les retire (absent : oui).
+    ...(opts.server ? { server: true } : opts.rewards === false ? { rewards: false } : {}),
     package: bytesToB64(pkg),
   };
 }
@@ -105,9 +106,10 @@ ce site convient à l'entraînement et aux examens blancs, pas à un examen surv
 réponses ne figurent pas dans les fichiers, exporter en « Examen seulement » avec « Correction par le serveur
 (PHP) ».
 
-Modes proposés (entraînement, examen ou les deux), corrigé de l'examen, seuil de réussite, tirage au sort
-des questions de l'examen et points (ceintures) d'un examen réussi : fichier reglages.js, à modifier avec un
-éditeur de texte puis à redéposer ; les explications sont dans le fichier.
+Modes proposés (entraînement, examen ou les deux), ceintures et points (ceintures: "non" pour n'en afficher
+aucun), corrigé de l'examen, seuil de réussite, tirage au sort des questions de l'examen et points (ceintures)
+d'un examen réussi : fichier reglages.js, à modifier avec un éditeur de texte puis à redéposer ; les
+explications sont dans le fichier.
 
 Pour mettre le site à jour, exporter de nouveau depuis Abbon avec le même titre et remplacer les fichiers :
 la progression des visiteurs est conservée. Garder son reglages.js si on l'a modifié.
@@ -189,7 +191,7 @@ export function zipSite(folder: string, player: Record<string, Uint8Array>, data
     files[`${folder}/${name}`] = bytes;
   }
   files[`${folder}/donnees.js`] = strToU8(siteScript(data));
-  files[`${folder}/reglages.js`] = strToU8(settingsScript({ modes: data.modes ?? 'both', solutions: data.solutions ?? 'end' }, !!data.server));
+  files[`${folder}/reglages.js`] = strToU8(settingsScript({ modes: data.modes ?? 'both', solutions: data.solutions ?? 'end', rewards: data.rewards }, !!data.server));
   files[`${folder}/LISEZMOI.txt`] = strToU8(data.server ? SITE_SERVER_README : SITE_README);
   for (const [name, text] of Object.entries(extra)) files[`${folder}/${name}`] = strToU8(text);
   return zipSync(files, { level: 6 });

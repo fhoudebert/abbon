@@ -17,6 +17,8 @@
   let siteTitle = $state('');
   let modes = $state<SiteModes>('both');
   let solutionsAtEnd = $state(true);
+  // Ceintures et points pour les visiteurs (sans objet en examen seulement : jamais affichés).
+  let rewards = $state(true);
   let server = $state(false);
   // Examen corrigé par le serveur : par défaut, l'enseignant publie le corrigé après l'épreuve.
   let serverSolutions = $state<SiteSolutions>('teacher');
@@ -35,6 +37,7 @@
     scope = 'quiz';
     modes = 'both';
     solutionsAtEnd = true;
+    rewards = true;
     server = false;
     serverSolutions = 'teacher';
     siteTitle = q ? localize(q.title, i18n.lang, q.languages[0]) || t('admin.untitled') : t('io.site.defaultTitle');
@@ -58,6 +61,7 @@
           modes,
           solutions: modes === 'exam' && server ? serverSolutions : solutionsAtEnd ? 'end' : 'never',
           server: modes === 'exam' && server,
+          rewards: modes === 'exam' || rewards,
         });
         path = await saveFile(`${fileSafe(name, 'abbon-site')}-site.zip`, out.bytes, [{ name: 'ZIP', extensions: ['zip'] }]);
         // Examen corrigé par le serveur : le mot de passe des copies reste affiché (pas de fermeture automatique).
@@ -117,6 +121,12 @@
         <span>{t('io.site.modes.exam')}<br /><small class="muted">{t('io.site.examOnly.hint')}</small></span>
       </label>
     </fieldset>
+    {#if modes !== 'exam'}
+      <label class="check">
+        <input type="checkbox" bind:checked={rewards} />
+        <span>{t('io.site.rewards')}<br /><small class="muted">{t('io.site.rewards.hint')}</small></span>
+      </label>
+    {/if}
     {#if modes === 'exam'}
       <label class="check">
         <input type="checkbox" bind:checked={server} />
