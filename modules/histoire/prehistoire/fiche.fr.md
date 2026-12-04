@@ -44,4 +44,4 @@
 | ≈ 42 000 ans | Événement de Laschamp : inversion brève du champ magnétique |
 | ≈ 40 000 ans | Disparition de Néandertal (≈ 2 % de notre ADN hors d'Afrique) |
 | ≈ 4 000 ans | Derniers mammouths, île Wrangel |
-| 1924 | Glozel ; faux et objets médiévaux selon le rapport de 1995 |
+| 1924 | Glozel : fosse détruite dès 1924, près de 3 000 objets ; authenticité très douteuse, affaire non élucidée ; non-lieu pour Fradin en 1931 |

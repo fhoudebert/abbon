@@ -98,14 +98,24 @@ L'« événement de Laschamp », du nom de coulées de lave près de Clermont-Fe
 > Le champ s'inverse pendant quelques siècles ; plus de rayons cosmiques atteignent le sol. Certains chercheurs ont proposé un lien avec la disparition de Néandertal ou l'essor de l'art rupestre, sans preuve. On l'a surnommé « événement d'Adams », clin d'œil au nombre 42 du *Guide du voyageur galactique*. C'est la première excursion de ce type identifiée, dans les années 1960.
 
 ## glozel · single
-En 1924, le jeune Émile Fradin découvre à Glozel, dans l'Allier, des tablettes couvertes de signes, des os gravés et des poteries. Qu'en pense-t-on aujourd'hui ?
+En 1924, Émile Fradin découvre à Glozel, dans l'Allier, une fosse puis des milliers d'objets : tablettes couvertes de signes, galets gravés, poteries. Qu'en sait-on aujourd'hui ?
 
-- [x] Après une violente polémique, les fouilles du ministère de la Culture (résumé publié en 1995) concluent à un site surtout médiéval, avec quelques objets anciens et de nombreux faux
-- [ ] On y voit la preuve que l'écriture a été inventée en France, avant la Mésopotamie
-- [ ] C'est un site néolithique authentique, unanimement reconnu et classé au patrimoine mondial
-- [ ] Les objets ont tous été détruits lors d'un procès, si bien qu'on ne peut plus rien savoir
+- [x] Les spécialistes doutent fortement de l'authenticité de l'ensemble, mais l'affaire n'est pas élucidée : on ignore qui aurait fabriqué des faux, quand et pourquoi
+- [ ] Un faussaire a avoué en 1990, sur son lit de mort, avoir gravé toutes les tablettes, ce qui a clos l'affaire
+- [ ] La justice a condamné Fradin pour fraude en 1931, et les objets ont été détruits sur ordre du tribunal
+- [ ] Les savants y voient la preuve que l'écriture a été inventée en France, avant la Mésopotamie
 
-> Une commission internationale conclut au faux en 1927 ; Fradin, accusé de fraude, gagne un procès en diffamation. Des datations par thermoluminescence, dans les années 1970, relancent le débat, mais elles sont contestées. Fradin a défendu son site jusqu'à sa mort, en 2010, à 103 ans. Son musée existe toujours.
+> La fosse d'origine, maçonnée, avec des briques vitrifiées par une forte chaleur (tombe ? four de verrier ?), a été détruite dès juillet 1924 par les premiers fouilleurs. Près de 3 000 objets sortent en quelques années : artisanat ancien, faux, dépôts d'époques diverses ? Les datations divergent ; le bilan des fouilles du ministère (1995) évoque surtout le Moyen Âge.
+
+## glozel-contexte · single
+Pourquoi l'affaire de Glozel est-elle aussi une page de l'histoire de l'archéologie elle-même ?
+
+- [x] Elle oppose des amateurs locaux (paysan, instituteur, médecin) aux préhistoriens de Paris, quand l'archéologie se professionnalise
+- [ ] Elle a conduit à interdire toute fouille en France aux particuliers, sauf à l'armée, jusqu'en 1980
+- [ ] Elle est la première fouille menée par des femmes, à qui l'Académie refusait alors tout crédit
+- [ ] Elle a été inventée de toutes pièces par un journaliste, pour vendre son journal pendant l'été
+
+> Chacun se dispute la découverte, les objets et leur interprétation. La Société d'émulation du Bourbonnais revendique les fouilles ; la famille proteste contre l'enlèvement des briques ; le docteur Antonin Morlet, de Vichy, évince l'instituteur Benoît Clément. Accusé de fraude (plainte de 1928), Fradin obtient un non-lieu en 1931 et défend son site jusqu'à sa mort, en 2010. Un colloque du ministère a réexaminé l'affaire en 2024.
 
 ## glossopetres · single
 Pendant des siècles, on ramassait en France et en Europe des « glossopètres », pierres en forme de langue pointue. Qu'était-ce vraiment ?

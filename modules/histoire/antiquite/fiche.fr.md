@@ -48,4 +48,4 @@
 | 507 | Vouillé : Clovis bat Alaric II |
 | IVe-VIe s. | Inde des Gupta : Aryabhata, numération à position |
 
-- **Trimurti** : Brahma, Vishnou, Shiva. **Chachapoyas** : Kuélap ; l'origine carthaginoise est une hypothèse sans preuve.
+- **Trimurti** : Brahma, Vishnou, Shiva. **Chachapoyas** : « guerriers des nuages », Kuélap, sarcophages de Karajía, alliés des Espagnols contre les Incas ; l'origine carthaginoise et celtibère (Giffhorn) est une hypothèse sans preuve.

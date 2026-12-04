@@ -126,12 +126,13 @@ Dans l'hindouisme, que désigne la Trimurti ?
 
 > Vishnou descend sur terre sous diverses formes, ses avatars, dont Rama et Krishna. Ganesh, à tête d'éléphant, fils de Shiva et de Parvati, lève les obstacles : on l'invoque avant toute entreprise. L'hindouisme compte d'innombrables divinités, souvent vues comme des formes d'un même absolu.
 
-## chachapoyas · single
-Les Chachapoyas, les « guerriers des nuages » du nord du Pérou (IXe-XVe siècle), ont bâti la forteresse de Kuélap. Que dire de l'idée qu'ils descendraient de mercenaires carthaginois ?
+## chachapoyas · multiple
+Les Chachapoyas, les « guerriers des nuages » du nord du Pérou (IXe-XVe siècle), forment une civilisation à part dans le monde andin. Que sait-on d'eux ?
 
-- [x] C'est une hypothèse avancée par un chercheur allemand, sans preuve convaincante : la plupart des archéologues y voient un peuple andin
-- [ ] C'est un fait établi par l'archéologie : on a retrouvé des monnaies de Carthage à Kuélap
-- [ ] C'est la version des Incas eux-mêmes, qui les appelaient « fils de Carthage »
-- [ ] C'est certain, car leur langue était un dialecte phénicien, encore parlé au XIXe siècle
+- [x] Ils bâtissent sur des crêtes de la forêt de nuages, d'accès difficile, comme la forteresse de Kuélap, à 3 000 m d'altitude
+- [x] Ils placent certains morts dans des sarcophages d'argile à visage humain, alignés au flanc des falaises, comme à Karajía
+- [x] Soumis par les Incas vers 1470, ils se révoltent souvent, puis s'allient aux Espagnols de Pizarro
+- [ ] Leurs descendants habitent toujours la forteresse de Kuélap, restée intacte depuis le XVe siècle
+- [ ] Ils ont fondé l'Empire inca, avant d'en être chassés par les Quechuas de Cuzco
 
-> Des chroniqueurs espagnols les décrivent comme grands et à la peau claire, ce qui a nourri bien des spéculations. Kuélap, à 3 000 m d'altitude, est entourée de murs de près de 20 m de haut. Soumis par les Incas vers 1470, ils se révoltent souvent, puis s'allient aux Espagnols. Leurs sarcophages de Karajía veillent encore sur une falaise.
+> Selon le chroniqueur Garcilaso de la Vega, ils vénéraient le condor. Des Espagnols les décrivent grands et à la peau claire : l'Allemand Hans Giffhorn en a tiré l'hypothèse de Carthaginois fuyant Rome après les guerres puniques, alliés à des Celtibères, échoués en Amérique. Rien ne l'a prouvée, mais elle stimule l'imagination. Décimés par les épidémies après la conquête, ils restent mal connus ; les fouilles se multiplient.
