@@ -1,0 +1,29 @@
+# Module « Linux » — de la découverte à la certification. Niveau « Découvrir » en FAQ pour donner envie et
+# guider le choix (priorité aux distributions les plus suivies sur DistroWatch fin 2026 : CachyOS, Linux Mint,
+# MX Linux, Debian, Fedora, Pop!_OS, Zorin OS, Ubuntu, Omarchy, Bazzite, EndeavourOS ; Mint mise en avant
+# dans la famille Debian). « Premiers pas » reprend les 10 questions de la rubrique Linux d'Informatique.
+# À venir : astuces pour utilisateurs, puis entraînement LPIC-1 (v5.0, examens 101-500 et 102-500),
+# avec des compléments CompTIA Linux+ (XK0-006) et RHCSA (EX200, RHEL 10).
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.linux
+# 0.1.0 : Découvrir (FAQ, distributions et bureaux) et Premiers pas dans le terminal.
+version: 0.1.0
+date: 2026-12-04
+title:
+  fr: "Linux"
+description:
+  fr: "Pour passer à Linux et progresser. Découvrir : pourquoi Linux, essayer sans risque, logiciels et jeux, choisir sa distribution (Linux Mint, Fedora, Debian, monde Arch avec CachyOS et EndeavourOS, Bazzite…) et son bureau (GNOME, KDE Plasma, Cinnamon, Xfce). Premiers pas dans le terminal. Astuces et entraînement à la certification LPIC-1 à venir. Avec des fiches de révision."
+level: tous niveaux
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+
+categories:
+  - id: decouvrir
+    name: { fr: "Découvrir Linux" }
+  - id: premiers-pas
+    name: { fr: "Premiers pas" }

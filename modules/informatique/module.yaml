@@ -3,12 +3,13 @@
 
 id: org.abbon.informatique
 # 0.3.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
-version: 0.3.1
-date: 2026-11-28
+# 0.4.0 : la rubrique Linux devient le module « Linux » (ses 10 questions y sont déplacées).
+version: 0.4.0
+date: 2026-12-04
 title:
   fr: "Informatique"
 description:
-  fr: "Quatorze rubriques, de Python à la cybersécurité et au matériel. Version pilote : un QCM de bases par rubrique, plus HTML5 et CSS sans JavaScript, HTML5 avancé avec JavaScript, Svelte 5 et TypeScript ; 190 questions."
+  fr: "Treize rubriques, de Python à la cybersécurité et au matériel. Version pilote : un QCM de bases par rubrique, plus HTML5 et CSS sans JavaScript, HTML5 avancé avec JavaScript, Svelte 5 et TypeScript ; 180 questions. Linux a désormais son propre module."
 level: terminale+
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -28,8 +29,6 @@ categories:
     name: { fr: "Web : HTML, CSS, JavaScript" }
   - id: sql
     name: { fr: "SQL et données" }
-  - id: linux
-    name: { fr: "Systèmes : Linux" }
   - id: windows-android
     name: { fr: "Systèmes : Windows et Android" }
   - id: reseau
