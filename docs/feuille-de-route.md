@@ -85,17 +85,61 @@ PDF.js, OpenLayers, draw.io, Mermaid, Excalidraw, ONLYOFFICE, Joplin, Logseq. Pr
   Dolt, DuckDB, PocketBase, Protomaps et PMTiles, Karakeep, Beszel, ntfy, Headscale, Strudel, Upscayl,
   build123d, Bonsai, SpatialLM, et la liste architecture).
 
-**Rubriques révisées**, en regroupant les deux listes et la liste architecture :
-1. IA locale, agents et automatisation (Open WebUI, AnythingLLM, Letta, OpenHands, Aider, MCP…).
-2. Connaissance, notes et documents (AFFiNE, SiYuan, TriliumNext, Karakeep, Paperless-ngx, Docling…).
-3. Bureautique, diagrammes et publication (Typst, Quarto, Slidev, D2, tldraw, Penpot, ArtCraft…).
-4. Développement et données (PocketBase, Dolt, DuckDB, Polars, Bruno, Kestra, Windmill…).
-5. Cartographie et territoires (MapLibre, Protomaps, OpenDroneMap, QField, MapComplete…).
-6. Architecture, 3D, CAO et BIM (liste architecture, COLMAP, Meshroom, Nerfstudio, CadQuery, Bonsai…).
-7. Sciences et simulation (Marimo, napari, Fiji, PyVista, OpenFOAM, Project Chrono…).
-8. Création : image, son, vidéo (darktable, Upscayl, Material Maker, Natron, Sonic Pi, Strudel…).
-9. Auto-hébergement, système et réseau (Beszel, ntfy, Restic, Kopia, Headscale, NetBird…).
-10. Éducation, maison et outils personnels (H5P, OpenBoard, Anki, ESPHome, Mealie, Grocy, Vikunja…).
+**Esprit du module.** Un domaine à explorer, pas une liste de recommandations : on présente ce que font
+les projets, ce qu'ils annoncent, et l'on enseigne à juger un projet par soi-même.
+
+**Critères de sélection** (vérifiés le 4 décembre 2026 sur le dépôt : fichier de licence, dernier commit) :
+1. sources publiées ; 2. licence libre reconnue (OSI) ; 3. pas d'équivalent libre établi, ou une approche
+nettement nouvelle ; 4. dynamique : projet récent ou relancé, commits dans le dernier mois, technologies
+d'avenir (Rust, IA locale, local-first, formats ouverts).
+
+**Rubrique phare : la suite ArtCraft** (organisation `storytold`), gardée en entier. Vingt dépôts actifs
+(commits du 2 au 4 décembre 2026), tous sous double licence MIT et Apache 2.0, applications natives en Rust :
+PhotoCraft, VectorCraft, FilmCraft, LightCraft, PdfCraft (ex-PrintCraft, l'ancien nom redirige),
+EffectCraft, AniCraft, DesignCraft, FigCraft, TextureCraft, MaterialCraft, SoundCraft, WordCraft, DeckCraft,
+CADCraft, GridCraft, Craft Anything, le lanceur `craft-launcher`, et ArtCraft Studio (dépôt `artcraft`,
+création d'images et de vidéos par IA). Esprit critique : beaucoup d'applications sont en alpha ou « en
+développement » ; la suite, lancée en octobre 2026 et largement écrite avec l'aide de l'IA, n'a pas
+encore fait ses preuves dans la durée. Questions possibles : ce que chaque application remplace, la double
+licence, Rust, le développement assisté par IA, la maturité (alpha, bêta, stable).
+
+**Autres projets retenus** (licence libre, actifs, sans équivalent établi ou avec une idée neuve) :
+- IA locale et agents : Letta (mémoire persistante des agents, Apache 2.0), Open Notebook (carnet de
+  recherche avec IA, alternative libre à NotebookLM, MIT), Docling (documents vers données structurées, MIT),
+  Aider (programmation en terminal sur un dépôt Git, Apache 2.0).
+- Connaissance et publication : Typst (composition de documents, successeur possible de LaTeX, Apache 2.0),
+  Marimo (carnets Python réactifs stockés en `.py`, Apache 2.0), SilverBullet (notes Markdown programmables,
+  MIT), Karakeep (archivage du web avec IA, AGPL), D2 (diagrammes en texte, MPL 2.0).
+- Données et développement : Dolt (base SQL versionnée comme Git, Apache 2.0), DuckDB (analyse embarquée,
+  MIT), PocketBase (backend en un seul fichier, MIT), Bruno (client d'API hors ligne, fichiers texte, MIT),
+  Ibis (même code Python pour plusieurs moteurs, Apache 2.0).
+- Cartes et 3D : PMTiles et Protomaps (une carte du monde dans un seul fichier, BSD), QField (SIG de terrain
+  lié à QGIS, GPL), build123d (CAO en Python, Apache 2.0), Bonsai (BIM libre dans Blender, autour d'IFC),
+  F3D (visionneuse 3D légère, BSD), et la liste architecture de l'auteur, à trier selon les mêmes critères.
+- Sciences : napari (images scientifiques multidimensionnelles, BSD).
+- Auto-hébergement : Beszel (surveillance légère, MIT), Headscale (réseau privé compatible Tailscale, BSD),
+  Kopia (sauvegardes chiffrées et dédupliquées, Apache 2.0).
+- Création : Material Maker (textures procédurales, MIT).
+
+**Écartés, et pourquoi** (chaque motif peut devenir une question de méthode) :
+- Licence non libre ou « source disponible » : n8n et NocoDB (*Sustainable Use License*), SurrealDB
+  (*Business Source License*), tldraw (licence propre, filigrane), Open WebUI (licence BSD modifiée avec
+  clause de marque depuis 2025), Felt (produit commercial).
+- Open core : Dify, Activepieces, Stirling-PDF, Windmill, Baserow : à citer comme exemples du modèle, pas
+  comme pépites.
+- Projet arrêté ou au ralenti : Maybe (abandonné en juillet 2025), Olive (rien depuis décembre 2024),
+  Upscayl (dernier commit en mars 2026).
+- Dépôt GitHub délaissé au profit d'une autre forge : Strudel (dernier commit GitHub en juin 2025) et
+  MapComplete (2021) sont développés ailleurs ; le radar pointe vers des copies figées. Bonne leçon :
+  GitHub n'est pas la seule forge (Codeberg, GitLab, forges Forgejo).
+- Déjà incontournables, réservés au niveau « bases » : Audacity, Moodle, Home Assistant, JupyterLab,
+  FreeCAD, OpenSCAD, Kdenlive, darktable, Anki, Syncthing, Rclone, Restic, Excalidraw, Penpot, Mermaid,
+  draw.io, Joplin, Logseq, Paperless-ngx, OpenDroneMap, COLMAP, OrcaSlicer…
+- Sans dépôt identifié : Open Science Desktop, OpenLoaf, Nekko Agent, SolidCraft, Kimo.
+
+**Organisation proposée.** Trois QCM pour commencer : « La suite ArtCraft » ; « Pépites » (une question
+par projet retenu, centrée sur l'idée qu'il apporte) ; « Juger un projet libre » (licences OSI, open
+core, BSL et fair-code, signes de vitalité, forges, prudence avec les binaires et les serveurs MCP).
 
 **Une QCM « tendances »**, tirée de la première liste, porte les notions plutôt que les noms :
 applications pilotables par IA (MCP, compétences) ; local-first (CRDT, Automerge, SQLite, Markdown) ;
