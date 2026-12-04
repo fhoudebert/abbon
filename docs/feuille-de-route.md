@@ -13,7 +13,10 @@ Idées retenues, pas encore réalisées. Les modules terminés sont décrits dan
 - Ensuite : compléments CompTIA Linux+ (XK0-006 : conteneurs, automatisation, dépannage) et RHCSA
   (EX200, RHEL 10 : SELinux, `firewalld`, `dnf`, LVM), en signalant que la RHCSA est un examen pratique.
 
-## « Pépites open source » (à l'étude)
+## « Pépites du logiciel libre » (en cours : module `pepites`)
+
+- 0.1.0 La suite ArtCraft (15 questions) : fait.
+- À suivre : « Pépites » (un projet, une idée) ; « Juger un projet libre » ; « Tendances ».
 
 Un tour d'horizon de logiciels libres récents et peu connus, repérés dans les dépôts publics (GitHub,
 Codeberg, GitLab). Section du site : technologie.
@@ -75,7 +78,7 @@ communauté. Olive : dernier commit en décembre 2024, à surveiller. Natron, Te
 OpenHands sont actifs ; OpenHands a changé d'organisation (`All-Hands-AI` redirige).
 
 **Projets sans dépôt indiqué, à identifier avant usage** : Open Science Desktop, OpenLoaf, Nekko Agent,
-SolidCraft, Kimo (première liste) ; FigCraft appartient à la suite ArtCraft.
+Kimo (première liste) ; FigCraft appartient à la suite ArtCraft, SolidCraft à ses applications communautaires.
 
 **Émergents ou références ?** Une bonne part du radar est déjà très connue dans sa niche ou au-delà :
 Audacity, Moodle, Home Assistant, JupyterLab, FreeCAD, Kdenlive, darktable, Anki, Syncthing, Rclone,
@@ -135,7 +138,9 @@ licence, Rust, le développement assisté par IA, la maturité (alpha, bêta, st
 - Déjà incontournables, réservés au niveau « bases » : Audacity, Moodle, Home Assistant, JupyterLab,
   FreeCAD, OpenSCAD, Kdenlive, darktable, Anki, Syncthing, Rclone, Restic, Excalidraw, Penpot, Mermaid,
   draw.io, Joplin, Logseq, Paperless-ngx, OpenDroneMap, COLMAP, OrcaSlicer…
-- Sans dépôt identifié : Open Science Desktop, OpenLoaf, Nekko Agent, SolidCraft, Kimo.
+- Sans dépôt identifié : Open Science Desktop, OpenLoaf, Nekko Agent, Kimo. SolidCraft, lui, est identifié :
+  CAO 3D paramétrique de Tangency Labs (`tangency-labs/solidcraft`, MIT et Apache 2.0), application
+  communautaire du lanceur ArtCraft, avec MailCraft et NoteCraft.
 
 **Organisation proposée.** Trois QCM pour commencer : « La suite ArtCraft » ; « Pépites » (une question
 par projet retenu, centrée sur l'idée qu'il apporte) ; « Juger un projet libre » (licences OSI, open
