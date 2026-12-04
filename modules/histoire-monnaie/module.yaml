@@ -8,8 +8,9 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.histoire-monnaie
-version: 0.1.0
-date: 2026-12-03
+# 0.2.0 : monnaie de compte de l'Ancien Régime et livres tournois et parisis (proposés par l'auteur).
+version: 0.2.0
+date: 2026-12-04
 title:
   fr: "Histoire de la monnaie"
 description:

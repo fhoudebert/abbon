@@ -21,3 +21,4 @@
 - **1 livre = 20 sous = 240 deniers** : unités de compte jusqu'au franc (1795) en France, jusqu'en 1971 au Royaume-Uni (£, s, d).
 - **Coupellation** : le plomb argentifère, chauffé à l'air vers 1 000 °C, s'oxyde ; l'argent reste (l'« éclair »).
 - **Espèces sonnantes et trébuchantes** : on fait sonner la pièce, on la pèse au trébuchet.
+- **Monnaie de compte** (livre, sou, denier) et **monnaies réelles** (écu, louis, liard = 3 deniers) : le roi fixe la valeur des pièces en livres ; les « mutations monétaires » sont surtout des dévaluations. **Livre parisis** = 25 sous tournois, supprimée en 1667.

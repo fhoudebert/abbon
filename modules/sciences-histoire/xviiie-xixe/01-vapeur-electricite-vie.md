@@ -145,3 +145,13 @@ D'où vient l'idée du Velcro, breveté en 1955 par l'ingénieur suisse George d
 - [ ] Des écailles d'une pomme de pin, qui s'accrochaient à ses gants de laine
 
 > Le nom vient de *velours* et *crochet*. C'est un exemple de biomimétisme, l'imitation des solutions de la nature. Le Velcro a ensuite été très utilisé par la NASA dans les vaisseaux spatiaux, ce qui a fait croire, à tort, qu'il avait été inventé pour l'espace.
+
+## cinematographe · single
+En quelle année les frères Lumière organisent-ils la première projection publique et payante de films, à Paris ?
+
+- [ ] 1888
+- [x] 1895
+- [ ] 1902
+- [ ] 1910
+
+> Le 28 décembre 1895, au Salon indien du Grand Café, boulevard des Capucines : 33 spectateurs, dix films d'environ 50 secondes. *L'Arrivée d'un train en gare de La Ciotat*, souvent associé à cette séance, n'y figurait pas ; il est projeté au public en janvier 1896.

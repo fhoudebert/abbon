@@ -32,3 +32,20 @@
 - **Apis**, taureau de Ptah à Memphis : choisi d'après ses marques, inhumé au Sérapéum de Saqqarah (découvert par Mariette en 1850-1851). Cambyse l'aurait poignardé (Hérodote, récit contredit par les documents). Auguste : « adorer des dieux, non du bétail ».
 - **Chat sacré** : Diodore voit la foule lyncher un Romain qui en avait tué un par accident (vers 60-56 av. J.-C.).
 - **Brennus** (vers 390 av. J.-C.) : défaite de l'Allia, sac de Rome, « *Vae victis !* » ; les **oies du Capitole** réveillent Manlius ; Camille et « le fer, non l'or » relèvent de la légende.
+
+## De Troie aux Francs
+
+- **Troie** : Hisarlik, détruite vers 1180 av. J.-C. ; Wilusa et Ahhiyawa des textes hittites. La « guerre mondiale zéro » est une hypothèse discutée.
+- **Hiéroglyphes** : idéogrammes, phonogrammes (unilitères, bilitères, trilitères, sans voyelles) et déterminatifs.
+- **Noms romains** : prénom (*praenomen*), nom de la *gens* (*nomen*), surnom (*cognomen*), surnom honorifique (*agnomen*) : Publius Cornelius Scipio Africanus.
+
+| Date | Événement |
+| --- | --- |
+| 202 av. J.-C. | Zama ; puis *latifundia* et paysans ruinés |
+| 133 et 121 av. J.-C. | Tiberius puis Caius Gracchus, tués |
+| vers 107 av. J.-C. | Marius enrôle des volontaires sans fortune |
+| 31 décembre 406 | Vandales, Alains et Suèves passent le Rhin |
+| 507 | Vouillé : Clovis bat Alaric II |
+| IVe-VIe s. | Inde des Gupta : Aryabhata, numération à position |
+
+- **Trimurti** : Brahma, Vishnou, Shiva. **Chachapoyas** : Kuélap ; l'origine carthaginoise est une hypothèse sans preuve.

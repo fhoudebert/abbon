@@ -1,7 +1,7 @@
 ---
 id: rome-moyen-age-01
 title: { fr: "De Rome à Charlemagne" }
-description: { fr: "Lingots de bronze, trésor de Saturne, butins de guerre, Las Médulas, dévaluations, édit du maximum, solidus, denier de Charlemagne, coupellation" }
+description: { fr: "Lingots de bronze, trésor de Saturne, butins de guerre, Las Médulas, dévaluations, édit du maximum, solidus, denier de Charlemagne, monnaie de compte, livre tournois et parisis, coupellation" }
 level: bases
 tags: [histoire, culture générale, monnaie, Rome, Moyen Âge]
 ---
@@ -104,6 +104,26 @@ Le système de compte de Charlemagne a duré plus de mille ans. Complétez-le.
 = {240 ~100 ~200 ~120} deniers font donc une livre.
 
 > La livre et le sou sont des unités de compte : pendant des siècles, on ne frappe que des deniers. La France compte ainsi jusqu'à l'adoption du franc (1795), et le Royaume-Uni jusqu'en 1971 : livre (*pound*), *shilling* et *penny*, abrégés £, s et d, des mots latins *libra*, *solidus* et *denarius*.
+
+## monnaie-compte · single
+Sous l'Ancien Régime, un prix s'exprime en livres, sous et deniers, mais on paie avec des écus, des louis ou des liards. Comment ça marche ?
+
+- [x] Livre, sou et denier sont une monnaie de compte, sans pièce correspondante ; le roi fixe par ordonnance la valeur en livres des pièces réelles
+- [ ] Chaque pièce porte gravé son prix en livres, qui ne change jamais depuis Charlemagne
+- [ ] On pèse les pièces à chaque achat, et le marchand convertit leur poids en livres d'argent
+- [ ] Le louis, l'écu et le liard sont trois noms de la même pièce, selon la région
+
+> Le liard, en cuivre, vaut 3 deniers. En changeant la valeur légale des pièces, ou leur poids et leur titre, le roi pratique des « mutations monétaires », le plus souvent des dévaluations : en mille ans, la livre de compte a perdu l'essentiel de sa valeur. Le système disparaît avec le franc décimal (1795) ; le mot « sou » survit dans l'usage.
+
+## tournois-parisis · single
+Pendant des siècles, la France compte en deux livres différentes, la livre tournois et la livre parisis. Quelle est la plus forte ?
+
+- [x] La livre parisis, qui vaut 25 sous tournois, soit un quart de plus que la livre tournois ; elle est supprimée en 1667
+- [ ] La livre tournois, qui vaut deux livres parisis, car Tours était plus riche que Paris
+- [ ] Elles valent exactement la même chose : seul le nom de l'atelier change
+- [ ] La livre parisis ne sert qu'à Paris, et la livre tournois qu'en Touraine
+
+> Elles viennent des deniers frappés à Paris et à l'abbaye Saint-Martin de Tours. Le roi étend peu à peu la livre tournois à tout le royaume. À partir de 1720, « livre » désigne simplement la livre tournois. En 1795, la conversion est fixée : 100 francs valent 101 livres et 5 sous.
 
 ## coupellation · single
 Comment extrait-on l'argent du plomb argentifère, au Laurion comme à Melle ?

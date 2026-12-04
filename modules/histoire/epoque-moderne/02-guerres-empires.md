@@ -1,7 +1,7 @@
 ---
 id: epoque-moderne-02
 title: { fr: "Guerres, traités et chocs des empires" }
-description: { fr: "Ninjas d'Iga et guerre de Tenshō, défenestration de Prague et traités de Westphalie, siège de Vienne de 1683, guerres de l'opium et sac du palais d'Été" }
+description: { fr: "Ninjas d'Iga, Hattori Hanzō, bateau-tortue coréen, défenestration de Prague et traités de Westphalie, Poltava, siège de Vienne de 1683, guerres de l'opium et sac du palais d'Été" }
 level: bases
 tags: [histoire, culture générale, époque moderne, Japon, Europe, Chine]
 ---
@@ -35,6 +35,26 @@ Momochi Tamba (ou Sandayū), chef ninja d'Iga au temps de l'invasion de 1581, es
 - [ ] Son traité de paix avec Nobunaga, conservé aux archives de Kyoto
 
 > La tradition fait de lui le maître du voleur légendaire Ishikawa Goemon, et raconte qu'il aurait survécu à l'invasion sous un autre nom. Les ruines du domaine qu'on lui attribue se visitent près d'Iga. Les textes sur les ninjas datent surtout du XVIIe siècle, quand le Japon est en paix : l'histoire s'y mêle de légende.
+
+## hattori · single
+Hattori Hanzō (vers 1542-1596), d'une famille originaire d'Iga, est resté célèbre au Japon. Pour quel exploit ?
+
+- [x] En 1582, après l'assassinat d'Oda Nobunaga, il guide son seigneur Tokugawa Ieyasu à travers Iga, avec l'aide de ses habitants, pour échapper à ses ennemis
+- [ ] Il assassine lui-même Oda Nobunaga, déguisé en moine, dans le temple de Honnō-ji
+- [ ] Il défend seul le château d'Osaka contre une armée de cent mille hommes
+- [ ] Il est le premier Japonais à se rendre en Europe, où il rencontre le pape
+
+> Ieyasu, futur shogun, se trouvait loin de ses terres avec une petite escorte. Hanzō, surnommé « Hanzō le démon » pour sa férocité, était surtout un samouraï, maître de la lance ; la culture populaire en a fait un ninja aux pouvoirs surnaturels. Une porte du château d'Edo, aujourd'hui du palais impérial à Tokyo, porte son nom : Hanzōmon.
+
+## bateau-tortue · single
+En 1592, le Japon envahit la Corée. Quelle arme célèbre l'amiral coréen Yi Sun-sin oppose-t-il à la flotte japonaise ?
+
+- [x] Le « bateau-tortue », navire à rames couvert d'un toit hérissé de pointes, armé de canons et à proue en tête de dragon
+- [ ] Le premier sous-marin de l'histoire, propulsé par des rameurs sous l'eau
+- [ ] Des cerfs-volants géants, lâchés au-dessus des navires japonais pour y mettre le feu
+- [ ] Des navires de fer à vapeur, achetés aux Portugais de Macao
+
+> Le toit protège l'équipage des abordages, la grande arme des Japonais ; la tête de dragon pouvait lâcher de la fumée. On débat encore de plaques de fer sur le toit. Yi Sun-sin remporte de nombreuses victoires, comme Hansando (1592), et meurt au combat en 1598, à Noryang. Il est un héros national en Corée.
 
 ## defenestration · single
 Le 23 mai 1618, la « défenestration de Prague » déclenche la guerre de Trente Ans. Que se passe-t-il ?
@@ -77,6 +97,16 @@ On parle souvent d'un « ordre westphalien » né en 1648. Qu'entend-on par là 
 
 > L'expression est surtout du XXe siècle, et les historiens la nuancent : les traités ne parlent pas de souveraineté au sens moderne. Mais le congrès, où des dizaines de délégations négocient pendant des années, annonce la diplomatie européenne, et l'équilibre entre puissances devient un objectif.
 
+## poltava · single
+Pendant la grande guerre du Nord (1700-1721) entre la Suède et la Russie, que se passe-t-il à Poltava, en 1709 ?
+
+- [x] Pierre le Grand écrase l'armée de Charles XII, qui s'enfuit chez les Ottomans : la Russie devient la grande puissance de la Baltique
+- [ ] Charles XII prend Moscou et contraint le tsar à abdiquer
+- [ ] Les Suédois et les Russes s'allient contre les Polonais et se partagent leur royaume
+- [ ] Une tempête détruit la flotte russe, et la Suède gagne la guerre
+
+> En 1700, à Narva, le jeune Charles XII avait battu une armée russe bien plus nombreuse. Réfugié à Bender, il reste cinq ans chez les Ottomans, jusqu'à une bataille contre ses hôtes en 1713. En 1721, la paix de Nystad donne à la Russie l'Estonie et la Livonie ; Pierre, qui a fondé Saint-Pétersbourg en 1703, prend le titre d'empereur.
+
 ## vienne-1683 · single
 Le 12 septembre 1683, l'armée ottomane qui assiège Vienne est mise en déroute. Par quoi, en particulier ?
 
@@ -95,17 +125,7 @@ On raconte que le croissant est né à Vienne pour célébrer la victoire de 168
 - [ ] Il a été inventé à Istanbul et rapporté par les Viennois comme butin, avec les tentes du vizir
 - [ ] Il a été inventé en France, sous Louis XIV, et n'a aucun rapport avec Vienne
 
-> Le *Kipferl*, pain en forme de corne, est mentionné en Autriche dès le Moyen Âge. Vers 1838-1839, l'Autrichien August Zang ouvre à Paris une « boulangerie viennoise » qui popularise ces petits pains. La pâte feuilletée au beurre du croissant actuel est une mise au point française, du début du XXe siècle.
-
-## cafe-vienne · single
-Autre légende de 1683 : celle de Kolschitzky, un espion polonais, et des sacs de café abandonnés par les Ottomans. Que lui attribue-t-on ?
-
-- [x] D'avoir ouvert le premier café de Vienne avec ces sacs ; en réalité, le premier café autorisé est ouvert en 1685 par un Arménien, Johannes Diodato
-- [ ] D'avoir empoisonné le café du grand vizir, ce qui aurait provoqué la déroute de l'armée ottomane
-- [ ] D'avoir planté les premiers caféiers d'Europe dans les jardins impériaux de Schönbrunn
-- [ ] D'avoir apporté le café à Paris, où il ouvre le Procope, premier café de la ville
-
-> Kolschitzky (Jerzy Kulczycki) a bien servi de messager pendant le siège, et une rue de Vienne porte son nom. Le café était déjà connu en Europe : Venise, Londres, Marseille et Paris avaient leurs cafés. Mais la tradition viennoise du café, inscrite au patrimoine immatériel de l'Autriche, aime cette histoire.
+> Le *Kipferl*, pain en forme de corne, est mentionné en Autriche dès le Moyen Âge. Vers 1838-1839, l'Autrichien August Zang ouvre à Paris une « boulangerie viennoise » qui popularise ces petits pains. La pâte feuilletée au beurre du croissant actuel est une mise au point française, du début du XXe siècle. Autre légende de 1683 : le premier café de Vienne, ouvert en fait en 1685.
 
 ## opium · single
 En 1839, le commissaire impérial Lin Zexu fait détruire à Humen, près de Canton, d'énormes quantités d'opium saisies aux marchands britanniques. Quelle est la suite ?

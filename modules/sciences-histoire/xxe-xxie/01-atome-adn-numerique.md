@@ -56,6 +56,26 @@ En 1943, les chercheurs américains qui cherchent à produire la pénicilline en
 
 > Fleming avait découvert la pénicilline en 1928, mais on ne savait pas la produire. Florey et Chain, à Oxford, la purifient ; les Américains l'industrialisent. Les descendants de la moisissure de Peoria, améliorés, ont servi à fabriquer la plupart de la pénicilline mondiale. Elle soigne les blessés du débarquement de 1944.
 
+## telephone-transcontinental · single
+En quelle année a lieu le premier appel téléphonique transcontinental aux États-Unis, entre New York et San Francisco ?
+
+- [ ] 1892
+- [ ] 1901
+- [x] 1915
+- [ ] 1927
+
+> Le 25 janvier 1915, Alexander Graham Bell, à New York, répète à son ancien assistant Thomas Watson, à San Francisco, la phrase du premier appel de 1876 : « Monsieur Watson, venez ici, j'ai besoin de vous. » Watson répond qu'il lui faudrait une semaine.
+
+## penicilline · single
+En quelle année Alexander Fleming découvre-t-il la pénicilline ?
+
+- [ ] 1925
+- [x] 1928
+- [ ] 1936
+- [ ] 1943
+
+> En septembre 1928, au retour de vacances, Fleming remarque qu'une moisissure a tué les bactéries d'une boîte de culture oubliée. Le médicament n'est produit en quantité qu'à partir de 1943, grâce à Florey et Chain ; tous trois reçoivent le prix Nobel de médecine en 1945.
+
 ## transistor · single
 Quelle invention, mise au point en décembre 1947 aux laboratoires Bell par Bardeen, Brattain et Shockley, est fabriquée aujourd'hui à des milliards d'exemplaires dans chaque puce ?
 

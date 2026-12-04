@@ -8,12 +8,17 @@ id: org.abbon.histoire
 # 0.3.0 : propositions de l'auteur : nouvelle catégorie Préhistoire (Sahara vert, Rubané, Campaniforme, génétique,
 # loi de Grimm) ; anecdotes antiques (murs cyclopéens, Sphinx, Apis, chat sacré, Brennus) ; Bayezid et Tamerlan ;
 # ninjas d'Iga, Westphalie, Vienne 1683, guerres de l'opium.
-version: 0.3.0
-date: 2026-12-03
+# 0.4.0 : 47 questions sur les sujets proposés par l'auteur (Chauvet, Barnenez, Stonehenge, roue, char, arbalète,
+# Hallstatt, Vix, La Tène, étain, Cambrien, Permien, faluns, Néandertal, mammouths, Laschamp, Glozel ; Troie,
+# hiéroglyphes, noms romains, Gracques, Marius, 406, Vouillé, Gupta, Trimurti, Chachapoyas ; Vikings du Groenland,
+# Guiscard, Lalibela, Angkor, servage et édit de 1315 ; Cervantès, Perregaux, Bérézina, Hattori Hanzō, bateau-tortue,
+# Poltava). Gutenberg, cinéma, téléphone et pénicilline passent dans Histoire des sciences.
+version: 0.4.0
+date: 2026-12-04
 title:
   fr: "Histoire : dates insolites ou méconnues"
 description:
-  fr: "Culture générale, de la domestication des animaux au premier iPhone : dates célèbres, événements méconnus, épisodes insolites, de l'Antiquité à nos jours. Sahara vert et premiers paysans ; anecdotes antiques et animaux sacrés ; Tamerlan ; ninjas d'Iga, Westphalie, siège de Vienne, guerres de l'opium. 64 questions et leurs fiches de révision."
+  fr: "Culture générale, de la domestication des animaux au premier iPhone : dates célèbres, événements méconnus, épisodes insolites, de l'Antiquité à nos jours. Sahara vert, grotte Chauvet, Stonehenge, sel de Hallstatt, princesse de Vix, fossiles étranges et affaire de Glozel ; anecdotes antiques, Gracques, Gupta ; Vikings, Normands, Lalibela, Angkor, serfs ; ninjas d'Iga, Westphalie, Vienne, Bérézina, guerres de l'opium. 111 questions et leurs fiches de révision."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
