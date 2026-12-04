@@ -19,6 +19,7 @@ npm run build:site                      # construit le lecteur du site web (buil
 npm run module:site maths-specialite    # site web du module dans dist/sites/maths-specialite/
 npm run module:site -- --entrainement anglais-grammaire               # entraînement seulement
 npm run module:site -- --examen [--sans-corrige] anglais-grammaire   # examen seulement
+npm run module:site -- --sans-ceintures anglais-grammaire             # sans ceintures ni points
 ```
 
 Le site web d'un module se dépose tel quel sur un hébergement statique, même mutualisé (voir
@@ -42,7 +43,7 @@ abbon/questionnaires/
   fr/langues/       Abbon-anglais-verbes-…qcm, Abbon-anglais-grammaire-…qcm, Abbon-espagnol-…qcm,
                     Abbon-etymologie-…qcm
   fr/histoire/      Abbon-histoire-…qcm, Abbon-histoire-terminale-…qcm, Abbon-explorateurs-…qcm,
-                    Abbon-sciences-histoire-…qcm
+                    Abbon-sciences-histoire-…qcm, Abbon-histoire-monnaie-…qcm
   fr/philosophie/   Abbon-philosophie-…qcm
   fr/sciences/      Abbon-maths-specialite-…qcm, Abbon-maths-expertes-…qcm, Abbon-physique-chimie-…qcm,
                     Abbon-enseignement-scientifique-…qcm, Abbon-svt-…qcm,

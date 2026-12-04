@@ -344,6 +344,8 @@ export const fr = {
   'io.site.modes.training': 'Entraînement seulement (correction à chaque question, boîte de révision)',
   'io.site.modes.exam': 'Examen seulement',
   'io.site.examOnly.hint': 'Ni entraînement ni boîte de révision : chaque QCM se passe d’un seul tenant, noté à la fin.',
+  'io.site.rewards': 'Ceintures et points pour les visiteurs',
+  'io.site.rewards.hint': 'Décocher pour un site sans gamification : ni rang, ni points, ni annonce de ceinture. Modifiable ensuite dans reglages.js (ceintures: "non").',
   'io.site.solutionsAtEnd': 'Montrer le corrigé à la fin de l’examen',
   'io.site.readable': 'Sans correction par le serveur, les réponses attendues restent lisibles dans les fichiers du site : examen blanc, pas examen surveillé.',
   'io.site.server': 'Correction par le serveur (PHP)',

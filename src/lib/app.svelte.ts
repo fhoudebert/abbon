@@ -1,4 +1,4 @@
-import { SITE, examOnly, siteExamPoints } from '$lib/site';
+import { SITE, examOnly, siteExamPoints, siteRewards } from '$lib/site';
 import { getRepository, type Repository } from '$lib/data';
 import { clearContent, releaseModuleCopies } from '$lib/data/repair';
 import { seedDemo, tidyDemo } from '$lib/data/seed';
@@ -59,9 +59,9 @@ class AppState {
   lastDayDone = $state<string | null>(null);
   /** Réglage « ceintures et points » (Paramètres). */
   rewardsSetting = $state(true);
-  /** Afficher les ceintures et les points ? Jamais dans un site en mode examen seulement. */
+  /** Afficher les ceintures et les points ? Jamais dans un site en mode examen seulement, ni dans un site exporté sans ceintures. */
   get showRewards() {
-    return this.rewardsSetting && !examOnly();
+    return this.rewardsSetting && !examOnly() && siteRewards();
   }
   /** Points gagnés par la dernière tentative terminée (affichés sur son résultat). */
   attemptPoints = $state<{ attemptId: string; points: number; perfect: boolean } | null>(null);

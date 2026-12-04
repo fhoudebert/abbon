@@ -110,7 +110,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       if ($sites[$nom]['proprietaire'] !== $moi && !$admin) throw new InvalidArgumentException('Ce site appartient à un autre compte.');
       if ($action === 'reglages') {
         $valeurs = array();
-        foreach (array('modes', 'corrige', 'copies', 'seuil', 'tirage', 'points') as $k) if (isset($_POST[$k])) $valeurs[$k] = p($k);
+        foreach (array('modes', 'corrige', 'copies', 'ceintures', 'seuil', 'tirage', 'points') as $k) if (isset($_POST[$k])) $valeurs[$k] = p($k);
         portail_changer_reglages($nom, $valeurs);
         $message = "Réglages de « $nom » enregistrés.";
       } else {
@@ -379,6 +379,10 @@ summary { cursor: pointer; color: var(--accent); }
             <?php foreach (array('les-deux' => 'entraînement et examen', 'entrainement' => 'entraînement seulement', 'examen' => 'examen seulement') as $v => $l): ?>
             <label class="inline"><input type="radio" name="modes" value="<?= $v ?>"<?= $r['modes'] === $v ? ' checked' : '' ?>> <?= h($l) ?></label>
             <?php endforeach; ?>
+          </fieldset>
+          <fieldset><legend>Ceintures et points</legend>
+            <label class="inline"><input type="radio" name="ceintures" value="oui"<?= $r['ceintures'] === 'oui' ? ' checked' : '' ?>> affichés aux visiteurs</label>
+            <label class="inline"><input type="radio" name="ceintures" value="non"<?= $r['ceintures'] === 'non' ? ' checked' : '' ?>> aucun (site sans gamification)</label>
           </fieldset>
           <fieldset><legend>Corrigé de l'examen</legend>
             <label class="inline"><input type="radio" name="corrige" value="fin"<?= $r['corrige'] === 'fin' ? ' checked' : '' ?>> après l'envoi des réponses</label>

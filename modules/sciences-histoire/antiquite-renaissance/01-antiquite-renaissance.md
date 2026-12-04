@@ -56,6 +56,16 @@ Vers 1455, à Mayence, Gutenberg achève sa Bible imprimée. Quelle est la clé 
 
 > Les Chinois et les Coréens connaissaient déjà les caractères mobiles, mais leurs écritures comptent des milliers de signes ; l'alphabet latin se prête mieux à la méthode. On imprima environ 180 exemplaires de la Bible ; une cinquantaine subsistent. En cinquante ans, des millions de livres circulent en Europe.
 
+## gutenberg-bible · single
+En quelle année l'imprimerie de Gutenberg achève-t-elle sa célèbre Bible ?
+
+- [ ] 1405
+- [x] 1455
+- [ ] 1492
+- [ ] 1517
+
+> Vers 1454-1455, à Mayence : environ 180 exemplaires, sur papier et sur parchemin, dont une cinquantaine subsistent. C'est le premier grand livre imprimé en Europe avec des caractères mobiles en métal. 1492 est l'arrivée de Colomb aux Amériques, 1517 le début de la Réforme.
+
 ## systeme-solaire · cloze
 Cinq savants ont construit notre vision du système solaire. Associez chacun à son apport.
 

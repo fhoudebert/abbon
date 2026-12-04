@@ -10,6 +10,7 @@ import { strToU8, zipSync } from 'fflate';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { demoCategories, demoQuizzes } from '$lib/data/seed';
 import { siteContent, siteDataOf, zipSite } from '$lib/interchange/siteExport';
+import { resolveSettings } from '$lib/site';
 import { CORRIGER_PHP, ENSEIGNANT_PHP, examFiles } from '../server';
 import PORTAIL_PHP from './portail.php?raw';
 import INDEX_PHP from './index.php?raw';
@@ -111,7 +112,14 @@ describe.skipIf(!hasPhp)('portail d\'hébergement (PHP)', () => {
     const js = readFileSync(join(dir, 'donnees.js'), 'utf8');
     expect(js.startsWith('window.ABBON_SITE = ')).toBe(true);
     expect(JSON.parse(js.slice('window.ABBON_SITE = '.length, -2))).toEqual(JSON.parse(JSON.stringify(data)));
-    expect(readFileSync(join(dir, 'reglages.js'), 'utf8')).toMatch(/modes: "les-deux",[\s\S]*corrige: "fin"[\s\S]*points: ""/);
+    expect(readFileSync(join(dir, 'reglages.js'), 'utf8')).toMatch(/modes: "les-deux",[\s\S]*ceintures: "oui",[\s\S]*corrige: "fin"[\s\S]*points: ""/);
+    // Site sans gamification : réglage du portail, relu par le lecteur.
+    expect(php(`echo json_encode(portail_changer_reglages('revision-histoire', ['ceintures' => 'non']));`)).toMatchObject({ ceintures: 'non' });
+    expect(php(`echo json_encode(portail_changer_reglages('revision-histoire', ['ceintures' => 'peut-être']));`)).toMatchObject({ ceintures: 'non' });
+    const w: { ABBON_SITE_SETTINGS?: unknown } = {};
+    new Function('window', readFileSync(join(dir, 'reglages.js'), 'utf8'))(w);
+    expect(resolveSettings(data, w.ABBON_SITE_SETTINGS).rewards).toBe(false);
+    php(`portail_changer_reglages('revision-histoire', ['ceintures' => 'oui']); echo 'null';`);
     expect(error(`portail_installer_site(${JSON.stringify(path)}, 'revision-histoire', 'm.martin')`)).toMatch(/existe déjà/);
     expect(error(`portail_installer_site(${JSON.stringify(path)}, 'autre', 'm.martin', '', true)`)).toMatch(/Aucun site/);
     mkdirSync(join(root, 'hors-portail'));
@@ -166,7 +174,7 @@ describe.skipIf(!hasPhp)('portail d\'hébergement (PHP)', () => {
     const path = file('interro', await examZip());
     php(`portail_installer_site(${JSON.stringify(path)}, 'interro', 'm.martin'); echo 'null';`);
     expect(php(`echo json_encode(portail_changer_reglages('interro', ['corrige' => 'fin', 'copies' => 'non', 'seuil' => '50', 'tirage' => '10', 'modes' => 'les-deux']));`)).toEqual({
-      modes: 'examen', corrige: 'fin', copies: 'non', seuil: '50', tirage: '10', points: '0',
+      modes: 'examen', corrige: 'fin', copies: 'non', ceintures: 'oui', seuil: '50', tirage: '10', points: '0',
     });
     expect(php(`echo json_encode(portail_changer_reglages('interro', ['points' => '5']));`)).toMatchObject({ points: '5' });
     expect(php(`echo json_encode(portail_changer_reglages('interro', ['points' => 'x']));`)).toMatchObject({ points: '5' });

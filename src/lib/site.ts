@@ -25,6 +25,8 @@ export interface SiteData {
   modes?: SiteModes;
   /** Examen : corrigé à la fin, ou jamais. */
   solutions?: SiteSolutions;
+  /** Ceintures et points affichés aux visiteurs (absent : oui). Choisi à l'export, remplacé par `reglages.js`. */
+  rewards?: boolean;
   /** Premiers exports : examen seulement. */
   examOnly?: boolean;
   /**
@@ -60,6 +62,8 @@ export type SiteSolutions = 'end' | 'never' | 'teacher';
 export interface SiteSettings {
   modes: SiteModes;
   solutions: SiteSolutions;
+  /** Ceintures et points (absent : oui) ; jamais dans un examen corrigé par le serveur. */
+  rewards?: boolean;
 }
 
 /** Valeurs acceptées dans `reglages.js` (en français, pour une modification à la main) et en interne. */
@@ -80,26 +84,35 @@ const SOLUTION_NAMES: Record<string, SiteSolutions> = {
   enseignant: 'teacher',
   teacher: 'teacher',
 };
+const YES_NO: Record<string, boolean> = { oui: true, yes: true, non: false, no: false };
 const SOLUTION_LABELS: Record<SiteSolutions, string> = { end: 'fin', never: 'jamais', teacher: 'enseignant' };
 
 /**
  * Réglages du site : ceux de `reglages.js` s'ils sont lisibles, sinon ceux choisis à l'export.
  * Une valeur inconnue est ignorée (la valeur de l'export s'applique).
  */
-export function resolveSettings(data: Pick<SiteData, 'modes' | 'solutions' | 'examOnly' | 'server'> | null, override?: unknown): SiteSettings {
-  const o = (override && typeof override === 'object' ? override : {}) as { modes?: unknown; corrige?: unknown };
+export function resolveSettings(
+  data: Pick<SiteData, 'modes' | 'solutions' | 'examOnly' | 'server' | 'rewards'> | null,
+  override?: unknown,
+): Required<SiteSettings> {
+  const o = (override && typeof override === 'object' ? override : {}) as { modes?: unknown; corrige?: unknown; ceintures?: unknown };
   const norm = (v: unknown) => (typeof v === 'string' ? v.trim().toLowerCase() : '');
   return {
     // Corrigé par le serveur : sans réponses dans le site, l'entraînement est impossible.
     modes: data?.server ? 'exam' : (MODE_NAMES[norm(o.modes)] ?? data?.modes ?? (data?.examOnly ? 'exam' : 'both')),
     solutions: SOLUTION_NAMES[norm(o.corrige)] ?? data?.solutions ?? 'end',
+    // Examen corrigé par le serveur : rien de la gamification ne s'affiche, quoi que dise reglages.js.
+    rewards: data?.server ? false : (YES_NO[norm(o.ceintures)] ?? data?.rewards ?? true),
   };
 }
 
-export function siteSettings(): SiteSettings {
+export function siteSettings(): Required<SiteSettings> {
   const w = typeof window === 'undefined' ? {} : (window as { ABBON_SITE_SETTINGS?: unknown });
   return resolveSettings(siteData(), w.ABBON_SITE_SETTINGS);
 }
+
+/** Ceintures et points affichés ? Toujours dans l'application (le réglage de chacun s'applique) ; sur un site, `ceintures` de reglages.js. */
+export const siteRewards = () => !SITE || siteSettings().rewards;
 
 /** Site en mode examen seulement : ni entraînement, ni boîte de révision. */
 export const examOnly = () => SITE && siteSettings().modes === 'exam';
@@ -158,6 +171,9 @@ ${
   //   "entrainement"  entraînement seulement ;
   //   "examen"        examen seulement (ni entraînement ni boîte de révision).
   modes: "${MODE_LABELS[s.modes]}",
+  // Ceintures et points (récompenses de la révision régulière) : "oui", ou "non" pour n'en afficher aucun
+  // (ni rang, ni points gagnés, ni annonce de ceinture, ni bonus du jour).
+  ceintures: "${s.rewards === false ? 'non' : 'oui'}",
   // Corrigé de l'examen : "fin" (après l'envoi des réponses) ou "jamais".`
 }
   corrige: "${SOLUTION_LABELS[server ? s.solutions : s.solutions === 'teacher' ? 'never' : s.solutions]}",

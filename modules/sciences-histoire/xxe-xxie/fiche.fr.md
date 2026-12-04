@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | 1903 | Orville et Wilbur Wright | premier vol motorisé : 12 s, 37 m ; pilotage sur trois axes ; Le Mans 1908, Blériot 1909 |
 | 1905 | Albert Einstein | « année miraculeuse » ; employé aux brevets ; Nobel 1921 pour l'effet photoélectrique |
+| 1915 | Bell et Watson | premier appel transcontinental, New York - San Francisco |
 | 1928-1943 | Fleming, Florey, Chain | pénicilline ; la moisissure du melon de Peoria |
 | 1942 | Enrico Fermi | première réaction en chaîne contrôlée, sous un stade de Chicago |
 | 1947 | Bardeen, Brattain, Shockley | transistor ; Bardeen, deux Nobel de physique |

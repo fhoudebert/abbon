@@ -7,8 +7,9 @@
 
 id: org.abbon.sciences-histoire
 # 0.2.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
-version: 0.2.1
-date: 2026-12-02
+# 0.3.0 : accueille quatre questions de dates venues du module Histoire (Bible de Gutenberg, cinéma, téléphone, pénicilline).
+version: 0.3.0
+date: 2026-12-04
 title:
   fr: "Histoire des sciences : grandes découvertes et inventions"
 description:

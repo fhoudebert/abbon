@@ -235,7 +235,7 @@ hébergement mutualisé (à la racine ou dans un sous-dossier), sans base de don
   corrigé choisis à l'export. Les QCM sont publiés d'office.
 - **Réglages modifiables après l'export** : `reglages.js`, chargé avant `donnees.js`, définit
   `window.ABBON_SITE_SETTINGS` en français commenté (`modes: "les-deux" | "entrainement" | "examen"`,
-  `corrige: "fin" | "jamais"`). `resolveSettings` (`lib/site.ts`) le préfère aux choix de l'export et ignore une
+  `corrige: "fin" | "jamais"`, `ceintures: "oui" | "non"`). `resolveSettings` (`lib/site.ts`) le préfère aux choix de l'export et ignore une
   valeur inconnue ; fichier absent (premiers exports) : choix de l'export.
 - **Stockage** : `data/site.ts`, `SiteRepository` (le stockage en mémoire, relu depuis `donnees.js` à chaque visite),
   recopie la progression (tentatives, réponses, boîte de révision, points, réglages) dans le stockage local du
@@ -323,6 +323,12 @@ hébergements mutualisés ; ni base de données ni fichier écrit).
   corrigé par le serveur et par le portail ; un nombre, ces points pour le QCM ; `""` (export statique), comme à
   l'entraînement. En mode examen, les points gagnés ne s'affichent jamais (résultat, annonce de ceinture), et un
   site en examen seulement n'affiche ni ceinture ni boîte de révision (`app.showRewards`).
+- **Sans gamification** : `ceintures: "non"` dans `reglages.js` (`resolveSettings`, `siteRewards`) masque pour tous
+  les visiteurs rang, points gagnés, annonce de ceinture et bonus du jour (`app.showRewards`), comme la case
+  « Ceintures et points » décochée dans les Paramètres de l'application. Choisi à l'export (case « Ceintures et
+  points pour les visiteurs », `module:site --sans-ceintures`, noté `rewards: false` dans `donnees.js`) et
+  modifiable dans le portail. Les points restent comptés (sans être montrés) : remettre `"oui"` les affiche. Sans
+  objet en examen seulement, où rien ne s'affiche ; jamais affichés dans un examen corrigé par le serveur.
 - **Parité** : `exam/exam.test.ts` note les mêmes réponses (justes, fausses, approchées) avec l'application et avec
   `php` (si installé), question par question.
 - **Limites** : un élève peut se déclarer sous un autre nom ou, en vidant son navigateur, commencer une seconde

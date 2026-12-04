@@ -262,6 +262,7 @@ function portail_reglages_admis() {
     'modes' => array('les-deux', 'entrainement', 'examen'),
     'corrige' => array('fin', 'jamais', 'enseignant'),
     'copies' => array('oui', 'non'),
+    'ceintures' => array('oui', 'non'),
   );
 }
 
@@ -269,8 +270,8 @@ function portail_reglages_admis() {
 function portail_lire_reglages($texte, $examen) {
   $js = preg_replace('~^\s*//.*$~m', '', (string) $texte);
   // points : réglage absent (export d'avant ce réglage) → "0" pour un examen corrigé par le serveur, comme l'export.
-  $r = array('modes' => $examen ? 'examen' : 'les-deux', 'corrige' => $examen ? 'enseignant' : 'fin', 'copies' => 'oui', 'seuil' => '', 'tirage' => '', 'points' => $examen ? '0' : '');
-  $alias = array('both' => 'les-deux', 'training' => 'entrainement', 'exam' => 'examen', 'end' => 'fin', 'never' => 'jamais', 'teacher' => 'enseignant');
+  $r = array('modes' => $examen ? 'examen' : 'les-deux', 'corrige' => $examen ? 'enseignant' : 'fin', 'copies' => 'oui', 'ceintures' => 'oui', 'seuil' => '', 'tirage' => '', 'points' => $examen ? '0' : '');
+  $alias = array('both' => 'les-deux', 'training' => 'entrainement', 'exam' => 'examen', 'end' => 'fin', 'never' => 'jamais', 'teacher' => 'enseignant', 'yes' => 'oui', 'no' => 'non');
   foreach (array_keys($r) as $k) {
     if (!preg_match('/\b' . $k . '\s*:\s*["\']\s*([^"\']*?)\s*["\']/u', $js, $m)) continue;
     $v = mb_strtolower($m[1], 'UTF-8');
@@ -312,6 +313,8 @@ function portail_reglages_js($r, $examen) {
   } else {
     $s .= "  // Modes proposés : \"les-deux\", \"entrainement\" ou \"examen\".\n"
       . "  modes: \"{$r['modes']}\",\n"
+      . "  // Ceintures et points pour les visiteurs : \"oui\" ou \"non\" (aucun affiché).\n"
+      . "  ceintures: \"{$r['ceintures']}\",\n"
       . "  // Corrigé de l'examen : \"fin\" (après l'envoi des réponses) ou \"jamais\".\n";
   }
   return $s . "  corrige: \"{$r['corrige']}\",\n"
