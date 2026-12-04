@@ -94,7 +94,7 @@ Que se passe-t-il le 31 décembre 406, selon les chroniques ?
 - [ ] Clovis est baptisé à Reims, avec 3 000 de ses guerriers
 - [ ] Les légions romaines quittent définitivement la Bretagne, abandonnée aux Saxons
 
-> La frontière, dégarnie pour défendre l'Italie, ne résiste pas. L'image du Rhin gelé que les barbares auraient traversé à pied vient surtout d'historiens bien plus tardifs. Les Vandales finissent en Afrique du Nord, où ils prennent Carthage (439), et pillent Rome en 455 : d'où le mot « vandale ».
+> La frontière, dégarnie pour défendre l'Italie, ne résiste pas. L'image du Rhin gelé que les barbares auraient traversé à pied vient surtout d'historiens bien plus tardifs. Les Vandales finissent en Afrique du Nord, où ils prennent Carthage (439), et pillent Rome en 455 : ce qui est à l’origine du mot « vandalisme ».
 
 ## vouille · single
 En 507, à Vouillé, près de Poitiers, Clovis bat les Wisigoths. Quelles en sont les conséquences ?

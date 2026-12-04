@@ -61,8 +61,8 @@ Quel est le bilan de la campagne de Russie de 1812 pour la Grande Armée ?
 
 - [x] Sur environ 600 000 hommes entrés en Russie, seules quelques dizaines de milliers en reviennent : morts, prisonniers et déserteurs se comptent par centaines de milliers
 - [ ] Environ 10 000 morts, presque tous tombés à la bataille de la Moskova, devant Moscou
-- [ ] La moitié de l'armée revient en bon ordre, avec ses canons et le butin pris à Moscou
-- [ ] Aucune perte au combat : seuls les chevaux meurent, de froid et de faim, pendant la retraite
+- [ ] La moitié de l'armée seulement revient en bon ordre, avec ses canons et le butin pris à Moscou
+- [ ] Les pertes ont été compensées par un recrutement régulier ; seuls les chevaux n’ont pas pu être remplacés.
 
 > L'armée, multinationale (Allemands, Polonais, Italiens, Français…), fond dès l'été : chaleur, maladies (typhus, dysenterie), désertions. La Moskova (Borodino) fait des dizaines de milliers de morts des deux côtés. Le froid achève la retraite. Les pertes russes, militaires et civiles, sont aussi immenses ; on avance souvent près d'un million de morts au total.
 
