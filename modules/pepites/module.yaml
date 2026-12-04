@@ -5,16 +5,17 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.pepites
+# 0.4.0 : troisième QCM « Un projet, une idée » (web indépendant, communs numériques, IA locale).
 # 0.3.1 : question « liste de veille » retirée de « Juger un projet libre » (peu pertinente).
 # 0.3.0 : « Tendances » (local-first, pilotage par IA, logiciel génératif, jumeaux numériques…).
 # 0.2.0 : « Un projet, une idée » (27 projets) et « Juger un projet libre ».
 # 0.1.0 : la suite ArtCraft (dépôts vérifiés le 4 décembre 2026).
-version: 0.3.1
+version: 0.4.0
 date: 2026-12-04
 title:
   fr: "Pépites du logiciel libre"
 description:
-  fr: "Un tour d'horizon des logiciels libres émergents, pour explorer plutôt que pour recommander : ce qu'ils font, les idées qu'ils portent, et comment juger leur maturité. La suite ArtCraft, applications créatives et bureautiques natives écrites en Rust, pilotables par des agents d'IA ; une sélection de projets récents, chacun pour l'idée qu'il apporte (documents, données, IA, cartes, bâtiment, 3D, sciences, auto-hébergement) ; une méthode pour juger un projet libre : licences, open core, vitalité, sécurité ; et les tendances qu'ils préfigurent : local-first, logiciels pilotables par IA, logiciel génératif, jumeaux numériques. Situation au 4 décembre 2026. Avec des fiches de révision."
+  fr: "Un tour d'horizon des logiciels libres émergents, pour explorer plutôt que pour recommander : ce qu'ils font, les idées qu'ils portent, et comment juger leur maturité. La suite ArtCraft, applications créatives et bureautiques natives écrites en Rust, pilotables par des agents d'IA ; une sélection de projets récents, chacun pour l'idée qu'il apporte (documents, données, IA, cartes, bâtiment, 3D, sciences, auto-hébergement, web indépendant, communs numériques et outils de l'État, IA locale) ; une méthode pour juger un projet libre : licences, open core, vitalité, sécurité ; et les tendances qu'ils préfigurent : local-first, logiciels pilotables par IA, logiciel génératif, jumeaux numériques. Situation au 4 décembre 2026. Avec des fiches de révision."
 level: culture numérique
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]

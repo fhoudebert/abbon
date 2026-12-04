@@ -25,7 +25,16 @@
 | F3D, Material Maker | BSD, MIT | visionneuse 3D ; textures procédurales |
 | napari | BSD | images scientifiques multidimensionnelles |
 | Beszel, Headscale, Kopia | MIT, BSD, Apache 2.0 | surveillance ; réseau privé ; sauvegardes dédupliquées |
+| Ladybird | BSD | navigateur au moteur indépendant, financé par des dons |
+| La Suite numérique | MIT | outils collaboratifs libres de l'État (Tchap, Visio, Docs) |
+| Grist | Apache 2.0 | tableur-base de données |
+| PeerTube | AGPL | vidéo fédérée (ActivityPub), Framasoft |
+| Kiwix | GPL | Wikipédia hors ligne (format ZIM) |
+| CoMaps | Apache 2.0 | cartes hors ligne, fork communautaire d'Organic Maps |
+| YunoHost | AGPL | auto-hébergement en quelques clics |
+| llama.cpp, Ollama, whisper.cpp | MIT | IA et transcription sur son ordinateur |
+| LocalSend, Ente | Apache 2.0, AGPL | partage local sans Internet ; photos chiffrées |
 
 ## Fils conducteurs
 
-Données en fichiers ouverts et locales (local-first) ; « tout en code » (diagrammes, plans, CAO, carnets) ; Rust et WebAssembly ; pilotage par des agents d'IA (MCP).
+Données en fichiers ouverts et locales (local-first) ; « tout en code » (diagrammes, plans, CAO, carnets) ; Rust et WebAssembly ; pilotage par des agents d'IA (MCP) ; protocoles ouverts et fédération (ActivityPub, Matrix) ; souveraineté numérique et droit de forker.
