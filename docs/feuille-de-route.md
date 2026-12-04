@@ -18,6 +18,18 @@ Idées retenues, pas encore réalisées. Les modules terminés sont décrits dan
 - 0.1.0 La suite ArtCraft (15 questions) : fait.
 - 0.2.0 « Un projet, une idée » (27 projets) et « Juger un projet libre » : fait.
 - 0.3.0 « Tendances » : fait.
+- Candidats pour une troisième QCM « Un projet, une idée » (licence et activité vérifiées le 4 décembre 2026) :
+  - Web et navigateurs : Ladybird (BSD, moteur de navigateur écrit de zéro), Servo (MPL, moteur en Rust).
+  - Souveraineté numérique, projets publics ou français : La Suite numérique de l'État (Docs, Visio ;
+    MIT, DINUM), Grist (Apache 2.0, tableur-base de données), YunoHost (AGPL, auto-hébergement), PeerTube
+    (AGPL, Framasoft), Kiwix (GPL, Wikipédia hors ligne).
+  - IA locale : llama.cpp et whisper.cpp (MIT), Ollama (MIT), Jan (Apache 2.0).
+  - Création et outils : Graphite (Apache 2.0 et MIT, graphisme par nœuds dans le navigateur), Bevy (moteur de
+    jeu en Rust), Tauri (applications de bureau légères ; c'est la base d'Abbon), Ghostty (terminal).
+  - Partage et décentralisation : LocalSend (Apache 2.0, partage local sans cloud), Ente (AGPL, photos
+    chiffrées de bout en bout), Radicle (forge pair à pair), Forgejo et CoMaps (sur Codeberg, à vérifier).
+  - Exemples pour « Juger un projet » : Meilisearch (MIT et BSL : open core), Slint (triple licence),
+    Piper (déménagé vers un nouveau dépôt sous GPL).
 - Ensuite : révision semestrielle (juin 2027) ; niveau « Les incontournables » pour les logiciels libres établis.
 
 Un tour d'horizon de logiciels libres récents et peu connus, repérés dans les dépôts publics (GitHub,

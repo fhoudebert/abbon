@@ -5,10 +5,11 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.pepites
+# 0.3.1 : question « liste de veille » retirée de « Juger un projet libre » (peu pertinente).
 # 0.3.0 : « Tendances » (local-first, pilotage par IA, logiciel génératif, jumeaux numériques…).
 # 0.2.0 : « Un projet, une idée » (27 projets) et « Juger un projet libre ».
 # 0.1.0 : la suite ArtCraft (dépôts vérifiés le 4 décembre 2026).
-version: 0.3.0
+version: 0.3.1
 date: 2026-12-04
 title:
   fr: "Pépites du logiciel libre"

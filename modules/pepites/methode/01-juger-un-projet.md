@@ -88,16 +88,6 @@ De nombreux serveurs MCP récents permettent à une IA de piloter Blender, FreeC
 
 > On vérifie l'auteur et le code, on donne le moins de droits possible et on valide les actions sensibles. L'« injection d'instructions » (un texte dans une page ou un fichier qui se fait passer pour un ordre) est une attaque propre aux agents d'IA. Craft Anything rappelle lui-même que sa « salle blanche » n'est pas un bac à sable.
 
-## liste-veille · single
-Une liste de « 120 pépites » trouvée en ligne en compte en réalité 134, avec des doublons et des projets abandonnés. Quelle attitude adopter ?
-
-- [x] La traiter comme une piste : vérifier dépôt, licence et activité de chaque projet
-- [ ] La rejeter entièrement : une liste qui contient une seule erreur ne peut rien apprendre d'intéressant
-- [ ] L'adopter telle quelle : si un projet figure dans une liste publiée, c'est qu'il a été vérifié
-- [ ] La recopier sur son propre site, en ajoutant des projets pour atteindre un chiffre plus rond
-
-> Les listes de veille, parfois générées automatiquement, mélangent projets émergents, logiciels déjà établis et produits non libres. Leur valeur est de signaler des noms ; le jugement reste à faire. C'est exactement la démarche suivie pour construire ce module.
-
 ## marque-fork · single
 Un projet sous licence MIT protège son nom et ses logos par une marque. Que peut faire quelqu'un qui reprend le code ?
 
