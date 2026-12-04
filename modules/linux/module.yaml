@@ -2,19 +2,20 @@
 # guider le choix (priorité aux distributions les plus suivies sur DistroWatch fin 2026 : CachyOS, Linux Mint,
 # MX Linux, Debian, Fedora, Pop!_OS, Zorin OS, Ubuntu, Omarchy, Bazzite, EndeavourOS ; Mint mise en avant
 # dans la famille Debian). « Premiers pas » reprend les 10 questions de la rubrique Linux d'Informatique.
-# À venir : entraînement LPIC-1 (v5.0, examens 101-500 et 102-500),
-# avec des compléments CompTIA Linux+ (XK0-006) et RHCSA (EX200, RHEL 10).
+# À venir : examen 102-500 de la LPIC-1 (v5.0), puis des compléments
+# CompTIA Linux+ (XK0-006) et RHCSA (EX200, RHEL 10).
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.linux
+# 0.3.0 : Certification LPIC-1, examen 101-500 (thèmes 101 à 104), 49 questions.
 # 0.2.0 : Astuces (terminal efficace ; entretien, sauvegardes et dépannage), 27 questions.
 # 0.1.0 : Découvrir (FAQ, distributions et bureaux) et Premiers pas dans le terminal.
-version: 0.2.0
+version: 0.3.0
 date: 2026-12-04
 title:
   fr: "Linux"
 description:
-  fr: "Pour passer à Linux et progresser. Découvrir : pourquoi Linux, essayer sans risque, logiciels et jeux, choisir sa distribution (Linux Mint, Fedora, Debian, monde Arch avec CachyOS et EndeavourOS, Bazzite…) et son bureau (GNOME, KDE Plasma, Cinnamon, Xfce). Premiers pas dans le terminal. Astuces : terminal efficace, mises à jour, sauvegardes, dépannage. Entraînement à la certification LPIC-1 à venir. Avec des fiches de révision."
+  fr: "Pour passer à Linux et progresser. Découvrir : pourquoi Linux, essayer sans risque, logiciels et jeux, choisir sa distribution (Linux Mint, Fedora, Debian, monde Arch avec CachyOS et EndeavourOS, Bazzite…) et son bureau (GNOME, KDE Plasma, Cinnamon, Xfce). Premiers pas dans le terminal. Astuces : terminal efficace, mises à jour, sauvegardes, dépannage. Certification LPIC-1 : examen 101-500 (architecture, paquets, commandes, disques) ; 102-500 à venir. Avec des fiches de révision."
 level: tous niveaux
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -30,3 +31,5 @@ categories:
     name: { fr: "Premiers pas" }
   - id: astuces
     name: { fr: "Astuces" }
+  - id: certification-lpic1
+    name: { fr: "Certification LPIC-1" }
