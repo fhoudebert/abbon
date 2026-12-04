@@ -16,7 +16,9 @@ Idées retenues, pas encore réalisées. Les modules terminés sont décrits dan
 ## « Pépites du logiciel libre » (en cours : module `pepites`)
 
 - 0.1.0 La suite ArtCraft (15 questions) : fait.
-- À suivre : « Pépites » (un projet, une idée) ; « Juger un projet libre » ; « Tendances ».
+- 0.2.0 « Un projet, une idée » (27 projets) et « Juger un projet libre » : fait.
+- 0.3.0 « Tendances » : fait.
+- Ensuite : révision semestrielle (juin 2027) ; niveau « Les incontournables » pour les logiciels libres établis.
 
 Un tour d'horizon de logiciels libres récents et peu connus, repérés dans les dépôts publics (GitHub,
 Codeberg, GitLab). Section du site : technologie.

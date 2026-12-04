@@ -1,18 +1,19 @@
 # Module « Pépites du logiciel libre » — un domaine à explorer, pas une liste de recommandations.
 # Logiciels libres récents ou peu connus qui préfigurent des usages ; chaque projet est vérifié sur son dépôt
 # (licence, activité) à la date indiquée. Sélection et critères : docs/feuille-de-route.md.
-# À venir : « Tendances » (local-first, pilotage par IA, jumeaux numériques, logiciel génératif).
+# Mise à jour prévue tous les six mois (projets abandonnés ou renommés).
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.pepites
+# 0.3.0 : « Tendances » (local-first, pilotage par IA, logiciel génératif, jumeaux numériques…).
 # 0.2.0 : « Un projet, une idée » (27 projets) et « Juger un projet libre ».
 # 0.1.0 : la suite ArtCraft (dépôts vérifiés le 4 décembre 2026).
-version: 0.2.0
+version: 0.3.0
 date: 2026-12-04
 title:
   fr: "Pépites du logiciel libre"
 description:
-  fr: "Un tour d'horizon des logiciels libres émergents, pour explorer plutôt que pour recommander : ce qu'ils font, les idées qu'ils portent, et comment juger leur maturité. La suite ArtCraft, applications créatives et bureautiques natives écrites en Rust, pilotables par des agents d'IA ; une sélection de projets récents, chacun pour l'idée qu'il apporte (documents, données, IA, cartes, bâtiment, 3D, sciences, auto-hébergement) ; et une méthode pour juger un projet libre : licences, open core, vitalité, sécurité. Situation au 4 décembre 2026. Avec des fiches de révision."
+  fr: "Un tour d'horizon des logiciels libres émergents, pour explorer plutôt que pour recommander : ce qu'ils font, les idées qu'ils portent, et comment juger leur maturité. La suite ArtCraft, applications créatives et bureautiques natives écrites en Rust, pilotables par des agents d'IA ; une sélection de projets récents, chacun pour l'idée qu'il apporte (documents, données, IA, cartes, bâtiment, 3D, sciences, auto-hébergement) ; une méthode pour juger un projet libre : licences, open core, vitalité, sécurité ; et les tendances qu'ils préfigurent : local-first, logiciels pilotables par IA, logiciel génératif, jumeaux numériques. Situation au 4 décembre 2026. Avec des fiches de révision."
 level: culture numérique
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -28,3 +29,5 @@ categories:
     name: { fr: "Un projet, une idée" }
   - id: methode
     name: { fr: "Juger un projet libre" }
+  - id: tendances
+    name: { fr: "Tendances" }
