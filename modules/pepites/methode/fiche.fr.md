@@ -8,6 +8,8 @@
 6. **Apport** : comble-t-il un manque, ou refait-il un outil libre mûr ?
 7. **Sécurité** : binaires officiels et sommes de contrôle ; serveurs MCP et extensions avec le moins de droits possible.
 
+Les grands catalogues (AppImageHub, près de 5 000 AppImage, Flathub, listes « Awesome ») signalent des noms sans les juger : on filtre par domaine, puis on applique la grille.
+
 ## Les familles de licences
 
 | Famille | Exemples | Règle |

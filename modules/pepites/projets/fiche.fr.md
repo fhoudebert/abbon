@@ -21,6 +21,7 @@
 | ArchLang | MIT | plans écrits en code |
 | mesh2cad | MIT | maillage STL vers CAO paramétrique |
 | build123d | Apache 2.0 | CAO en Python |
+| Penzene | GPL | dessin de molécules, alternative libre à ChemDraw |
 | Ladybug | AGPL | climat et ensoleillement pour l'architecture |
 | F3D, Material Maker | BSD, MIT | visionneuse 3D ; textures procédurales |
 | napari | BSD | images scientifiques multidimensionnelles |

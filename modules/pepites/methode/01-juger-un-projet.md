@@ -88,6 +88,16 @@ De nombreux serveurs MCP récents permettent à une IA de piloter Blender, FreeC
 
 > On vérifie l'auteur et le code, on donne le moins de droits possible et on valide les actions sensibles. L'« injection d'instructions » (un texte dans une page ou un fichier qui se fait passer pour un ordre) est une attaque propre aux agents d'IA. Craft Anything rappelle lui-même que sa « salle blanche » n'est pas un bac à sable.
 
+## catalogue-appimage · single
+Le catalogue AppImageHub recense près de 5 000 applications Linux, classées par catégorie mais sans note ni tri par activité. Comment y repérer des pépites ?
+
+- [x] Filtrer par domaine (Science…), puis appliquer la grille : dépôt actif, licence, signature, apport
+- [ ] Prendre les premières de la liste alphabétique, que le catalogue place en tête car meilleures
+- [ ] Choisir celles qui ont le nom le plus court, signe d'un projet ancien, connu et donc fiable
+- [ ] Installer les 5 000 applications d'un coup, puis garder celles qui démarrent sans erreur
+
+> Une AppImage est un fichier unique qui contient l'application et ses dépendances : on la rend exécutable et on la lance, sur presque toute distribution. Le catalogue affiche pour chacune la licence et l'état de sa signature OpenPGP, souvent absente. Penzene, éditeur de chimie, y figure : une pépite se cache parfois parmi des milliers d'entrées.
+
 ## marque-fork · single
 Un projet sous licence MIT protège son nom et ses logos par une marque. Que peut faire quelqu'un qui reprend le code ?
 

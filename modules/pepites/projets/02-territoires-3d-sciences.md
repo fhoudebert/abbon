@@ -1,7 +1,7 @@
 ---
 id: projets-02
 title: { fr: "Pépites : cartes, bâtiment, 3D, sciences et auto-hébergement" }
-description: { fr: "Un projet, une idée : PMTiles, QField, IFC et Bonsai, IFClite, Pascal Editor, ArchLang, mesh2cad, build123d, Ladybug, F3D, Material Maker, napari, Beszel, Headscale, Kopia" }
+description: { fr: "Un projet, une idée : PMTiles, QField, IFC et Bonsai, IFClite, Pascal Editor, ArchLang, mesh2cad, build123d, Penzene, Ladybug, F3D, Material Maker, napari, Beszel, Headscale, Kopia" }
 level: approfondissement
 tags: [logiciel libre, pépites, "v:2026-12"]
 ---
@@ -85,6 +85,16 @@ build123d (Apache 2.0) est un outil de CAO. En quoi diffère-t-il d'un logiciel 
 - [ ] On décrit la pièce à voix haute, et le logiciel l'imprime directement sans aucun fichier
 
 > Il s'appuie sur le noyau géométrique Open CASCADE, comme FreeCAD et CadQuery, et exporte en STEP ou STL. Un modèle en code se versionne avec Git et se génère en variantes. Les agents d'IA y trouvent un terrain naturel : la CAO devient du texte.
+
+## penzene · single
+Penzene (GPL), éditeur de formules chimiques apparu en 2026, s'attaque à quel outil installé dans les laboratoires ?
+
+- [x] À ChemDraw, logiciel propriétaire de dessin de molécules, dont il ouvre les fichiers
+- [ ] À Excel, tableur propriétaire des laboratoires, dont il recopie les feuilles de calcul
+- [ ] À PowerPoint, dont il remplace les diapositives de cours de chimie des enseignants
+- [ ] À la balance électronique du laboratoire, par une pesée virtuelle des réactifs
+
+> Écrit en C++ avec Qt et la bibliothèque libre RDKit, il dessine molécules et mécanismes au clavier, et exporte des figures SVG ou PDF qui restent modifiables. Il fonctionne aussi en ligne de commande et en Python, pour produire des centaines de figures d'un coup. Un bel exemple de pépite de niche : un seul auteur principal, un besoin précis, un logiciel coûteux à remplacer. Il calcule aussi formule, masse et propriétés en direct.
 
 ## ladybug · single
 Ladybug (AGPL) est apprécié des architectes. Que permet-il d'étudier ?

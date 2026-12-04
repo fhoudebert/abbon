@@ -136,6 +136,16 @@ Vous avez écrit un script `sauve.sh` dans le dossier courant. Que faut-il faire
 
 > La première ligne du script, `#!/bin/bash` (le « shebang »), dit quel interpréteur utiliser. Le dossier courant n'est pas dans le `PATH`, par sécurité : d'où le `./`. Pour l'appeler de partout, on le place dans `~/.local/bin`, inclus dans le `PATH` sur la plupart des distributions.
 
+## appimage · single
+Un logiciel se télécharge pour Linux sous forme d'un fichier `.AppImage`. Comment le lancer ?
+
+- [x] Le rendre exécutable (`chmod +x fichier.AppImage`, ou case à cocher dans ses propriétés), puis l'ouvrir
+- [ ] L'installer avec `sudo apt install fichier.AppImage`, comme n'importe quel paquet Debian
+- [ ] Le décompresser dans `/etc`, puis redémarrer pour que le système l'ajoute au menu
+- [ ] Le convertir d'abord au format `.exe`, puis le lancer avec Wine comme un logiciel Windows
+
+> L'AppImage embarque l'application et ses bibliothèques : rien à installer, elle marche sur la plupart des distributions. En revanche, ni mises à jour automatiques par le système, ni bac à sable comme avec Flatpak : on la télécharge depuis le site officiel du projet. Penzene, éditeur de molécules, est distribué ainsi.
+
 ## cron · cloze
 Complétez cette ligne de `crontab -e`, qui lance une sauvegarde chaque jour à 2 h 30 du matin.
 

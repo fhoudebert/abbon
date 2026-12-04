@@ -31,5 +31,6 @@
 - **Timeshift** protège le système ; les données se sauvegardent à part (Déjà Dup, `rsync -a src/ dest/`). Règle 3-2-1.
 - **Écran figé** : Ctrl+Alt+F3, connexion, `htop` ou `sudo reboot`.
 - **SSH** : `ssh-keygen -t ed25519`, puis `ssh-copy-id utilisateur@serveur`.
+- **AppImage** : `chmod +x appli.AppImage` puis lancer ; ni mises à jour système ni bac à sable.
 - **Script** : `#!/bin/bash` en tête, `chmod +x`, lancer avec `./script.sh`.
 - **cron** : minute, heure, jour, mois, jour de la semaine.

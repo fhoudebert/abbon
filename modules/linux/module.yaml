@@ -10,7 +10,8 @@ id: org.abbon.linux
 # 0.3.0 : Certification LPIC-1, examen 101-500 (thèmes 101 à 104), 49 questions.
 # 0.2.0 : Astuces (terminal efficace ; entretien, sauvegardes et dépannage), 27 questions.
 # 0.1.0 : Découvrir (FAQ, distributions et bureaux) et Premiers pas dans le terminal.
-version: 0.5.0
+# 0.5.1 : question sur les AppImage (Astuces).
+version: 0.5.1
 date: 2026-12-04
 title:
   fr: "Linux"

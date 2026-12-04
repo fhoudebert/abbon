@@ -166,7 +166,7 @@ jumeaux numériques (photogrammétrie, structure-from-motion, NeRF, gaussian spl
 génératif ; bibliothèques numériques personnelles ; « Git pour les données » (Dolt) ; carnets réactifs ;
 cartes en un seul fichier (PMTiles) ; open core et licences « source disponible ».
 
-**Sources de veille** à citer dans la fiche : GitHub Trending, sujets `local-first` et `mcp-server`,
+**Sources de veille** à citer dans la fiche : AppImageHub (appimage.github.io, près de 5 000 applications, sans tri par qualité : filtrer par catégorie puis appliquer la grille ; c'est là que figure Penzene, éditeur de chimie), GitHub Trending, sujets `local-first` et `mcp-server`,
 Awesome Selfhosted ; RepoRadar et HotRepo à vérifier.
 
 **Méthode.** L'auteur n'a pas testé tous les projets : chaque question sera vérifiée sur le dépôt

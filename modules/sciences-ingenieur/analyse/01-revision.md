@@ -20,21 +20,21 @@ Quel diagramme SysML décrit les performances attendues d'un système, avec leur
 À quoi sert le diagramme des cas d'utilisation ?
 
 - [x] À représenter les services rendus par le système à ses acteurs (utilisateurs, autres systèmes)
-- [ ] À décrire la structure interne du système
-- [ ] À donner la chronologie des messages échangés
-- [ ] À dimensionner les composants
+- [ ] À décrire la structure interne du système, bloc par bloc
+- [ ] À donner la chronologie des messages échangés entre les blocs
+- [ ] À dimensionner les composants à partir des performances voulues
 
 > Il délimite le système et répond à la question « à quoi sert-il, et pour qui ? ». Le diagramme de séquence détaille ensuite le déroulement d'un cas d'utilisation dans le temps.
 
 ## bdd-ibd · single
 Quelle est la différence entre le diagramme de définition de blocs (bdd) et le diagramme de blocs internes (ibd) ?
 
-- [x] Le bdd montre la composition du système (quels blocs le constituent) ; l'ibd montre les flux d'énergie, de matière et d'information entre ces blocs
-- [ ] Ce sont deux noms du même diagramme
-- [ ] Le bdd décrit le comportement, l'ibd les exigences
-- [ ] L'ibd est réservé aux systèmes informatiques
+- [x] Le bdd montre de quels blocs le système est composé ; l'ibd, les flux entre ces blocs
+- [ ] Ce sont deux noms du même diagramme, l'un en anglais, l'autre en français
+- [ ] Le bdd décrit le comportement du système, l'ibd la liste de ses exigences
+- [ ] L'ibd est réservé aux systèmes informatiques, le bdd aux systèmes mécaniques
 
-> Le bdd est une décomposition, en arbre ; l'ibd relie les parties par des ports et des flux. Avec le diagramme d'états, on décrit le comportement : états du système et transitions entre eux.
+> Le bdd est une décomposition, en arbre ; l'ibd relie les parties par des ports et des flux. Avec le diagramme d'états, on décrit le comportement : états du système et transitions entre eux. Ces flux sont des flux d'énergie, de matière et d'information.
 
 ## diagramme-etats · single
 Une barrière de parking passe de « fermée » à « en ouverture » quand un badge valide est lu. Quel diagramme SysML représente ce fonctionnement ?
@@ -80,21 +80,21 @@ Quel composant assure la fonction « traiter » de la chaîne d'information ?
 Quel écart compare les performances mesurées sur le système réel aux performances attendues par le cahier des charges ?
 
 - [x] L'écart entre le réel et le souhaité (performances attendues)
-- [ ] L'écart entre le simulé et le réel
-- [ ] L'écart entre le simulé et le souhaité
-- [ ] L'écart type des mesures
+- [ ] L'écart entre le simulé et le réel (fidélité du modèle)
+- [ ] L'écart entre le simulé et le souhaité (performances du modèle)
+- [ ] L'écart type des mesures, calculé sur une série d'essais
 
 > On distingue trois écarts : souhaité-réel (le système répond-il au besoin ?), souhaité-simulé (le modèle prévoit-il des performances suffisantes ?) et simulé-réel (le modèle est-il fidèle ?). Un écart simulé-réel important conduit à améliorer le modèle.
 
 ## acv · single
 Que prend en compte l'analyse du cycle de vie (ACV) d'un produit ?
 
-- [x] Ses impacts environnementaux à toutes les étapes : extraction des matières premières, fabrication, transport, utilisation, fin de vie
-- [ ] Uniquement sa consommation d'énergie pendant l'utilisation
-- [ ] Seulement son coût de fabrication
-- [ ] Sa durée de garantie
+- [x] Ses impacts environnementaux à toutes les étapes, de l'extraction des matières à la fin de vie
+- [ ] Uniquement sa consommation d'énergie pendant la phase d'utilisation par le client
+- [ ] Seulement son coût de fabrication, matières premières et main-d'œuvre comprises
+- [ ] Sa durée de garantie, qui détermine le moment de son remplacement par un neuf
 
-> L'ACV mesure plusieurs indicateurs (émissions de gaz à effet de serre, consommation d'eau, épuisement des ressources). Pour un téléphone, l'essentiel de l'impact vient souvent de la fabrication, d'où l'intérêt d'en allonger la durée d'usage.
+> L'ACV mesure plusieurs indicateurs (émissions de gaz à effet de serre, consommation d'eau, épuisement des ressources). Pour un téléphone, l'essentiel de l'impact vient souvent de la fabrication, d'où l'intérêt d'en allonger la durée d'usage. Fabrication, transport et utilisation sont aussi pris en compte.
 
 ## ecoconception · multiple
 Quelles démarches relèvent de l'écoconception ?
@@ -121,8 +121,8 @@ Comment appelle-t-on une innovation qui améliore un produit existant sans en ch
 Pourquoi réalise-t-on un prototype pendant un projet ?
 
 - [x] Pour vérifier une solution par l'expérience (forme, fonctionnement, performances) avant de la produire
-- [ ] Pour vendre le produit plus vite
-- [ ] Parce que la simulation numérique est interdite
-- [ ] Pour remplacer le cahier des charges
+- [ ] Pour vendre le produit plus vite, avant même d'avoir fini sa conception
+- [ ] Parce que la simulation numérique est interdite dans les projets industriels
+- [ ] Pour remplacer le cahier des charges, devenu inutile une fois l'objet fabriqué
 
 > Imprimé en 3D, découpé au laser ou monté sur carte de prototypage, il permet des mesures et valide, ou non, les choix faits en simulation. Le projet de terminale s'appuie sur ce va-et-vient entre modèle et prototype.

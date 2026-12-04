@@ -2,8 +2,9 @@
 # names that became words, and the French legacy of 1066. Written in English. Format: docs/modules.md.
 
 id: org.abbon.word-stories
-version: 0.1.0
-date: 2026-11-23
+# 0.1.1 : distractors lengthened, correct answers tightened (the right answer no longer stands out by its length).
+version: 0.1.1
+date: 2026-12-04
 title:
   en: "Word stories: playful English etymology"
 description:
