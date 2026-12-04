@@ -47,6 +47,65 @@ CAO paramétrique, études d'ensoleillement.
 4. IA : outils pour faire tourner des modèles en local, agents, serveurs MCP, évaluation.
 5. Sciences et recherche : carnets de calcul, gestion de données, logiciels de laboratoire, visualisation.
 
-**Points ouverts.** Liste des projets des rubriques 2 à 5 à établir avec l'auteur ; seuil de « méconnu »
-(par exemple moins de quelques milliers d'étoiles ou moins de deux ans) ; niveau du module (culture
-numérique plutôt qu'expert).
+**Points ouverts.** Seuil de « méconnu » (par exemple moins de deux ans ou moins de quelques milliers
+d'étoiles) ; niveau du module (culture numérique plutôt qu'expert).
+
+### Listes proposées par l'auteur (4 décembre 2026), premier tri
+
+Deux listes : une sélection commentée de 20 projets avec des tendances, et un « radar » annoncé à 120
+projets qui en compte 134 (numérotés de 001 à 134). Les 128 liens uniques vers un dépôt GitHub (listes Awesome comprises) fonctionnent (vérifié le
+4 décembre 2026) ; quatre liens pointent vers une organisation et non un dépôt (MerginMaps, OpenFOAM,
+felt, protomaps).
+
+**À corriger dans le radar.** Doublons : Kestra (008 et 053), AFFiNE (016 et 041), Olive (098 et 106) ;
+Docling figure deux fois dans la première liste. Libellé « Eraser alternative — D2 » à reformuler.
+Bonsai est bien développé dans le dépôt IfcOpenShell : pas une erreur.
+
+**Licences à signaler (le module dit « logiciel libre »).**
+- n8n : *Sustainable Use License* (« fair-code »), pas une licence libre reconnue ; parties « .ee » réservées.
+- Dify : Apache 2.0 modifiée, avec des conditions supplémentaires.
+- Activepieces, Stirling-PDF : cœur MIT, mais des dossiers sous licence propriétaire (`ee`, `proprietary`).
+- Felt : produit commercial ; seuls des composants sont publiés.
+- Tabular Editor : la version 2 est libre (MIT), la version 3 est commerciale.
+Ces projets peuvent figurer comme exemples du modèle « open core », ce qui fait une bonne question en soi.
+
+**Activité.** Maybe (finances personnelles) n'est plus maintenu depuis juillet 2025 (dépôt laissé sous
+AGPL, invitation à le forker) : à retirer, ou à garder comme exemple de projet abandonné repris par une
+communauté. Olive : dernier commit en décembre 2024, à surveiller. Natron, Tenacity, AnythingLLM et
+OpenHands sont actifs ; OpenHands a changé d'organisation (`All-Hands-AI` redirige).
+
+**Projets sans dépôt indiqué, à identifier avant usage** : Open Science Desktop, OpenLoaf, Nekko Agent,
+SolidCraft, Kimo (première liste) ; FigCraft appartient à la suite ArtCraft.
+
+**Émergents ou références ?** Une bonne part du radar est déjà très connue dans sa niche ou au-delà :
+Audacity, Moodle, Home Assistant, JupyterLab, FreeCAD, Kdenlive, darktable, Anki, Syncthing, Rclone,
+PDF.js, OpenLayers, draw.io, Mermaid, Excalidraw, ONLYOFFICE, Joplin, Logseq. Proposition : deux niveaux.
+- **« Les incontournables »** (bases) : ces logiciels confirmés, pour qui découvre le libre.
+- **« Les pépites »** (approfondissement) : les projets récents ou peu visibles (Marimo, Docling, Typst,
+  Dolt, DuckDB, PocketBase, Protomaps et PMTiles, Karakeep, Beszel, ntfy, Headscale, Strudel, Upscayl,
+  build123d, Bonsai, SpatialLM, et la liste architecture).
+
+**Rubriques révisées**, en regroupant les deux listes et la liste architecture :
+1. IA locale, agents et automatisation (Open WebUI, AnythingLLM, Letta, OpenHands, Aider, MCP…).
+2. Connaissance, notes et documents (AFFiNE, SiYuan, TriliumNext, Karakeep, Paperless-ngx, Docling…).
+3. Bureautique, diagrammes et publication (Typst, Quarto, Slidev, D2, tldraw, Penpot, ArtCraft…).
+4. Développement et données (PocketBase, Dolt, DuckDB, Polars, Bruno, Kestra, Windmill…).
+5. Cartographie et territoires (MapLibre, Protomaps, OpenDroneMap, QField, MapComplete…).
+6. Architecture, 3D, CAO et BIM (liste architecture, COLMAP, Meshroom, Nerfstudio, CadQuery, Bonsai…).
+7. Sciences et simulation (Marimo, napari, Fiji, PyVista, OpenFOAM, Project Chrono…).
+8. Création : image, son, vidéo (darktable, Upscayl, Material Maker, Natron, Sonic Pi, Strudel…).
+9. Auto-hébergement, système et réseau (Beszel, ntfy, Restic, Kopia, Headscale, NetBird…).
+10. Éducation, maison et outils personnels (H5P, OpenBoard, Anki, ESPHome, Mealie, Grocy, Vikunja…).
+
+**Une QCM « tendances »**, tirée de la première liste, porte les notions plutôt que les noms :
+applications pilotables par IA (MCP, compétences) ; local-first (CRDT, Automerge, SQLite, Markdown) ;
+jumeaux numériques (photogrammétrie, structure-from-motion, NeRF, gaussian splatting) ; logiciel
+génératif ; bibliothèques numériques personnelles ; « Git pour les données » (Dolt) ; carnets réactifs ;
+cartes en un seul fichier (PMTiles) ; open core et licences « source disponible ».
+
+**Sources de veille** à citer dans la fiche : GitHub Trending, sujets `local-first` et `mcp-server`,
+Awesome Selfhosted ; RepoRadar et HotRepo à vérifier.
+
+**Méthode.** L'auteur n'a pas testé tous les projets : chaque question sera vérifiée sur le dépôt
+(README, licence, dernière version) au moment de l'écriture, en commençant par la QCM « tendances » et
+la rubrique architecture, déjà vérifiée.
