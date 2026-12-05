@@ -9,30 +9,30 @@ tags: [etymology, English, history, general knowledge]
 ## sandwich · single
 Who gave his name to the sandwich?
 
-- [x] John Montagu, 4th Earl of Sandwich, in the 18th century, who reportedly asked for meat between two slices of bread so that he could eat without leaving his desk, or his card table
-- [ ] A baker from the town of Sandwich, in Kent
-- [ ] A sailor shipwrecked on the Sandwich Islands
-- [ ] An Italian cook named Sandovici
+- [x] John Montagu, 4th Earl of Sandwich, who reportedly ate meat between two slices of bread
+- [ ] A baker from the small town of Sandwich, in Kent, in the 17th century
+- [ ] A sailor shipwrecked on the Sandwich Islands, who survived on bread and fish
+- [ ] An Italian cook named Sandovici, who worked for an English duke in London
 
-> The gambling version comes from a French traveller's account of London, published in 1765; his biographers think he was more likely working. Either way, the name stuck. Captain Cook named the Sandwich Islands (Hawaii) after the same earl.
+> The gambling version comes from a French traveller's account of London, published in 1765; his biographers think he was more likely working. Either way, the name stuck. Captain Cook named the Sandwich Islands (Hawaii) after the same earl. He wanted to eat without leaving his desk, or his card table, in the 18th century.
 
 ## boycott · single
 Who was Boycott?
 
-- [x] Charles Boycott, a land agent in Ireland who, in 1880, was shunned by the whole community after he evicted tenants
-- [ ] A shopkeeper who refused to sell to soldiers
-- [ ] An American president who banned British goods
-- [ ] A cricket player who refused to play
+- [x] Charles Boycott, a land agent in Ireland shunned by the community in 1880 after evictions
+- [ ] A London shopkeeper who refused to sell anything to soldiers during a war
+- [ ] An American president who banned British goods after the War of Independence
+- [ ] A famous cricket player who refused to play against a rival English county
 
 > The Irish Land League, led by Charles Parnell, encouraged tenants to isolate unfair landlords rather than use violence. Within a year, *boycott* had entered French, German, Dutch and Russian.
 
 ## cardigan · single
 Where does the "cardigan" come from?
 
-- [x] James Brudenell, 7th Earl of Cardigan, a British officer of the Crimean War, who wore a knitted wool waistcoat
-- [ ] A Welsh shepherd who invented it
-- [ ] The town of Cardigan, famous for its wool mills
-- [ ] A French word for a carder's jacket
+- [x] James Brudenell, 7th Earl of Cardigan, a Crimean War officer who wore a knitted waistcoat
+- [ ] A Welsh shepherd who invented it to keep warm while watching his flock
+- [ ] The town of Cardigan, in Wales, long famous for its wool mills and knitters
+- [ ] A French word for the jacket worn by a carder, who combed wool by hand
 
 > The same earl led the disastrous Charge of the Light Brigade at Balaklava, in 1854. The battle also gave its name to the "balaclava", a knitted hood said to have kept the soldiers warm.
 
@@ -70,50 +70,50 @@ Which statements about jeans are true?
 ## robot · single
 Where does the word "robot" come from?
 
-- [x] From a Czech play by Karel Čapek, *R.U.R.* (1920), from *robota*, forced labour
-- [ ] From an American science-fiction magazine
-- [ ] From the name of the first industrial machine
-- [ ] From Greek *rhombos*, a spinning wheel
+- [x] From Karel Čapek's Czech play *R.U.R.* (1920), from *robota*, forced labour
+- [ ] From an American science-fiction magazine of the 1930s
+- [ ] From the brand name of the first industrial machine
+- [ ] From Greek *rhombos*, a spinning wheel or a whirling toy
 
 > Čapek's robots were artificial workers who rebelled against humans. He credited his brother Josef with the word. Isaac Asimov later coined "robotics".
 
 ## bedlam · single
 Why does "bedlam" mean chaos and uproar?
 
-- [x] It is a contraction of Bethlem, the Hospital of St Mary of Bethlehem in London, which housed the mentally ill
-- [ ] It comes from a sheep pen ("lamb's bed") at lambing time
-- [ ] It was the name of a noisy London market
-- [ ] It comes from a Norse word for a storm
+- [x] It contracts Bethlem, the London Hospital of St Mary of Bethlehem, for the mentally ill
+- [ ] It comes from a sheep pen ("lamb's bed") full of noise at lambing time
+- [ ] It was the name of a very noisy London market, closed in the 18th century
+- [ ] It comes from a Norse word for a storm, brought to England by the Vikings
 
 > Founded in 1247, the hospital became infamous for its conditions; in the 18th century, visitors paid to look at the patients. It still exists, as the Bethlem Royal Hospital.
 
 ## tawdry · single
 "Tawdry" means cheap and showy. Which saint is hiding in it?
 
-- [x] Saint Audrey (Æthelthryth): cheap lace sold at her fair in Ely was called "St Audrey's lace"
-- [ ] Saint Tawd, patron saint of tailors
-- [ ] Saint Andrew, by a Scottish mispronunciation
-- [ ] Saint Theodore
+- [x] Saint Audrey (Æthelthryth): cheap lace sold at her fair in Ely was "St Audrey's lace"
+- [ ] Saint Tawd, an obscure patron saint of tailors and dressmakers
+- [ ] Saint Andrew, through a Scottish mispronunciation of his name
+- [ ] Saint Theodore, whose feast was famous for its cheap trinkets
 
 > *Seynt Audrey lace* became *tawdry lace*, then simply *tawdry*. Another case of a word cut in the wrong place, like "an apron".
 
 ## ok · single
 What is the most widely accepted origin of "OK"?
 
-- [x] A joke abbreviation of "oll korrect", a misspelling of "all correct", in Boston newspapers in 1839, popularised by the 1840 presidential campaign of "Old Kinderhook" Martin Van Buren
-- [ ] The Choctaw word *okeh*, "it is so"
-- [ ] "Aux quais", French sailors' word in American ports
-- [ ] The initials of a railway clerk, Obadiah Kelly
+- [x] A joke abbreviation of "oll korrect" ("all correct") in Boston newspapers in 1839
+- [ ] The Choctaw word *okeh*, "it is so", adopted by American settlers
+- [ ] "Aux quais", shouted by French sailors in American ports
+- [ ] The initials of a railway clerk, Obadiah Kelly, on approved parcels
 
-> The linguist Allen Walker Read established this origin in the 1960s, from newspaper archives. Abbreviations of misspellings were a fashion of the time: *OW* for "oll wright", *KY* for "know yuse"… Only *OK* survived.
+> The linguist Allen Walker Read established this origin in the 1960s, from newspaper archives. Abbreviations of misspellings were a fashion of the time: *OW* for "oll wright", *KY* for "know yuse"… Only *OK* survived. It was popularised by the 1840 presidential campaign of "Old Kinderhook" Martin Van Buren.
 
 ## mortgage · single
 What does "mortgage" mean, word for word, in Old French?
 
-- [x] A "dead pledge": the pledge dies when the debt is paid, or is lost if it is not
-- [ ] A "death wage", paid to widows
-- [ ] A "mortar gauge", used by builders
-- [ ] A "bitter debt"
+- [x] A "dead pledge": it dies when the debt is paid, or is lost if not
+- [ ] A "death wage", the pension paid to the widows of soldiers
+- [ ] A "mortar gauge", the measure used by medieval builders
+- [ ] A "bitter debt", from an old word for sorrow and regret
 
 > *Mort* (dead) + *gage* (pledge). The *t* is still written, and still silent, as in French. English law is full of Norman French: *bailiff, attorney, plaintiff, jury, verdict*.
 

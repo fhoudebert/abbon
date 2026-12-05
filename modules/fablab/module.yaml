@@ -1,0 +1,33 @@
+# Module « FabLab » — niveau lycée (SNT, technologie, STI2D, SI) et tiers-lieux : comprendre les machines et
+# les règles avant de fabriquer. Sécurité vérifiée sur des sources officielles (charte des fablabs du MIT,
+# listes de matériaux de fablabs et d'universités, documentation Arduino et Raspberry Pi).
+# On s'en tient aux principes stables plutôt qu'aux modèles du moment. Voir docs/feuille-de-route.md.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.fablab
+# 0.1.0 : cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi), avec fiches.
+version: 0.1.0
+date: 2026-12-05
+title:
+  fr: "FabLab"
+description:
+  fr: "Fabriquer (presque) tout, en sécurité : la charte et l'esprit des fablabs, les formats de fichiers, la découpe et la gravure laser (matériaux autorisés et interdits), l'impression 3D de la CAO au G-code, Arduino (entrées, sorties, PWM, résistance d'une LED) et Raspberry Pi (GPIO en 3,3 V, Python, Pico). Niveau lycée. Avec des fiches de révision."
+level: bases
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+
+categories:
+  - id: fablab
+    name: { fr: "Le fablab : esprit, règles et fichiers" }
+  - id: laser
+    name: { fr: "Découpe et gravure laser" }
+  - id: impression-3d
+    name: { fr: "Impression 3D" }
+  - id: arduino
+    name: { fr: "Arduino" }
+  - id: raspberry-pi
+    name: { fr: "Raspberry Pi" }

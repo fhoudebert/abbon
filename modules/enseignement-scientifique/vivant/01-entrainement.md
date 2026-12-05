@@ -34,52 +34,52 @@ Quelles conditions le modèle de Hardy-Weinberg suppose-t-il pour que les fréqu
 ## derive · single
 Qu'est-ce que la dérive génétique ?
 
-- [x] La variation aléatoire des fréquences des allèles d'une génération à l'autre, d'autant plus forte que la population est petite
-- [ ] L'apparition d'un nouvel allèle par mutation
-- [ ] La sélection des allèles les plus avantageux
-- [ ] Le déplacement des populations vers de nouveaux territoires
+- [x] La variation aléatoire des fréquences alléliques entre générations, forte dans les petites populations
+- [ ] L'apparition d'un nouvel allèle par mutation, transmis ensuite aux descendants
+- [ ] La sélection des allèles les plus avantageux par le milieu, au fil des générations
+- [ ] Le déplacement des populations vers de nouveaux territoires, poussées par le climat
 
 > Seule une partie des allèles est transmise à la génération suivante, au hasard : dans une petite population, un allèle peut disparaître ou se fixer sans aucun avantage ni désavantage. L'effet fondateur (une petite population qui en fonde une nouvelle) en est un cas particulier.
 
 ## selection-naturelle · single
 Les insecticides deviennent moins efficaces au fil des années sur les moustiques d'une région. Quelle explication est conforme à la théorie de l'évolution ?
 
-- [x] Les rares moustiques porteurs d'un allèle de résistance survivent et se reproduisent davantage : leur fréquence augmente
-- [ ] Les moustiques s'habituent à l'insecticide et transmettent cette habitude
-- [ ] L'insecticide provoque chez chaque moustique la mutation qui le protège
-- [ ] Les moustiques apprennent à éviter les zones traitées
+- [x] Les rares porteurs d'un allèle de résistance survivent et se reproduisent davantage
+- [ ] Les moustiques s'habituent à l'insecticide et transmettent cette habitude à leurs petits
+- [ ] L'insecticide provoque chez chaque moustique la mutation précise qui le protège
+- [ ] Les moustiques apprennent à éviter les zones traitées et l'enseignent aux autres
 
-> C'est la sélection naturelle : l'insecticide ne crée pas les mutations, il trie celles qui existent déjà, au hasard, dans la population. Le même mécanisme explique la résistance des bactéries aux antibiotiques.
+> C'est la sélection naturelle : l'insecticide ne crée pas les mutations, il trie celles qui existent déjà, au hasard, dans la population. Le même mécanisme explique la résistance des bactéries aux antibiotiques. La fréquence de cet allèle augmente donc de génération en génération.
 
 ## ancetre-commun · single
 Quelle affirmation sur l'être humain et le chimpanzé est exacte ?
 
 - [x] Ils partagent un ancêtre commun, qui vivait il y a environ 7 millions d'années
-- [ ] L'être humain descend du chimpanzé
-- [ ] Le chimpanzé descend de l'être humain
-- [ ] Ils n'ont aucun lien de parenté
+- [ ] L'être humain descend du chimpanzé, qui a peu à peu évolué en homme
+- [ ] Le chimpanzé descend de l'être humain, retourné vivre dans la forêt
+- [ ] Ils n'ont aucun lien de parenté, malgré leurs nombreuses ressemblances
 
 > L'espèce humaine et le chimpanzé sont des espèces « cousines », issues d'un ancêtre commun qui n'était ni l'un ni l'autre. Elles partagent environ 98,8 % de leur ADN. Le chimpanzé a lui aussi évolué depuis la séparation des deux lignées.
 
 ## neandertal · single
 Que nous apprend l'ADN ancien sur Néandertal et *Homo sapiens* ?
 
-- [x] Les deux espèces ont coexisté et se sont métissées : les humains d'origine non africaine portent environ 2 % d'ADN néandertalien
-- [ ] *Homo sapiens* descend de Néandertal
-- [ ] Les deux espèces ne se sont jamais rencontrées
-- [ ] Néandertal a disparu bien avant l'apparition d'*Homo sapiens*
+- [x] Ils ont coexisté et se sont métissés : les non-Africains portent environ 2 % d'ADN néandertalien
+- [ ] *Homo sapiens* descend de Néandertal, qui s'est transformé en homme moderne en Europe
+- [ ] Les deux espèces ne se sont jamais rencontrées, séparées par des milliers de kilomètres
+- [ ] Néandertal a disparu bien avant l'apparition d'*Homo sapiens*, il y a deux millions d'années
 
 > Plusieurs espèces du genre *Homo* ont vécu en même temps : il y a 50 000 ans, *Homo sapiens* côtoyait Néandertal, les Dénisoviens et d'autres. L'arbre de la lignée humaine est buissonnant, pas une échelle. Le prix Nobel 2022 de médecine a récompensé Svante Pääbo pour ces travaux.
 
 ## malthus · single
 Que prévoyait le modèle de Malthus (1798) ?
 
-- [x] Une population qui croît de façon géométrique, plus vite que les ressources, qui croissent de façon arithmétique, d'où des famines
-- [ ] Une population qui se stabilise d'elle-même
-- [ ] Des ressources qui croissent plus vite que la population
-- [ ] Une population qui diminue régulièrement
+- [x] Une population qui croît de façon géométrique, plus vite que les ressources, arithmétiques
+- [ ] Une population qui se stabilise d'elle-même, quand les ressources viennent à manquer
+- [ ] Des ressources qui croissent plus vite que la population, grâce aux progrès agricoles
+- [ ] Une population qui diminue régulièrement, à cause des guerres et des épidémies
 
-> Selon Malthus, la population se multiplie par un même facteur à chaque période (suite géométrique), alors que la production agricole augmente d'une même quantité (suite arithmétique). Sa prédiction ne s'est pas réalisée : les rendements agricoles ont fortement progressé, et la fécondité a baissé (transition démographique).
+> Selon Malthus, la population se multiplie par un même facteur à chaque période (suite géométrique), alors que la production agricole augmente d'une même quantité (suite arithmétique). Sa prédiction ne s'est pas réalisée : les rendements agricoles ont fortement progressé, et la fécondité a baissé (transition démographique). D'où des famines, selon Malthus.
 
 ## croissance-geometrique · numeric
 Une population de 1 000 individus augmente de 2 % par an. Selon ce modèle, combien compte-t-elle d'individus au bout de 10 ans (arrondi à l'unité) ?
@@ -91,20 +91,20 @@ Une population de 1 000 individus augmente de 2 % par an. Selon ce modèle, comb
 ## limites-modele · single
 Pourquoi le modèle exponentiel ne décrit-il pas l'évolution de la population mondiale sur le long terme ?
 
-- [x] Parce que le taux de croissance n'est pas constant : il baisse avec la transition démographique et les limites du milieu
-- [ ] Parce que la population mondiale diminue depuis 1950
-- [ ] Parce qu'il prévoit une croissance trop lente
-- [ ] Parce qu'une population ne peut croître que de façon arithmétique
+- [x] Le taux de croissance n'est pas constant : il baisse avec la transition démographique
+- [ ] Parce que la population mondiale diminue régulièrement depuis les années 1950
+- [ ] Parce qu'il prévoit une croissance trop lente par rapport aux observations récentes
+- [ ] Parce qu'une population ne peut croître que de façon arithmétique, jamais géométrique
 
-> La population mondiale a dépassé 8 milliards en 2022, mais son taux de croissance, maximal dans les années 1960 (plus de 2 % par an), est aujourd'hui inférieur à 1 %. Les projections des Nations unies prévoient un maximum vers 10 milliards au cours de ce siècle. Un modèle n'est valable que dans un domaine et pour une durée limités.
+> La population mondiale a dépassé 8 milliards en 2022, mais son taux de croissance, maximal dans les années 1960 (plus de 2 % par an), est aujourd'hui inférieur à 1 %. Les projections des Nations unies prévoient un maximum vers 10 milliards au cours de ce siècle. Un modèle n'est valable que dans un domaine et pour une durée limités. Les limites du milieu jouent aussi.
 
 ## apprentissage · single
 Comment un programme d'intelligence artificielle apprend-il, par exemple, à reconnaître des chats sur des photos ?
 
-- [x] On lui fournit de nombreuses photos déjà étiquetées ; il ajuste ses paramètres pour réduire ses erreurs sur ces exemples
-- [ ] Un programmeur écrit à la main la règle qui définit un chat
-- [ ] Il comprend ce qu'est un chat comme un être humain
-- [ ] Il cherche la réponse sur Internet à chaque photo
+- [x] On lui donne beaucoup de photos étiquetées ; il ajuste ses paramètres pour moins se tromper
+- [ ] Un programmeur écrit à la main la règle exacte qui définit ce qu'est un chat
+- [ ] Il comprend ce qu'est un chat comme un être humain, grâce à sa conscience
+- [ ] Il cherche la réponse sur Internet pour chaque photo, au moment de l'analyse
 
 > C'est l'apprentissage automatique supervisé : un réseau de neurones artificiels règle ses paramètres (ses « poids ») à partir des exemples. Il ne suit pas une règle écrite par un humain, et ne « comprend » pas ce qu'il reconnaît.
 
@@ -112,8 +112,8 @@ Comment un programme d'intelligence artificielle apprend-il, par exemple, à rec
 Un système de reconnaissance de visages fonctionne bien sur les personnes à peau claire et mal sur les personnes à peau foncée. Quelle est l'explication la plus probable ?
 
 - [x] Les données d'entraînement contenaient surtout des visages de personnes à peau claire
-- [ ] Les visages à peau foncée sont plus difficiles à photographier
-- [ ] Le programme a été écrit pour ne reconnaître que certains visages
-- [ ] C'est une erreur de calcul de l'ordinateur
+- [ ] Les visages à peau foncée sont plus difficiles à photographier, faute de lumière
+- [ ] Le programme a été écrit volontairement pour ne reconnaître que certains visages
+- [ ] C'est une erreur de calcul de l'ordinateur, due à une puissance insuffisante
 
 > Un système d'apprentissage reproduit les biais de ses données. C'est pourquoi on évalue un modèle sur des données qu'il n'a pas vues pendant l'apprentissage (jeu de test), représentatives des situations réelles.

@@ -23,6 +23,7 @@
 ## Le système solaire et la lumière
 
 - **Système solaire** : 8 planètes (Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune) ; Pluton est une planète naine depuis 2006. Mercure est la plus proche du Soleil, Vénus la plus chaude.
+- **Vénus** : sol à environ 460 °C, pression d'environ 92 bars, atmosphère à 96 % de CO₂, nuages d'acide sulfurique ; jour (243 j) plus long que l'année (225 j).
 - **Soleil** : plus de 99,8 % de la masse du système solaire. **Mars** rouge (oxydes de fer) ; **Saturne** moins dense que l'eau ; sur **Vénus**, le jour (243 j) dure plus que l'année (225 j) ; ceinture d'astéroïdes entre Mars et Jupiter (Cérès).
 - **Lumière** : environ **300 000 km/s** dans le vide ; elle met **8 min 20 s** à venir du Soleil.
 - **Lune en plein jour** : elle renvoie la lumière du Soleil et reste souvent au-dessus de l'horizon le jour.

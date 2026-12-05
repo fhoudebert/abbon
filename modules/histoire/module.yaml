@@ -15,8 +15,9 @@ id: org.abbon.histoire
 # Poltava). Gutenberg, cinéma, téléphone et pénicilline passent dans Histoire des sciences.
 # 0.4.1 : Chachapoyas (question recentrée sur leur civilisation) et Glozel (part d'inconnu, contexte de
 # l'archéologie amateur) repris d'après les remarques de l'auteur ; une question de plus sur Glozel.
-version: 0.4.1
-date: 2026-12-04
+# 0.4.2 : Laschamp : explication sur l'aimantation des laves, boussole fossile du champ terrestre.
+version: 0.4.2
+date: 2026-12-05
 title:
   fr: "Histoire : dates insolites ou méconnues"
 description:

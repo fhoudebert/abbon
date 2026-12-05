@@ -3,12 +3,14 @@
 
 id: org.abbon.informatique
 # 0.3.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
-version: 0.3.1
-date: 2026-11-28
+# 0.5.0 : « Android libre et mobiles alternatifs » (LineageOS, GrapheneOS, /e/OS, F-Droid…) et « Du web à l'application » (Tauri, Electron, Flutter, PWA).
+# 0.4.0 : la rubrique Linux devient le module « Linux » (ses 10 questions y sont déplacées).
+version: 0.5.0
+date: 2026-12-05
 title:
   fr: "Informatique"
 description:
-  fr: "Quatorze rubriques, de Python à la cybersécurité et au matériel. Version pilote : un QCM de bases par rubrique, plus HTML5 et CSS sans JavaScript, HTML5 avancé avec JavaScript, Svelte 5 et TypeScript ; 190 questions."
+  fr: "Treize rubriques, de Python à la cybersécurité et au matériel. Version pilote : un QCM de bases par rubrique, plus HTML5 et CSS sans JavaScript, HTML5 avancé avec JavaScript, Svelte 5 et TypeScript, Tauri et applications multiplateformes, Android libre et mobiles alternatifs (LineageOS, GrapheneOS, /e/OS) ; 202 questions. Linux a désormais son propre module."
 level: terminale+
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -28,10 +30,8 @@ categories:
     name: { fr: "Web : HTML, CSS, JavaScript" }
   - id: sql
     name: { fr: "SQL et données" }
-  - id: linux
-    name: { fr: "Systèmes : Linux" }
   - id: windows-android
-    name: { fr: "Systèmes : Windows et Android" }
+    name: { fr: "Systèmes : Windows, Android et mobiles libres" }
   - id: reseau
     name: { fr: "Réseau" }
   - id: cybersecurite

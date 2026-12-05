@@ -77,10 +77,10 @@ Quelle énergie stocke une batterie de 12 V et 50 Ah (en Wh) ?
 ## pfs · single
 Que traduit le principe fondamental de la statique pour un solide en équilibre ?
 
-- [x] La somme des forces extérieures est nulle, et la somme de leurs moments en un même point est nulle
-- [ ] Seule la somme des forces est nulle
-- [ ] Le solide n'est soumis à aucune force
-- [ ] Les forces sont toutes égales
+- [x] La somme des forces extérieures est nulle, et celle de leurs moments en un point aussi
+- [ ] Seule la somme des forces est nulle ; les moments peuvent être quelconques
+- [ ] Le solide n'est soumis à aucune force extérieure, pas même à son poids
+- [ ] Les forces extérieures sont toutes égales en intensité, deux à deux opposées
 
 > En plan, on obtient trois équations (deux en résultante, une en moment), qui permettent de calculer des actions inconnues, par exemple dans les liaisons. Si le solide accélère, on applique le principe fondamental de la dynamique.
 

@@ -3,8 +3,9 @@
 # Format des sources : docs/modules.md.
 
 id: org.abbon.sciences-ingenieur
-version: 0.1.1
-date: 2026-11-28
+# 0.1.2 : leurres rallongés, bonnes réponses resserrées (la bonne réponse ne se devine plus à sa longueur).
+version: 0.1.2
+date: 2026-12-04
 title:
   fr: "Sciences de l'ingénieur, spécialité terminale"
 description:

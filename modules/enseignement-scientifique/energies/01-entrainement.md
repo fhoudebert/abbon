@@ -9,10 +9,10 @@ tags: [enseignement scientifique, terminale, énergie, électricité]
 ## alternateur · single
 Sur quel phénomène repose un alternateur de centrale électrique ?
 
-- [x] L'induction électromagnétique : un aimant (ou électroaimant) en rotation fait apparaître une tension dans des bobines
-- [ ] L'effet photovoltaïque
-- [ ] L'effet Joule
-- [ ] La réaction chimique d'une pile
+- [x] L'induction électromagnétique : un aimant en rotation crée une tension dans des bobines
+- [ ] L'effet photovoltaïque : la lumière des chaudières frappe des cellules semi-conductrices
+- [ ] L'effet Joule : le passage du courant dans les bobines chauffe l'eau de la centrale
+- [ ] La réaction chimique d'une pile géante, rechargée en permanence par la turbine
 
 > Découverte par Faraday en 1831, l'induction transforme l'énergie mécanique de rotation en énergie électrique. La turbine qui fait tourner l'alternateur est entraînée par de la vapeur (centrales thermiques et nucléaires), de l'eau (barrages) ou le vent (éoliennes).
 
@@ -29,10 +29,10 @@ Quelle installation produit de l'électricité sans alternateur ?
 ## photovoltaique · single
 Que se passe-t-il dans une cellule photovoltaïque ?
 
-- [x] Les photons dont l'énergie dépasse un seuil (le « gap » du semi-conducteur) libèrent des électrons, mis en mouvement en courant électrique
-- [ ] La lumière chauffe de l'eau qui fait tourner une turbine
-- [ ] La lumière déclenche une réaction chimique réversible
-- [ ] Tous les photons, quelle que soit leur énergie, produisent du courant
+- [x] Les photons d'énergie supérieure au « gap » du semi-conducteur libèrent des électrons, d'où un courant
+- [ ] La lumière chauffe de l'eau dans la cellule, et la vapeur fait tourner une petite turbine
+- [ ] La lumière déclenche une réaction chimique réversible, comme dans une pile rechargeable
+- [ ] Tous les photons, quelle que soit leur énergie, mettent en mouvement le même nombre d'électrons
 
 > Le silicium, semi-conducteur, n'absorbe que les photons d'énergie supérieure à son gap (environ 1,1 eV). L'énergie en excès est perdue en chaleur, et une partie du spectre n'est pas absorbée : le rendement des panneaux courants est de l'ordre de 20 %.
 
@@ -53,10 +53,10 @@ Un câble de résistance 2 Ω est parcouru par un courant de 10 A. Quelle puissa
 ## haute-tension · single
 Pourquoi l'électricité est-elle transportée sur de longues distances sous très haute tension (jusqu'à 400 000 V en France) ?
 
-- [x] À puissance transportée égale, une tension plus élevée réduit l'intensité, donc les pertes par effet Joule
-- [ ] Parce que les centrales ne savent produire que de la haute tension
-- [ ] Parce que la haute tension va plus vite
-- [ ] Pour que les câbles soient plus légers à cause de l'isolant
+- [x] À puissance égale, une tension plus haute réduit l'intensité, donc les pertes par effet Joule
+- [ ] Parce que les centrales ne savent produire que de la haute tension, impossible à abaisser
+- [ ] Parce que le courant à haute tension circule plus vite dans les câbles, jusqu'aux villes
+- [ ] Pour alléger les câbles, la haute tension permettant de supprimer leur gaine isolante
 
 > $P = U\,I$ : multiplier la tension par 10 divise l'intensité par 10, et les pertes $R\,I^2$ par 100. Des transformateurs élèvent la tension à la sortie des centrales et l'abaissent près des consommateurs (230 V chez soi). Les pertes du réseau français restent de l'ordre de 2 % sur le transport.
 
@@ -80,10 +80,10 @@ Quelle contrainte le gestionnaire d'un réseau électrique doit-il respecter à 
 ## intermittence · single
 Quel problème posent l'éolien et le solaire pour un réseau électrique ?
 
-- [x] Leur production varie avec la météo et l'heure, indépendamment de la demande : il faut des moyens pilotables ou du stockage
-- [ ] Ils produisent du courant continu impossible à transporter
-- [ ] Ils émettent beaucoup de CO₂ pendant leur fonctionnement
-- [ ] Ils ne produisent qu'en hiver
+- [x] Leur production suit la météo et l'heure, non la demande : il faut du stockage ou du pilotable
+- [ ] Ils produisent du courant continu, impossible à transporter sur le réseau électrique
+- [ ] Ils émettent beaucoup de CO₂ pendant leur fonctionnement, surtout par temps calme
+- [ ] Ils ne produisent qu'en hiver, quand le vent souffle fort et que le ciel est dégagé
 
 > Ce sont des énergies intermittentes (on dit aussi variables). On compense par des centrales pilotables (hydraulique, gaz, nucléaire dans une certaine mesure), le foisonnement entre régions, le pilotage de la demande et le stockage.
 
@@ -91,9 +91,9 @@ Quel problème posent l'éolien et le solaire pour un réseau électrique ?
 Quel est, de loin, le principal moyen de stockage de l'électricité à grande échelle dans le monde ?
 
 - [x] Les stations de transfert d'énergie par pompage (STEP), qui remontent de l'eau dans un barrage
-- [ ] Les batteries des voitures électriques
-- [ ] Les piles à combustible
-- [ ] Les condensateurs
+- [ ] Les batteries des voitures électriques, reliées en masse au réseau pendant la nuit
+- [ ] Les piles à combustible à hydrogène, installées à côté des grandes centrales
+- [ ] Les grands condensateurs, placés dans les postes de transformation du réseau
 
 > Une STEP pompe l'eau vers un bassin haut quand l'électricité abonde, et la turbine quand on en a besoin, avec un rendement d'environ 75 à 80 %. Les batteries progressent vite, mais pour des durées plus courtes.
 

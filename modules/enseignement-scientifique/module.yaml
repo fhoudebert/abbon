@@ -3,8 +3,9 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.enseignement-scientifique
-version: 0.1.0
-date: 2026-11-22
+# 0.1.1 : leurres rallongés, bonnes réponses resserrées (la bonne réponse ne se devine plus à sa longueur).
+version: 0.1.1
+date: 2026-12-04
 title:
   fr: "Enseignement scientifique, terminale générale"
 description:

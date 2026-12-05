@@ -29,7 +29,7 @@ Vers 1400 av. J.-C., le pharaon Thoutmôsis IV fait dresser une stèle entre les
 ## cleopatre-pyramides · single
 De ces affirmations sur Cléopâtre (69-30 av. J.-C.), laquelle est vraie ?
 
-- [x] Elle a vécu plus près de nous, ou du premier pas sur la Lune, que de la construction de la grande pyramide
+- [x] Elle a vécu plus près de nous, que de la construction de la grande pyramide
 - [ ] Elle a assisté à l'achèvement de la grande pyramide, construite pour son père Ptolémée XII
 - [ ] Elle descendait directement de Ramsès II, dont sa famille avait gardé le trône sans interruption
 - [ ] Elle a fait détruire les pyramides de Gizeh pour en réutiliser les pierres à Alexandrie

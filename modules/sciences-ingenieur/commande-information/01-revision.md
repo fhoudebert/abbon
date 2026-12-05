@@ -9,10 +9,10 @@ tags: [si, sciences-ingenieur, terminale, bac]
 ## boucle-fermee · single
 Qu'apporte une commande en boucle fermée par rapport à une boucle ouverte ?
 
-- [x] La grandeur réelle est mesurée par un capteur et comparée à la consigne : le système corrige l'écart, même en cas de perturbation
-- [ ] Elle supprime le besoin de capteur
-- [ ] Elle consomme moins d'énergie dans tous les cas
-- [ ] Elle rend le système plus simple
+- [x] Un capteur mesure la sortie et la compare à la consigne : l'écart est corrigé, même perturbé
+- [ ] Elle supprime le besoin de capteur, la sortie étant calculée à partir de la consigne
+- [ ] Elle consomme moins d'énergie dans tous les cas, grâce à la suppression du correcteur
+- [ ] Elle rend le système plus simple, avec moins de composants qu'une boucle ouverte
 
 > En boucle ouverte, une perturbation (une pente, une charge) n'est pas compensée. En boucle fermée, le comparateur calcule l'écart entre consigne et mesure, et le correcteur adapte la commande. C'est un asservissement.
 
@@ -29,10 +29,10 @@ Quels sont les trois critères de performance d'un asservissement ?
 ## temps-reponse · single
 Comment lit-on le temps de réponse à 5 % sur la réponse indicielle d'un système ?
 
-- [x] C'est l'instant à partir duquel la sortie reste dans une bande de ±5 % autour de sa valeur finale
-- [ ] C'est l'instant où la sortie atteint 5 % de sa valeur finale
-- [ ] C'est la durée du premier dépassement
-- [ ] C'est 5 % de la durée totale de l'essai
+- [x] L'instant à partir duquel la sortie reste à ±5 % de sa valeur finale
+- [ ] L'instant où la sortie atteint pour la première fois 5 % de sa valeur finale
+- [ ] La durée du premier dépassement de la sortie au-dessus de sa valeur finale
+- [ ] La valeur égale à 5 % de la durée totale de l'essai, quelle que soit la sortie
 
 > Pour un système du premier ordre de constante de temps $\tau$, $t_{5\%} \approx 3\tau$. Pour un système oscillant, on retient le dernier instant d'entrée dans la bande.
 
@@ -46,10 +46,10 @@ Un asservissement a une fonction de transfert en boucle ouverte de gain statique
 ## correcteur-integral · single
 Quel effet a l'ajout d'une action intégrale dans le correcteur ?
 
-- [x] Elle annule l'écart statique pour une consigne en échelon, mais tend à ralentir le système et à le rendre moins stable
-- [ ] Elle rend le système instantané
-- [ ] Elle augmente l'écart statique
-- [ ] Elle supprime le besoin de capteur
+- [x] Elle annule l'écart statique pour un échelon, mais tend à ralentir et à déstabiliser
+- [ ] Elle rend le système instantané, en supprimant tout retard entre consigne et sortie
+- [ ] Elle augmente l'écart statique, mais rend le système beaucoup plus stable
+- [ ] Elle supprime le besoin de capteur, la sortie étant intégrée par le correcteur
 
 > L'intégrateur accumule l'écart tant qu'il n'est pas nul. Le correcteur PID combine actions proportionnelle (rapidité, précision), intégrale (précision) et dérivée (stabilité, anticipation).
 
@@ -113,9 +113,9 @@ Dans une adresse IPv4 192.168.1.20 avec le masque 255.255.255.0, quelle partie i
 ## ia · single
 Dans un apprentissage supervisé, comment un réseau de neurones apprend-il à reconnaître des pièces défectueuses sur des images ?
 
-- [x] On lui fournit de nombreuses images étiquetées (bonne ou défectueuse) et on ajuste ses paramètres pour réduire ses erreurs ; on l'évalue ensuite sur des images qu'il n'a jamais vues
-- [ ] On écrit à la main toutes les règles de décision
-- [ ] Il apprend seul sans aucun exemple
-- [ ] On lui donne uniquement des images de pièces défectueuses
+- [x] On lui donne beaucoup d'images étiquetées (bonne ou défectueuse) et on ajuste ses paramètres
+- [ ] On écrit à la main toutes ses règles de décision, une par type de défaut connu
+- [ ] Il apprend seul, sans aucun exemple, en observant la chaîne de production
+- [ ] On lui donne uniquement des images de pièces défectueuses, jamais de bonnes
 
-> La qualité et la variété des données conditionnent le résultat : un jeu déséquilibré ou biaisé donne un modèle peu fiable. Le jeu de test, distinct du jeu d'entraînement, mesure la capacité à généraliser.
+> La qualité et la variété des données conditionnent le résultat : un jeu déséquilibré ou biaisé donne un modèle peu fiable. Le jeu de test, distinct du jeu d'entraînement, mesure la capacité à généraliser. On l'évalue ensuite sur des images qu'il n'a jamais vues.

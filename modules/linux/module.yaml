@@ -1,0 +1,39 @@
+# Module « Linux » — de la découverte à la certification. Niveau « Découvrir » en FAQ pour donner envie et
+# guider le choix (priorité aux distributions les plus suivies sur DistroWatch fin 2026 : CachyOS, Linux Mint,
+# MX Linux, Debian, Fedora, Pop!_OS, Zorin OS, Ubuntu, Omarchy, Bazzite, EndeavourOS ; Mint mise en avant
+# dans la famille Debian). « Premiers pas » reprend les 10 questions de la rubrique Linux d'Informatique.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.linux
+# 0.5.0 : Autres certifications : CompTIA Linux+ et RHCSA (23 questions).
+# 0.4.0 : Certification LPIC-1, examen 102-500 (thèmes 105 à 110), 54 questions.
+# 0.3.0 : Certification LPIC-1, examen 101-500 (thèmes 101 à 104), 49 questions.
+# 0.2.0 : Astuces (terminal efficace ; entretien, sauvegardes et dépannage), 27 questions.
+# 0.1.0 : Découvrir (FAQ, distributions et bureaux) et Premiers pas dans le terminal.
+# 0.5.1 : question sur les AppImage (Astuces).
+# 0.5.2 : Découvrir : PhotoCraft cité face à Photoshop ; l'aide par une IA ajoutée aux forums.
+version: 0.5.2
+date: 2026-12-05
+title:
+  fr: "Linux"
+description:
+  fr: "Pour passer à Linux et progresser. Découvrir : pourquoi Linux, essayer sans risque, logiciels et jeux, choisir sa distribution (Linux Mint, Fedora, Debian, monde Arch avec CachyOS et EndeavourOS, Bazzite…) et son bureau (GNOME, KDE Plasma, Cinnamon, Xfce). Premiers pas dans le terminal. Astuces : terminal efficace, mises à jour, sauvegardes, dépannage. Certification LPIC-1, les deux examens : 101-500 (architecture, paquets, commandes, disques) et 102-500 (scripts, administration, services, réseau, sécurité). Compléments CompTIA Linux+ (conteneurs, automatisation, dépannage) et RHCSA (SELinux, firewalld, LVM, Podman). Avec des fiches de révision."
+level: tous niveaux
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+
+categories:
+  - id: decouvrir
+    name: { fr: "Découvrir Linux" }
+  - id: premiers-pas
+    name: { fr: "Premiers pas" }
+  - id: astuces
+    name: { fr: "Astuces" }
+  - id: certification-lpic1
+    name: { fr: "Certification LPIC-1" }
+  - id: autres-certifications
+    name: { fr: "Linux+ et RHCSA" }

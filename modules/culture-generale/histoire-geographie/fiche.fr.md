@@ -34,3 +34,12 @@
 - **Phéniciens** (vers 1000 av. n. è.) : consonnes seulement (**abjad**), de droite à gauche.
 - **Grecs** (8e s.) : les voyelles, à partir de consonnes inutiles en grec ; boustrophédon puis gauche à droite. *Alpha* + *bêta* → « alphabet ».
 - **Étrusques**, puis **Romains** : C issu du gamma ; G créé à partir du C (3e s. av. n. è.) ; Y et Z ajoutés pour le grec. J, U, W : lettres distinctes bien plus tard.
+
+## Fleuves, mers et plaques
+
+- **Mer Caspienne** : plus grand lac du monde (environ 370 000 km², −28 m), sans sortie ; y arrivent la **Volga**, l'**Oural**, la **Koura**, le Terek.
+- **Mer d'Azov** : reçoit le **Don** et le **Kouban** ; mer la moins profonde du monde (14 m au plus).
+- **Amour** (Heilongjiang) : frontière Chine-Russie, avec l'Argoun et l'Oussouri.
+- **Noms antiques** : Ister (Danube inférieur), Borysthène (Dniepr), Tanaïs (Don), Rha (Volga), Rhodanus (Rhône).
+- **Nouvelle-Zélande** : capitale Wellington (depuis 1865) ; plus grande ville Auckland.
+- **Tectonique des plaques** : Wegener (1912, dérive des continents) ; une douzaine de grandes plaques, quelques cm/an ; **dorsale** (Islande), **subduction** (ceinture de feu du Pacifique), **collision** (Himalaya : Inde contre Eurasie), **rift** (Afrique de l'Est).
