@@ -173,7 +173,10 @@ Awesome Selfhosted ; RepoRadar et HotRepo à vérifier.
 (README, licence, dernière version) au moment de l'écriture, en commençant par la QCM « tendances » et
 la rubrique architecture, déjà vérifiée.
 
-## FabLab, niveau lycée (à l'étude)
+## FabLab, niveau lycée (module `fablab`)
+
+- 0.1.0 Cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi ; 56 questions) : fait.
+- Ensuite : schémas (brochage, câblage d'une LED, plaque d'essai), découpe vinyle, brodeuse, fraiseuse numérique, soudure.
 
 **Intérêt.** Les fablabs, nés au MIT autour du cours « How to Make (Almost) Anything » de Neil Gershenfeld
 (2001), sont présents dans beaucoup de lycées (SNT, technologie, STI2D, SI) et de tiers-lieux. Aucun module
