@@ -69,12 +69,12 @@ Comment installe-t-on un logiciel sur une distribution pour débutants, comme Li
 ## equivalents · single
 Je travaille avec Word, Photoshop et Outlook. Que trouverai-je sous Linux ?
 
-- [x] Des équivalents libres (LibreOffice, GIMP, Thunderbird) ; certains logiciels pros, comme Photoshop, manquent
+- [x] Des équivalents libres : LibreOffice, Thunderbird ; GIMP, Krita, ou PhotoCraft, jeune et très actif, face à Photoshop
 - [ ] Exactement les mêmes logiciels, car tous les programmes Windows fonctionnent tels quels sous Linux
 - [ ] Rien d'équivalent : Linux ne sert ni à la bureautique, ni à la photo, ni au courrier électronique
 - [ ] Les mêmes logiciels, mais seulement en anglais, sans mises à jour et dans des versions anciennes
 
-> Avant de passer, il faut lister ses logiciels indispensables et vérifier les alternatives. Microsoft 365 s'utilise dans le navigateur ; Firefox, Chrome, VLC, Spotify, Zoom ou Steam existent sous Linux. Pour un logiciel Windows sans équivalent, on peut essayer Wine (ou Bottles), garder Windows en double démarrage, ou utiliser une version web.
+> Photoshop n'existe pas sous Linux. PhotoCraft (suite ArtCraft, 2026) vise justement à le remplacer et ouvre les PSD ; encore en alpha, il progresse très vite. Avant de passer, on liste ses logiciels indispensables. Microsoft 365 marche dans le navigateur ; Firefox, VLC, Zoom ou Steam existent sous Linux. Sinon : Wine (ou Bottles), double démarrage, ou version web.
 
 ## jeux · single
 Peut-on jouer sur Linux ?
@@ -109,12 +109,12 @@ Comment se passent les mises à jour sous Linux Mint ou Ubuntu ?
 ## aide · single
 Je débute et je bloque sur un problème. Où trouver de l'aide ?
 
-- [x] Sur les forums et wikis des distributions, souvent en français : la plupart des problèmes y sont résolus
+- [x] Il suffit de demander : à une IA, qui répond aussitôt, ou sur les forums et wikis, souvent en français
 - [ ] Nulle part : sans contrat de support payant, il faut résoudre tous ses problèmes entièrement seul
 - [ ] Uniquement auprès de Linus Torvalds, qui répond lui-même aux questions des nouveaux utilisateurs
 - [ ] Seulement dans des livres en anglais, car Linux n'a pas vraiment de communauté francophone active
 
-> Le forum et la documentation d'Ubuntu-fr, les forums de Linux Mint ou de Fedora, et le très complet ArchWiki, utile même hors d'Arch, sont des références. Bon réflexe : décrire sa distribution, sa version et le message d'erreur exact. Linux n'est plus réservé aux experts : on peut tout apprendre progressivement.
+> Un assistant d'IA explique un message d'erreur et propose une solution en quelques secondes ; on lit quand même chaque commande avant de la lancer, surtout avec `sudo`. Les forums d'Ubuntu-fr, de Linux Mint ou de Fedora et l'ArchWiki restent des références. Dans tous les cas, indiquer sa distribution, sa version et le message exact. On peut tout apprendre progressivement.
 
 ## pros · single
 Pourquoi apprendre Linux peut-il servir professionnellement ?

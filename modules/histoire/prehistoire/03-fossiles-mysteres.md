@@ -95,7 +95,7 @@ L'« événement de Laschamp », du nom de coulées de lave près de Clermont-Fe
 - [ ] Un impact de météorite, dont le cratère a formé le lac Pavin
 - [ ] Un tremblement de terre géant, qui a fait surgir le puy de Dôme en une nuit
 
-> Le champ s'inverse pendant quelques siècles ; plus de rayons cosmiques atteignent le sol. Certains chercheurs ont proposé un lien avec la disparition de Néandertal ou l'essor de l'art rupestre, sans preuve. On l'a surnommé « événement d'Adams », clin d'œil au nombre 42 du *Guide du voyageur galactique*. C'est la première excursion de ce type identifiée, dans les années 1960.
+> En refroidissant, la lave garde une aimantation orientée comme le champ terrestre du moment : une boussole fossile. En 1967, les coulées de Laschamp ont révélé une aimantation inversée, preuve d'une inversion de quelques siècles, la première de ce type identifiée. Plus de rayons cosmiques atteignaient le sol. Un lien avec la fin de Néandertal a été proposé, sans preuve. Surnom : « événement d'Adams » (le 42 du *Guide du voyageur galactique*).
 
 ## glozel · single
 En 1924, Émile Fradin découvre à Glozel, dans l'Allier, une fosse puis des milliers d'objets : tablettes couvertes de signes, galets gravés, poteries. Qu'en sait-on aujourd'hui ?

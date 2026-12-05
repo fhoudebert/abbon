@@ -11,8 +11,9 @@ id: org.abbon.linux
 # 0.2.0 : Astuces (terminal efficace ; entretien, sauvegardes et dépannage), 27 questions.
 # 0.1.0 : Découvrir (FAQ, distributions et bureaux) et Premiers pas dans le terminal.
 # 0.5.1 : question sur les AppImage (Astuces).
-version: 0.5.1
-date: 2026-12-04
+# 0.5.2 : Découvrir : PhotoCraft cité face à Photoshop ; l'aide par une IA ajoutée aux forums.
+version: 0.5.2
+date: 2026-12-05
 title:
   fr: "Linux"
 description:
