@@ -1,7 +1,7 @@
 ---
 id: astronomie-systeme-solaire
 title: { fr: "Le système solaire et la lumière" }
-description: { fr: "Les planètes, Mercure, la Voie lactée, la lumière du Soleil et sa vitesse, la masse du Soleil, Mars la rouge, Saturne qui flotterait, le jour de Vénus, la ceinture d'astéroïdes" }
+description: { fr: "Les planètes, Mercure, la Voie lactée, la lumière du Soleil et sa vitesse, la masse du Soleil, Mars la rouge, Saturne qui flotterait, le jour et l'enfer de Vénus, la ceinture d'astéroïdes" }
 level: bases
 tags: [culture générale, sciences, astronomie]
 ---
@@ -78,11 +78,21 @@ Quelle planète flotterait sur l'eau, si l'on trouvait une baignoire assez grand
 Sur Vénus, qu'est-ce qui est plus long : un jour ou une année ?
 
 - [x] Un jour : Vénus tourne sur elle-même en 243 jours terrestres, et autour du Soleil en 225
-- [ ] Une année, comme sur la Terre et les autres planètes
-- [ ] Ils durent exactement le même temps, comme pour la Lune
-- [ ] Vénus ne tourne pas sur elle-même, et n'a donc pas de jour
+- [ ] Une année, comme sur la Terre et sur toutes les autres planètes
+- [ ] Ils durent exactement le même temps, comme pour la Lune et la Terre
+- [ ] Vénus ne tourne pas sur elle-même, et n'a donc pas de jour du tout
 
 > Elle tourne en plus à l'envers des autres planètes, ou presque : le Soleil s'y lève à l'ouest. Son atmosphère de gaz carbonique, très dense, produit un effet de serre qui porte le sol à environ 460 °C.
+
+## venus-enfer · single
+À quoi ressemblent les conditions à la surface de Vénus, la « jumelle » de la Terre par la taille ?
+
+- [x] Environ 460 °C et une pression 90 fois celle de la Terre, sous une atmosphère à 96 % de gaz carbonique
+- [ ] Environ 15 °C et la même pression que sur Terre, sous une atmosphère riche en dioxygène et en azote
+- [ ] Environ −180 °C et presque aucune pression, sous une mince atmosphère de méthane et d'hydrogène
+- [ ] Environ 100 °C et une pression deux fois celle de la Terre, sous une atmosphère de vapeur d'eau
+
+> La pression au sol, environ 92 bars, équivaut à celle qu'on subirait à 900 m sous la mer. L'effet de serre emballé rend Vénus plus chaude que Mercure, pourtant plus proche du Soleil, jour et nuit. Des nuages d'acide sulfurique cachent le sol : les sondes soviétiques Venera, qui s'y sont posées, n'ont survécu que de quelques minutes à deux heures.
 
 ## asteroides · single
 Où se trouve la ceinture principale d'astéroïdes ?

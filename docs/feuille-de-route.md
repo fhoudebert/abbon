@@ -172,3 +172,37 @@ Awesome Selfhosted ; RepoRadar et HotRepo à vérifier.
 **Méthode.** L'auteur n'a pas testé tous les projets : chaque question sera vérifiée sur le dépôt
 (README, licence, dernière version) au moment de l'écriture, en commençant par la QCM « tendances » et
 la rubrique architecture, déjà vérifiée.
+
+## FabLab, niveau lycée (à l'étude)
+
+**Intérêt.** Les fablabs, nés au MIT autour du cours « How to Make (Almost) Anything » de Neil Gershenfeld
+(2001), sont présents dans beaucoup de lycées (SNT, technologie, STI2D, SI) et de tiers-lieux. Aucun module
+ne couvre aujourd'hui la fabrication : seule une question d'Informatique (électronique) distingue
+microcontrôleur et Raspberry Pi, et Pépites cite slicers et CAO. Le sujet se prête bien au QCM, avec une
+forte dimension sécurité, utile avant de laisser des élèves utiliser les machines.
+
+**Module proposé : « FabLab »** (section technologie), cinq QCM de 12 à 15 questions, niveau lycée
+(« bases » puis « approfondissement ») :
+1. **Le fablab** : charte des fablabs (Fab Foundation), partage et documentation, règles de sécurité
+   communes, formats (SVG, DXF, STL, STEP, G-code), matériel libre et licences Creative Commons.
+2. **Découpe et gravure laser** : laser CO₂ ou à diode ; découpe vectorielle et gravure matricielle ;
+   matériaux autorisés (contreplaqué, MDF, PMMA, carton) et interdits (PVC et vinyle : dégagement de
+   chlore ; polycarbonate ; matériaux inconnus) ; trait de coupe (kerf), assemblages, ne jamais quitter
+   la machine, aspiration, risque d'incendie ; logiciels (Inkscape, LaserGRBL).
+3. **Impression 3D** : dépôt de fil (FDM) et résine ; PLA, PETG, ABS, TPU ; de la CAO (Tinkercad,
+   FreeCAD, Onshape) au slicer (PrusaSlicer, Cura, OrcaSlicer) et au G-code ; remplissage, supports,
+   surplombs à 45°, première couche, gauchissement ; précautions (buse chaude, résines, fumées).
+4. **Arduino** : microcontrôleur, `setup()` et `loop()`, entrées et sorties numériques, `analogRead`
+   (0 à 1 023), PWM, résistance d'une LED par la loi d'Ohm, plaque d'essai, capteurs et servomoteurs,
+   5 V ou 3,3 V selon les cartes (ESP32).
+5. **Raspberry Pi** : ordinateur sous Linux, broches GPIO en 3,3 V (pas de 5 V), carte microSD,
+   alimentation, Python (`gpiozero`) ; Raspberry Pi Pico, microcontrôleur programmable en MicroPython ;
+   choisir entre Arduino, Pico et Raspberry Pi selon le projet.
+
+Extensions possibles : découpe vinyle, brodeuse numérique, fraiseuse à commande numérique.
+
+**Points d'attention.** S'en tenir à des principes stables plutôt qu'aux modèles du moment ; vérifier
+les règles de sécurité sur des sources officielles (fabricants, fiches des fablabs, ressources
+Éduscol) ; quelques schémas (brochage, câblage d'une LED) seraient utiles : l'application accepte les
+images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, électronique) et Pépites
+(build123d, OrcaSlicer, OpenSCAD).
