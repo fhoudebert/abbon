@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 414" font-family="sans-serif" font-size="18">
+  <rect x="40" y="10" width="300" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="33" text-anchor="middle" fill="currentColor" font-size="15">Tension artérielle basse</text>
+  <path d="M190 44 L190 58 M184 52 L190 58 L196 52" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="40" y="58" width="300" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="81" text-anchor="middle" fill="currentColor" font-size="15">Rein : rénine</text>
+  <path d="M190 92 L190 106 M184 100 L190 106 L196 100" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="40" y="106" width="300" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="129" text-anchor="middle" fill="currentColor" font-size="15">Angiotensinogène (foie)</text>
+  <path d="M190 140 L190 154 M184 148 L190 154 L196 148" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="40" y="154" width="300" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="177" text-anchor="middle" fill="currentColor" font-size="15">→ angiotensine I</text>
+  <path d="M190 188 L190 202 M184 196 L190 202 L196 196" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="40" y="202" width="300" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="225" text-anchor="middle" fill="currentColor" font-size="15">Enzyme de conversion (poumons)</text>
+  <path d="M190 236 L190 250 M184 244 L190 250 L196 244" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="40" y="250" width="300" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="273" text-anchor="middle" fill="currentColor" font-size="15">→ angiotensine II</text>
+  <path d="M150 284 L90 302 M250 284 L290 302" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="10" y="302" width="170" height="52" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="95" y="324" text-anchor="middle" fill="currentColor" font-size="14">Artères resserrées</text>
+  <text x="95" y="342" text-anchor="middle" fill="currentColor" font-size="14">(vasoconstriction)</text>
+  <rect x="200" y="302" width="170" height="52" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="285" y="324" text-anchor="middle" fill="currentColor" font-size="14">Aldostérone : le rein</text>
+  <text x="285" y="342" text-anchor="middle" fill="currentColor" font-size="14">retient sel et eau</text>
+  <path d="M95 354 L170 372 M285 354 L210 372" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="80" y="372" width="220" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="190" y="395" text-anchor="middle" fill="currentColor" font-size="15" font-weight="bold">La tension remonte</text>
+</svg>

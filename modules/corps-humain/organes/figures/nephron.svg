@@ -1,18 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" font-family="sans-serif" font-size="18">
-  <circle cx="80" cy="70" r="34" fill="none" stroke="currentColor" stroke-width="3"/>
-  <path d="M60 58 q10 -14 20 0 q10 14 20 0 M58 76 q12 -12 24 0 q12 12 24 0" fill="none" stroke="currentColor" stroke-width="2"/>
-  <path d="M110 80 C150 90 130 120 165 125 C200 130 175 95 205 100 C225 104 215 120 220 130 L220 270 Q240 300 260 270 L260 140 C262 110 300 105 300 130 C300 150 280 150 290 165 L330 165 L330 300" fill="none" stroke="currentColor" stroke-width="3"/>
-  <path d="M330 40 L330 165" fill="none" stroke="currentColor" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" font-family="sans-serif" font-size="18">
+  <!-- artérioles : arrivée (haut) et départ (bas) du sang -->
+  <path d="M8 66 C35 66 50 74 70 82" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M8 120 C35 120 50 108 70 100" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- glomérule : pelote de capillaires -->
+  <path d="M70 82 C80 60 100 58 104 72 C108 86 88 88 92 76 C96 64 118 66 120 84 C122 102 102 104 100 92 C98 80 120 88 116 104 C112 120 90 118 86 108 C82 98 76 98 70 100" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- capsule de Bowman : coupe à double paroi, ouverte vers les artérioles -->
+  <path d="M66 52 A48 48 0 1 1 66 130" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M72 62 A36 36 0 1 1 72 120" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <!-- tube contourné proximal -->
+  <path d="M141 96 C165 70 178 120 196 98 C214 76 232 118 212 134 C195 148 228 160 244 152" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- anse de Henle -->
+  <path d="M244 152 L244 300 Q264 336 284 300 L284 176" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- tube contourné distal, qui rejoint le tube collecteur -->
+  <path d="M284 176 C284 146 316 140 304 116 C294 96 326 84 344 100 L394 100" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- tube collecteur, commun à plusieurs néphrons -->
+  <path d="M388 24 L388 338 M400 24 L400 338" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M400 60 L430 60 M400 200 L430 200" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
   <g fill="currentColor" font-weight="bold">
-    <text x="20" y="30">A</text>
-    <text x="150" y="160">B</text>
-    <text x="270" y="300">C</text>
-    <text x="355" y="240">D</text>
+    <text x="88" y="24">A</text>
+    <text x="176" y="56">B</text>
+    <text x="300" y="336">C</text>
+    <text x="414" y="272">D</text>
   </g>
   <g stroke="currentColor" stroke-width="1.2">
-    <line x1="36" y1="34" x2="56" y2="48"/>
-    <line x1="160" y1="142" x2="165" y2="128"/>
-    <line x1="266" y1="292" x2="252" y2="285"/>
-    <line x1="351" y1="236" x2="333" y2="230"/>
+    <line x1="96" y1="28" x2="100" y2="44"/>
+    <line x1="184" y1="60" x2="188" y2="84"/>
+    <line x1="298" y1="326" x2="282" y2="314"/>
+    <line x1="412" y1="266" x2="402" y2="258"/>
   </g>
 </svg>

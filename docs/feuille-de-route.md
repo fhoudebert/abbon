@@ -222,6 +222,11 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.4.0 Molécules dessinées avec `smiles:` (glucose, ATP, alanine, dopamine, cholestérol) : fait.
 - 0.5.0 Schémas du cœur (quatre cavités, paroi épaisse du ventricule gauche, vue de face) et de l'œil
   (cornée, cristallin, rétine, nerf optique), chacun avec sa question : fait.
+- 0.6.0 « Organes en action » mieux illustré : néphron redessiné (artérioles, glomérule dans sa capsule,
+  tube proximal, anse de Henle, tube distal, tube collecteur) ; schémas de l'alvéole et de son capillaire, et
+  du rein en coupe (cortex, pyramides, bassinet, uretère), chacun avec sa question (QCM à 15 questions) ;
+  fiche illustrée : plèvre, villosités, système rénine-angiotensine-aldostérone : fait. Pistes : circulation
+  double, tube digestif entier, appareils reproducteurs (dans un QCM à part, le QCM étant au maximum).
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

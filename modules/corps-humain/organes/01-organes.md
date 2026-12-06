@@ -1,7 +1,7 @@
 ---
 id: organes-01
 title: { fr: "Organes en action : cœur, poumons, reins, digestion, reproduction" }
-description: { fr: "Battements et débit du cœur, longueur des vaisseaux, plèvre et pneumothorax, alvéoles, reins et filtration, système rénine-angiotensine-aldostérone, longueur et surface de l'intestin, estomac acide, gamètes et fécondation" }
+description: { fr: "Battements et débit du cœur, longueur des vaisseaux, plèvre et pneumothorax, alvéoles, reins et filtration, schémas du néphron, de l'alvéole et du rein, système rénine-angiotensine-aldostérone, longueur et surface de l'intestin, estomac acide, gamètes et fécondation" }
 level: bases
 tags: [corps humain, biologie, physiologie, organes]
 ---
@@ -99,7 +99,7 @@ Quelle différence frappante sépare la production des gamètes chez l'homme et 
 ## schema-nephron · single
 Sur ce schéma simplifié d'un néphron, où le sang est-il d'abord filtré ?
 
-![Schéma d'un néphron : une petite pelote de vaisseaux dans une capsule (A), suivie d'un tube sinueux (B), d'une longue boucle en épingle à cheveux (C) et d'un tube vertical où se jettent les néphrons (D)](figures/nephron.svg)
+![Schéma d'un néphron : deux vaisseaux, à gauche, entrent et sortent d'une petite pelote enveloppée d'une capsule en forme de coupe (A) ; de la capsule part un tube sinueux (B), qui plonge en une longue boucle en épingle à cheveux (C), remonte en serpentant et se jette dans un large tube vertical, où arrivent aussi d'autres néphrons (D)](figures/nephron.svg)
 
 - [x] En A, le glomérule : une pelote de capillaires où le plasma passe dans le tube
 - [ ] En B, le tube sinueux, où l'urine finale est stockée jusqu'à la miction
@@ -131,6 +131,30 @@ Sur ce schéma de l'œil vu en coupe, où se forme l'image, à l'envers, avant d
 - [ ] Sur D, le nerf optique, qui va directement de l'œil jusqu'au cerveau
 
 > La cornée (A) et le cristallin (B) font converger la lumière ; les rayons se croisent, l'image est renversée sur la rétine (C). Cônes et bâtonnets la changent en messages nerveux, que le nerf optique (D) porte au cerveau, qui la redresse. Là où le nerf quitte l'œil, il n'y a aucune cellule : c'est la tache aveugle.
+
+## schema-alveole · single
+Sur ce schéma d'une alvéole pulmonaire et du vaisseau qui l'entoure, par où le dioxygène passe-t-il de l'air au sang ?
+
+![Schéma d'une alvéole : un tube vertical (A) débouche dans un sac arrondi (B) ; un vaisseau courbe, garni de petites cellules ovales (D), épouse le bas et la droite du sac, dont il n'est séparé que par une paroi très mince (C)](figures/alveole.svg)
+
+- [x] En C, la paroi très fine, moins d'un micromètre, qui sépare l'air de l'alvéole du sang du capillaire
+- [ ] En A, la bronchiole, dont l'épaisse paroi absorbe l'oxygène avant qu'il n'atteigne l'alvéole
+- [ ] En B, l'intérieur de l'alvéole, où l'oxygène se change en sang avant de rejoindre le cœur
+- [ ] En D, le globule rouge, qui fabrique lui-même le dioxygène dont les organes ont besoin
+
+> La bronchiole (A) ne fait que conduire l'air. Dans l'alvéole (B), le dioxygène diffuse à travers la paroi commune (C) vers le sang, où l'hémoglobine des globules rouges (D) le fixe ; le CO₂ fait le chemin inverse. Plus la paroi est fine et la surface grande, plus l'échange est rapide.
+
+## schema-rein · single
+Sur ce schéma d'un rein en coupe, dans quelle zone se trouvent les glomérules, les filtres des néphrons ?
+
+![Schéma d'un rein en coupe : une bande extérieure le long du bord (A), des triangles grisés dont la pointe est tournée vers le creux du rein (B), un entonnoir dans ce creux, relié aux pointes des triangles (C), et un tube qui en sort vers le bas (D) ; à gauche, deux vaisseaux entrent dans le creux du rein](figures/rein.svg)
+
+- [x] En A, le cortex, la zone extérieure du rein
+- [ ] En B, les pyramides de la médullaire, au centre de l'organe
+- [ ] En C, le bassinet, qui recueille l'urine de tout le rein
+- [ ] En D, l'uretère, qui conduit l'urine jusqu'à la vessie
+
+> Le cortex (A) contient les glomérules et les tubes sinueux. Les anses et les tubes collecteurs descendent dans les pyramides de la médullaire (B), qui concentrent l'urine ; elle s'écoule à leur pointe vers les calices et le bassinet (C), puis par l'uretère (D) jusqu'à la vessie. Le sang arrive par l'artère rénale, au creux du rein.
 
 ## organes-cloze · cloze
 Complétez.

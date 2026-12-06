@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 320" font-family="sans-serif" font-size="18">
+  <!-- bronchiole -->
+  <path d="M176 8 L176 128 M204 8 L204 128" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- alvéole : sac rempli d'air -->
+  <path d="M203.5 123.2 A78 78 0 1 1 176.5 123.2" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- capillaire sanguin collé à l'alvéole -->
+  <path d="M261.9 158.5 A83 83 0 1 1 112.0 228.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M283.5 146.0 A108 108 0 1 1 88.5 236.9" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <ellipse cx="276.1" cy="159.9" rx="9" ry="5" transform="rotate(65 276.1 159.9)"/>
+    <ellipse cx="284.6" cy="208.3" rx="9" ry="5" transform="rotate(95 284.6 208.3)"/>
+    <ellipse cx="267.8" cy="254.5" rx="9" ry="5" transform="rotate(125 267.8 254.5)"/>
+    <ellipse cx="230.1" cy="286.1" rx="9" ry="5" transform="rotate(155 230.1 286.1)"/>
+    <ellipse cx="181.7" cy="294.6" rx="9" ry="5" transform="rotate(185 181.7 294.6)"/>
+    <ellipse cx="135.5" cy="277.8" rx="9" ry="5" transform="rotate(215 135.5 277.8)"/>
+    <ellipse cx="103.9" cy="240.1" rx="9" ry="5" transform="rotate(245 103.9 240.1)"/>
+  </g>
+  <g fill="currentColor" font-weight="bold">
+    <text x="214" y="40">A</text>
+    <text x="176" y="214">B</text>
+    <text x="300" y="296">C</text>
+    <text x="30" y="300">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="212" y1="34" x2="206" y2="40"/>
+    <line x1="276.6" y1="294.6" x2="246.6" y2="256.6"/>
+    <line x1="46" y1="292" x2="104.2" y2="256.5"/>
+  </g>
+</svg>
