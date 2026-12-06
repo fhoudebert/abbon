@@ -7,7 +7,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.futurs
-# 0.4.1 : question à choix multiple sur Cajal et la plasticité cérébrale (Laboratoires du futur, 15 questions).
+# 0.4.1 : question à choix multiple sur neurosciences(Laboratoires du futur, 15 questions).
 # 0.4.0 : « Cyberpunk : données, villes et pouvoir » (15 questions) dans Sociétés de demain ; plan achevé (12 QCM).
 # 0.3.0 : « Atelier d'intrigues » (14 questions), nouvelle catégorie.
 # 0.2.0 : « Intelligences artificielles » (14 questions) dans Sociétés de demain.

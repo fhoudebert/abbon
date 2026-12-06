@@ -1,7 +1,7 @@
 ---
 id: futurs-laboratoires
 title: { fr: "Laboratoires du futur" }
-description: { fr: "Optogénétique et vue rendue, écrire l'ADN avec la lumière, ordinateurs en neurones vivants, puces neuromorphiques, Cajal et la plasticité du cerveau, rein de porc, organes imprimés, chimères, cellule minimale, xénobots, tardigrades, désextinction, vie miroir" }
+description: { fr: "Optogénétique et vue rendue, écrire l'ADN avec la lumière, ordinateurs en neurones vivants, puces neuromorphiques, Neurosciences, rein de porc, organes imprimés, chimères, cellule minimale, xénobots, tardigrades, désextinction, vie miroir" }
 level: bases
 tags: [culture générale, sciences, science-fiction, prospective, biologie]
 ---
@@ -56,17 +56,15 @@ La puce neuromorphique, comme le système Hala Point d'Intel (1,15 milliard de n
 
 > Dans un ordinateur classique, les données font sans cesse l'aller-retour entre mémoire et processeur, ce qui coûte de l'énergie. Hala Point consomme au plus 2 600 W ; un cerveau humain, environ 86 milliards de neurones, une vingtaine de watts. Et si la prochaine IA tenait dans une montre et apprenait en continu ?
 
-## cajal · multiple
-Santiago Ramón y Cajal (1852-1934), père des neurosciences, s'est demandé si le cerveau adulte peut se transformer. Qu'a-t-il proposé ?
+## neurosciences · multiple
+En tenant compte des évolutions récentes de la recherche militaire, notamment en neurosciences, serait-il possible de :
+- [x] Changer ou implanter les souvenirs à distance
+- [ ] Des psychotropes pour nous donner des facultés télékinésiques
+- [x] Cacher des informations (comme une image) dans adn
+- [x] Construire un microbe ou un médicament ciblant une personne en particulier en fonction de son ADN
+- [ ] Contrôler quelqu’un par télépathie
 
-- [ ] Changer ou implanter des souvenirs à distance, par des ondes émises depuis un laboratoire
-- [ ] Prendre des substances psychotropes pour acquérir des pouvoirs de télékinésie
-- [x] Les connexions entre les neurones peuvent évoluer avec l'expérience
-- [ ] Construire un microbe ou un médicament qui vise une personne précise d'après son ADN
-- [ ] Contrôler quelqu'un à distance par télépathie
-- [x] L'exercice intellectuel peut favoriser la croissance de nouvelles ramifications des neurones
-
-> En 1894, à la Royal Society de Londres, Cajal avance que l'apprentissage crée et renforce des connexions entre neurones : c'est l'idée de plasticité cérébrale, confirmée depuis. Nobel 1906. Télépathie et télékinésie restent sans preuve ; un faux souvenir a été créé chez la souris par optogénétique (2013), pas à distance. Et si l'on pouvait voir ses neurones se ramifier pendant qu'on apprend ?
+> James Giordano, spécialiste des Neurosciences, évoque ces possibilités dans ses conférences du 29/10/18 devant les cadets de West Point ou au laboratoire de Livermore, 'neuro-armes' (06/17).Il décrit le cerveau comme le champ de bataille du futur.
 
 ## rein-porc · single
 En 2025, un patient américain a vécu 271 jours avec un rein de porc génétiquement modifié. Pourquoi modifier ce porc ?
