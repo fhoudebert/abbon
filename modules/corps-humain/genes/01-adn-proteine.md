@@ -46,6 +46,18 @@ Comment le code génétique fait-il correspondre les lettres de l'ARN aux acides
 
 > Plusieurs codons désignent souvent le même acide aminé : le code est redondant, ce qui amortit certaines mutations. AUG marque le départ, UAA, UAG et UGA l'arrêt. Ce code est presque le même chez tous les êtres vivants, preuve de leur origine commune ; on l'a déchiffré dans les années 1960.
 
+## acide-amine · single
+Voici l'alanine, l'un des vingt acides aminés de nos protéines. Qu'ont en commun tous les acides aminés ?
+
+![Formule de l'alanine : un atome de carbone central qui porte un groupe NH2, un groupe COOH et un groupe CH3](smiles:C[C@@H](C(=O)O)N)
+
+- [x] Un groupe amine et un groupe acide portés par le même carbone ; seule la chaîne latérale change
+- [ ] Un cycle de six carbones identique, sur lequel se fixe un atome de fer différent à chaque fois
+- [ ] Une chaîne de trois phosphates, qui leur sert à s'accrocher à l'ADN au moment de la lecture
+- [ ] Un atome de soufre central, qui forme le pont entre deux acides aminés voisins dans la chaîne
+
+> Ici, la chaîne latérale est un simple CH₃. Dans une protéine, le groupe acide d'un acide aminé se lie au groupe amine du suivant en libérant une molécule d'eau : c'est la liaison peptidique. Les chaînes latérales, acides, grasses ou soufrées, décident du repliement de la protéine.
+
 ## nombre-genes · single
 Combien de gènes codant des protéines compte le génome humain ?
 

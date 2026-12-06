@@ -56,6 +56,18 @@ L'hémoglobine est une protéine « allostérique ». Qu'est-ce que cela signifi
 
 > Ses quatre sous-unités coopèrent : la courbe de fixation prend une forme en S. Le CO₂, l'acidité et la chaleur des muscles au travail diminuent son affinité (effet Bohr) : elle lâche l'oxygène là où il faut. Une protéine allostérique est réglée par une molécule fixée à un autre endroit que son site principal. Elle se charge aux poumons et se décharge dans les muscles.
 
+## dopamine · single
+Ce neurotransmetteur, fabriqué à partir d'un acide aminé, la tyrosine, intervient dans la motivation et le contrôle des mouvements. Lequel est-ce ?
+
+![Formule d'une petite molécule : un cycle benzénique portant deux groupes OH voisins et une courte chaîne de deux carbones terminée par un groupe NH2](smiles:NCCc1ccc(O)c(O)c1)
+
+- [x] La dopamine, dont le manque dans une zone du cerveau cause la maladie de Parkinson
+- [ ] L'insuline, une hormone du pancréas qui fait baisser le taux de sucre dans le sang
+- [ ] L'acétylcholine, le neurotransmetteur qui commande directement la contraction des muscles
+- [ ] Le cortisol, l'hormone du stress fabriquée à partir du cholestérol par les surrénales
+
+> Dans la maladie de Parkinson, des neurones à dopamine d'une petite zone, la substance noire, disparaissent. On donne alors de la L-dopa, son précurseur, car la dopamine elle-même ne franchit pas la barrière qui protège le cerveau. L'insuline est une protéine bien plus grosse.
+
 ## hormones · single
 Comment une hormone, présente en quantité infime dans le sang, n'agit-elle que sur certains organes ?
 

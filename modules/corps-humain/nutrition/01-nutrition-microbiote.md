@@ -66,6 +66,18 @@ Quel minéral sert de cofacteur aux deux enzymes qui activent la vitamine D, dan
 
 > Le magnésium semble nécessaire à toutes les enzymes qui transforment la vitamine D, ainsi qu'à la protéine qui la transporte dans le sang. Un apport insuffisant en magnésium peut donc limiter l'effet de la vitamine D. Il est présent dans les légumes verts, les céréales complètes, les oléagineux et les légumineuses.
 
+## cholesterol · single
+Le cholestérol, ce lipide à quatre cycles, a mauvaise réputation. À quoi sert-il dans le corps ?
+
+![Formule du cholestérol : quatre cycles de carbone accolés, un groupe OH à une extrémité et une chaîne carbonée ramifiée à l'autre](smiles:CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)
+
+- [x] Il raidit nos membranes et sert à fabriquer des hormones, la bile et la vitamine D
+- [ ] À rien : c'est un déchet de l'alimentation que le foie cherche seulement à éliminer
+- [ ] Il transporte le dioxygène dans le sang, à la place de l'hémoglobine des globules
+- [ ] Il forme l'ossature des os, en se combinant au calcium et au phosphore apportés
+
+> Le foie en fabrique la plus grande partie ; l'alimentation n'en apporte qu'une part. Il donne les hormones stéroïdes (cortisol, testostérone, œstrogènes) et les sels biliaires. Dans la peau, un de ses précurseurs devient vitamine D sous les UVB. Le risque vient de son excès dans les artères, transporté par les LDL.
+
 ## vitamine-k · single
 Quelle vitamine, nécessaire à la coagulation du sang, est en partie fabriquée par des bactéries de notre intestin ?
 

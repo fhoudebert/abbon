@@ -46,6 +46,18 @@ L'ATP est la « monnaie énergétique » des cellules. Quelle masse d'ATP un adu
 
 > Chaque molécule d'ATP est cassée et reconstruite des centaines de fois par jour : en libérant un phosphate, elle fournit l'énergie des muscles, des pompes de la membrane, des synthèses. La plus grande part est régénérée dans les mitochondries.
 
+## atp-molecule · single
+Voici la molécule d'ATP : une base (l'adénine), un sucre (le ribose) et une chaîne de trois phosphates. Quelle transformation libère l'énergie utilisée par la cellule ?
+
+![Formule de l'ATP : à droite un double cycle azoté portant un groupe NH2, au centre un cycle à cinq atomes avec deux groupes OH, à gauche une chaîne de trois groupes phosphate liés par des atomes d'oxygène](smiles:Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O)
+
+- [x] La coupure du dernier phosphate, qui donne de l'ADP et un phosphate libre
+- [ ] La combustion de l'adénine, qui dégage de la chaleur et du dioxyde de carbone
+- [ ] L'ouverture du cycle du ribose, qui libère un glucose prêt à être consommé
+- [ ] La perte du groupe NH₂ de l'adénine, transformé en urée par le foie
+
+> Couper la liaison avec le troisième phosphate (hydrolyse) libère environ 30 kJ par mole, utilisés par les muscles, les pompes, les synthèses. L'ADP est ensuite rechargé en ATP, surtout dans les mitochondries. Le même squelette adénine-ribose se retrouve dans l'ARN.
+
 ## glucose · single
 Quelle molécule, carburant principal de nos cellules et seul carburant habituel du cerveau, est dessinée ici ?
 
