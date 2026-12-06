@@ -256,7 +256,50 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   Jeanne Calment, presbytie, sarcopénie, cerveau et Alzheimer, sénescence, horloge épigénétique, *Turritopsis*,
   restriction calorique) et « Le microbiote, un écosystème » dans `nutrition` (10 questions : densité des
   bactéries en échelle logarithmique, plaque dentaire, naissance, lait maternel, B12 du côlon, souris
-  axéniques, gaz, probiotiques, axe intestin-cerveau) : fait. Piste : un QCM de révision générale du module.
+  axéniques, gaz, probiotiques, axe intestin-cerveau) : fait.
+- 0.13.0 Catégorie `synthese` (« Synthèse : le corps, un tout », 15 questions, premier QCM de niveau
+  approfondissement : trajets du dioxygène et du glucose, nerfs et hormones, tailles, régulations,
+  renouvellement, surfaces d'échange, barrières, idées fausses, hérédité liée à l'X, calcium, une réponse
+  numérique et une réponse courte) : fait.
+
+**État au 6 décembre 2026 (0.13.0)** : 14 catégories, 19 QCM, 225 questions, 41 images (dont 6 molécules),
+une fiche par catégorie. 18 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
+
+**Reste à faire**, par ordre de priorité proposé :
+
+1. *Publication et vérification.*
+   - Publier l'application avec `withIntrinsicSize` (figures sans taille) ; d'ici là, garder `width` et
+     `height` dans tous les SVG (rappel dans docs/modules.md).
+   - Vérifier les schémas dans l'application en thème sombre et sur téléphone (≈ 330 px de large) : les
+     figures larges (réflexe, hypnogramme, filières, espérance de vie) ont des textes de 13 à 15 px réduits
+     de moitié ; agrandir les textes ou simplifier si besoin.
+2. *Thèmes absents* (un QCM chacun, avec un ou deux schémas) :
+   - **Le cancer** : cellules qui échappent aux contrôles, mutations, facteurs de risque (tabac, UV, alcool),
+     dépistage, traitements (chirurgie, chimiothérapie, immunothérapie) ; sans conseil médical individuel.
+   - **Les glandes et le stress** : hypothalamus et hypophyse, thyroïde, surrénales (adrénaline, cortisol),
+     puberté ; vérifier le recoupement avec le module SVT (stress au programme de terminale).
+   - **Le cerveau en régions** : lobes, cortex moteur et sensitif, hippocampe et mémoire, aires du langage
+     (Broca, Wernicke), plasticité (Cajal, déjà cité dans Futurs plausibles) ; schéma des lobes.
+   - **Médicaments** : du principe actif à la cible, dose et effet, placebo et essais en double aveugle,
+     résistance aux antibiotiques, foie et élimination ; aucune posologie.
+   - **Voix, déglutition, lymphe** (QCM plus court, ou à répartir) : larynx et cordes vocales, épiglotte et
+     fausse route, système lymphatique et ganglions, rate.
+   - Puberté et contraception : au programme de SVT (collège et lycée) ; à traiter seulement si l'auteur le
+     souhaite, sur des sources officielles (Santé publique France), sans conseil individuel.
+3. *Approfondissement* : un deuxième niveau pour les catégories qui n'ont qu'un QCM de « bases »
+   (cellule, gènes, énergie, communication, immunité, sang, sommeil, équilibres) : 8 QCM d'une douzaine de
+   questions, plus proches du programme de SVT de terminale et de première année de licence (mécanismes,
+   expériences historiques, lecture de graphiques et de documents).
+4. *Schémas encore utiles* : squelette entier (os principaux), dent en coupe (recoupe Culture générale),
+   lobes du cerveau, système lymphatique, position des glandes endocrines, appareil urinaire déjà fait.
+5. *Recoupements à surveiller* : Culture générale (corps humain : os, dents, foie) et SVT (réflexe, muscle,
+   stress, génétique) traitent des sujets voisins ; garder des angles différents, ou renvoyer d'un module à
+   l'autre dans les fiches.
+6. *Entretien* :
+   - Revue annuelle des chiffres en janvier (bilan démographique de l'Insee pour l'espérance de vie ;
+     recommandations EFSA, AASM, EFS) ; dater les chiffres dans les explications.
+   - Relire les textes alternatifs des 41 images (qu'ils décrivent sans donner la réponse).
+   - Version anglaise éventuelle (le module est en français seulement).
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

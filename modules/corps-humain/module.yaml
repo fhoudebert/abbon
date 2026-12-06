@@ -5,6 +5,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.corps-humain
+# 0.13.0 : catégorie « Synthèse » (15 questions, niveau approfondissement : trajets, régulations, tailles, idées fausses).
 # 0.12.0 : « Vieillir » (11 questions, graphique de l'espérance de vie) et « Le microbiote, un écosystème »
 #          (10 questions, graphique de la densité de bactéries).
 # 0.11.1 : schémas affichés dans Abbon 1.1.4 et antérieurs (width et height ajoutés aux SVG).
@@ -26,7 +27,7 @@ id: org.abbon.corps-humain
 # 0.3.0 : quatre schémas (cellule, synapse, néphron, anticorps) et une molécule dessinée (glucose), chacun avec sa question.
 # 0.2.0 : « Naître, grandir, vieillir » et « Se défendre : l'immunité ».
 # 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
-version: 0.12.0
+version: 0.13.0
 date: 2026-12-06
 title:
   fr: "Le corps humain, une machine étonnante"
@@ -67,3 +68,5 @@ categories:
     name: { fr: "Dormir : sommeil et horloge biologique" }
   - id: equilibres
     name: { fr: "Garder l'équilibre : température, sucre, eau" }
+  - id: synthese
+    name: { fr: "Synthèse : le corps, un tout" }
