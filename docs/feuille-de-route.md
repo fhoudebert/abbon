@@ -238,7 +238,11 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   400 récepteurs d'odeurs, schémas du nez et de la rétine, cônes et bâtonnets, daltonisme, TRPV1 et TRPM8,
   toucher, sons aigus) et `sang` (« Le sang, un tissu liquide », 10 questions : tube centrifugé, cellules,
   globule sans noyau, sang bleu, fer, EPO, coagulation, hémophilie B des Romanov, don du sang) : fait.
-  Pistes : le sommeil, le métabolisme à l'effort, la douleur.
+- 0.10.0 Catégorie `sommeil` (« Dormir : sommeil et horloge biologique », 11 questions : hypnogramme, cycles,
+  sommeil paradoxal, horloge et Nobel 2017, mélatonine, adolescents, Randy Gardner, mémoire, somnambulisme,
+  décalage horaire) et « L'énergie à l'effort » dans `mouvement` (10 questions : graphique des filières, ATP,
+  lactate carburant, fibres, VO2max, « 220 − âge », rendement, mur du marathon, entraînement) : fait.
+  Pistes : la douleur, la thermorégulation, le stress (déjà en SVT), le vieillissement.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
