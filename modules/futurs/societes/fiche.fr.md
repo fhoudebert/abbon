@@ -46,3 +46,23 @@ information fiable, contre une optimisation « juste à temps » efficace mais f
 - Un astéroïde découvert à dix ans de l'impact : la course diplomatique pour la mission de déviation.
 - Une « année sans été » au XXIe siècle : marchés, réserves, migrations.
 - Des archéologues de l'an 2500 reconstituent notre époque à partir de quelques traces.
+
+## Intelligences artificielles
+
+- **Repères** : test de Turing (1950) ; le mot « intelligence artificielle » à Dartmouth (1956) ; Deep Blue
+  aux échecs (1997), AlphaGo au go (2016) ; Nobel 2024 de physique (réseaux de neurones) et de chimie (AlphaFold).
+- **Fonctionnement** : un modèle de langage prédit la suite la plus probable d'un texte ; il peut
+  « halluciner » des réponses fausses mais assurées. Vérifier les sources.
+- **Nous et les machines** : effet ELIZA (1966), nous prêtons des sentiments à ce qui parle ; aucune
+  preuve ni consensus sur une conscience des IA.
+- **Règles** : les lois d'Asimov sont de la fiction ; alignement, tests et droit (règlement européen) ;
+  l'expérience du trombone (Bostrom) sur les objectifs mal formulés.
+- **Société** : œuvre sans auteur humain non protégée par le droit d'auteur (États-Unis, 2025) ; centres
+  de données ≈ 1,5 % de l'électricité mondiale (2024) ; IA chercheuses, à vérifier par l'expérience.
+
+### Pistes d'écriture et de jeu de rôle
+
+- Une IA municipale doit « réduire les embouteillages » : effets inattendus dans la ville.
+- Un comité doit décider si une IA mérite des droits « par précaution ».
+- Un roman coécrit avec une IA gagne un prix : polémique et procès.
+- Une IA chercheuse fait une découverte majeure : à qui revient le mérite ?

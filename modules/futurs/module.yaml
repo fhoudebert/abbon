@@ -7,14 +7,15 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.futurs
+# 0.2.0 : « Intelligences artificielles » (14 questions) dans Sociétés de demain.
 # 0.1.0 : six QCM venus de Culture générale 3.8.0 (catégorie « Futurs plausibles »), regroupés en
 #         quatre thèmes ; trois QCM nouveaux : Énergie et matière, Humanité spatiale, Vie ailleurs.
-version: 0.1.0
+version: 0.2.0
 date: 2026-12-06
 title:
   fr: "Futurs plausibles"
 description:
-  fr: "La science-fiction réaliste et la prospective, pour trier le possible de l'impossible et imaginer demain : dinosaures clonés et téléportation, trous de ver et forme de l'univers, fusion et supraconducteurs, optogénétique, xénogreffes et chimères, cyborgs et interfaces cerveau-machine, armes laser et essaims de drones, catastrophes et résilience, Lune, Mars et droit de l'espace, recherche de la vie ailleurs. Chaque explication ouvre un « et si… » ; les fiches proposent des pistes d'écriture et de jeu de rôle."
+  fr: "La science-fiction réaliste et la prospective, pour trier le possible de l'impossible et imaginer demain : dinosaures clonés et téléportation, trous de ver et forme de l'univers, fusion et supraconducteurs, optogénétique, xénogreffes et chimères, cyborgs et interfaces cerveau-machine, armes laser et essaims de drones, catastrophes et résilience, intelligences artificielles (Turing, AlphaGo, hallucinations, conscience, droit d'auteur), Lune, Mars et droit de l'espace, recherche de la vie ailleurs. Chaque explication ouvre un « et si… » ; les fiches proposent des pistes d'écriture et de jeu de rôle."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]

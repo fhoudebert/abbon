@@ -351,7 +351,11 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   (4.0.0) et sont regroupés en quatre catégories (limites, vivant, espace, sociétés) ; trois QCM nouveaux :
   « Énergie et matière », « Humanité spatiale », « Vie ailleurs ». 9 QCM. Sur le site, le module est rangé
   dans fr/culture-generale.
-- Reste à écrire : Cyberpunk (données, villes et pouvoir), Intelligences artificielles, Atelier d'intrigues.
+- 0.2.0 : « Intelligences artificielles » (Turing, Dartmouth, AlphaGo, Nobel 2024, modèles de langage,
+  hallucinations, ELIZA, conscience, Asimov, trombone de Bostrom, droit d'auteur, électricité, IA
+  chercheuse) : fait.
+- Reste à écrire : Atelier d'intrigues. Le QCM Cyberpunk n'a pas pu être produit avec l'assistant ; à écrire
+  autrement si l'auteur le souhaite.
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -422,7 +426,7 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 4. Laboratoires du futur (fait).
 5. Homme augmenté et cyborgs (fait).
 6. Cyberpunk : données, villes et pouvoir (liste 1).
-7. Intelligences artificielles : chercheuses, agents, collègues ; conscience, responsabilité, droits.
+7. Intelligences artificielles (fait).
 8. Humanité spatiale (fait).
 9. Vie ailleurs (fait).
 10. Effondrements et résilience (fait).
