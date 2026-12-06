@@ -4,8 +4,8 @@
 # Sources : guide du ministère de l'Agriculture (2014) pour l'étiquetage des viandes bovines (arrêté du 18 mars
 # 1993 modifié : dénominations, mentions « à griller, à rôtir, à mijoter », étoiles) ; Interbev (la-viande.fr) pour
 # la liste des morceaux ; OQLF (araignée, onglet, tende de tranche). Le schéma (depuis 0.2.0) est retracé en SVG
-# d'après une image générée par IA sur les consignes de l'auteur (découpe bouchère française simplifiée), légende
-# fournie par l'auteur ; zones regroupées redécoupées à la main. Les noms et les découpes varient selon les régions.
+# d'après une image générée par IA sur les consignes de l'auteur (découpe bouchère française simplifiée) ; légende
+# et redécoupage des zones regroupées par l'auteur (0.2.1). Générateur : boeuf_v3.py (hors dépôt). Les noms et les découpes varient selon les régions.
 # Chaque zone du schéma porte un identifiant (z-faux-filet…), pour une future question « cliquer sur l'image ».
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
@@ -14,7 +14,9 @@ id: org.abbon.boucherie
 #         (12 questions), avec fiches.
 # 0.2.0 : schéma plus fidèle à la découpe française (27 zones numérotées, tête à droite) ; questions de placement
 #         et fiche mises à jour.
-version: 0.2.0
+# 0.2.1 : zones dessinées et nommées par l'auteur (28 zones) : filet, onglet, hampe, aiguillette baronne ; macreuse et
+#         jumeau à bifteck ou à pot-au-feu ; gîte à la noix, rond et plat de tranche ; questions et fiche renumérotées.
+version: 0.2.1
 date: 2026-12-06
 title:
   fr: "Boucherie : les morceaux et leur cuisine"

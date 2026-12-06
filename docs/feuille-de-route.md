@@ -549,9 +549,12 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - Nouveau schéma, retracé d'après une image générée par IA sur les consignes de l'auteur : 27 zones numérotées, tête à droite, découpe française (filet, onglet, hampe, aiguillette baronne ; gîte à la noix, rond et plat de tranche, araignée).
 - Questions de placement et fiche adaptées à la nouvelle numérotation.
 
+### 0.2.1 (6 décembre 2026)
+
+- Zones redécoupées et nommées par l'auteur : 28 zones (macreuse à bifteck ajoutée devant l'épaule, jumeaux à bifteck et à pot-au-feu, filet, onglet, hampe et aiguillette baronne, gîte à la noix, rond et plat de tranche). L'araignée reste un petit ovale en pointillés, placé à l'estime.
+
 ### Reste à faire
 
-- Ajouter la zone manquante entre le plat de côtes et l'épaule ; faire valider par l'auteur les zones 2, 4, 6 à 10, 19 et 20 et le redécoupage des zones regroupées.
 - Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).
 - Relecture par l'auteur des emplacements et des usages ; noms régionaux.
 - Autres animaux : veau, agneau, porc, volaille.
