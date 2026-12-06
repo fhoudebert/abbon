@@ -561,5 +561,6 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 ### Reste à faire
 
 - Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).
-- Relecture par l'auteur des emplacements et des usages ; noms régionaux.
+- Fait : légende des 26 zones validée par l'auteur (6 décembre 2026). Reste : relecture des usages (questions de cuisson) ; noms régionaux.
+- Publier `Abbon-boucherie-0.2.2.qcm` dans `questionnaires/fr/cuisine/` (le catalogue ne montrait encore que `transformation` le 6 décembre au soir).
 - Autres animaux : veau, agneau, porc, volaille.
