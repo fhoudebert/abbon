@@ -225,8 +225,11 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.6.0 « Organes en action » mieux illustré : néphron redessiné (artérioles, glomérule dans sa capsule,
   tube proximal, anse de Henle, tube distal, tube collecteur) ; schémas de l'alvéole et de son capillaire, et
   du rein en coupe (cortex, pyramides, bassinet, uretère), chacun avec sa question (QCM à 15 questions) ;
-  fiche illustrée : plèvre, villosités, système rénine-angiotensine-aldostérone : fait. Pistes : circulation
-  double, tube digestif entier, appareils reproducteurs (dans un QCM à part, le QCM étant au maximum).
+  fiche illustrée : plèvre, villosités, système rénine-angiotensine-aldostérone : fait.
+- 0.7.0 Second QCM de la catégorie `organes`, « Organes en schémas » (10 questions, 9 schémas à lettres) :
+  circulation double, tube digestif, foie, vésicule et pancréas, appareil respiratoire et diaphragme, artère,
+  veine et capillaire en coupe, oreille, encéphale, appareils reproducteurs féminin et masculin ; fiche
+  complétée (« Lire les schémas ») : fait. Pistes : squelette et articulations, peau, appareil urinaire entier.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

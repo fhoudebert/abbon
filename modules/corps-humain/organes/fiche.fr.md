@@ -23,3 +23,18 @@
 **Système rénine-angiotensine-aldostérone** : tension basse → **rénine** (rein) → angiotensinogène (foie) → angiotensine I → enzyme de conversion (vaisseaux des poumons) → **angiotensine II** (resserre les artères) → **aldostérone** (surrénales : retient sel et eau) → tension remonte.
 
 **Gamètes** : millions de spermatozoïdes par jour ; 1 à 2 millions d'ovocytes à la naissance, ~400 ovulations dans une vie ; fécondation dans la trompe.
+
+### Lire les schémas
+
+| Schéma | À retenir |
+| --- | --- |
+| Circulation double | Artère = part du cœur ; veine = y revient. Cœur droit → poumons ; cœur gauche → organes |
+| Tube digestif | Œsophage, estomac, intestin grêle (absorption), gros intestin (eau, microbiote) |
+| Glandes digestives | Le foie fabrique la bile, la vésicule la stocke ; le pancréas : enzymes et insuline |
+| Respiration | Trachée, bronches, poumons ; le diaphragme s'abaisse à l'inspiration |
+| Vaisseaux | Artère à paroi épaisse ; veine mince, aplatie ; capillaire d'une seule couche de cellules |
+| Oreille | Conduit, tympan, osselets, cochlée (son → message nerveux) ; canaux semi-circulaires (équilibre) |
+| Encéphale | Cerveau (pensée, mouvement volontaire), cervelet (équilibre), tronc cérébral (respiration, cœur), moelle |
+| Reproduction | Ovaire, trompe (fécondation), utérus (nidation) ; testicule (production), épididyme, canal déférent, prostate |
+
+Sur un schéma vu de face, la droite du patient est à gauche de l'image.

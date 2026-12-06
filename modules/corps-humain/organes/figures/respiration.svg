@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" font-family="sans-serif" font-size="18">
+  <!-- trachée, avec ses anneaux -->
+  <path d="M172 14 L172 116 M188 14 L188 116" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M172 26 L188 26" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M172 38 L188 38" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M172 50 L188 50" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M172 62 L188 62" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M172 74 L188 74" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M172 86 L188 86" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M172 98 L188 98" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <!-- bronches principales -->
+  <path d="M172 116 L146 146 M188 116 L214 146 M180 124 L156 152 M180 124 L204 152" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M204 110 C220 70 290 60 320 140 C340 200 330 260 320 280 C290 266 240 262 206 270 C194 220 194 160 204 110 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M156 110 C140 70 70 60 40 140 C20 200 30 260 40 280 C70 266 120 262 154 270 C166 220 166 160 156 110 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M190 120 L230 160 L260 200 M230 160 L270 150 M260 200 L290 210 M260 200 L264 240 M210 140 L240 110" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M170 120 L130 160 L100 200 M130 160 L90 150 M100 200 L70 210 M100 200 L96 240 M150 140 L120 110" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <!-- diaphragme -->
+  <path d="M20 300 C60 250 130 266 180 286 C230 266 300 250 340 300" fill="none" stroke="currentColor" stroke-width="4"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="204" y="40">A</text>
+    <text x="110" y="128">B</text>
+    <text x="330" y="130">C</text>
+    <text x="300" y="332">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="202" y1="36" x2="190" y2="40"/>
+    <line x1="124" y1="126" x2="150" y2="140"/>
+    <line x1="326" y1="134" x2="306" y2="146"/>
+    <line x1="302" y1="316" x2="300" y2="286"/>
+  </g>
+</svg>

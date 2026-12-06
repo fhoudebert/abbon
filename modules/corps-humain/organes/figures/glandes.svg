@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 300" font-family="sans-serif" font-size="18">
+  <!-- foie, côté droit du patient (à gauche de l'image) -->
+  <path d="M20 70 C40 30 150 20 250 40 C275 46 270 62 250 70 C200 90 140 110 90 130 C50 144 22 120 20 70 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- vésicule biliaire, accrochée sous le foie -->
+  <path d="M108 116 C96 134 98 160 114 164 C130 168 138 146 130 110" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- canaux de la bile : du foie et de la vésicule jusqu'au duodénum -->
+  <path d="M154 100 L154 196" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M126 154 C134 164 146 164 154 160" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- estomac (pointillés) -->
+  <path d="M240 70 C280 80 320 110 326 150 C330 180 290 190 250 188 C230 186 214 182 200 180" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- duodénum, en forme de C -->
+  <path d="M200 180 C140 176 104 190 104 230 C104 270 150 284 220 276" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M200 196 C152 194 122 204 122 230 C122 258 156 266 220 260" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- pancréas, la tête dans la boucle du duodénum -->
+  <path d="M138 232 C140 208 170 206 200 210 C250 214 300 200 340 210 C356 216 350 232 330 234 C290 236 240 240 200 248 C170 254 140 252 138 232 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="60" y="90">A</text>
+    <text x="62" y="178">B</text>
+    <text x="304" y="270">C</text>
+    <text x="70" y="290">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="76" y1="172" x2="102" y2="150"/>
+    <line x1="306" y1="256" x2="300" y2="236"/>
+    <line x1="84" y1="284" x2="108" y2="262"/>
+  </g>
+</svg>
