@@ -242,7 +242,13 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   sommeil paradoxal, horloge et Nobel 2017, mélatonine, adolescents, Randy Gardner, mémoire, somnambulisme,
   décalage horaire) et « L'énergie à l'effort » dans `mouvement` (10 questions : graphique des filières, ATP,
   lactate carburant, fibres, VO2max, « 220 − âge », rendement, mur du marathon, entraînement) : fait.
-  Pistes : la douleur, la thermorégulation, le stress (déjà en SVT), le vieillissement.
+- 0.11.0 « La douleur, un signal d'alarme » dans `sens` (10 questions : nocicepteurs, schéma du réflexe de
+  retrait, deux douleurs, SCN9A, portillon, douleur projetée, cerveau insensible, membre fantôme, placebo) et
+  catégorie `equilibres` (« Garder l'équilibre », 10 questions : milieu intérieur, schéma d'une boucle de
+  régulation, 37 °C remis en question, hypothermie et coup de chaleur, insuline et glucagon, diabète de type 2,
+  eau et soif, repères EFSA, pH du sang) : fait.
+  Pistes : le vieillissement (compléter « Naître, grandir, vieillir »), le microbiote approfondi, un QCM
+  « bases » de révision générale du module.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

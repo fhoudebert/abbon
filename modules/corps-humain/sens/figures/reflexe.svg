@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 0 600 320" font-family="sans-serif" font-size="15">
+  <!-- main et doigt qui touche une pointe -->
+  <path d="M30 250 L90 250 C110 250 118 262 140 262 L200 262" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M30 290 L200 290" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M200 262 C215 262 215 290 200 290" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M226 240 L214 276 L238 276 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- terminaison sensible sous la peau du doigt -->
+  <path d="M196 272 l6 -6 m-6 6 l8 0 m-8 0 l6 6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- moelle épinière en coupe : substance grise en papillon -->
+  <ellipse cx="420" cy="110" rx="62" ry="50" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M392 82 C404 96 404 124 392 138 C410 130 430 130 448 138 C436 124 436 96 448 82 C430 92 410 92 392 82 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5"/>
+  <!-- fibre sensitive : du doigt à la moelle (entrée par l'arrière) -->
+  <path d="M196 272 C260 250 300 120 380 92 L404 100" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="320" cy="140" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- neurone relais dans la moelle -->
+  <path d="M404 100 L420 120 L410 132" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- fibre motrice : de la moelle au muscle du bras -->
+  <path d="M410 132 C380 200 330 230 250 200" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <!-- muscle du bras -->
+  <path d="M130 196 C160 168 230 168 250 200 C230 222 160 222 130 196 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2"/>
+  <!-- cerveau, prévenu plus tard -->
+  <path d="M440 62 L440 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <text x="450" y="24" fill="currentColor">vers le cerveau</text>
+  <path d="M283.8 181.8 L283.3 192.6 L273.6 185.6 Z" fill="currentColor"/>
+  <path d="M346.0 204.0 L351.6 194.8 L356.7 205.6 Z" fill="currentColor"/>
+  <g fill="currentColor" font-weight="bold" font-size="18">
+    <text x="176" y="312">A</text>
+    <text x="268" y="108">B</text>
+    <text x="500" y="170">C</text>
+    <text x="170" y="166">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="184" y1="300" x2="196" y2="278"/>
+    <line x1="276" y1="114" x2="300" y2="132"/>
+    <line x1="494" y1="160" x2="470" y2="140"/>
+    <line x1="176" y1="170" x2="188" y2="184"/>
+  </g>
+</svg>
