@@ -176,7 +176,11 @@ la rubrique architecture, déjà vérifiée.
 ## FabLab, niveau lycée (module `fablab`)
 
 - 0.1.0 Cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi ; 56 questions) : fait.
-- Ensuite : schémas (brochage, câblage d'une LED, plaque d'essai), découpe vinyle, brodeuse, fraiseuse numérique, soudure.
+- 0.2.0 « Souder et câbler » (schéma de LED, sens de la LED, plaque d'essai, multimètre, fer et étain,
+  bonne soudure, dessouder, court-circuit) et « Vinyle, brodeuse, fraiseuse » (lame et échenillage, flex
+  en miroir, fichiers de points et stabilisateur, fraisage soustractif, FAO, bridage, poussières,
+  circuits imprimés) : fait.
+- Ensuite : schémas du brochage (Arduino, GPIO du Raspberry Pi), découpe au fil chaud, électronique de puissance.
 
 **Intérêt.** Les fablabs, nés au MIT autour du cours « How to Make (Almost) Anything » de Neil Gershenfeld
 (2001), sont présents dans beaucoup de lycées (SNT, technologie, STI2D, SI) et de tiers-lieux. Aucun module
@@ -216,7 +220,8 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.2.0 « Naître, grandir, vieillir » et « Se défendre : l'immunité » (25 questions) : fait.
 - 0.3.0 Schémas (cellule, synapse, néphron, anticorps), en SVG qui suivent le thème : fait.
 - 0.4.0 Molécules dessinées avec `smiles:` (glucose, ATP, alanine, dopamine, cholestérol) : fait.
-- Ensuite : schémas du cœur (circulation double) et de l'œil ; l'hémoglobine et le collagène, trop grosses pour une formule, restent en texte.
+- 0.5.0 Schémas du cœur (quatre cavités, paroi épaisse du ventricule gauche, vue de face) et de l'œil
+  (cornée, cristallin, rétine, nerf optique), chacun avec sa question : fait.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

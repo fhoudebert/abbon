@@ -108,6 +108,30 @@ Sur ce schéma simplifié d'un néphron, où le sang est-il d'abord filtré ?
 
 > Le filtrat traverse ensuite le tube (B), qui réabsorbe eau, sel, glucose ; l'anse de Henle (C) permet de concentrer l'urine ; le tube collecteur (D), réglé par une hormone, ajuste la quantité d'eau éliminée. L'urine rejoint ensuite le bassinet puis la vessie.
 
+## schema-coeur · single
+Sur ce schéma du cœur vu de face, quelle cavité envoie le sang dans tout le corps ?
+
+![Schéma du cœur vu de face, en quatre cavités : deux oreillettes en haut (A à gauche de l'image, C à droite) et deux ventricules en bas (B et D) ; la paroi de D, à droite de l'image, est nettement plus épaisse ; sous le schéma, le côté droit du patient est indiqué à gauche](figures/coeur.svg)
+
+- [x] D, le ventricule gauche, à la paroi la plus épaisse
+- [ ] B, le ventricule droit, qui touche le côté droit
+- [ ] A, l'oreillette droite, qui reçoit le sang du corps
+- [ ] C, l'oreillette gauche, qui reçoit le sang des poumons
+
+> Sur un schéma, le cœur est vu de face : le côté gauche du patient est à droite de l'image. Le ventricule droit (B) envoie le sang vers les poumons, tout proches ; le gauche (D) doit le pousser dans tout le corps, d'où un muscle bien plus épais. C'est la double circulation : poumons d'un côté, organes de l'autre.
+
+## schema-oeil · single
+Sur ce schéma de l'œil vu en coupe, où se forme l'image, à l'envers, avant d'être envoyée au cerveau ?
+
+![Schéma de l'œil en coupe : à gauche une surface bombée transparente (A) devant une lentille ovale (B) ; les rayons lumineux se croisent puis atteignent une couche au fond de l'œil (C) ; à droite, un faisceau sort vers l'arrière (D)](figures/oeil.svg)
+
+- [x] Sur C, la rétine, couverte de cellules sensibles à la lumière
+- [ ] Sur A, la cornée, qui laisse entrer la lumière dans l'œil
+- [ ] Sur B, le cristallin, qui fait la mise au point selon la distance
+- [ ] Sur D, le nerf optique, qui va directement de l'œil jusqu'au cerveau
+
+> La cornée (A) et le cristallin (B) font converger la lumière ; les rayons se croisent, l'image est renversée sur la rétine (C). Cônes et bâtonnets la changent en messages nerveux, que le nerf optique (D) porte au cerveau, qui la redresse. Là où le nerf quitte l'œil, il n'y a aucune cellule : c'est la tache aveugle.
+
 ## organes-cloze · cloze
 Complétez.
 

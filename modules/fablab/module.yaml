@@ -5,13 +5,14 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.fablab
+# 0.2.0 : « Souder et câbler » (avec un schéma de LED) et « Vinyle, brodeuse, fraiseuse ».
 # 0.1.0 : cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi), avec fiches.
-version: 0.1.0
-date: 2026-12-05
+version: 0.2.0
+date: 2026-12-06
 title:
   fr: "FabLab"
 description:
-  fr: "Fabriquer (presque) tout, en sécurité : la charte et l'esprit des fablabs, les formats de fichiers, la découpe et la gravure laser (matériaux autorisés et interdits), l'impression 3D de la CAO au G-code, Arduino (entrées, sorties, PWM, résistance d'une LED) et Raspberry Pi (GPIO en 3,3 V, Python, Pico). Niveau lycée. Avec des fiches de révision."
+  fr: "Fabriquer (presque) tout, en sécurité : la charte et l'esprit des fablabs, les formats de fichiers, la découpe et la gravure laser (matériaux autorisés et interdits), l'impression 3D de la CAO au G-code, Arduino (entrées, sorties, PWM, résistance d'une LED) Raspberry Pi (GPIO en 3,3 V, Python, Pico), souder et câbler (LED, plaque d'essai, multimètre, fer à souder), découpe vinyle, brodeuse numérique et fraiseuse à commande numérique. Niveau lycée. Avec des fiches de révision."
 level: bases
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -31,3 +32,7 @@ categories:
     name: { fr: "Arduino" }
   - id: raspberry-pi
     name: { fr: "Raspberry Pi" }
+  - id: electronique
+    name: { fr: "Souder et câbler" }
+  - id: machines
+    name: { fr: "Vinyle, brodeuse, fraiseuse" }

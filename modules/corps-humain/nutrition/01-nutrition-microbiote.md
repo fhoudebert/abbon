@@ -71,7 +71,7 @@ Les doses de vitamine D s'écrivent souvent en UI, unités internationales : pou
 
 = 4000 UI
 
-> L'UI mesure une activité biologique, pas une masse : sa conversion change d'une substance à l'autre (vitamines A, D, E, certaines hormones). Pour la vitamine D, 100 µg, soit 4 000 UI par jour est l’ordre de grandeur quotidien des besoins d'un adulte de taille moyenne selon certains spécialistes (l'EFSA y voit une limite). Les vitamines A, D , E, K sont lipophiles et peuvent être bloquées dans les graisses, et donc les besoins peuvent varier selon la masse corporelle.
+> L'UI mesure une activité biologique, pas une masse : sa conversion change d'une substance à l'autre (vitamines A, D, E, certaines hormones). Pour la vitamine D, 100 µg, soit 4 000 UI par jour est l’ordre de grandeur quotidien des besoins d'un adulte de taille moyenne selon certains spécialistes (l'EFSA y voit une limite). Les vitamines A, D, E, K, liposolubles, peuvent rester piégées dans les graisses : les besoins varient avec la corpulence.
 
 ## soleil-d · single
 Exposé tout entier au soleil d'été jusqu'au léger rougissement de la peau, que produit le corps en vitamine D ?

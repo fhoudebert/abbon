@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" font-family="sans-serif" font-size="18">
+  <rect x="20" y="60" width="90" height="140" rx="8" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="36" y="50" fill="currentColor" font-size="15">carte</text>
+  <text x="28" y="106" fill="currentColor" font-size="14">broche 13</text>
+  <text x="58" y="185" fill="currentColor" font-size="16">GND</text>
+  <circle cx="110" cy="100" r="5" fill="currentColor"/>
+  <circle cx="110" cy="180" r="5" fill="currentColor"/>
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+    <path d="M110 100 L170 100 L180 85 L195 115 L210 85 L225 115 L240 85 L255 115 L265 100 L320 100"/>
+    <path d="M320 100 L320 120"/>
+    <path d="M300 120 L340 120 L320 150 Z"/>
+    <path d="M300 150 L340 150"/>
+    <path d="M320 150 L320 180 L110 180"/>
+    <path d="M345 125 L365 110 M357 108 L365 110 L362 118"/>
+    <path d="M350 138 L370 123 M362 121 L370 123 L367 131"/>
+  </g>
+  <g fill="currentColor" font-weight="bold">
+    <text x="210" y="70">A</text>
+    <text x="392" y="140">B</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="388" y1="135" x2="345" y2="135"/>
+  </g>
+  <text x="300" y="112" fill="currentColor" font-size="14">+</text>
+  <text x="300" y="168" fill="currentColor" font-size="14">−</text>
+</svg>

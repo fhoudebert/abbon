@@ -5,12 +5,13 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.corps-humain
+# 0.5.0 : schémas du cœur et de l'œil, chacun avec sa question.
 # 0.4.1 : unités internationales et vitamine D du soleil.
 # 0.4.0 : molécules dessinées (ATP, alanine, dopamine, cholestérol), chacune avec sa question.
 # 0.3.0 : quatre schémas (cellule, synapse, néphron, anticorps) et une molécule dessinée (glucose), chacun avec sa question.
 # 0.2.0 : « Naître, grandir, vieillir » et « Se défendre : l'immunité ».
 # 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
-version: 0.4.1
+version: 0.5.0
 date: 2026-12-06
 title:
   fr: "Le corps humain, une machine étonnante"
