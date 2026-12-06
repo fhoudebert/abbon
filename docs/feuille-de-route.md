@@ -347,6 +347,11 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
 - 3.8.0 : « Effondrements et résilience » (Chicxulub, DART, Tambora, Toba, tempêtes solaires, supernova,
   Tainter, âge du bronze, île de Pâques, Suez, panne ibérique, semences du Svalbard, résilience) : fait.
   Le QCM « Cyberpunk » n'a pas pu être écrit dans cette session ; à reprendre plus tard.
+- **Module `futurs` 0.1.0** (Futurs plausibles, org.abbon.futurs) : les six QCM quittent Culture générale
+  (4.0.0) et sont regroupés en quatre catégories (limites, vivant, espace, sociétés) ; trois QCM nouveaux :
+  « Énergie et matière », « Humanité spatiale », « Vie ailleurs ». 9 QCM. Sur le site, le module est rangé
+  dans fr/culture-generale.
+- Reste à écrire : Cyberpunk (données, villes et pouvoir), Intelligences artificielles, Atelier d'intrigues.
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -418,8 +423,8 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 5. Homme augmenté et cyborgs (fait).
 6. Cyberpunk : données, villes et pouvoir (liste 1).
 7. Intelligences artificielles : chercheuses, agents, collègues ; conscience, responsabilité, droits.
-8. Humanité spatiale : Lune, Mars, astéroïdes, droit de l'espace, vaisseaux générationnels.
-9. Vie ailleurs : biosignatures, paradoxe de Fermi, communiquer avec une intelligence radicalement autre.
+8. Humanité spatiale (fait).
+9. Vie ailleurs (fait).
 10. Effondrements et résilience (fait).
-11. Énergie et matière (fusion, supraconducteurs, concurrence énergétique).
+11. Énergie et matière (fait).
 12. Atelier d'intrigues : scénarios de jeu de rôle, synthèse des grands futurs (utopies, dystopies, ambivalents).
