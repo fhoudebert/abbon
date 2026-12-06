@@ -340,6 +340,10 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   calculants, neuromorphique, rein de porc, organes imprimés, chimères, cellule minimale, xénobots,
   tardigrades, désextinction, vie miroir) : fait. Coût du laser exprimé en rapport de prix et en euros
   (un missile coûte 10 à 100 fois un drone d'attaque, davantage contre un petit drone), sans livres sterling.
+- 3.7.0 : « Homme augmenté et cyborgs » (transhumanisme, implant cochléaire, stimulation profonde, pont
+  numérique, parole décodée, Neuralink, BrainNet, Harbisson, numériser un cerveau, bébés CRISPR, neurodroits,
+  corps non marchand, responsabilité des robots, implants piratables) : fait. Prochain QCM : le sixième, qui
+  déclenche le passage en module à part.
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -408,8 +412,7 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 2. Raccourcis cosmiques (fait).
 3. Guerres de demain (fait).
 4. Laboratoires du futur (fait).
-5. Homme augmenté et cyborgs : implants, interfaces cerveau-machine, transhumanisme, corps marchandise,
-   mémoire externalisée, statut juridique du cyborg.
+5. Homme augmenté et cyborgs (fait).
 6. Cyberpunk : données, villes et pouvoir (liste 1).
 7. Intelligences artificielles : chercheuses, agents, collègues ; conscience, responsabilité, droits.
 8. Humanité spatiale : Lune, Mars, astéroïdes, droit de l'espace, vaisseaux générationnels.
