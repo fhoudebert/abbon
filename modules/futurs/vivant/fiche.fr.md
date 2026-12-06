@@ -1,0 +1,44 @@
+## Laboratoires du futur
+
+| Recherche | Où on en est | Question ouverte |
+| --- | --- | --- |
+| Optogénétique | Nobel 2026 ; vue partielle rendue à des aveugles (2021, 2026) | Modifier des souvenirs, des émotions ? |
+| Écrire l'ADN avec la lumière | Programme GO de la DARPA, débuts | Biosécurité |
+| Calcul par organoïdes | Programme O-Circuit (2026) | Statut de neurones qui calculent |
+| Neuromorphique | Hala Point : 1,15 milliard de neurones, 2,6 kW | IA sobres et qui apprennent en continu |
+| Xénogreffe | Rein de porc modifié : 271 jours (2025) | Éthique animale, religions |
+| Organes imprimés | Tissus simples (oreille, 2022) ; pas d'organe complet | Vaisseaux sanguins |
+| Chimères | Embryons homme-singe (2021), reins humanisés chez le porc (2023) | Statut de l'animal |
+| Cellule minimale | 473 gènes (2016), un tiers de fonction inconnue | Concevoir la vie |
+| Xénobots | Cellules de grenouille assemblées par algorithme (2020) | Ni animal ni machine |
+| Tardigrades | Dsup : ≈ 40 % de dégâts en moins sous rayons X (cellules, 2016) | Protéger les astronautes |
+| Désextinction | Loups gris modifiés (2025) ; bouquetin cloné mort en quelques minutes (2003) | Esprit critique, écologie |
+| Vie miroir | Appel à ne pas la créer (2024) | Moratoire, contrôle |
+
+### Pistes d'écriture et de jeu de rôle
+
+- Un procès : un souvenir a été effacé par la lumière ; était-ce un soin ou une manipulation ?
+- Un ordinateur en organoïdes montre des signes de sommeil : peut-on l'éteindre ?
+- Un laboratoire privé crée une bactérie miroir : course contre la montre pour la contenir.
+- Des « loups terribles » relâchés dans un parc : qui répond de leurs attaques ?
+
+## Homme augmenté et cyborgs
+
+- **Transhumanisme** (Julian Huxley, 1957) : dépasser les limites biologiques ; crainte d'une société à deux vitesses.
+- **Cyborgs d'aujourd'hui** : implant cochléaire (≈ 1 million de porteurs) ; stimulation cérébrale profonde
+  contre Parkinson (Benabid, Grenoble, 1987) ; pont numérique cerveau-moelle épinière (Lausanne et Grenoble,
+  2023) ; parole décodée chez des patients atteints de la maladie de Charcot (97 % de mots justes en 2024) ;
+  Neuralink : quelques dizaines de patients en essais (2026), rien en vente.
+- **Limites** : BrainNet (2019) échange un bit à la fois ; le plan complet d'un cerveau de mouche (≈ 140 000
+  neurones, 2024) est loin des ≈ 86 milliards du nôtre, et un plan n'est pas un esprit.
+- **Sens nouveaux** : Neil Harbisson entend les couleurs grâce à une antenne (2004).
+- **Droit** : modification héritable de l'embryon interdite (convention d'Oviedo) après les bébés CRISPR (2018) ;
+  neurodroits au Chili (2021, arrêt Emotiv en 2023) ; corps non marchand en France (lois de 1994) ;
+  responsabilité des robots portée par des personnes ; implants connectés à protéger comme des ordinateurs.
+
+### Pistes d'écriture et de jeu de rôle
+
+- Une augmentation par abonnement : que devient la vue d'un client qui ne paie plus ?
+- Un patient sous stimulation cérébrale commet un délit : lui, son médecin ou le réglage ?
+- Cent cerveaux en réseau prennent une décision : à qui revient la responsabilité ?
+- La copie numérique d'une défunte réclame son héritage.

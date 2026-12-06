@@ -9,14 +9,24 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: fr.culture-generale.quiz
+# 4.0.0 : la catégorie « Futurs plausibles » (six QCM) devient le module Futurs plausibles (org.abbon.futurs).
+# 3.8.0 : « Effondrements et résilience » (14 questions).
+# 3.7.0 : « Homme augmenté et cyborgs » (15 questions).
+# 3.6.0 : « Laboratoires du futur » (14 questions) ; coût du laser exprimé en rapport de prix et en euros.
+# 3.5.2 : image de l'anneau tordu fournie par l'auteur, libre de droits.
+# 3.5.1 : image de l'anneau tordu remplacée par un rendu original.
+# 3.5.0 : « Guerres de demain » (14 questions, dont les armes à énergie dirigée).
+# 3.4.0 : « Raccourcis cosmiques » (13 questions, une image d'anneau tordu).
+# 3.3.0 : nouvelle catégorie « Futurs plausibles » ; premier QCM « Possible, improbable, impossible » (14 questions).
+# 3.2.0 : « L'épigénétique » (12 questions) dans Le vivant étonnant.
 # 3.1.0 : « Fleuves, mers et plaques » (géographie), « Le blob » (nouvelle catégorie Le vivant étonnant), question sur l'atmosphère de Vénus.
 # 3.0.2 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
-version: 3.1.0
-date: 2026-12-05
+version: 4.0.0
+date: 2026-12-06
 title:
   fr: "Culture générale"
 description:
-  fr: "Histoire et géographie (capitales qui ont déménagé : Abuja, Astana, Brasília, Nusantara… ; d'où viennent nos lettres ; fleuves, mers et tectonique des plaques), astronomie (les étrangetés de la Lune, étoiles, planètes et galaxies, système solaire et lumière), histoire de l'atome et des éléments chimiques, physique et chimie de tous les jours, le blob, cellule géante qui apprend sans cerveau, le corps humain, et vie quotidienne (propane ou butane, induction, safran, pichet ou carafe…). Avec des fiches de révision. Volcans, magnétisme et animaux sont dans le module Nature. D'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat)."
+  fr: "Histoire et géographie (capitales qui ont déménagé : Abuja, Astana, Brasília, Nusantara… ; d'où viennent nos lettres ; fleuves, mers et tectonique des plaques), astronomie (les étrangetés de la Lune, étoiles, planètes et galaxies, système solaire et lumière), histoire de l'atome et des éléments chimiques, physique et chimie de tous les jours, le blob, cellule géante qui apprend sans cerveau, l'épigénétique (tortues, abeilles, jumeaux), le corps humain, et vie quotidienne (propane ou butane, induction, safran, pichet ou carafe…). Avec des fiches de révision. Volcans, magnétisme et animaux sont dans le module Nature ; la science-fiction réaliste dans le module Futurs plausibles. D'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat)."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -40,7 +50,7 @@ categories:
     name: { fr: "Astronomie : la Lune, les étoiles, le système solaire" }
   - id: vivant
     parent: sciences
-    name: { fr: "Le vivant étonnant : le blob" }
+    name: { fr: "Le vivant étonnant" }
   - id: corps-humain
     parent: sciences
     name: { fr: "Le corps humain" }

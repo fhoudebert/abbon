@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif" font-size="18">
+  <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+    <path d="M190 300 L190 170 L120 90"/>
+    <path d="M210 300 L210 170 L280 90"/>
+    <path d="M100 104 L152 164"/>
+    <path d="M300 104 L248 164"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="190" y1="200" x2="210" y2="200"/><line x1="190" y1="215" x2="210" y2="215"/>
+    <line x1="160" y1="150" x2="168" y2="143"/><line x1="240" y1="150" x2="232" y2="143"/>
+  </g>
+  <g fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="2">
+    <polygon points="92,62 112,52 124,70 108,84 90,78"/>
+    <polygon points="288,52 308,62 310,78 292,84 276,70"/>
+  </g>
+  <g fill="currentColor" font-weight="bold">
+    <text x="40" y="60">A</text>
+    <text x="50" y="160">B</text>
+    <text x="232" y="270">C</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="58" y1="56" x2="88" y2="66"/>
+    <line x1="68" y1="154" x2="118" y2="132"/>
+    <line x1="228" y1="264" x2="212" y2="255"/>
+  </g>
+</svg>

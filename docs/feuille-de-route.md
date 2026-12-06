@@ -176,7 +176,11 @@ la rubrique architecture, déjà vérifiée.
 ## FabLab, niveau lycée (module `fablab`)
 
 - 0.1.0 Cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi ; 56 questions) : fait.
-- Ensuite : schémas (brochage, câblage d'une LED, plaque d'essai), découpe vinyle, brodeuse, fraiseuse numérique, soudure.
+- 0.2.0 « Souder et câbler » (schéma de LED, sens de la LED, plaque d'essai, multimètre, fer et étain,
+  bonne soudure, dessouder, court-circuit) et « Vinyle, brodeuse, fraiseuse » (lame et échenillage, flex
+  en miroir, fichiers de points et stabilisateur, fraisage soustractif, FAO, bridage, poussières,
+  circuits imprimés) : fait.
+- Ensuite : schémas du brochage (Arduino, GPIO du Raspberry Pi), découpe au fil chaud, électronique de puissance.
 
 **Intérêt.** Les fablabs, nés au MIT autour du cours « How to Make (Almost) Anything » de Neil Gershenfeld
 (2001), sont présents dans beaucoup de lycées (SNT, technologie, STI2D, SI) et de tiers-lieux. Aucun module
@@ -209,3 +213,229 @@ les règles de sécurité sur des sources officielles (fabricants, fiches des fa
 Éduscol) ; quelques schémas (brochage, câblage d'une LED) seraient utiles : l'application accepte les
 images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, électronique) et Pépites
 (build123d, OrcaSlicer, OpenSCAD).
+
+## « Le corps humain, une machine étonnante » (module `corps-humain`)
+
+- 0.1.0 Six QCM, thèmes regroupés : cellule (avec pluricellularité et cellules souches), ADN et protéines (avec régulation), molécules, énergie et enzymes (glycolyse, respiration, cofacteurs), communication (neurones, canaux, allostérie, hormones, perturbateurs endocriniens), organes (cœur, plèvre, reins et système rénine-angiotensine, digestion, reproduction), nutrition et microbiote (acides aminés, vitamines, vitamine D et magnésium) ; 64 questions : fait.
+- 0.2.0 « Naître, grandir, vieillir » et « Se défendre : l'immunité » (25 questions) : fait.
+- 0.3.0 Schémas (cellule, synapse, néphron, anticorps), en SVG qui suivent le thème : fait.
+- 0.4.0 Molécules dessinées avec `smiles:` (glucose, ATP, alanine, dopamine, cholestérol) : fait.
+- 0.5.0 Schémas du cœur (quatre cavités, paroi épaisse du ventricule gauche, vue de face) et de l'œil
+  (cornée, cristallin, rétine, nerf optique), chacun avec sa question : fait.
+
+**Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
+cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
+(transcription, régulation), pluricellularité et cellules souches, neurones, canaux et allostérie,
+enzymes, constitution des molécules, métabolisme (glycolyse, respiration cellulaire), organes (cœur,
+respiration et plèvre, reins et système rénine-angiotensine, digestion, reproduction), vitamines et
+acides aminés essentiels, microbiote, perturbateurs endocriniens.
+
+**Verdict.** Il y a largement matière, à condition de partir de curiosités et non d'un cours. L'existant
+ne fait pas doublon : SVT (programme de terminale : réflexes, muscle, stress, génétique) et Culture
+générale (corps humain : os, dents, foie ; le vivant étonnant : blob, épigénétique) couvrent d'autres
+angles. Le périmètre proposé est en partie de niveau universitaire : chaque question part d'un fait
+frappant, et l'explication donne le mécanisme.
+
+**Module proposé** (section sciences, niveau « culture générale », 6 à 8 QCM de 12 questions) :
+1. **La cellule, une usine** : 30 000 milliards de cellules ; procaryote et eucaryote ; ribosomes ;
+   mitochondries, anciennes bactéries ; endocytose et exocytose ; durée de vie des cellules
+   (globule rouge, intestin, neurone).
+2. **De l'ADN à la protéine** : 2 m d'ADN par cellule ; A, C, G, T et U ; transcription et traduction ;
+   code génétique ; environ 20 000 gènes et des milliers de types de régulation ; lien avec le QCM
+   d'épigénétique.
+3. **Énergie et métabolisme** : on recycle chaque jour à peu près son poids en ATP ; glycolyse et
+   respiration ; enzymes qui accélèrent les réactions d'un facteur gigantesque ; les éléments du vivant
+   (C, H, O, N, P, S) : de la graisse, pauvre en oxygène, au sucre, à la protéine (azote) et à l'ADN
+   (phosphore).
+4. **Communiquer : neurones, hormones, signaux** : vitesse de l'influx ; synapses ; canaux ouverts
+   par un ligand ; protéines allostériques (l'hémoglobine et son effet coopératif) ; hormones ;
+   perturbateurs endocriniens (définition de l'OMS, exemples réglementés, part d'incertitude).
+5. **Organes en action** : le cœur et ses 100 000 battements par jour ; la plèvre, film liquide qui
+   colle le poumon à la paroi (pneumothorax) ; le rein qui filtre environ 180 litres par jour ; le
+   système rénine-angiotensine-aldostérone et la tension artérielle ; le tube digestif et ses
+   surfaces d'échange.
+6. **Se nourrir** : les neuf acides aminés essentiels et leurs sources (complémentarité céréales et
+   légumineuses) ; rôle des vitamines ; vitamine D synthétisée par la peau puis activée par le foie et
+   le rein ; vitamine B12 et alimentation végétalienne.
+7. **Le microbiote, un écosystème** : environ autant de bactéries que de cellules humaines (estimation de
+   2016, qui corrige le « dix fois plus » souvent cité) ; rôles dans la digestion et l'immunité ;
+   antibiotiques ; ce qu'on sait et ce qu'on ignore.
+8. **Naître et se développer** (optionnel) : de l'œuf aux 200 types de cellules ; cellules souches ;
+   reproduction ; pluricellularité.
+
+**Points d'attention.**
+- Vérifier chaque chiffre sur des sources de référence (manuels universitaires, Inserm, OMS, revues) ;
+  plusieurs chiffres populaires sont faux (le rapport de 10 bactéries pour 1 cellule humaine).
+- Quelques simplifications de la liste sont à nuancer : la vitamine D est activée par deux
+  hydroxylations (foie puis rein) ; le zinc et le magnésium interviennent dans son action, sans en être
+  les activateurs directs. Précision de l'auteur, retenue : le magnésium est le cofacteur de la 25-hydroxylase (foie : D3 → calcidiol) et de la 1-alpha-hydroxylase (rein : calcidiol → calcitriol). La suite « hydrocarbure → graisse → sucre → protéine → ADN » est une bonne
+  image de l'enrichissement en O, N et P, pas une voie de synthèse.
+- Pas de conseil médical ni de dosage : on explique le fonctionnement, on renvoie au médecin pour la santé.
+- Schémas utiles (cellule, synapse, néphron) : l'application accepte les images.
+
+## « Futurs plausibles » : science-fiction réaliste et prospective (étude, 6 décembre 2026)
+
+**Faisabilité : oui, dans Culture générale**, sous une nouvelle catégorie `futurs` (« Futurs plausibles :
+labos, utopies, dystopies »), quitte à en faire un module à part si elle dépasse quatre ou cinq QCM. Le
+sujet se prête au QCM à une condition : chaque bonne réponse repose sur un fait vérifiable (un résultat
+publié, un programme public, une loi physique) ou sur une contrainte posée dans l'énoncé. L'imagination
+passe par les mises en situation, les leurres et les pistes d'écriture des fiches, jamais par une
+« bonne réponse » qui ne serait qu'une opinion sur l'avenir.
+
+**Objectifs** (demande de l'auteur) : donner envie de faire de la recherche ; réfléchir à l'évolution de la
+société ; stimuler l'imagination (jeu de rôle, roman, vidéo, 3D) ; apprendre à faire de la veille.
+
+**Matière vérifiée** (à revérifier à l'écriture, le domaine bouge vite) :
+- Optogénétique : prix Nobel de médecine 2026 (Deisseroth, Hegemann, Nagel) ; essais de restauration
+  partielle de la vue (Sahel et Roska, 2021 puis NEJM 2026 ; Nanoscope MCO-010 en demande d'autorisation).
+- DARPA : programme GO (écrire de l'ADN ou de l'ARN dans une cellule vivante avec la lumière, sans modèle) ;
+  O-Circuit (calcul avec des organoïdes de neurones vivants, début prévu fin 2026).
+- Neuromorphique : Hala Point d'Intel, 1,15 milliard de neurones artificiels pour 2,6 kW (un cerveau
+  humain : environ 86 milliards de neurones pour une vingtaine de watts).
+- Organes : un rein de porc modifié a fonctionné 271 jours chez un patient (2025), qui a ensuite reçu un
+  rein humain ; organoïdes ; chimères homme-animal au stade embryonnaire.
+- Vie miroir : en 2024, 38 chercheurs, dont certains y travaillaient, demandent de ne pas créer de bactéries
+  miroirs ; un précédent rare d'autolimitation, à rapprocher d'Asilomar (1975).
+- Fusion : NIF, ignition en 2022, record de 8,6 MJ pour 2,08 MJ de laser en 2025 (gain de cible 4,1, mais
+  loin du gain « à la prise ») ; ITER en retard.
+- Supraconducteurs : records des hydrures au-delà de 100 GPa ; LK-99 (2023) réfuté ; aucun supraconducteur
+  à température et pression ambiantes confirmé.
+- Prospective française : la Red Team Défense (2019-2023), auteurs de SF et scientifiques mandatés par le
+  ministère des Armées, scénarios publics à horizon 2030-2060 (« Ces guerres qui nous attendent »).
+
+**Leurres « qui ont l'air possibles »** (et pourquoi ils ne le sont pas, ou pas ainsi) : voyage dans le
+passé ; communication plus rapide que la lumière par intrication (théorème de non-communication) ; centrale
+à « rayonnement galactique » (le flux des rayons cosmiques est infime) ; antimatière comme source d'énergie
+(c'est un stockage, très coûteux à remplir) ; mouvement perpétuel ; téléportation de matière (on téléporte
+un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à 22 minutes de délai).
+
+**Proposition : cinq QCM d'une douzaine de questions**
+1. **Laboratoires du futur** : réel, en cours ou fiction ? Optogénétique, GO, organoïdes calculants,
+   neuromorphique, xénogreffes, organes bio-imprimés, chimères, vie miroir.
+2. **Énergie et matière** : fusion (gain de cible et gain réel), supraconducteurs, solaire spatial,
+   hélium 3 lunaire, stockage ; la concurrence énergétique comme moteur d'intrigue.
+3. **Possible, improbable, impossible** : les lois qui bornent la fiction (vitesse de la lumière,
+   thermodynamique, Landauer, résistance des matériaux pour l'ascenseur spatial, syndrome de Kessler).
+4. **Sociétés de demain** : dilemme de Collingridge, moratoires, neurodroits (Chili), monnaies et
+   gouvernance climatiques imaginées en fiction, preuve de réalité face aux deepfakes, inégalités de
+   longévité ; utopies et dystopies comme outils de pensée.
+5. **Atelier d'intrigues** (jeu de rôle) : une situation en 2040-2060 et ses contraintes ; la bonne réponse
+   est le rebondissement cohérent avec les contraintes, les leurres les violent (énergie, délai, biologie).
+
+**Forme des questions**
+- Explication en deux temps : le fait, puis une ouverture courte (« et si… »), dans la limite de 450 signes.
+- Fiche de chaque catégorie : sources pour la veille (DARPA, Nobel, revues, Red Team), et une dizaine de
+  pistes d'écriture ou de jeu de rôle, une par thème.
+- Œuvres de hard SF citées sans en reproduire le texte : ce qu'elles ont anticipé, ce qu'elles ont inventé
+  (Seul sur Mars, Projet Dernière Chance, The Expanse, Blindsight, Le Ministère du futur, Mars la rouge).
+- Militaire : programmes publics et enjeux (dissuasion, espace, essaims), sans détail opérationnel.
+- Revue annuelle des chiffres (comme Pépites), chaque question datée par son explication (« en 2026 »).
+
+**Avancement**
+- 3.3.0 de Culture générale : catégorie `futurs`, QCM « Possible, improbable, impossible » (14 questions,
+  leurres tirés d'œuvres peu réalistes : dinosaures clonés, cerveau à 10 %, humains-piles, son dans
+  l'espace, radio par intrication, zoom infini) et fiche avec pistes d'écriture : fait.
+- 3.4.0 : « Raccourcis cosmiques » (essaim de Dyson, espace courbe, trou de ver, moteur de distorsion et
+  masse négative, effet Casimir, expansion, univers parallèles, forme de l'univers, anneau tordu) : fait.
+  3.5.1 : l'image de l'anneau, de licence inconnue, est remplacée par un rendu original (anneau de section
+  carrée tordu d'un quart de tour, calculé et dessiné pour Abbon, gris sur fond transparent).
+  3.5.2 : image définitive fournie par l'auteur, libre de droits (anneau seul, détouré sur fond transparent,
+  contour gris pour rester visible en thème clair comme en thème sombre).
+- 3.6.0 : « Laboratoires du futur » (optogénétique, vue rendue, ADN écrit par la lumière, organoïdes
+  calculants, neuromorphique, rein de porc, organes imprimés, chimères, cellule minimale, xénobots,
+  tardigrades, désextinction, vie miroir) : fait. Coût du laser exprimé en rapport de prix et en euros
+  (un missile coûte 10 à 100 fois un drone d'attaque, davantage contre un petit drone), sans livres sterling.
+- 3.7.0 : « Homme augmenté et cyborgs » (transhumanisme, implant cochléaire, stimulation profonde, pont
+  numérique, parole décodée, Neuralink, BrainNet, Harbisson, numériser un cerveau, bébés CRISPR, neurodroits,
+  corps non marchand, responsabilité des robots, implants piratables) : fait. Prochain QCM : le sixième, qui
+  déclenche le passage en module à part.
+- 3.8.0 : « Effondrements et résilience » (Chicxulub, DART, Tambora, Toba, tempêtes solaires, supernova,
+  Tainter, âge du bronze, île de Pâques, Suez, panne ibérique, semences du Svalbard, résilience) : fait.
+  Le QCM « Cyberpunk » n'a pas pu être écrit dans cette session ; à reprendre plus tard.
+- **Module `futurs` 0.1.0** (Futurs plausibles, org.abbon.futurs) : les six QCM quittent Culture générale
+  (4.0.0) et sont regroupés en quatre catégories (limites, vivant, espace, sociétés) ; trois QCM nouveaux :
+  « Énergie et matière », « Humanité spatiale », « Vie ailleurs ». 9 QCM. Sur le site, le module est rangé
+  dans fr/culture-generale.
+- 0.2.0 : « Intelligences artificielles » (Turing, Dartmouth, AlphaGo, Nobel 2024, modèles de langage,
+  hallucinations, ELIZA, conscience, Asimov, trombone de Bostrom, droit d'auteur, électricité, IA
+  chercheuse) : fait.
+- 0.3.0 : « Atelier d'intrigues » (scénarios à contraintes réelles, cône des futurs, utopie et dystopie,
+  loi de Clarke, fusil de Tchekhov), nouvelle catégorie `atelier` avec exercices : fait. Le plan initial
+  est achevé (11 QCM). Suite possible : revue annuelle des chiffres, schémas (cône des futurs). Le QCM Cyberpunk n'a pas pu être produit avec l'assistant ; à écrire
+  autrement si l'auteur le souhaite.
+- 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
+  limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
+  armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
+
+**Pistes complémentaires de l'auteur (6 décembre 2026)**, réparties en deux QCM de plus :
+- **Homme augmenté, cyborgs** (transhumanisme, cyberpunk) : interfaces cerveau-machine (lecture de la
+  parole, BrainNet 2019 : trois personnes jouent à un Tetris simplifié par EEG et stimulation magnétique),
+  vision infrarouge (lentilles, 2025), Neil Harbisson et son antenne, animaux télécommandés (cafards
+  solaires du RIKEN, 2022), cerveau « numérisé » (connectome complet de la drosophile, 139 255 neurones,
+  2024 : on est loin des 86 milliards humains), chimères homme-animal, limites du génie génétique
+  (bébés CRISPR de He Jiankui, 2018 ; convention d'Oviedo).
+- **Guerres de demain** : essaims de drones, robots armés et systèmes d'armes létaux autonomes
+  (résolution de l'ONU 80/57, décembre 2025 : 164 pour, 6 contre, 7 abstentions), guerre cognitive
+  (concept de l'OTAN), bioterrorisme vu par l'histoire et le droit (convention de 1972 sur les armes
+  biologiques, lettres à l'anthrax de 2001), Red Team Défense. Aucun détail opérationnel ni technique.
+- **Droit des cyborgs et des robots** (dans « Sociétés de demain ») : qui répond d'un robot, l'employeur,
+  le fabricant, le programmeur ? La « personnalité électronique » proposée en 2017 au Parlement européen et
+  abandonnée ; neurodroits ; un implant fait-il partie du corps (protection, saisie, piratage) ?
+
+**Ordre suggéré** : Laboratoires du futur, Homme augmenté, puis Énergie, Guerres de demain, Sociétés de
+demain et l'Atelier d'intrigues. À sept QCM, la catégorie pourra devenir un module à part.
+
+### Vers un module « Futurs plausibles » (étude du 6 décembre 2026)
+
+**Décision proposée** : à partir de six QCM, la catégorie `futurs` quitte Culture générale pour un module
+à part (`futurs`), comme volcans et animaux sont passés au module Nature en 3.0.0. Trois QCM sont faits
+(Possible, improbable, impossible ; Raccourcis cosmiques ; Guerres de demain).
+
+**Analyse des deux listes de l'auteur.** Ce sont des scénarios, pas des faits : beaucoup décrivent des
+tendances déjà mesurables (surveillance, plateformes, données), d'autres des avenirs souhaités ou redoutés.
+Règle retenue : une question ne porte que sur ce qui est vérifiable (une loi, une expérience, un projet
+réel, une œuvre, un ordre de grandeur) ; le scénario va dans l'explication (« et si… »), la fiche et
+l'atelier d'intrigues. Pour les sujets politiques (mégacorporations, villes privées, surveillance), on
+présente les arguments des partisans et des critiques sans trancher.
+
+**Cyberpunk** (liste 1, 31 thèmes regroupés) : le genre (« high tech, low life ») sert de loupe sur des
+tendances réelles. Ancrages vérifiés :
+- Notation sociale : interdite dans l'Union européenne depuis le 2 février 2025 (AI Act, article 5).
+- Ville privée : Próspera (Roatán, Honduras), zone à statut spécial gérée par une entreprise, avec ses
+  propres règles civiles ; loi des ZEDE déclarée inconstitutionnelle par la Cour suprême en 2024, litige
+  en cours. Bon exemple de débat : innovation ou atteinte à la souveraineté ?
+- Économie de la donnée, plateformes, gouvernance algorithmique, identité numérique : RGPD, courtiers en
+  données, accès au crédit ou à l'emploi par algorithme.
+- Résistance et réappropriation : réseaux décentralisés (fédivers), logiciel libre, fablabs (lien avec
+  les modules Pépites et FabLab), déconnexion volontaire.
+- Hybridation, marchandisation du corps, transhumanisme, mémoire externalisée : vers le QCM « Homme augmenté ».
+- Mégalopoles, ségrégation climatique, privatisation de l'eau ou de l'air : vers « Effondrements et résilience ».
+
+**Autres idées SF** (liste 2) : humanité spatiale, vivant modifié, IA chercheuse, civilisation
+interstellaire, fragilité des sociétés complexes, prolongation de la vie, vie extraterrestre, catastrophes
+qui ramènent à un « âge sombre ». Ancrages vérifiés :
+- Artemis II (avril 2026) : premier équipage autour de la Lune depuis 1972, record de distance pour des humains.
+- Ressources spatiales : traité de l'espace (1967) contre l'appropriation nationale ; lois américaine (2015)
+  et luxembourgeoise (2017) sur l'exploitation des ressources ; accords Artemis.
+- Désextinction : les « loups terribles » de Colossal (2025), des loups gris modifiés sur une vingtaine de
+  gènes ; la plupart des scientifiques refusent d'y voir une vraie désextinction. Bon exercice critique.
+- Biosignatures : K2-18 b et le sulfure de diméthyle (2025), signal contesté par des analyses indépendantes.
+- Vaisseaux générationnels : Aurora (Kim Stanley Robinson, 2015), Seveneves (Neal Stephenson, 2015),
+  Calypso (Oliver K. Langmead, 2024, roman en vers) ; hibernation : recherches sur la torpeur.
+- Catastrophes : impact de Chicxulub, astéroïdes et mission DART (2022), éruptions géantes, tempête
+  solaire de 1859 (Carrington), hiver nucléaire, supernova proche ; fragilité des réseaux et des chaînes
+  d'approvisionnement ; « de la croissance à la résilience ».
+
+**Plan du module (une douzaine de QCM)**
+1. Possible, improbable, impossible (fait).
+2. Raccourcis cosmiques (fait).
+3. Guerres de demain (fait).
+4. Laboratoires du futur (fait).
+5. Homme augmenté et cyborgs (fait).
+6. Cyberpunk : données, villes et pouvoir (liste 1).
+7. Intelligences artificielles (fait).
+8. Humanité spatiale (fait).
+9. Vie ailleurs (fait).
+10. Effondrements et résilience (fait).
+11. Énergie et matière (fait).
+12. Atelier d'intrigues (fait).
