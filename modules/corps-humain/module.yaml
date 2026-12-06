@@ -1,0 +1,35 @@
+# Module « Le corps humain, une machine étonnante » — biologie humaine par les curiosités : chaque question
+# part d'un fait frappant, l'explication donne le mécanisme. Pas de conseil médical. Chiffres vérifiés sur
+# des sources de référence (Sender et al. 2016 pour les cellules et le microbiote, Helander et Fändriks 2014
+# pour la surface intestinale, etc.). Analyse et plan : docs/feuille-de-route.md.
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.corps-humain
+# 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
+version: 0.1.0
+date: 2026-12-06
+title:
+  fr: "Le corps humain, une machine étonnante"
+description:
+  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote. Avec des fiches de révision."
+level: culture générale
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+
+categories:
+  - id: cellule
+    name: { fr: "La cellule, une usine vivante" }
+  - id: genes
+    name: { fr: "De l'ADN à la protéine" }
+  - id: energie
+    name: { fr: "Molécules, énergie et enzymes" }
+  - id: communication
+    name: { fr: "Communiquer : neurones, hormones, signaux" }
+  - id: organes
+    name: { fr: "Organes en action : cœur, poumons, reins, digestion, reproduction" }
+  - id: nutrition
+    name: { fr: "Se nourrir : acides aminés, vitamines, microbiote" }

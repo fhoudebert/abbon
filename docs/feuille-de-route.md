@@ -210,7 +210,10 @@ les règles de sécurité sur des sources officielles (fabricants, fiches des fa
 images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, électronique) et Pépites
 (build123d, OrcaSlicer, OpenSCAD).
 
-## « Le corps humain, une machine étonnante » (à l'étude)
+## « Le corps humain, une machine étonnante » (module `corps-humain`)
+
+- 0.1.0 Six QCM, thèmes regroupés : cellule (avec pluricellularité et cellules souches), ADN et protéines (avec régulation), molécules, énergie et enzymes (glycolyse, respiration, cofacteurs), communication (neurones, canaux, allostérie, hormones, perturbateurs endocriniens), organes (cœur, plèvre, reins et système rénine-angiotensine, digestion, reproduction), nutrition et microbiote (acides aminés, vitamines, vitamine D et magnésium) ; 64 questions : fait.
+- Ensuite : schémas (cellule, synapse, néphron) ; QCM « Naître et se développer » ; immunité.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
@@ -257,7 +260,7 @@ frappant, et l'explication donne le mécanisme.
   plusieurs chiffres populaires sont faux (le rapport de 10 bactéries pour 1 cellule humaine).
 - Quelques simplifications de la liste sont à nuancer : la vitamine D est activée par deux
   hydroxylations (foie puis rein) ; le zinc et le magnésium interviennent dans son action, sans en être
-  les activateurs directs. La suite « hydrocarbure → graisse → sucre → protéine → ADN » est une bonne
+  les activateurs directs. Précision de l'auteur, retenue : le magnésium est le cofacteur de la 25-hydroxylase (foie : D3 → calcidiol) et de la 1-alpha-hydroxylase (rein : calcidiol → calcitriol). La suite « hydrocarbure → graisse → sucre → protéine → ADN » est une bonne
   image de l'enrichissement en O, N et P, pas une voie de synthèse.
 - Pas de conseil médical ni de dosage : on explique le fonctionnement, on renvoie au médecin pour la santé.
 - Schémas utiles (cellule, synapse, néphron) : l'application accepte les images.
