@@ -1,0 +1,53 @@
+<svg width="600" height="350" xmlns="http://www.w3.org/2000/svg" viewBox="20 10 600 350" font-family="sans-serif" font-size="18">
+  <!-- silhouette : tête, pattes, queue (les morceaux forment le corps) -->
+  <path d="M112 86 C100 78 88 74 80 76 L72 60 L66 78 C58 80 52 88 50 98 L36 136 C32 148 40 156 54 154 C66 152 72 146 76 140 C90 146 104 152 118 160" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M86 84 C96 74 108 74 112 80 C104 86 96 88 86 84 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <circle cx="68" cy="100" r="3" fill="currentColor"/>
+  <circle cx="42" cy="142" r="2" fill="currentColor"/>
+  <path d="M182 290 L180 330 L196 330 L198 290 M200 290 L204 330 L218 330 L212 290" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M482 300 L478 330 L494 330 L496 300 M500 300 L504 330 L518 330 L512 300" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M536 118 C556 130 560 190 554 236 C552 248 560 252 558 258" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- zones des morceaux -->
+  <g fill="currentColor" fill-opacity="0" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path id="z-collier" d="M112 86 L170 72 L170 196 L150 210 L118 160 Z"/>
+    <path id="z-basses-cotes" d="M170 72 L250 70 L250 110 L170 110 Z"/>
+    <path id="z-paleron" d="M170 110 L250 110 L250 160 L170 160 Z"/>
+    <path id="z-macreuse" d="M170 160 L250 160 L250 212 L158 212 L150 210 L170 196 Z"/>
+    <path id="z-entrecote" d="M250 70 L340 70 L340 128 L250 128 Z"/>
+    <path id="z-plat-de-cotes" d="M250 128 L340 128 L340 200 L250 200 Z"/>
+    <path id="z-poitrine" d="M158 212 L250 212 L250 200 L340 200 L340 232 L170 236 Z"/>
+    <path id="z-faux-filet" d="M340 70 L428 72 L428 124 L340 124 Z"/>
+    <path id="z-rumsteck" d="M428 72 L500 76 L514 96 L486 136 L428 124 Z"/>
+    <path id="z-bavette" d="M340 124 L428 124 L430 176 L340 176 Z"/>
+    <path id="z-flanchet" d="M340 176 L430 176 L436 228 L340 232 Z"/>
+    <path id="z-cuisse" d="M428 124 L486 136 L514 96 L536 118 L540 190 L520 262 L474 262 L452 222 L436 228 L430 176 Z"/>
+    <path id="z-jarret" d="M178 236 L214 236 L212 290 L182 290 Z"/>
+    <path id="z-gite" d="M474 262 L520 262 L512 300 L482 300 Z"/>
+  </g>
+  <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 3">
+    <path id="z-filet" d="M352 104 C380 98 440 102 480 114 C440 120 380 118 352 112 Z"/>
+    <path id="z-onglet" d="M336 132 C352 128 356 150 346 164 C336 160 330 142 336 132 Z"/>
+    <path id="z-araignee" d="M470 148 C490 140 500 160 488 174 C476 176 466 162 470 148 Z"/>
+  </g>
+  <g fill="currentColor" font-weight="bold" text-anchor="middle">
+    <text x="138" y="146">A</text>
+    <text x="204" y="102">B</text>
+    <text x="204" y="148">C</text>
+    <text x="196" y="198">D</text>
+    <text x="290" y="110">E</text>
+    <text x="290" y="176">F</text>
+    <text x="250" y="232">G</text>
+    <text x="384" y="90">H</text>
+    <text x="470" y="100">I</text>
+    <text x="378" y="162">J</text>
+    <text x="380" y="218">K</text>
+    <text x="486" y="196">L</text>
+    <text x="196" y="276">M</text>
+    <text x="490" y="294">N</text>
+    <text x="414" y="116">Q</text>
+    <text x="350" y="152">O</text>
+    <text x="482" y="169">P</text>
+  </g>
+  <text x="120" y="352" fill="currentColor" font-size="14">avant</text>
+  <text x="480" y="352" fill="currentColor" font-size="14">arrière</text>
+</svg>

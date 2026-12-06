@@ -534,3 +534,18 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 10. Effondrements et résilience (fait).
 11. Énergie et matière (fait).
 12. Atelier d'intrigues (fait).
+
+## Boucherie (rubrique cuisine)
+
+### 0.1.0 (6 décembre 2026)
+
+- Nouveau module `boucherie`, niveau loisir : le bœuf.
+- « Les morceaux du bœuf : où sont-ils ? » : 14 questions sur un schéma de découpe original (17 zones lettrées, dont onglet, araignée et filet en pointillés), quartiers avant et arrière, morceaux du boucher.
+- « Quel morceau pour quelle cuisson ? » : 11 questions (pot-au-feu, bourguignon, collagène et gélatine, rôti, tartare, étiquette « à griller, à rôtir, à mijoter » et étoiles, chateaubriand, trancher une bavette).
+- Chaque zone du schéma porte un identifiant `z-…`, pour une future question où l'on clique sur l'image.
+
+### Reste à faire
+
+- Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).
+- Relecture par l'auteur des emplacements et des usages ; noms régionaux.
+- Autres animaux : veau, agneau, porc, volaille.

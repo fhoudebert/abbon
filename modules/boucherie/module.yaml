@@ -1,0 +1,34 @@
+# Module « Boucherie » — culture culinaire : reconnaître les morceaux de viande, les situer et savoir les cuisiner.
+# Rubrique du site : cuisine. Niveau loisir. Demande de l'auteur (6 décembre 2026) : placer les morceaux du bœuf
+# sur un schéma et connaître leurs usages (pot-au-feu…).
+# Sources : guide du ministère de l'Agriculture (2014) pour l'étiquetage des viandes bovines (arrêté du 18 mars
+# 1993 modifié : dénominations, mentions « à griller, à rôtir, à mijoter », étoiles) ; Interbev (la-viande.fr) pour
+# la liste des morceaux ; OQLF (araignée, onglet, tende de tranche). Le schéma est un dessin original : il ne
+# reprend pas l'image de découpe d'Interbev. Les noms et les découpes varient selon les régions.
+# Chaque zone du schéma porte un identifiant (z-faux-filet…), pour une future question « cliquer sur l'image ».
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.boucherie
+# 0.1.0 : le bœuf : où sont les morceaux (13 questions, schéma de découpe), quel morceau pour quelle cuisson
+#         (12 questions), avec fiches.
+version: 0.1.0
+date: 2026-12-06
+title:
+  fr: "Boucherie : les morceaux et leur cuisine"
+description:
+  fr: "Pour le cuisinier amateur : situer les morceaux du bœuf sur un schéma de découpe (collier, basses côtes, paleron, macreuse, entrecôte, plat de côtes, faux-filet, filet, rumsteck, bavette, flanchet, onglet, araignée, gîte…) et choisir le bon morceau pour chaque cuisson : grillade, rôti, pot-au-feu, bourguignon, tartare. Les mentions de l'étiquette en boucherie et les « morceaux du boucher ». Avec une fiche de révision par thème."
+level: loisir
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: morceaux
+    name: { fr: "Les morceaux du bœuf : où sont-ils ?" }
+  - id: cuisson
+    name: { fr: "Quel morceau pour quelle cuisson ?" }
