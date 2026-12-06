@@ -67,7 +67,7 @@ Que révèle l'« œil » d'une pomme ou d'une poire, à l'opposé de la queue, 
 - [ ] Le point d'attache d'une seconde queue tombée pendant l'été, et cinq nervures qui conduisaient la sève
 - [ ] Une marque de greffe, faite par le pépiniériste, et les cinq rangs de pépins issus de variétés différentes
 
-> La fleur, hermaphrodite, a 5 sépales, 5 pétales, une vingtaine d'étamines et 5 styles. Son ovaire, logé sous la fleur, compte 5 carpelles, chacun avec deux ovules : jusqu'à 10 pépins. La chair vient surtout du réceptacle qui l'enveloppe (faux fruit) ; le trognon et ses parois cartilagineuses, des carpelles. Les pommes peu pollinisées, avec peu de pépins, sont souvent bossues.
+> La fleur, hermaphrodite, a 5 sépales, 5 pétales, une vingtaine d'étamines et 5 styles. Son ovaire, logé sous la fleur, compte 5 carpelles, chacun avec deux ovules donnant jusqu'à 10 pépins. La chair vient surtout du réceptacle qui enveloppe le trognon et ses parois cartilagineuses : les carpelles ; c'est un faux fruit. Les pommes peu pollinisées, avec peu de pépins, sont souvent bossues.
 
 ## tavelure-cycle · single
 Comment la tavelure du pommier (champignon *Venturia inaequalis*) se propage-t-elle au fil de l'année ?
