@@ -9,6 +9,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: fr.culture-generale.quiz
+# 3.5.2 : image de l'anneau tordu fournie par l'auteur, libre de droits.
 # 3.5.1 : image de l'anneau tordu remplacée par un rendu original.
 # 3.5.0 : « Guerres de demain » (14 questions, dont les armes à énergie dirigée).
 # 3.4.0 : « Raccourcis cosmiques » (13 questions, une image d'anneau tordu).
@@ -16,7 +17,7 @@ id: fr.culture-generale.quiz
 # 3.2.0 : « L'épigénétique » (12 questions) dans Le vivant étonnant.
 # 3.1.0 : « Fleuves, mers et plaques » (géographie), « Le blob » (nouvelle catégorie Le vivant étonnant), question sur l'atmosphère de Vénus.
 # 3.0.2 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
-version: 3.5.1
+version: 3.5.2
 date: 2026-12-06
 title:
   fr: "Culture générale"
