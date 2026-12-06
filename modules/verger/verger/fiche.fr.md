@@ -30,6 +30,8 @@
 - **Figue** : faux fruit (urne tapissée de fleurs). **Blastophage** : porte le pollen du caprifiguier. Figuier **bifère** : figues-fleurs (bois de l'an passé) + figues d'automne (rameaux de l'année).
 - **Sans pépins** : parthénocarpie (navel, banane), sténospermocarpie (raisin Sultanina), triploïdie (pastèque).
 - **Climactériques** (mûrissent après cueillette, éthylène) : pomme, poire, abricot, kiwi, kaki, banane. Non : cerise, raisin, agrumes, framboise.
+- **Fleur de pommier ou de poirier** (hermaphrodite) : 5 sépales, 5 pétales, ~20 étamines, 5 styles, ovaire infère à 5 carpelles (jusqu'à 10 pépins). L'**œil** garde les restes de la fleur ; le **trognon** montre les 5 loges des carpelles ; la chair vient surtout du réceptacle (faux fruit).
+- **Tavelure** (*Venturia inaequalis*) : hiverne dans les feuilles mortes → **ascospores** projetées par les pluies de printemps (contaminations primaires) → taches → **conidies** à chaque pluie (secondaires). Lutte : ramasser les feuilles, aérer par la taille, variétés peu sensibles (le gène Vf a été contourné). Poirier : *Venturia pirina*.
 - **Dioïques** : kiwi, argousier. **Monoïques** : noyer, noisetier, châtaignier. **Hermaphrodites** : pommier (souvent autostérile).
 
 ## Cueillette et protection

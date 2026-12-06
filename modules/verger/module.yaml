@@ -9,12 +9,13 @@
 
 id: org.abbon.verger
 # 0.4.2 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
-version: 0.4.2
-date: 2026-12-02
+# 0.5.0 : de la fleur au fruit (pomme, poire), cycle de la tavelure et lutte au verger.
+version: 0.5.0
+date: 2026-12-06
 title:
   fr: "Un verger insolite"
 description:
-  fr: "Pour le jardinier amateur : un verger insolite (asiminier, jujubier, camérisier, yuzu, feijoa, grenadier…), figuier et son blastophage, fruits sauvages comestibles, zones de rusticité. Avec une fiche de révision."
+  fr: "Pour le jardinier amateur : un verger insolite (asiminier, jujubier, camérisier, yuzu, feijoa, grenadier…), figuier et son blastophage, de la fleur au fruit, tavelure du pommier, fruits sauvages comestibles, zones de rusticité. Avec une fiche de révision."
 level: loisir
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
