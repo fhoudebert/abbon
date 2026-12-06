@@ -544,8 +544,14 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Quel morceau pour quelle cuisson ? » : 11 questions (pot-au-feu, bourguignon, collagène et gélatine, rôti, tartare, étiquette « à griller, à rôtir, à mijoter » et étoiles, chateaubriand, trancher une bavette).
 - Chaque zone du schéma porte un identifiant `z-…`, pour une future question où l'on clique sur l'image.
 
+### 0.2.0 (6 décembre 2026)
+
+- Nouveau schéma, retracé d'après une image générée par IA sur les consignes de l'auteur : 27 zones numérotées, tête à droite, découpe française (filet, onglet, hampe, aiguillette baronne ; gîte à la noix, rond et plat de tranche, araignée).
+- Questions de placement et fiche adaptées à la nouvelle numérotation.
+
 ### Reste à faire
 
+- Ajouter la zone manquante entre le plat de côtes et l'épaule ; faire valider par l'auteur les zones 2, 4, 6 à 10, 19 et 20 et le redécoupage des zones regroupées.
 - Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).
 - Relecture par l'auteur des emplacements et des usages ; noms régionaux.
 - Autres animaux : veau, agneau, porc, volaille.
