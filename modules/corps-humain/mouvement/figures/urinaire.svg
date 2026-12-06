@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 380 360" font-family="sans-serif" font-size="18">
+<svg width="380" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="10 10 380 360" font-family="sans-serif" font-size="18">
   <path d="M100 50 C50 50 44 150 100 150 C120 150 124 120 114 100 C124 80 120 50 100 50 Z" fill="none" stroke="currentColor" stroke-width="3"/>
   <path d="M300 50 C350 50 356 150 300 150 C280 150 276 120 286 100 C276 80 280 50 300 50 Z" fill="none" stroke="currentColor" stroke-width="3"/>
   <!-- conduits qui descendent des reins -->

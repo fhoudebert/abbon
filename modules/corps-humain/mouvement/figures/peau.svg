@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 310" font-family="sans-serif" font-size="18">
+<svg width="440" height="310" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 310" font-family="sans-serif" font-size="18">
   <!-- épiderme : couche fine, en surface, ondulée -->
   <path d="M10 40 Q60 30 110 40 T210 40 T310 40 T410 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
   <path d="M10 64 Q35 76 60 64 T110 64 T160 64 T210 64 T260 64 T310 64 T360 64 T410 64" fill="none" stroke="currentColor" stroke-width="2"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 360 290" font-family="sans-serif" font-size="18">
+<svg width="360" height="290" xmlns="http://www.w3.org/2000/svg" viewBox="20 20 360 290" font-family="sans-serif" font-size="18">
   <!-- utérus -->
   <path d="M150 90 C150 70 250 70 250 90 C250 140 230 180 216 200 L184 200 C170 180 150 140 150 90 Z" fill="none" stroke="currentColor" stroke-width="3"/>
   <path d="M170 96 C176 130 190 160 196 180 M230 96 C224 130 210 160 204 180" fill="none" stroke="currentColor" stroke-width="1.2"/>

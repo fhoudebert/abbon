@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 280" font-family="sans-serif" font-size="18">
+<svg width="410" height="280" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 280" font-family="sans-serif" font-size="18">
   <!-- 1. paroi de l'intestin grêle et ses plis -->
   <path d="M10 60 Q25 20 40 60 Q55 20 70 60 Q85 20 100 60 Q115 20 130 60" fill="none" stroke="currentColor" stroke-width="3"/>
   <path d="M10 80 L130 80" fill="none" stroke="currentColor" stroke-width="2"/>

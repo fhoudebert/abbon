@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" font-family="sans-serif" font-size="18">
+<svg width="400" height="224" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" font-family="sans-serif" font-size="18">
   <!-- stries Z, aux deux bouts -->
   <path d="M30 30 L30 190 M370 30 L370 190" fill="none" stroke="currentColor" stroke-width="4"/>
   <path d="M30 60 L170 60 M230 60 L370 60" fill="none" stroke="currentColor" stroke-width="2"/>

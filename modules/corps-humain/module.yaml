@@ -5,6 +5,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.corps-humain
+# 0.11.1 : schémas affichés dans Abbon 1.1.4 et antérieurs (width et height ajoutés aux SVG).
 # 0.11.0 : « La douleur, un signal d'alarme » (10 questions, schéma du réflexe) dans « Percevoir » ; nouvelle catégorie
 #          « Garder l'équilibre » (10 questions, schéma d'une boucle de régulation).
 # 0.10.0 : catégorie « Dormir » (QCM « Sommeil et horloge biologique », 11 questions, hypnogramme) ; « L'énergie à
@@ -23,7 +24,7 @@ id: org.abbon.corps-humain
 # 0.3.0 : quatre schémas (cellule, synapse, néphron, anticorps) et une molécule dessinée (glucose), chacun avec sa question.
 # 0.2.0 : « Naître, grandir, vieillir » et « Se défendre : l'immunité ».
 # 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
-version: 0.11.0
+version: 0.11.1
 date: 2026-12-06
 title:
   fr: "Le corps humain, une machine étonnante"

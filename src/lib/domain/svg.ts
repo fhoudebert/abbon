@@ -230,6 +230,20 @@ export function sanitizeSvg(text: string, prefix = ''): string | null {
   }
 }
 
+/**
+ * Donne une taille à une figure nettoyée qui n'a qu'un viewBox : sans width ni height, une figure incrustée
+ * dans un conteneur sans largeur fixe (span en ligne) prend une taille nulle et disparaît. La taille du
+ * viewBox sert de taille naturelle ; la feuille de style la réduit ensuite à la largeur disponible.
+ */
+export function withIntrinsicSize(clean: string): string {
+  const m = /^<svg\b([^>]*)>/.exec(clean);
+  if (!m || /\s(?:width|height)="/.test(m[1])) return clean;
+  const vb = /\sviewBox="([^"]*)"/.exec(m[1]);
+  const n = vb ? vb[1].trim().split(/[\s,]+/).map(Number) : [];
+  if (n.length !== 4 || !(n[2] > 0 && n[3] > 0)) return clean;
+  return `<svg width="${n[2]}" height="${n[3]}"${m[1]}>${clean.slice(m[0].length)}`;
+}
+
 /** Raison pour laquelle un SVG est refusé (outillage), ou null s'il est accepté. */
 export function svgProblem(text: string): string | null {
   try {

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 390 250" font-family="sans-serif" font-size="18">
+<svg width="390" height="250" xmlns="http://www.w3.org/2000/svg" viewBox="0 10 390 250" font-family="sans-serif" font-size="18">
   <!-- pavillon -->
   <path d="M72 120 C92 90 96 36 74 30 C30 24 14 90 28 150 C36 186 30 214 48 228 C64 240 84 226 78 200 C74 184 74 172 72 160" fill="none" stroke="currentColor" stroke-width="3"/>
   <path d="M60 60 C40 70 40 110 52 130" fill="none" stroke="currentColor" stroke-width="1.5"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" font-family="sans-serif" font-size="18">
+<svg width="440" height="350" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" font-family="sans-serif" font-size="18">
   <!-- artérioles : arrivée (haut) et départ (bas) du sang -->
   <path d="M8 66 C35 66 50 74 70 82" fill="none" stroke="currentColor" stroke-width="3"/>
   <path d="M8 120 C35 120 50 108 70 100" fill="none" stroke="currentColor" stroke-width="3"/>

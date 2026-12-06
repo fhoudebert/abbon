@@ -311,7 +311,9 @@ $\pu{9,81 m.s-2}$                                 grandeur avec son unité
 - **SVG** : la figure est incrustée dans la page après nettoyage ; seuls les éléments de dessin sont gardés
   (formes, texte, dégradés, marqueurs), pas les scripts, styles globaux, images ou liens. Pour qu'elle suive le
   thème clair ou sombre, tracer en `currentColor` sur fond transparent
-  (`stroke="currentColor"`, `fill="currentColor"` pour le texte) et donner un `viewBox`.
+  (`stroke="currentColor"`, `fill="currentColor"` pour le texte) et donner un `viewBox`, ainsi que `width` et
+  `height` (sa taille naturelle, en général celle du `viewBox`) : sans elles, Abbon 1.1.4 et les versions
+  antérieures affichent la figure avec une taille nulle ; les versions suivantes la déduisent du `viewBox`.
 - Une image présente dans le dossier mais non utilisée est signalée et n'est pas jointe.
 
 ### Molécules

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" font-family="sans-serif" font-size="18">
+<svg width="350" height="350" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" font-family="sans-serif" font-size="18">
   <!-- cerveau -->
   <path d="M60 170 C30 120 60 40 150 36 C240 30 320 70 320 150 C320 190 300 210 270 212 C240 214 230 200 200 210 C160 222 110 226 80 210 C70 200 64 186 60 170 Z" fill="none" stroke="currentColor" stroke-width="3"/>
   <path d="M80 90 q12 -14 24 0 q12 14 24 0" fill="none" stroke="currentColor" stroke-width="1.3"/>

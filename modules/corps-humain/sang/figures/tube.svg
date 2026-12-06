@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 170 340" font-family="sans-serif" font-size="18">
+<svg width="170" height="340" xmlns="http://www.w3.org/2000/svg" viewBox="60 0 170 340" font-family="sans-serif" font-size="18">
   <!-- tube : contour et fond arrondi -->
   <path d="M90 20 L90 300 Q90 330 120 330 Q150 330 150 300 L150 20" fill="none" stroke="currentColor" stroke-width="3"/>
   <!-- globules rouges en bas, environ 45 % -->

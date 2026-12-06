@@ -249,6 +249,9 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   eau et soif, repères EFSA, pH du sang) : fait.
   Pistes : le vieillissement (compléter « Naître, grandir, vieillir »), le microbiote approfondi, un QCM
   « bases » de révision générale du module.
+- 0.11.1 Correctif : les schémas SVG n'avaient qu'un `viewBox` et s'affichaient avec une taille nulle dans
+  l'application (cœur, néphron et tous les schémas dessinés ; les molécules, elles, avaient une taille) ;
+  `width` et `height` ajoutés. L'application déduit désormais la taille du `viewBox` (`withIntrinsicSize`).
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

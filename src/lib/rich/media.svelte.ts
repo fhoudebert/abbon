@@ -1,6 +1,6 @@
 import { app } from '$lib/app.svelte';
 import { b64ToBytes, bytesToB64 } from '$lib/data/bytes';
-import { looksLikeSvg, sanitizeSvg } from '$lib/domain/svg';
+import { looksLikeSvg, sanitizeSvg, withIntrinsicSize } from '$lib/domain/svg';
 
 /** Adresses `blob:` des images déjà chargées, par empreinte (réactif). */
 const urls = $state<Record<string, string>>({});
@@ -14,7 +14,7 @@ const svgPrefix = (hash: string) => `s${hash.slice(0, 10)}-`;
 
 function keepSvg(hash: string, bytes: Uint8Array) {
   const clean = sanitizeSvg(new TextDecoder().decode(bytes), svgPrefix(hash));
-  if (clean) svgs[hash] = clean;
+  if (clean) svgs[hash] = withIntrinsicSize(clean);
 }
 
 const b64ToBlob = (data: string, mime: string) => new Blob([b64ToBytes(data) as BlobPart], { type: mime });

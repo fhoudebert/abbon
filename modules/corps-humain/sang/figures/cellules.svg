@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 400 200" font-family="sans-serif" font-size="18">
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg" viewBox="0 20 400 200" font-family="sans-serif" font-size="18">
   <!-- A : disque creusé au centre, vu de face et de profil, sans noyau -->
   <circle cx="60" cy="70" r="34" fill="none" stroke="currentColor" stroke-width="2.5"/>
   <circle cx="60" cy="70" r="14" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
