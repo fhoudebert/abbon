@@ -344,6 +344,9 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   numérique, parole décodée, Neuralink, BrainNet, Harbisson, numériser un cerveau, bébés CRISPR, neurodroits,
   corps non marchand, responsabilité des robots, implants piratables) : fait. Prochain QCM : le sixième, qui
   déclenche le passage en module à part.
+- 3.8.0 : « Effondrements et résilience » (Chicxulub, DART, Tambora, Toba, tempêtes solaires, supernova,
+  Tainter, âge du bronze, île de Pâques, Suez, panne ibérique, semences du Svalbard, résilience) : fait.
+  Le QCM « Cyberpunk » n'a pas pu être écrit dans cette session ; à reprendre plus tard.
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -417,6 +420,6 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 7. Intelligences artificielles : chercheuses, agents, collègues ; conscience, responsabilité, droits.
 8. Humanité spatiale : Lune, Mars, astéroïdes, droit de l'espace, vaisseaux générationnels.
 9. Vie ailleurs : biosignatures, paradoxe de Fermi, communiquer avec une intelligence radicalement autre.
-10. Effondrements et résilience : catastrophes naturelles et humaines, fragilité des systèmes, survie.
+10. Effondrements et résilience (fait).
 11. Énergie et matière (fusion, supraconducteurs, concurrence énergétique).
 12. Atelier d'intrigues : scénarios de jeu de rôle, synthèse des grands futurs (utopies, dystopies, ambivalents).
