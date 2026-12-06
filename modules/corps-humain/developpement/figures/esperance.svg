@@ -1,0 +1,46 @@
+<svg width="570" height="275" xmlns="http://www.w3.org/2000/svg" viewBox="0 10 570 275" font-family="sans-serif" font-size="15">
+  <path d="M80 20 L80 250 L550 250" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M76 250 L550 250" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="255" text-anchor="end" fill="currentColor">60</text>
+  <path d="M76 213 L550 213" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="218" text-anchor="end" fill="currentColor">65</text>
+  <path d="M76 177 L550 177" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="182" text-anchor="end" fill="currentColor">70</text>
+  <path d="M76 140 L550 140" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="145" text-anchor="end" fill="currentColor">75</text>
+  <path d="M76 103 L550 103" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="108" text-anchor="end" fill="currentColor">80</text>
+  <path d="M76 67 L550 67" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="72" text-anchor="end" fill="currentColor">85</text>
+  <path d="M76 30 L550 30" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="70" y="35" text-anchor="end" fill="currentColor">90</text>
+  <text x="80" y="272" text-anchor="middle" fill="currentColor">1950</text>
+  <text x="233" y="272" text-anchor="middle" fill="currentColor">1975</text>
+  <text x="387" y="272" text-anchor="middle" fill="currentColor">2000</text>
+  <text x="540" y="272" text-anchor="middle" fill="currentColor">2025</text>
+  <path d="M80.0 182.5 L386.7 82.8 L417.3 75.5 L448.0 68.1 L484.8 63.7 L503.2 62.3 L533.9 62.3 L540.0 60.1" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M80.0 225.1 L386.7 138.5 L417.3 127.5 L448.0 117.3 L484.8 108.5 L503.2 105.5 L533.9 103.3 L540.0 101.1" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="9 5"/>
+  <circle cx="80.0" cy="182.5" r="3.5" fill="currentColor"/>
+  <circle cx="386.7" cy="82.8" r="3.5" fill="currentColor"/>
+  <circle cx="417.3" cy="75.5" r="3.5" fill="currentColor"/>
+  <circle cx="448.0" cy="68.1" r="3.5" fill="currentColor"/>
+  <circle cx="484.8" cy="63.7" r="3.5" fill="currentColor"/>
+  <circle cx="503.2" cy="62.3" r="3.5" fill="currentColor"/>
+  <circle cx="533.9" cy="62.3" r="3.5" fill="currentColor"/>
+  <circle cx="540.0" cy="60.1" r="3.5" fill="currentColor"/>
+  <circle cx="80.0" cy="225.1" r="3.5" fill="currentColor"/>
+  <circle cx="386.7" cy="138.5" r="3.5" fill="currentColor"/>
+  <circle cx="417.3" cy="127.5" r="3.5" fill="currentColor"/>
+  <circle cx="448.0" cy="117.3" r="3.5" fill="currentColor"/>
+  <circle cx="484.8" cy="108.5" r="3.5" fill="currentColor"/>
+  <circle cx="503.2" cy="105.5" r="3.5" fill="currentColor"/>
+  <circle cx="533.9" cy="103.3" r="3.5" fill="currentColor"/>
+  <circle cx="540.0" cy="101.1" r="3.5" fill="currentColor"/>
+  <text x="129" y="103" fill="currentColor">femmes (trait plein)</text>
+  <text x="233" y="221" fill="currentColor">hommes (tirets)</text>
+  <text x="86" y="173" fill="currentColor" font-size="13">69,2</text>
+  <text x="86" y="243" fill="currentColor" font-size="13">63,4</text>
+  <text x="530" y="50" fill="currentColor" font-size="13" text-anchor="end">85,9</text>
+  <text x="530" y="121" fill="currentColor" font-size="13" text-anchor="end">80,3</text>
+  <text x="18" y="135" fill="currentColor" transform="rotate(-90 18 135)" text-anchor="middle">années</text>
+</svg>

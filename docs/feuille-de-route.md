@@ -252,6 +252,11 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.11.1 Correctif : les schémas SVG n'avaient qu'un `viewBox` et s'affichaient avec une taille nulle dans
   l'application (cœur, néphron et tous les schémas dessinés ; les molécules, elles, avaient une taille) ;
   `width` et `height` ajoutés. L'application déduit désormais la taille du `viewBox` (`withIntrinsicSize`).
+- 0.12.0 « Vieillir » dans `developpement` (11 questions : graphique Insee de l'espérance de vie, définition,
+  Jeanne Calment, presbytie, sarcopénie, cerveau et Alzheimer, sénescence, horloge épigénétique, *Turritopsis*,
+  restriction calorique) et « Le microbiote, un écosystème » dans `nutrition` (10 questions : densité des
+  bactéries en échelle logarithmique, plaque dentaire, naissance, lait maternel, B12 du côlon, souris
+  axéniques, gaz, probiotiques, axe intestin-cerveau) : fait. Piste : un QCM de révision générale du module.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
