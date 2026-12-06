@@ -213,7 +213,8 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 ## « Le corps humain, une machine étonnante » (module `corps-humain`)
 
 - 0.1.0 Six QCM, thèmes regroupés : cellule (avec pluricellularité et cellules souches), ADN et protéines (avec régulation), molécules, énergie et enzymes (glycolyse, respiration, cofacteurs), communication (neurones, canaux, allostérie, hormones, perturbateurs endocriniens), organes (cœur, plèvre, reins et système rénine-angiotensine, digestion, reproduction), nutrition et microbiote (acides aminés, vitamines, vitamine D et magnésium) ; 64 questions : fait.
-- Ensuite : schémas (cellule, synapse, néphron) ; QCM « Naître et se développer » ; immunité.
+- 0.2.0 « Naître, grandir, vieillir » et « Se défendre : l'immunité » (25 questions) : fait.
+- Ensuite : schémas (cellule, synapse, néphron, anticorps).
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
