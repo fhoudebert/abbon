@@ -354,7 +354,9 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
 - 0.2.0 : « Intelligences artificielles » (Turing, Dartmouth, AlphaGo, Nobel 2024, modèles de langage,
   hallucinations, ELIZA, conscience, Asimov, trombone de Bostrom, droit d'auteur, électricité, IA
   chercheuse) : fait.
-- Reste à écrire : Atelier d'intrigues. Le QCM Cyberpunk n'a pas pu être produit avec l'assistant ; à écrire
+- 0.3.0 : « Atelier d'intrigues » (scénarios à contraintes réelles, cône des futurs, utopie et dystopie,
+  loi de Clarke, fusil de Tchekhov), nouvelle catégorie `atelier` avec exercices : fait. Le plan initial
+  est achevé (11 QCM). Suite possible : revue annuelle des chiffres, schémas (cône des futurs). Le QCM Cyberpunk n'a pas pu être produit avec l'assistant ; à écrire
   autrement si l'auteur le souhaite.
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
@@ -431,4 +433,4 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 9. Vie ailleurs (fait).
 10. Effondrements et résilience (fait).
 11. Énergie et matière (fait).
-12. Atelier d'intrigues : scénarios de jeu de rôle, synthèse des grands futurs (utopies, dystopies, ambivalents).
+12. Atelier d'intrigues (fait).
