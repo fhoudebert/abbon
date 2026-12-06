@@ -334,6 +334,9 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   masse négative, effet Casimir, expansion, univers parallèles, forme de l'univers, anneau tordu) : fait.
   L'image de l'anneau a été fournie par l'auteur ; vérifier sa licence d'origine (nom de fichier de type
   Pixabay) ou la remplacer par un dessin original.
+- 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
+  limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
+  armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
 
 **Pistes complémentaires de l'auteur (6 décembre 2026)**, réparties en deux QCM de plus :
 - **Homme augmenté, cyborgs** (transhumanisme, cyberpunk) : interfaces cerveau-machine (lecture de la

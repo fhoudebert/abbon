@@ -54,3 +54,28 @@ a-t-elle été reproduite ?
 - Le premier trou de ver découvert : qui garde la porte, et que laisse-t-on passer ?
 - Un moteur de distorsion qui dévaste sa destination en freinant : arme ou moyen de transport ?
 - Un univers qui se referme : un explorateur retrouve, au bout d'un tour, les traces de son départ.
+
+## Guerres de demain
+
+- **Armes à énergie dirigée** : lasers contre drones et roquettes. DragonFire (Royaume-Uni) : ≈ 10 £ le tir
+  contre plus d'1 M£ pour un missile ; Iron Beam (Israël), livré fin 2025 ; HELMA-P (France, CILAS), Jeux de
+  Paris 2024, drones de 100 g à 25 kg jusqu'à ≈ 1 km. Limites : temps sur la cible, vue directe, brouillard,
+  pluie, fumée, électricité et refroidissement.
+- **Micro-ondes de forte puissance** : un cône large qui grille l'électronique de plusieurs drones, à courte portée.
+- **Cinéma et réalité** : un laser va à la vitesse de la lumière ; on ne l'esquive pas et on ne le voit que
+  dans la fumée ou la poussière.
+- **Droit** : lasers aveuglants interdits (protocole IV, 1995) ; armes biologiques interdites (1972), sans
+  inspection internationale ; armes autonomes en discussion (résolution 80/57 de l'ONU, 2025 : 164-6-7).
+- **Syndrome de La Havane** : aucune cause établie ; agences américaines divisées (2025).
+- **Essaims de drones** : coordination entre voisins, nombre et faible coût pour saturer une défense.
+- **Guerre cognitive** (OTAN) : influencer la façon dont une population pense et décide ; défense par
+  l'éducation et l'esprit critique.
+- **Red Team Défense** (2019-2023) : des auteurs de SF imaginent les conflits de 2030-2060.
+
+### Pistes d'écriture et de jeu de rôle
+
+- Une guerre de l'usure où chaque camp calcule le coût de chaque tir : laser contre drones à 500 €.
+- Une ville qui doit se protéger d'impulsions de micro-ondes : que deviennent hôpitaux et réseaux ?
+- Deux essaims s'affrontent sans humain dans la boucle ; une erreur frappe des civils : qui est responsable ?
+- Une rumeur fabriquée sur mesure par une IA fait basculer une élection : comment la démasquer ?
+- Une classe forme sa propre Red Team et écrit le conflit de 2060 qu'il faut éviter.
