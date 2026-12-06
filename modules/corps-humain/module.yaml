@@ -5,6 +5,8 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.corps-humain
+# 0.14.0 : « Le cerveau en régions » (11 questions, schéma des lobes) et « Les glandes, le stress et la puberté »
+#          (10 questions, schéma des glandes) dans « Communiquer ».
 # 0.13.0 : catégorie « Synthèse » (15 questions, niveau approfondissement : trajets, régulations, tailles, idées fausses).
 # 0.12.0 : « Vieillir » (11 questions, graphique de l'espérance de vie) et « Le microbiote, un écosystème »
 #          (10 questions, graphique de la densité de bactéries).
@@ -27,12 +29,12 @@ id: org.abbon.corps-humain
 # 0.3.0 : quatre schémas (cellule, synapse, néphron, anticorps) et une molécule dessinée (glucose), chacun avec sa question.
 # 0.2.0 : « Naître, grandir, vieillir » et « Se défendre : l'immunité ».
 # 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
-version: 0.13.0
+version: 0.14.0
 date: 2026-12-06
 title:
   fr: "Le corps humain, une machine étonnante"
 description:
-  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote, de l'œuf à l'adulte (gène SRY, apoptose, télomères), et l'immunité (anticorps, vaccination, allergies, groupes sanguins), os, muscles et peau, les sens (bien plus que cinq) le sang (plasma, globules, coagulation, don), l'énergie à l'effort, le vieillissement, le microbiote, le sommeil, la douleur et les grands équilibres (température, glycémie, eau). Des schémas à légender (cellule, synapse, cœur, œil, néphron, alvéole, rein, os, articulation, sarcomère, peau, nez, rétine, cellules du sang, hypnogramme, filières énergétiques, réflexe, boucle de régulation, circulation, digestion, respiration, oreille, encéphale, reproduction) et des fiches de révision illustrées."
+  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote, de l'œuf à l'adulte (gène SRY, apoptose, télomères), et l'immunité (anticorps, vaccination, allergies, groupes sanguins), os, muscles et peau, les sens (bien plus que cinq) le sang (plasma, globules, coagulation, don), l'énergie à l'effort, le vieillissement, le microbiote, le sommeil, la douleur, le cerveau et ses régions, les glandes et le stress, et les grands équilibres (température, glycémie, eau). Des schémas à légender (cellule, synapse, cœur, œil, néphron, alvéole, rein, os, articulation, sarcomère, peau, nez, rétine, cellules du sang, hypnogramme, filières énergétiques, réflexe, boucle de régulation, lobes du cerveau, glandes, circulation, digestion, respiration, oreille, encéphale, reproduction) et des fiches de révision illustrées."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]

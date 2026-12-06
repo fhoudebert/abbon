@@ -262,8 +262,14 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   renouvellement, surfaces d'échange, barrières, idées fausses, hérédité liée à l'X, calcium, une réponse
   numérique et une réponse courte) : fait.
 
-**État au 6 décembre 2026 (0.13.0)** : 14 catégories, 19 QCM, 225 questions, 41 images (dont 6 molécules),
-une fiche par catégorie. 18 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
+- 0.14.0 « Le cerveau en régions » (11 questions : schéma des lobes, 86 milliards de neurones, 20 % de l'énergie,
+  Broca, Gage, H. M., cerveau gauche et droit, cerveaux divisés, taxis de Londres, cervelet) et « Les glandes,
+  le stress et la puberté » (10 questions : schéma des glandes, hypophyse, iode, adrénaline, stress aigu,
+  hormone de croissance, leptine, ocytocine, puberté) dans `communication`, sans reprendre l'axe du cortisol
+  déjà traité dans le module SVT : fait.
+
+**État au 6 décembre 2026 (0.14.0)** : 14 catégories, 21 QCM, 246 questions, 43 images (dont 6 molécules),
+une fiche par catégorie. 20 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
 
 **Reste à faire**, par ordre de priorité proposé :
 
@@ -276,10 +282,7 @@ une fiche par catégorie. 18 QCM sont de niveau « bases », 1 d'« approfondiss
 2. *Thèmes absents* (un QCM chacun, avec un ou deux schémas) :
    - **Le cancer** : cellules qui échappent aux contrôles, mutations, facteurs de risque (tabac, UV, alcool),
      dépistage, traitements (chirurgie, chimiothérapie, immunothérapie) ; sans conseil médical individuel.
-   - **Les glandes et le stress** : hypothalamus et hypophyse, thyroïde, surrénales (adrénaline, cortisol),
-     puberté ; vérifier le recoupement avec le module SVT (stress au programme de terminale).
-   - **Le cerveau en régions** : lobes, cortex moteur et sensitif, hippocampe et mémoire, aires du langage
-     (Broca, Wernicke), plasticité (Cajal, déjà cité dans Futurs plausibles) ; schéma des lobes.
+   - ~~Les glandes et le stress~~ et ~~le cerveau en régions~~ : faits en 0.14.0.
    - **Médicaments** : du principe actif à la cible, dose et effet, placebo et essais en double aveugle,
      résistance aux antibiotiques, foie et élimination ; aucune posologie.
    - **Voix, déglutition, lymphe** (QCM plus court, ou à répartir) : larynx et cordes vocales, épiglotte et
@@ -287,11 +290,11 @@ une fiche par catégorie. 18 QCM sont de niveau « bases », 1 d'« approfondiss
    - Puberté et contraception : au programme de SVT (collège et lycée) ; à traiter seulement si l'auteur le
      souhaite, sur des sources officielles (Santé publique France), sans conseil individuel.
 3. *Approfondissement* : un deuxième niveau pour les catégories qui n'ont qu'un QCM de « bases »
-   (cellule, gènes, énergie, communication, immunité, sang, sommeil, équilibres) : 8 QCM d'une douzaine de
+   (cellule, gènes, énergie, immunité, sang, sommeil, équilibres ; communication en a désormais trois) : 8 QCM d'une douzaine de
    questions, plus proches du programme de SVT de terminale et de première année de licence (mécanismes,
    expériences historiques, lecture de graphiques et de documents).
 4. *Schémas encore utiles* : squelette entier (os principaux), dent en coupe (recoupe Culture générale),
-   lobes du cerveau, système lymphatique, position des glandes endocrines, appareil urinaire déjà fait.
+   système lymphatique ; lobes du cerveau, glandes et appareil urinaire déjà faits.
 5. *Recoupements à surveiller* : Culture générale (corps humain : os, dents, foie) et SVT (réflexe, muscle,
    stress, génétique) traitent des sujets voisins ; garder des angles différents, ou renvoyer d'un module à
    l'autre dans les fiches.

@@ -1,0 +1,24 @@
+<svg width="320" height="290" xmlns="http://www.w3.org/2000/svg" viewBox="20 20 320 290" font-family="sans-serif" font-size="18">
+  <!-- contour du cerveau -->
+  <path d="M60 170 C30 120 60 40 150 36 C240 30 320 70 320 150 C320 190 300 210 270 212 C240 214 230 200 200 210 C160 222 110 226 80 210 C70 200 64 186 60 170 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- sillon central (entre lobes frontal et pariétal) -->
+  <path d="M182 36 C176 70 170 100 160 132" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- sillon latéral (au-dessus du lobe temporal) -->
+  <path d="M96 156 C130 140 180 136 236 150" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- limite du lobe occipital -->
+  <path d="M276 60 C262 100 262 150 270 210" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- cervelet et tronc cérébral -->
+  <path d="M232 222 C232 206 260 200 288 206 C312 212 318 236 300 252 C280 266 244 260 236 246 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M244 226 Q272 214 304 228 M242 238 Q272 228 306 242" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M196 208 C200 236 204 260 208 290 M222 206 C226 236 228 260 230 290" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="100" y="100">A</text>
+    <text x="220" y="96">B</text>
+    <text x="290" y="150">C</text>
+    <text x="150" y="190">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+  </g>
+  <text x="40" y="300" fill="currentColor" font-size="14">avant</text>
+  <text x="290" y="300" fill="currentColor" font-size="14">arrière</text>
+</svg>
