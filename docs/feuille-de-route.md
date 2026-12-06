@@ -326,4 +326,25 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
 - Militaire : programmes publics et enjeux (dissuasion, espace, essaims), sans détail opérationnel.
 - Revue annuelle des chiffres (comme Pépites), chaque question datée par son explication (« en 2026 »).
 
-**Ordre suggéré** : 1 et 3 d'abord (les plus solides), puis 2, 4 et 5.
+**Avancement**
+- 3.3.0 de Culture générale : catégorie `futurs`, QCM « Possible, improbable, impossible » (14 questions,
+  leurres tirés d'œuvres peu réalistes : dinosaures clonés, cerveau à 10 %, humains-piles, son dans
+  l'espace, radio par intrication, zoom infini) et fiche avec pistes d'écriture : fait.
+
+**Pistes complémentaires de l'auteur (6 décembre 2026)**, réparties en deux QCM de plus :
+- **Homme augmenté, cyborgs** (transhumanisme, cyberpunk) : interfaces cerveau-machine (lecture de la
+  parole, BrainNet 2019 : trois personnes jouent à un Tetris simplifié par EEG et stimulation magnétique),
+  vision infrarouge (lentilles, 2025), Neil Harbisson et son antenne, animaux télécommandés (cafards
+  solaires du RIKEN, 2022), cerveau « numérisé » (connectome complet de la drosophile, 139 255 neurones,
+  2024 : on est loin des 86 milliards humains), chimères homme-animal, limites du génie génétique
+  (bébés CRISPR de He Jiankui, 2018 ; convention d'Oviedo).
+- **Guerres de demain** : essaims de drones, robots armés et systèmes d'armes létaux autonomes
+  (résolution de l'ONU 80/57, décembre 2025 : 164 pour, 6 contre, 7 abstentions), guerre cognitive
+  (concept de l'OTAN), bioterrorisme vu par l'histoire et le droit (convention de 1972 sur les armes
+  biologiques, lettres à l'anthrax de 2001), Red Team Défense. Aucun détail opérationnel ni technique.
+- **Droit des cyborgs et des robots** (dans « Sociétés de demain ») : qui répond d'un robot, l'employeur,
+  le fabricant, le programmeur ? La « personnalité électronique » proposée en 2017 au Parlement européen et
+  abandonnée ; neurodroits ; un implant fait-il partie du corps (protection, saisie, piratage) ?
+
+**Ordre suggéré** : Laboratoires du futur, Homme augmenté, puis Énergie, Guerres de demain, Sociétés de
+demain et l'Atelier d'intrigues. À sept QCM, la catégorie pourra devenir un module à part.
