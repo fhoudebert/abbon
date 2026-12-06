@@ -66,6 +66,23 @@ Quel minéral sert de cofacteur aux deux enzymes qui activent la vitamine D, dan
 
 > Le magnésium semble nécessaire à toutes les enzymes qui transforment la vitamine D, ainsi qu'à la protéine qui la transporte dans le sang. Un apport insuffisant en magnésium peut donc limiter l'effet de la vitamine D. Il est présent dans les légumes verts, les céréales complètes, les oléagineux et les légumineuses.
 
+## unites-internationales · numeric
+Les doses de vitamine D s'écrivent souvent en UI, unités internationales : pour elle, 1 µg vaut 40 UI. Combien d'UI représentent 100 µg ?
+
+= 4000 UI
+
+> L'UI mesure une activité biologique, pas une masse : sa conversion change d'une substance à l'autre (vitamines A, D, E, certaines hormones). Pour la vitamine D, l'apport de référence d'un adulte est de 15 µg, soit 600 UI ; 100 µg, soit 4 000 UI par jour, est la limite de sécurité retenue par l'EFSA pour les apports quotidiens d'un adulte.
+
+## soleil-d · single
+Exposé tout entier au soleil d'été jusqu'au léger rougissement de la peau, que produit le corps en vitamine D ?
+
+- [x] L'équivalent de 10 000 à 25 000 UI avalées, sans risque d'excès
+- [ ] Environ 40 UI, autant qu'un seul microgramme avalé en comprimé
+- [ ] Plus d'un million d'UI, de quoi couvrir les besoins d'une année
+- [ ] Rien du tout : la peau ne fabrique de la vitamine D qu'en hiver
+
+> La production plafonne : au-delà, les UV détruisent le surplus en produits inactifs, si bien que le soleil ne provoque jamais d'excès de vitamine D, contrairement aux comprimés. Inutile donc d'aller jusqu'au coup de soleil : quelques minutes bras et jambes découverts apportent déjà beaucoup. La production dépend de la saison, de la latitude, de l'âge et de la couleur de peau.
+
 ## cholesterol · single
 Le cholestérol, ce lipide à quatre cycles, a mauvaise réputation. À quoi sert-il dans le corps ?
 
