@@ -267,9 +267,13 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   le stress et la puberté » (10 questions : schéma des glandes, hypophyse, iode, adrénaline, stress aigu,
   hormone de croissance, leptine, ocytocine, puberté) dans `communication`, sans reprendre l'axe du cortisol
   déjà traité dans le module SVT : fait.
+- 0.15.0 « Voix, déglutition et lymphe » dans `organes` (12 questions : schéma de la gorge, fausse route et
+  gestes de premiers secours, péristaltisme, schéma des cordes vocales, hauteur de la voix, hélium, schéma du
+  système lymphatique, lymphœdème, ganglions, rate, lymphatiques du cerveau) ; schémas du squelette (fémur) et
+  de la dent (émail), ajoutés aux QCM existants : fait.
 
-**État au 6 décembre 2026 (0.14.0)** : 14 catégories, 21 QCM, 246 questions, 43 images (dont 6 molécules),
-une fiche par catégorie. 20 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
+**État au 6 décembre 2026 (0.15.0)** : 14 catégories, 22 QCM, 260 questions, 48 images (dont 6 molécules),
+une fiche par catégorie. 21 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
 
 **Reste à faire**, par ordre de priorité proposé :
 
@@ -285,16 +289,15 @@ une fiche par catégorie. 20 QCM sont de niveau « bases », 1 d'« approfondiss
    - ~~Les glandes et le stress~~ et ~~le cerveau en régions~~ : faits en 0.14.0.
    - **Médicaments** : du principe actif à la cible, dose et effet, placebo et essais en double aveugle,
      résistance aux antibiotiques, foie et élimination ; aucune posologie.
-   - **Voix, déglutition, lymphe** (QCM plus court, ou à répartir) : larynx et cordes vocales, épiglotte et
-     fausse route, système lymphatique et ganglions, rate.
+   - ~~Voix, déglutition, lymphe~~ : fait en 0.15.0.
    - Puberté et contraception : au programme de SVT (collège et lycée) ; à traiter seulement si l'auteur le
      souhaite, sur des sources officielles (Santé publique France), sans conseil individuel.
 3. *Approfondissement* : un deuxième niveau pour les catégories qui n'ont qu'un QCM de « bases »
    (cellule, gènes, énergie, immunité, sang, sommeil, équilibres ; communication en a désormais trois) : 8 QCM d'une douzaine de
    questions, plus proches du programme de SVT de terminale et de première année de licence (mécanismes,
    expériences historiques, lecture de graphiques et de documents).
-4. *Schémas encore utiles* : squelette entier (os principaux), dent en coupe (recoupe Culture générale),
-   système lymphatique ; lobes du cerveau, glandes et appareil urinaire déjà faits.
+4. *Schémas* : squelette, dent, système lymphatique, lobes, glandes et appareil urinaire faits. Restent
+   possibles : mains et pieds (petits os), oreille interne détaillée, coupe de la moelle épinière.
 5. *Recoupements à surveiller* : Culture générale (corps humain : os, dents, foie) et SVT (réflexe, muscle,
    stress, génétique) traitent des sujets voisins ; garder des angles différents, ou renvoyer d'un module à
    l'autre dans les fiches.

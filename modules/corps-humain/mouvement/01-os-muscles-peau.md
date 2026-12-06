@@ -128,6 +128,18 @@ Sur ce schéma de l'appareil urinaire, quel conduit amène l'urine d'un rein jus
 
 > Les deux mots se ressemblent : l'uretère (B), il y en a deux, relie chaque rein (A) à la vessie (C) ; l'urètre (D), unique, conduit l'urine de la vessie vers l'extérieur. Des contractions de la paroi des uretères poussent l'urine, même allongé. La vessie se remplit peu à peu ; l'envie d'uriner apparaît en général entre 200 et 300 ml.
 
+## schema-squelette · single
+Sur ce squelette simplifié, vu de face, quel os est le plus long du corps ?
+
+![Squelette vu de face : un os long du bras, entre l'épaule et le coude (A) ; une série d'arcs qui entourent la poitrine (B) ; un os large en forme de cuvette au bas du tronc (C) ; un os long et épais de la cuisse, entre la hanche et le genou (D)](figures/squelette.svg)
+
+- [x] D, le fémur, l'os de la cuisse
+- [ ] A, l'humérus, l'os du bras
+- [ ] B, les côtes, mises bout à bout
+- [ ] C, le bassin, qui relie la colonne aux jambes
+
+> Le fémur mesure environ un quart de la taille d'un adulte ; c'est aussi l'un des plus solides. L'humérus (A) porte le bras ; les douze paires de côtes (B) protègent le cœur et les poumons ; le bassin (C) transmet le poids du tronc aux jambes et, chez la femme, est plus large, pour l'accouchement. Le squelette adulte compte en général 206 os.
+
 ## mouvement-cloze · cloze
 Compléter.
 

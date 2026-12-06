@@ -114,6 +114,18 @@ Sur ce schéma simplifié de l'appareil reproducteur masculin, vu de face, où l
 
 > Les testicules (A) produisent les spermatozoïdes et la testostérone. Les spermatozoïdes mûrissent et sont stockés dans l'épididyme (B), puis empruntent le canal déférent (C) ; la prostate (D) et les vésicules séminales ajoutent le liquide qui forme le sperme, évacué par l'urètre, conduit commun avec l'urine.
 
+## schema-dent · single
+Sur ce schéma d'une molaire en coupe, quelle couche est le tissu le plus dur du corps ?
+
+![Molaire en coupe : une couche externe grisée recouvre la couronne, au-dessus de la gencive (A) ; dessous, une épaisse couche claire forme l'essentiel de la dent (B) ; au centre, une cavité qui descend dans les racines (C) ; la partie de la dent plantée dans l'os, sous la gencive (D)](figures/dent.svg)
+
+- [x] A, l'émail
+- [ ] B, la dentine
+- [ ] C, la pulpe
+- [ ] D, la racine
+
+> L'émail (A) est fait presque uniquement de cristaux minéraux : très dur, il ne contient pas de cellules et ne se répare pas, d'où l'importance de le protéger des acides et des caries. La dentine (B), plus tendre, est sensible au chaud et au froid ; la pulpe (C) contient nerfs et vaisseaux ; la racine (D) est ancrée dans l'os par des ligaments.
+
 ## schemas-cloze · cloze
 Compléter.
 

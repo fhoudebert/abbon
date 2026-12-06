@@ -38,3 +38,19 @@
 | Reproduction | Ovaire, trompe (fécondation), utérus (nidation) ; testicule (production), épididyme, canal déférent, prostate |
 
 Sur un schéma vu de face, la droite du patient est à gauche de l'image.
+
+## Voix, déglutition et lymphe
+
+![Coupe de la gorge de profil : épiglotte au-dessus du larynx, trachée à l'avant, œsophage à l'arrière](figures/gorge.svg)
+
+| Thème | À retenir |
+| --- | --- |
+| Carrefour | Air et aliments partagent le pharynx ; l'épiglotte ferme le larynx quand on avale |
+| Étouffement | Si la personne tousse : l'encourager. Si elle ne peut plus ni parler ni tousser : jusqu'à 5 claques dans le dos, puis jusqu'à 5 compressions abdominales, en alternant ; alerter le 15 ou le 112 |
+| Déglutition | Péristaltisme : on avale même la tête en bas ou en apesanteur |
+| Voix | Cordes rapprochées qui vibrent ; ≈ 100 à 150 Hz (hommes), ≈ 200 Hz (femmes) ; mue à la puberté ; l'hélium change les résonances, pas les cordes |
+| Lymphe | Draine le liquide des tissus ; ganglions (postes de contrôle) ; canal thoracique vers une veine sous la clavicule ; pas de pompe |
+| Rate | Filtre le sang ; on vit sans elle, avec vaccins et précautions |
+| Cerveau | Vaisseaux lymphatiques des méninges (2015) |
+
+**Dent** : émail (le plus dur, ne se répare pas), dentine, pulpe (nerfs, vaisseaux), racine dans l'os.

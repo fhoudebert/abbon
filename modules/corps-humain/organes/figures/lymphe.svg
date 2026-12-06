@@ -1,0 +1,39 @@
+<svg width="290" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 10 290 400" font-family="sans-serif" font-size="18">
+  <!-- silhouette -->
+  <circle cx="160" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M142 82 L142 104 M178 82 L178 104 M142 104 C100 108 80 120 76 150 L60 300 M178 104 C220 108 240 120 244 150 L260 300 M96 160 L100 300 C100 330 110 340 120 400 M224 160 L220 300 C220 330 210 340 200 400" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- vaisseaux lymphatiques des jambes et du ventre, qui remontent -->
+  <path d="M130 400 C134 340 140 300 150 260 M190 400 C186 340 178 300 168 260 M150 260 C156 240 160 220 160 210" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <!-- canal thoracique : monte le long de la colonne jusqu'à la base du cou, à gauche du patient -->
+  <path d="M160 210 C162 170 166 140 178 118 C182 112 188 110 194 112" fill="none" stroke="currentColor" stroke-width="4"/>
+  <!-- veine sous la clavicule (pointillés) -->
+  <path d="M150 112 C170 106 200 108 230 116" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- vaisseaux des bras -->
+  <path d="M70 250 C76 200 90 150 120 124 M250 250 C244 200 230 150 200 124" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="146" cy="92" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="174" cy="92" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="140" cy="100" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="180" cy="100" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="108" cy="140" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="212" cy="140" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="102" cy="150" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="218" cy="150" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="132" cy="300" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="188" cy="300" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="138" cy="312" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <ellipse cx="182" cy="312" rx="7" ry="5" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <!-- rate, sous les côtes, à gauche du patient (à droite de l'image) -->
+  <path d="M206 196 C230 188 240 210 226 228 C214 240 200 226 206 196 Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="10" y="96">A</text>
+    <text x="100" y="186">B</text>
+    <text x="268" y="214">C</text>
+    <text x="10" y="306">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="26" y1="92" x2="138" y2="96"/>
+    <line x1="116" y1="182" x2="162" y2="170"/>
+    <line x1="264" y1="210" x2="232" y2="212"/>
+    <line x1="26" y1="302" x2="128" y2="302"/>
+  </g>
+</svg>
