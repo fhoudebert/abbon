@@ -1,6 +1,6 @@
 ## Les morceaux du bœuf
 
-![Schéma de découpe du bœuf vu de côté, la tête à droite, avec ses zones numérotées de 1 à 28](figures/boeuf.svg)
+![Schéma de découpe du bœuf vu de côté, la tête à droite, avec ses zones numérotées de 1 à 26](figures/boeuf.svg)
 
 | N° | Morceau | Cuisson |
 | --- | --- | --- |
@@ -23,10 +23,10 @@
 | 20 | Bavette d'aloyau | Griller, trancher en travers des fibres |
 | 21 | Tende de tranche, poire et merlan | Rôtir, griller, tartare |
 | 22, 23 | Rond de gîte, gîte à la noix | Rôtir, braiser |
-| 24, 25 | Rond de tranche, plat de tranche | Rôtir, griller |
-| 26 | Araignée | Griller, poêler |
-| 27, 28 | Gîte (jarret arrière), jarret avant | Pot-au-feu |
+| 24 | Araignée | Griller, poêler |
+| 25 | Plat de tranche, rond de tranche, mouvant | Rôtir, griller, tartare |
+| 26 | Gîte (jarret arrière) ; le jarret avant se cuisine de même | Pot-au-feu |
 
 **Morceaux du boucher** : araignée, poire, merlan (cuisse), onglet, hampe (diaphragme) : rares, savoureux, à commander.
 
-Le schéma est simplifié : plusieurs muscles intérieurs (filet, onglet, hampe, araignée) sont dessinés à peu près à leur place, vus à travers la carcasse. Les découpes varient selon les régions.
+Le schéma est simplifié : plusieurs muscles intérieurs (filet, onglet, hampe) sont dessinés à peu près à leur place, vus à travers la carcasse. Les découpes varient selon les régions.

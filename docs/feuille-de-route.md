@@ -553,6 +553,11 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - Zones redécoupées et nommées par l'auteur : 28 zones (macreuse à bifteck ajoutée devant l'épaule, jumeaux à bifteck et à pot-au-feu, filet, onglet, hampe et aiguillette baronne, gîte à la noix, rond et plat de tranche). L'araignée reste un petit ovale en pointillés, placé à l'estime.
 
+### 0.2.2 (6 décembre 2026)
+
+- Corrections de l'auteur : l'araignée devient la bande 24 de la cuisse, plat de tranche, rond de tranche et mouvant forment la zone 25 ; les pattes avant ne sont plus une zone. 26 zones en tout.
+- Les traits tracés à la main sont régularisés (courbes lissées).
+
 ### Reste à faire
 
 - Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).

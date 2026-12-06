@@ -9,7 +9,7 @@ tags: [cuisine, boucherie, bœuf, viande, schémas]
 ## schema-faux-filet · single
 Sur ce schéma de découpe, où se trouve le faux-filet ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 4
 - [ ] En 3
@@ -21,7 +21,7 @@ Sur ce schéma de découpe, où se trouve le faux-filet ?
 ## schema-paleron · single
 Où se trouve le paleron, morceau classique du bœuf bourguignon ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 6
 - [ ] En 2
@@ -33,22 +33,22 @@ Où se trouve le paleron, morceau classique du bœuf bourguignon ?
 ## schema-araignee · single
 Où se trouve l'araignée, l'un des « morceaux du boucher » ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
-- [x] En 26
+- [x] En 24
 - [ ] En 17
 - [ ] En 19
 - [ ] En 11
 
-> L'araignée (26) est un petit muscle de la cuisse, qui tapisse le creux de l'articulation de la hanche ; sa membrane est striée comme une toile d'araignée. Il n'y en a qu'une par cuisse : très savoureuse, elle se poêle ou se grille, comme la poire et le merlan, voisins dans la tende de tranche (21).
+> L'araignée (24) est un petit muscle de la cuisse, qui tapisse le creux de l'articulation de la hanche ; sa membrane est striée comme une toile d'araignée. Il n'y en a qu'une par cuisse : très savoureuse, elle se poêle ou se grille, comme la poire et le merlan, voisins dans la tende de tranche (21).
 
 ## schema-onglet · single
 Où se trouve l'onglet, morceau très apprécié des amateurs de viande saignante ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 17
-- [ ] En 26
+- [ ] En 24
 - [ ] En 8
 - [ ] En 1
 
@@ -57,7 +57,7 @@ Où se trouve l'onglet, morceau très apprécié des amateurs de viande saignant
 ## schema-filet · single
 Où se trouve le filet, le morceau le plus tendre du bœuf ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 16
 - [ ] En 4
@@ -69,19 +69,19 @@ Où se trouve le filet, le morceau le plus tendre du bœuf ?
 ## schema-rumsteck · single
 Où se trouve le rumsteck ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 5
 - [ ] En 4
 - [ ] En 22
-- [ ] En 27
+- [ ] En 26
 
 > Le rumsteck (5) est au haut de la croupe, en arrière du faux-filet (4) et au-dessus de la cuisse. Morceau à griller et à rôtir, il fait aussi de bons tartares et carpaccios. Son nom vient de l'anglais rump steak, « tranche de croupe » ; on l'écrit aussi romsteck.
 
 ## schema-plat-de-cotes · single
 Où se trouve le plat de côtes, incontournable du pot-au-feu ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 12
 - [ ] En 3
@@ -93,7 +93,7 @@ Où se trouve le plat de côtes, incontournable du pot-au-feu ?
 ## schema-macreuse · single
 Où se trouve la macreuse à pot-au-feu ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 9
 - [ ] En 6
@@ -105,7 +105,7 @@ Où se trouve la macreuse à pot-au-feu ?
 ## schema-bavette · single
 Où se trouve la bavette d'aloyau ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 20
 - [ ] En 15
@@ -117,26 +117,26 @@ Où se trouve la bavette d'aloyau ?
 ## schema-collier · single
 Où se trouve le collier ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
 - [x] En 1
 - [ ] En 2
 - [ ] En 11
-- [ ] En 28
+- [ ] En 6
 
 > Le collier (1) est le cou de l'animal : un muscle qui travaille sans cesse, nerveux et gélatineux. Il se mijote longuement, en pot-au-feu, en daube ou en bourguignon, et fait aussi de bonnes viandes hachées. C'est l'un des morceaux les moins chers.
 
 ## schema-gite · single
 Où se trouve le gîte, jarret de la patte arrière, que l'on met dans le pot-au-feu ?
 
-![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 28 (pattes) ; la zone 26, petite, grisée et en pointillés, est dans le haut de la cuisse](figures/boeuf.svg)
+![Silhouette d'un bœuf vu de côté, la tête à droite, découpée en zones numérotées de 1 (collier, côté tête) à 26 (jarret arrière)](figures/boeuf.svg)
 
-- [x] En 27
-- [ ] En 28
+- [x] En 26
 - [ ] En 22
+- [ ] En 23
 - [ ] En 15
 
-> Le gîte (27) est le jarret arrière ; le jarret avant (28) se cuisine de la même façon. Ces muscles des pattes, pleins de tendons, sont très gélatineux : ils donnent au pot-au-feu sa texture fondante. Le rond de gîte (22) et le gîte à la noix (23), plus haut dans la cuisse, sont maigres et se rôtissent ou se braisent.
+> Le gîte (26) est le jarret arrière ; à l'avant, le jarret se cuisine de la même façon. Ces muscles des pattes, pleins de tendons, sont très gélatineux : ils donnent au pot-au-feu sa texture fondante. Le rond de gîte (22) et le gîte à la noix (23), plus haut dans la cuisse, sont maigres et se rôtissent ou se braisent.
 
 ## quartiers · multiple
 Une carcasse de bœuf se partage en quartier avant et quartier arrière. Lesquels de ces morceaux viennent du quartier arrière ?
