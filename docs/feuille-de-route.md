@@ -361,8 +361,15 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   chercheuse) : fait.
 - 0.3.0 : « Atelier d'intrigues » (scénarios à contraintes réelles, cône des futurs, utopie et dystopie,
   loi de Clarke, fusil de Tchekhov), nouvelle catégorie `atelier` avec exercices : fait. Le plan initial
-  est achevé (11 QCM). Suite possible : revue annuelle des chiffres, schémas (cône des futurs). Le QCM Cyberpunk n'a pas pu être produit avec l'assistant ; à écrire
-  autrement si l'auteur le souhaite.
+  est achevé (11 QCM). Suite possible : revue annuelle des chiffres, schémas (cône des futurs).
+- 0.4.0 : « Cyberpunk : données, villes et pouvoir » (15 questions, catégorie `societes`) : mots du genre
+  (cyberespace, cyberpunk, métavers), « high tech, low life », citadelle de Kowloon, notation sociale et
+  reconnaissance faciale en temps réel (règlement européen sur l'IA, art. 5), Clearview AI (CNIL, 2022), RGPD,
+  scandale des allocations aux Pays-Bas (2021), Aadhaar, Próspera, contrats à terme sur l'eau (CME, 2020),
+  fédivers, droit à la déconnexion ; fiche avec tableau et pistes d'écriture. Faits vérifiés le 6 décembre 2026 ;
+  sujets politiques présentés avec arguments des partisans et des critiques. Le plan du module est achevé (12 QCM).
+  Suite possible : revue annuelle des chiffres (juin ou décembre 2027 : arbitrage Próspera, application du
+  règlement sur l'IA), schéma du cône des futurs, niveau « approfondissement ».
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -432,7 +439,7 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 3. Guerres de demain (fait).
 4. Laboratoires du futur (fait).
 5. Homme augmenté et cyborgs (fait).
-6. Cyberpunk : données, villes et pouvoir (liste 1).
+6. Cyberpunk : données, villes et pouvoir (fait, 0.4.0).
 7. Intelligences artificielles (fait).
 8. Humanité spatiale (fait).
 9. Vie ailleurs (fait).

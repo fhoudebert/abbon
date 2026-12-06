@@ -66,3 +66,31 @@ information fiable, contre une optimisation « juste à temps » efficace mais f
 - Un comité doit décider si une IA mérite des droits « par précaution ».
 - Un roman coécrit avec une IA gagne un prix : polémique et procès.
 - Une IA chercheuse fait une découverte majeure : à qui revient le mérite ?
+
+## Cyberpunk : données, villes et pouvoir
+
+**Le genre** : « high tech, low life », des technologies avancées dans une société inégalitaire. Mots nés de la
+fiction : cyberespace (Gibson, 1982 ; Neuromancien, 1984), cyberpunk (Bethke, 1983), métavers (Stephenson,
+1992). Décor réel souvent cité : la citadelle de Kowloon (≈ 33 000 habitants sur 2,6 ha en 1987, démolie en 1993-1994).
+
+| Thème | Repère | À retenir |
+| --- | --- | --- |
+| Notation sociale | Interdite dans l'UE depuis le 2 février 2025 (règlement sur l'IA, art. 5) | Risque « inacceptable » |
+| Reconnaissance faciale | Temps réel par la police : interdit sauf exceptions étroites ; Clearview AI, 20 M€ (CNIL, 2022) | « Public » ne veut pas dire « libre » |
+| Données | RGPD (2018) : accès, copie, rectification, effacement ; amendes jusqu'à 4 % du chiffre d'affaires | Un droit s'exerce |
+| Algorithmes publics | Pays-Bas, allocations : ≈ 26 000 familles accusées à tort, démission du gouvernement (janvier 2021) | Pouvoir contester |
+| Identité numérique | Aadhaar (Inde) : plus de 1,4 milliard de numéros, biométrie | Inclusion ou surveillance ? |
+| Ville privée | Próspera (Honduras) : régime ZEDE jugé inconstitutionnel (2024), arbitrage en cours | Innovation ou souveraineté ? |
+| Biens communs | Contrats à terme sur l'eau de Californie (CME, 7 décembre 2020) | Prévoir ou spéculer ? |
+| Réappropriation | Fédivers (ActivityPub, W3C 2018) ; droit à la déconnexion (France, 2017) | Décentraliser, se protéger |
+
+Pour les sujets politiques, présenter les arguments des partisans et des critiques sans trancher.
+
+### Pistes d'écriture et de jeu de rôle
+
+- Une note de « fiabilité » décide de l'accès au train et au logement : un personnage découvre une erreur dans la sienne.
+- Une ville privée recrute des habitants : rédigez sa charte, puis le tract de ceux qui la combattent.
+- L'eau d'une métropole est cotée en bourse ; une sécheresse arrive : qui boit, qui paie ?
+- Un algorithme refuse une aide à une famille : enquête pour retrouver le critère caché.
+- Un quartier construit son propre réseau social et son centre de données : comment le gouverner ?
+- Votre implant ou votre identité biométrique est piratée : comment prouver que vous êtes vous ?
