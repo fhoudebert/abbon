@@ -33,3 +33,24 @@ La « hard SF » s'impose de respecter la science connue : ses intrigues naissen
 Revues (Nature, Science, Cell), communiqués des agences (NASA, ESA, CNES), programmes de la DARPA,
 scénarios publics de la Red Team Défense (2019-2023). Pour chaque annonce : qui l'a vérifiée, et
 a-t-elle été reproduite ?
+
+## Raccourcis cosmiques
+
+| Idée | Statut | À retenir |
+| --- | --- | --- |
+| Essaim de Dyson | Permis, hors de portée | Des capteurs en orbite, pas une coquille. On le chercherait par un excès d'infrarouge (Hephaistos, 2024 : 7 candidates, sans doute des galaxies lointaines). |
+| Espace courbe | Vérifié | Éclipse de 1919, lentilles gravitationnelles, GPS, ondes gravitationnelles (2015). |
+| Trou de ver | Permis par les équations | Il faudrait de l'énergie négative en masse ; jamais observé. |
+| Moteur de distorsion | Permis, irréalisable | Alcubierre (1994) : l'espace bouge, pas le vaisseau ; masse négative jamais vue. |
+| Énergie négative | Réelle, infime | Effet Casimir entre deux plaques très proches. |
+| Expansion plus rapide que la lumière | Réelle | C'est l'espace qui s'étire ; rien ne dépasse la lumière localement. |
+| Univers parallèles | Hypothèses | Everett (1957), univers-bulles de l'inflation ; invérifiables pour l'instant. |
+| Forme de l'univers | Ouverte | Plat à ≈ 0,2 % près (Planck) ; fini ou infini, on l'ignore (Luminet, 2003 : dodécaèdre de Poincaré, non confirmé). |
+| Anneau tordu, ruban de Möbius | Réels | Des objets à une seule face : la topologie, outil pour penser la forme de l'univers. |
+
+### Pistes d'écriture et de jeu de rôle
+
+- Une étoile qui « chauffe trop » en infrarouge : essaim de Dyson, ou phénomène naturel inconnu ?
+- Le premier trou de ver découvert : qui garde la porte, et que laisse-t-on passer ?
+- Un moteur de distorsion qui dévaste sa destination en freinant : arme ou moyen de transport ?
+- Un univers qui se referme : un explorateur retrouve, au bout d'un tour, les traces de son départ.

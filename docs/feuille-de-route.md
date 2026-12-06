@@ -330,6 +330,10 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
 - 3.3.0 de Culture générale : catégorie `futurs`, QCM « Possible, improbable, impossible » (14 questions,
   leurres tirés d'œuvres peu réalistes : dinosaures clonés, cerveau à 10 %, humains-piles, son dans
   l'espace, radio par intrication, zoom infini) et fiche avec pistes d'écriture : fait.
+- 3.4.0 : « Raccourcis cosmiques » (essaim de Dyson, espace courbe, trou de ver, moteur de distorsion et
+  masse négative, effet Casimir, expansion, univers parallèles, forme de l'univers, anneau tordu) : fait.
+  L'image de l'anneau a été fournie par l'auteur ; vérifier sa licence d'origine (nom de fichier de type
+  Pixabay) ou la remplacer par un dessin original.
 
 **Pistes complémentaires de l'auteur (6 décembre 2026)**, réparties en deux QCM de plus :
 - **Homme augmenté, cyborgs** (transhumanisme, cyberpunk) : interfaces cerveau-machine (lecture de la
