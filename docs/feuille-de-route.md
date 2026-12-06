@@ -209,3 +209,55 @@ les règles de sécurité sur des sources officielles (fabricants, fiches des fa
 Éduscol) ; quelques schémas (brochage, câblage d'une LED) seraient utiles : l'application accepte les
 images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, électronique) et Pépites
 (build123d, OrcaSlicer, OpenSCAD).
+
+## « Le corps humain, une machine étonnante » (à l'étude)
+
+**Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
+cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
+(transcription, régulation), pluricellularité et cellules souches, neurones, canaux et allostérie,
+enzymes, constitution des molécules, métabolisme (glycolyse, respiration cellulaire), organes (cœur,
+respiration et plèvre, reins et système rénine-angiotensine, digestion, reproduction), vitamines et
+acides aminés essentiels, microbiote, perturbateurs endocriniens.
+
+**Verdict.** Il y a largement matière, à condition de partir de curiosités et non d'un cours. L'existant
+ne fait pas doublon : SVT (programme de terminale : réflexes, muscle, stress, génétique) et Culture
+générale (corps humain : os, dents, foie ; le vivant étonnant : blob, épigénétique) couvrent d'autres
+angles. Le périmètre proposé est en partie de niveau universitaire : chaque question part d'un fait
+frappant, et l'explication donne le mécanisme.
+
+**Module proposé** (section sciences, niveau « culture générale », 6 à 8 QCM de 12 questions) :
+1. **La cellule, une usine** : 30 000 milliards de cellules ; procaryote et eucaryote ; ribosomes ;
+   mitochondries, anciennes bactéries ; endocytose et exocytose ; durée de vie des cellules
+   (globule rouge, intestin, neurone).
+2. **De l'ADN à la protéine** : 2 m d'ADN par cellule ; A, C, G, T et U ; transcription et traduction ;
+   code génétique ; environ 20 000 gènes et des milliers de types de régulation ; lien avec le QCM
+   d'épigénétique.
+3. **Énergie et métabolisme** : on recycle chaque jour à peu près son poids en ATP ; glycolyse et
+   respiration ; enzymes qui accélèrent les réactions d'un facteur gigantesque ; les éléments du vivant
+   (C, H, O, N, P, S) : de la graisse, pauvre en oxygène, au sucre, à la protéine (azote) et à l'ADN
+   (phosphore).
+4. **Communiquer : neurones, hormones, signaux** : vitesse de l'influx ; synapses ; canaux ouverts
+   par un ligand ; protéines allostériques (l'hémoglobine et son effet coopératif) ; hormones ;
+   perturbateurs endocriniens (définition de l'OMS, exemples réglementés, part d'incertitude).
+5. **Organes en action** : le cœur et ses 100 000 battements par jour ; la plèvre, film liquide qui
+   colle le poumon à la paroi (pneumothorax) ; le rein qui filtre environ 180 litres par jour ; le
+   système rénine-angiotensine-aldostérone et la tension artérielle ; le tube digestif et ses
+   surfaces d'échange.
+6. **Se nourrir** : les neuf acides aminés essentiels et leurs sources (complémentarité céréales et
+   légumineuses) ; rôle des vitamines ; vitamine D synthétisée par la peau puis activée par le foie et
+   le rein ; vitamine B12 et alimentation végétalienne.
+7. **Le microbiote, un écosystème** : environ autant de bactéries que de cellules humaines (estimation de
+   2016, qui corrige le « dix fois plus » souvent cité) ; rôles dans la digestion et l'immunité ;
+   antibiotiques ; ce qu'on sait et ce qu'on ignore.
+8. **Naître et se développer** (optionnel) : de l'œuf aux 200 types de cellules ; cellules souches ;
+   reproduction ; pluricellularité.
+
+**Points d'attention.**
+- Vérifier chaque chiffre sur des sources de référence (manuels universitaires, Inserm, OMS, revues) ;
+  plusieurs chiffres populaires sont faux (le rapport de 10 bactéries pour 1 cellule humaine).
+- Quelques simplifications de la liste sont à nuancer : la vitamine D est activée par deux
+  hydroxylations (foie puis rein) ; le zinc et le magnésium interviennent dans son action, sans en être
+  les activateurs directs. La suite « hydrocarbure → graisse → sucre → protéine → ADN » est une bonne
+  image de l'enrichissement en O, N et P, pas une voie de synthèse.
+- Pas de conseil médical ni de dosage : on explique le fonctionnement, on renvoie au médecin pour la santé.
+- Schémas utiles (cellule, synapse, néphron) : l'application accepte les images.
