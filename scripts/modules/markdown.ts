@@ -12,16 +12,33 @@ import type { RichDoc, RichNode, RichValue } from '$lib/domain/types';
 type Mark = { type: 'bold' | 'italic' | 'code' };
 
 /**
- * `![alt](cible)` : la cible peut contenir des parenthèses équilibrées (deux niveaux), pour les molécules
- * (`smiles:CC(=O)O`).
+ * `![alt](cible)` au début de `s` : [tout, alt, cible] ou null. La cible peut contenir des parenthèses
+ * équilibrées, à n'importe quelle profondeur, pour les molécules (`smiles:CC(=O)O`, stéroïdes…) ; pas d'espace.
  */
-const IMAGE = /^!\[([^\]]*)\]\(((?:[^()\s]|\((?:[^()\s]|\([^()\s]*\))*\))+)\)/;
+function matchImage(s: string): [string, string, string] | null {
+  const head = /^!\[([^\]]*)\]\(/.exec(s);
+  if (!head) return null;
+  let depth = 0;
+  for (let k = head[0].length; k < s.length; k++) {
+    const c = s[k];
+    if (/\s/.test(c)) return null;
+    if (c === '(') depth++;
+    else if (c === ')') {
+      if (depth === 0) {
+        const target = s.slice(head[0].length, k);
+        return target ? [s.slice(0, k + 1), head[1], target] : null;
+      }
+      depth--;
+    }
+  }
+  return null;
+}
 
 /** Cibles des images d'un texte source (pour préparer les molécules avant la compilation). */
 export function imageTargets(text: string): string[] {
   const out: string[] = [];
   for (let i = text.indexOf('!['); i !== -1; i = text.indexOf('![', i + 2)) {
-    const m = IMAGE.exec(text.slice(i));
+    const m = matchImage(text.slice(i));
     if (m) out.push(m[2]);
   }
   return out;
@@ -74,7 +91,9 @@ export function parseInline(src: string, ctx: MarkdownContext = {}): RichNode[] 
       out.push(mathNode('math', src.slice(i + 1, end), ctx));
       i = end;
     } else if (ch === '!' && src[i + 1] === '[') {
-      const m = IMAGE.exec(src.slice(i));
+      const m = matchImage(src.slice(i));
+      if (!m && ctx.image && /^!\[[^\]]*\]\(/.test(src.slice(i)))
+        throw new Error(`image mal formée (parenthèses non équilibrées ou espace dans la cible) : ${src.slice(i, i + 60)}…`);
       if (!m || !ctx.image) {
         buf += ch;
         continue;

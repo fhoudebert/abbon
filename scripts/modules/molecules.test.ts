@@ -20,6 +20,8 @@ describe('molécules (SMILES → SVG)', () => {
   });
 
   it('trouve les molécules d’un texte, parenthèses comprises', () => {
+    // Stéroïde : parenthèses imbriquées sur trois niveaux.
+    expect(imageTargets('![cholestérol](smiles:C1(CC(C(C)O)C)C1) fin')).toEqual(['smiles:C1(CC(C(C)O)C)C1']);
     expect(imageTargets('Voici ![acide éthanoïque](smiles:CC(=O)O) et ![x](fig.svg) ; ![b](smiles:CC(C(=O)O)N).')).toEqual([
       'smiles:CC(=O)O',
       'fig.svg',
