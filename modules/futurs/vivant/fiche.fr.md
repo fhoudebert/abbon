@@ -6,6 +6,7 @@
 | Écrire l'ADN avec la lumière | Programme GO de la DARPA, débuts | Biosécurité |
 | Calcul par organoïdes | Programme O-Circuit (2026) | Statut de neurones qui calculent |
 | Neuromorphique | Hala Point : 1,15 milliard de neurones, 2,6 kW | IA sobres et qui apprennent en continu |
+| Plasticité cérébrale | Cajal (1894) : l'apprentissage modifie les connexions ; Nobel 1906 | Entraîner, réparer, augmenter le cerveau ? |
 | Xénogreffe | Rein de porc modifié : 271 jours (2025) | Éthique animale, religions |
 | Organes imprimés | Tissus simples (oreille, 2022) ; pas d'organe complet | Vaisseaux sanguins |
 | Chimères | Embryons homme-singe (2021), reins humanisés chez le porc (2023) | Statut de l'animal |

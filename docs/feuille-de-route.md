@@ -370,6 +370,10 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   sujets politiques présentés avec arguments des partisans et des critiques. Le plan du module est achevé (12 QCM).
   Suite possible : revue annuelle des chiffres (juin ou décembre 2027 : arbitrage Próspera, application du
   règlement sur l'IA), schéma du cône des futurs, niveau « approfondissement ».
+- 0.4.1 : « Laboratoires du futur » gagne une question à choix multiple sur Santiago Ramón y Cajal (conférence
+  Croonian de 1894 : l'apprentissage modifie les connexions entre neurones, idée de plasticité cérébrale) ;
+  leurres : souvenirs implantés à distance, télékinésie, télépathie, microbe ciblant un ADN. Six réponses, à la
+  demande de l'auteur (avertissement de `module:check` accepté).
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
