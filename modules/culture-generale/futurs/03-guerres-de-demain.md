@@ -7,14 +7,14 @@ tags: [culture générale, science-fiction, prospective, défense, droit interna
 ---
 
 ## laser-cout · single
-Pourquoi les armées s'intéressent-elles autant aux lasers contre les drones ?
+Un drone d'attaque coûte quelques dizaines de milliers d'euros ; un missile intercepteur, souvent des centaines de milliers, voire des millions. Que change le laser ?
 
-- [x] Un tir coûte environ 10 £, contre plus d'un million pour un missile d'interception
-- [ ] Le laser détruit tout ce qu'il touche à des centaines de kilomètres, à travers les nuages
-- [ ] Le laser n'a besoin d'aucune électricité : il fonctionne avec la seule lumière du soleil
-- [ ] Un laser est invisible aux radars et peut donc traverser les défenses sans être détecté
+- [x] Un tir ne coûte que de l'électricité, quelques euros : on peut tirer sans ruiner le défenseur
+- [ ] Rien : un tir laser coûte autant qu'un missile, car il faut changer le cristal après chaque tir
+- [ ] Il coûte plus cher qu'un missile, mais il peut abattre les drones situés derrière l'horizon
+- [ ] Il est gratuit, car il fonctionne avec la seule lumière du Soleil captée par des miroirs
 
-> Le chiffre britannique (DragonFire, 2025) ne compte que l'électricité : l'équivalent d'un radiateur allumé une heure pour dix secondes de tir. L'enjeu est l'asymétrie : abattre un drone bon marché avec un missile coûteux ruine le défenseur. Le laser tire tant que le navire a du courant. Et si les guerres se gagnaient d'abord par le coût de chaque tir ?
+> Abattre un drone avec un missile qui coûte 10 à 100 fois plus cher, parfois bien davantage contre un petit drone, épuise les stocks et les budgets : c'est l'asymétrie des coûts. Pour un laser, dix secondes de tir consomment autant qu'un radiateur allumé une heure ; l'achat de l'arme reste coûteux. Et si les guerres se gagnaient d'abord par le prix de chaque tir ?
 
 ## laser-limites · single
 Quelle est la principale limite d'une arme laser actuelle ?
@@ -139,6 +139,6 @@ Entre 2019 et 2023, le ministère des Armées a réuni des auteurs de science-fi
 ## guerres-cloze · cloze
 Compléter.
 
-= Un tir laser coûte quelques {livres ~millions ~milliers} contre un drone, mais il craint le {brouillard ~froid ~vent}. Les lasers conçus pour {aveugler ~éblouir ~détecter} les combattants sont interdits depuis 1995. La guerre {cognitive ~nucléaire ~navale} vise la façon dont une population pense.
+= Un tir laser coûte quelques {euros ~millions ~milliers d'euros} contre un drone, mais il craint le {brouillard ~froid ~vent}. Les lasers conçus pour {aveugler ~éblouir ~détecter} les combattants sont interdits depuis 1995. La guerre {cognitive ~nucléaire ~navale} vise la façon dont une population pense.
 
 > Comprendre les armes de demain, c'est aussi connaître les règles qui les encadrent.

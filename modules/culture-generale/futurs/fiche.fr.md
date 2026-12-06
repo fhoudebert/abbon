@@ -57,8 +57,9 @@ a-t-elle été reproduite ?
 
 ## Guerres de demain
 
-- **Armes à énergie dirigée** : lasers contre drones et roquettes. DragonFire (Royaume-Uni) : ≈ 10 £ le tir
-  contre plus d'1 M£ pour un missile ; Iron Beam (Israël), livré fin 2025 ; HELMA-P (France, CILAS), Jeux de
+- **Armes à énergie dirigée** : lasers contre drones et roquettes. Un missile intercepteur coûte 10 à 100 fois
+  le prix d'un drone d'attaque (Shahed : ≈ 20 000 à 50 000 $), bien plus contre un petit drone ; un tir laser
+  ne coûte que quelques euros d'électricité (DragonFire, Royaume-Uni). Iron Beam (Israël), livré fin 2025 ; HELMA-P (France, CILAS), Jeux de
   Paris 2024, drones de 100 g à 25 kg jusqu'à ≈ 1 km. Limites : temps sur la cible, vue directe, brouillard,
   pluie, fumée, électricité et refroidissement.
 - **Micro-ondes de forte puissance** : un cône large qui grille l'électronique de plusieurs drones, à courte portée.
@@ -79,3 +80,27 @@ a-t-elle été reproduite ?
 - Deux essaims s'affrontent sans humain dans la boucle ; une erreur frappe des civils : qui est responsable ?
 - Une rumeur fabriquée sur mesure par une IA fait basculer une élection : comment la démasquer ?
 - Une classe forme sa propre Red Team et écrit le conflit de 2060 qu'il faut éviter.
+
+## Laboratoires du futur
+
+| Recherche | Où on en est | Question ouverte |
+| --- | --- | --- |
+| Optogénétique | Nobel 2026 ; vue partielle rendue à des aveugles (2021, 2026) | Modifier des souvenirs, des émotions ? |
+| Écrire l'ADN avec la lumière | Programme GO de la DARPA, débuts | Biosécurité |
+| Calcul par organoïdes | Programme O-Circuit (2026) | Statut de neurones qui calculent |
+| Neuromorphique | Hala Point : 1,15 milliard de neurones, 2,6 kW | IA sobres et qui apprennent en continu |
+| Xénogreffe | Rein de porc modifié : 271 jours (2025) | Éthique animale, religions |
+| Organes imprimés | Tissus simples (oreille, 2022) ; pas d'organe complet | Vaisseaux sanguins |
+| Chimères | Embryons homme-singe (2021), reins humanisés chez le porc (2023) | Statut de l'animal |
+| Cellule minimale | 473 gènes (2016), un tiers de fonction inconnue | Concevoir la vie |
+| Xénobots | Cellules de grenouille assemblées par algorithme (2020) | Ni animal ni machine |
+| Tardigrades | Dsup : ≈ 40 % de dégâts en moins sous rayons X (cellules, 2016) | Protéger les astronautes |
+| Désextinction | Loups gris modifiés (2025) ; bouquetin cloné mort en quelques minutes (2003) | Esprit critique, écologie |
+| Vie miroir | Appel à ne pas la créer (2024) | Moratoire, contrôle |
+
+### Pistes d'écriture et de jeu de rôle
+
+- Un procès : un souvenir a été effacé par la lumière ; était-ce un soin ou une manipulation ?
+- Un ordinateur en organoïdes montre des signes de sommeil : peut-on l'éteindre ?
+- Un laboratoire privé crée une bactérie miroir : course contre la montre pour la contenir.
+- Des « loups terribles » relâchés dans un parc : qui répond de leurs attaques ?

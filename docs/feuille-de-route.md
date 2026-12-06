@@ -336,6 +336,10 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   carrée tordu d'un quart de tour, calculé et dessiné pour Abbon, gris sur fond transparent).
   3.5.2 : image définitive fournie par l'auteur, libre de droits (anneau seul, détouré sur fond transparent,
   contour gris pour rester visible en thème clair comme en thème sombre).
+- 3.6.0 : « Laboratoires du futur » (optogénétique, vue rendue, ADN écrit par la lumière, organoïdes
+  calculants, neuromorphique, rein de porc, organes imprimés, chimères, cellule minimale, xénobots,
+  tardigrades, désextinction, vie miroir) : fait. Coût du laser exprimé en rapport de prix et en euros
+  (un missile coûte 10 à 100 fois un drone d'attaque, davantage contre un petit drone), sans livres sterling.
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -403,7 +407,7 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 1. Possible, improbable, impossible (fait).
 2. Raccourcis cosmiques (fait).
 3. Guerres de demain (fait).
-4. Laboratoires du futur : optogénétique, organes, chimères, vie miroir, désextinction, organismes extrêmes.
+4. Laboratoires du futur (fait).
 5. Homme augmenté et cyborgs : implants, interfaces cerveau-machine, transhumanisme, corps marchandise,
    mémoire externalisée, statut juridique du cyborg.
 6. Cyberpunk : données, villes et pouvoir (liste 1).
