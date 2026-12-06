@@ -18,12 +18,14 @@ id: org.abbon.boucherie
 #         jumeau à bifteck ou à pot-au-feu ; gîte à la noix, rond et plat de tranche ; questions et fiche renumérotées.
 # 0.2.2 : corrections de l'auteur : l'araignée est la bande 24, plat et rond de tranche et mouvant en 25, plus de zone
 #         sur les pattes avant (26 zones) ; traits tracés à la main régularisés.
-version: 0.2.2
+# 0.3.0 : le porc : schéma de découpe (14 zones, d'après une image générée par IA sur les consignes de l'auteur,
+#         inspirée de jeretiens.net ; lignes redessinées), 14 questions et une fiche.
+version: 0.3.0
 date: 2026-12-06
 title:
   fr: "Boucherie : les morceaux et leur cuisine"
 description:
-  fr: "Pour le cuisinier amateur : situer les morceaux du bœuf sur un schéma de découpe (collier, basses côtes, paleron, macreuse, entrecôte, plat de côtes, faux-filet, filet, rumsteck, bavette, flanchet, onglet, araignée, gîte…) et choisir le bon morceau pour chaque cuisson : grillade, rôti, pot-au-feu, bourguignon, tartare. Les mentions de l'étiquette en boucherie et les « morceaux du boucher ». Avec une fiche de révision par thème."
+  fr: "Pour le cuisinier amateur : situer les morceaux du bœuf sur un schéma de découpe (collier, basses côtes, paleron, macreuse, entrecôte, plat de côtes, faux-filet, filet, rumsteck, bavette, flanchet, onglet, araignée, gîte…) et choisir le bon morceau pour chaque cuisson : grillade, rôti, pot-au-feu, bourguignon, tartare. Le porc, de l'échine au jambon, de la choucroute aux rillettes. Les mentions de l'étiquette en boucherie et les « morceaux du boucher ». Avec une fiche de révision par thème."
 level: loisir
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -39,3 +41,5 @@ categories:
     name: { fr: "Les morceaux du bœuf : où sont-ils ?" }
   - id: cuisson
     name: { fr: "Quel morceau pour quelle cuisson ?" }
+  - id: porc
+    name: { fr: "Le porc : les morceaux et leurs usages" }

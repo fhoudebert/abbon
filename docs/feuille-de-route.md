@@ -558,8 +558,14 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - Corrections de l'auteur : l'araignée devient la bande 24 de la cuisse, plat de tranche, rond de tranche et mouvant forment la zone 25 ; les pattes avant ne sont plus une zone. 26 zones en tout.
 - Les traits tracés à la main sont régularisés (courbes lissées).
 
+### 0.3.0 (7 décembre 2026)
+
+- Le porc : schéma de découpe à 14 zones (tête, oreille, bajoue, échine, carré, longe, croupe, queue, jambon, poitrine, côtelettes et travers, épaule, jarret, pied), d'après une image générée par IA sur les consignes de l'auteur, inspirée de jeretiens.net. Lignes de découpe redessinées ; la zone « 12 » en double de l'image d'origine, au milieu du flanc, est rattachée à la poitrine (10).
+- 14 questions (9 sur le schéma, choucroute, rillettes, jambon cuit et sec, « tout est bon dans le cochon ») et une fiche.
+
 ### Reste à faire
 
+- Faire valider par l'auteur le schéma du porc (zone 12 en double, limites de la poitrine et des côtelettes).
 - Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).
 - Fait : légende des 26 zones validée par l'auteur (6 décembre 2026). Reste : relecture des usages (questions de cuisson) ; noms régionaux.
 - Publier `Abbon-boucherie-0.2.2.qcm` dans `questionnaires/fr/cuisine/` (le catalogue ne montrait encore que `transformation` le 6 décembre au soir).

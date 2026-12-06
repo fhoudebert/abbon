@@ -1,0 +1,22 @@
+## Les morceaux du porc
+
+![Schéma de découpe du porc vu de côté, la tête à droite, avec ses zones numérotées de 1 à 14](figures/porc.svg)
+
+| N° | Morceau | Usages |
+| --- | --- | --- |
+| 1 | Tête | Fromage de tête, joues braisées |
+| 2 | Oreille | Grillée, en vinaigrette |
+| 3 | Bajoue (gras noble) | Pâtés, saucissons ; guanciale |
+| 4 | Échine | Rôti, côtes échine grillées, braisé |
+| 5 | Carré | Rôti, côtes de porc |
+| 6 | Longe | Rôti, filet, médaillons |
+| 7 | Croupe | Filet mignon, pointe de filet : rôtir, poêler |
+| 8 | Queue | Bouillons, potées |
+| 9 | Jambon | Rôti, rouelle ; jambon cuit ou sec |
+| 10 | Poitrine (ventre) | Lardons, lard, bacon, rillettes, petit salé |
+| 11 | Côtelettes, travers | Grillés, marinés, potées |
+| 12 | Épaule (palette) | Rôti, braisé, sauté ; choucroute, potée |
+| 13 | Jarret (jambonneau) | Poché, braisé, salé ; choucroute |
+| 14 | Pied | Pané et grillé, en gelée |
+
+Le schéma est simplifié ; les noms et les découpes varient selon les régions. Les morceaux gras ou gélatineux (poitrine, jarret, pied, queue) aiment les cuissons longues ; les morceaux maigres (filet, filet mignon, carré) se cuisent plus vite et sèchent s'ils cuisent trop.
