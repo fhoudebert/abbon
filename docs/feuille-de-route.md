@@ -332,8 +332,8 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
   l'espace, radio par intrication, zoom infini) et fiche avec pistes d'écriture : fait.
 - 3.4.0 : « Raccourcis cosmiques » (essaim de Dyson, espace courbe, trou de ver, moteur de distorsion et
   masse négative, effet Casimir, expansion, univers parallèles, forme de l'univers, anneau tordu) : fait.
-  L'image de l'anneau a été fournie par l'auteur ; vérifier sa licence d'origine (nom de fichier de type
-  Pixabay) ou la remplacer par un dessin original.
+  3.5.1 : l'image de l'anneau, de licence inconnue, est remplacée par un rendu original (anneau de section
+  carrée tordu d'un quart de tour, calculé et dessiné pour Abbon, gris sur fond transparent).
 - 3.5.0 : « Guerres de demain » (armes à énergie dirigée : lasers DragonFire, Iron Beam, HELMA-P, micro-ondes,
   limites, lasers aveuglants interdits, syndrome de La Havane ; essaims, armes autonomes, guerre cognitive,
   armes biologiques et convention de 1972, Red Team Défense) : fait, sans détail technique ni opérationnel.
@@ -355,3 +355,59 @@ un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à
 
 **Ordre suggéré** : Laboratoires du futur, Homme augmenté, puis Énergie, Guerres de demain, Sociétés de
 demain et l'Atelier d'intrigues. À sept QCM, la catégorie pourra devenir un module à part.
+
+### Vers un module « Futurs plausibles » (étude du 6 décembre 2026)
+
+**Décision proposée** : à partir de six QCM, la catégorie `futurs` quitte Culture générale pour un module
+à part (`futurs`), comme volcans et animaux sont passés au module Nature en 3.0.0. Trois QCM sont faits
+(Possible, improbable, impossible ; Raccourcis cosmiques ; Guerres de demain).
+
+**Analyse des deux listes de l'auteur.** Ce sont des scénarios, pas des faits : beaucoup décrivent des
+tendances déjà mesurables (surveillance, plateformes, données), d'autres des avenirs souhaités ou redoutés.
+Règle retenue : une question ne porte que sur ce qui est vérifiable (une loi, une expérience, un projet
+réel, une œuvre, un ordre de grandeur) ; le scénario va dans l'explication (« et si… »), la fiche et
+l'atelier d'intrigues. Pour les sujets politiques (mégacorporations, villes privées, surveillance), on
+présente les arguments des partisans et des critiques sans trancher.
+
+**Cyberpunk** (liste 1, 31 thèmes regroupés) : le genre (« high tech, low life ») sert de loupe sur des
+tendances réelles. Ancrages vérifiés :
+- Notation sociale : interdite dans l'Union européenne depuis le 2 février 2025 (AI Act, article 5).
+- Ville privée : Próspera (Roatán, Honduras), zone à statut spécial gérée par une entreprise, avec ses
+  propres règles civiles ; loi des ZEDE déclarée inconstitutionnelle par la Cour suprême en 2024, litige
+  en cours. Bon exemple de débat : innovation ou atteinte à la souveraineté ?
+- Économie de la donnée, plateformes, gouvernance algorithmique, identité numérique : RGPD, courtiers en
+  données, accès au crédit ou à l'emploi par algorithme.
+- Résistance et réappropriation : réseaux décentralisés (fédivers), logiciel libre, fablabs (lien avec
+  les modules Pépites et FabLab), déconnexion volontaire.
+- Hybridation, marchandisation du corps, transhumanisme, mémoire externalisée : vers le QCM « Homme augmenté ».
+- Mégalopoles, ségrégation climatique, privatisation de l'eau ou de l'air : vers « Effondrements et résilience ».
+
+**Autres idées SF** (liste 2) : humanité spatiale, vivant modifié, IA chercheuse, civilisation
+interstellaire, fragilité des sociétés complexes, prolongation de la vie, vie extraterrestre, catastrophes
+qui ramènent à un « âge sombre ». Ancrages vérifiés :
+- Artemis II (avril 2026) : premier équipage autour de la Lune depuis 1972, record de distance pour des humains.
+- Ressources spatiales : traité de l'espace (1967) contre l'appropriation nationale ; lois américaine (2015)
+  et luxembourgeoise (2017) sur l'exploitation des ressources ; accords Artemis.
+- Désextinction : les « loups terribles » de Colossal (2025), des loups gris modifiés sur une vingtaine de
+  gènes ; la plupart des scientifiques refusent d'y voir une vraie désextinction. Bon exercice critique.
+- Biosignatures : K2-18 b et le sulfure de diméthyle (2025), signal contesté par des analyses indépendantes.
+- Vaisseaux générationnels : Aurora (Kim Stanley Robinson, 2015), Seveneves (Neal Stephenson, 2015),
+  Calypso (Oliver K. Langmead, 2024, roman en vers) ; hibernation : recherches sur la torpeur.
+- Catastrophes : impact de Chicxulub, astéroïdes et mission DART (2022), éruptions géantes, tempête
+  solaire de 1859 (Carrington), hiver nucléaire, supernova proche ; fragilité des réseaux et des chaînes
+  d'approvisionnement ; « de la croissance à la résilience ».
+
+**Plan du module (une douzaine de QCM)**
+1. Possible, improbable, impossible (fait).
+2. Raccourcis cosmiques (fait).
+3. Guerres de demain (fait).
+4. Laboratoires du futur : optogénétique, organes, chimères, vie miroir, désextinction, organismes extrêmes.
+5. Homme augmenté et cyborgs : implants, interfaces cerveau-machine, transhumanisme, corps marchandise,
+   mémoire externalisée, statut juridique du cyborg.
+6. Cyberpunk : données, villes et pouvoir (liste 1).
+7. Intelligences artificielles : chercheuses, agents, collègues ; conscience, responsabilité, droits.
+8. Humanité spatiale : Lune, Mars, astéroïdes, droit de l'espace, vaisseaux générationnels.
+9. Vie ailleurs : biosignatures, paradoxe de Fermi, communiquer avec une intelligence radicalement autre.
+10. Effondrements et résilience : catastrophes naturelles et humaines, fragilité des systèmes, survie.
+11. Énergie et matière (fusion, supraconducteurs, concurrence énergétique).
+12. Atelier d'intrigues : scénarios de jeu de rôle, synthèse des grands futurs (utopies, dystopies, ambivalents).

@@ -107,9 +107,9 @@ En 2003, l'astrophysicien français Jean-Pierre Luminet et ses collègues propos
 > Dans un espace fini, les plus grandes ondes ne « tiennent » pas, comme les notes trop graves dans une petite flûte. Un tel univers produirait aussi des images multiples des mêmes objets. Les recherches suivantes n'en ont pas trouvé de preuve ; la question de la forme de l'univers reste ouverte. Et si l'on voyait notre propre galaxie, jeune, dans une autre direction du ciel ?
 
 ## anneau-tordu · single
-Ce dessin évoque un anneau de section carrée, tordu d'un quart de tour : en faisant le tour, la face du dessus devient la paroi intérieure. Combien de faces cet objet a-t-il en réalité ?
+Ce dessin montre un anneau de section carrée, tordu d'un quart de tour : en faisant le tour, la face du dessus devient la paroi intérieure. Combien de faces cet objet a-t-il en réalité ?
 
-![Dessin en gris d'un anneau épais dont la face du dessus, en faisant le tour, se tord pour devenir la paroi intérieure](figures/anneau-tordu.png)
+![Anneau épais en gris, de section carrée, tordu sur lui-même : en faisant le tour, la face du dessus passe peu à peu sur le côté intérieur](figures/anneau-tordu.png)
 
 - [x] Une seule, qui fait quatre fois le tour avant de revenir à son point de départ
 - [ ] Quatre, comme un anneau ordinaire de section carrée, simplement mal dessiné
