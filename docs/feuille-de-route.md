@@ -229,7 +229,12 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.7.0 Second QCM de la catégorie `organes`, « Organes en schémas » (10 questions, 9 schémas à lettres) :
   circulation double, tube digestif, foie, vésicule et pancréas, appareil respiratoire et diaphragme, artère,
   veine et capillaire en coupe, oreille, encéphale, appareils reproducteurs féminin et masculin ; fiche
-  complétée (« Lire les schémas ») : fait. Pistes : squelette et articulations, peau, appareil urinaire entier.
+  complétée (« Lire les schémas ») : fait.
+- 0.8.0 Nouvelle catégorie `mouvement` (« Bouger et se protéger : os, muscles, peau ») : QCM « Os, muscles, peau
+  et voies urinaires » (12 questions, 6 schémas : os long et moelle, articulation, biceps et triceps, sarcomère,
+  peau en coupe, appareil urinaire) ; os vivant et remodelage, calcium, 600 muscles, courbatures et acide
+  lactique, surface de la peau ; fiche : fait. Pistes : les sens (vue, goût, odorat, toucher), le sommeil,
+  le sang (cellules, coagulation, groupes), la respiration cellulaire à l'effort.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

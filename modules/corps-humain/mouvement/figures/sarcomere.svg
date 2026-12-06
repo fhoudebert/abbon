@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" font-family="sans-serif" font-size="18">
+  <!-- stries Z, aux deux bouts -->
+  <path d="M30 30 L30 190 M370 30 L370 190" fill="none" stroke="currentColor" stroke-width="4"/>
+  <path d="M30 60 L170 60 M230 60 L370 60" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M30 110 L170 110 M230 110 L370 110" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M30 160 L170 160 M230 160 L370 160" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M110 85 L290 85" fill="none" stroke="currentColor" stroke-width="6"/>
+  <path d="M120 85 l-6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M134 85 l-6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M148 85 l-6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M162 85 l-6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M176 85 l-6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M190 85 l-6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M204 85 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M218 85 l6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M232 85 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M246 85 l6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M260 85 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M274 85 l6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M288 85 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M110 135 L290 135" fill="none" stroke="currentColor" stroke-width="6"/>
+  <path d="M120 135 l-6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M134 135 l-6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M148 135 l-6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M162 135 l-6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M176 135 l-6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M190 135 l-6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M204 135 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M218 135 l6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M232 135 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M246 135 l6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M260 135 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M274 135 l6 -10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M288 135 l6 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="70" y="24">A</text>
+    <text x="192" y="214">B</text>
+    <text x="12" y="214">C</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="78" y1="30" x2="80" y2="58"/>
+    <line x1="198" y1="198" x2="200" y2="138"/>
+    <line x1="20" y1="200" x2="28" y2="180"/>
+  </g>
+</svg>

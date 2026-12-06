@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 380 360" font-family="sans-serif" font-size="18">
+  <path d="M100 50 C50 50 44 150 100 150 C120 150 124 120 114 100 C124 80 120 50 100 50 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M300 50 C350 50 356 150 300 150 C280 150 276 120 286 100 C276 80 280 50 300 50 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- conduits qui descendent des reins -->
+  <path d="M112 100 C130 160 160 220 180 262 M288 100 C270 160 240 220 220 262" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- réservoir -->
+  <path d="M160 250 C150 330 250 330 240 250 C232 236 168 236 160 250 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- conduit de sortie -->
+  <path d="M194 318 L194 360 M206 318 L206 360" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- aorte et veine cave, reliées aux reins -->
+  <path d="M190 20 L190 230 M210 20 L210 230" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M120 92 L190 92 M210 92 L280 92" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="22" y="60">A</text>
+    <text x="100" y="220">B</text>
+    <text x="282" y="300">C</text>
+    <text x="236" y="356">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="36" y1="62" x2="64" y2="80"/>
+    <line x1="116" y1="214" x2="148" y2="200"/>
+    <line x1="280" y1="294" x2="240" y2="290"/>
+    <line x1="234" y1="350" x2="208" y2="346"/>
+  </g>
+</svg>
