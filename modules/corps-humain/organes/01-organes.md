@@ -96,6 +96,18 @@ Quelle différence frappante sépare la production des gamètes chez l'homme et 
 
 > À la naissance, les ovaires contiennent un à deux millions d'ovocytes, environ 400 000 à la puberté ; la plupart dégénèrent. L'ovocyte est la plus grosse cellule humaine (environ 0,1 mm, visible à l'œil nu), le spermatozoïde l'une des plus petites. La fécondation a lieu en général dans la trompe. Environ 400 seulement seront libérés au cours de la vie.
 
+## schema-nephron · single
+Sur ce schéma simplifié d'un néphron, où le sang est-il d'abord filtré ?
+
+![Schéma d'un néphron : une petite pelote de vaisseaux dans une capsule (A), suivie d'un tube sinueux (B), d'une longue boucle en épingle à cheveux (C) et d'un tube vertical où se jettent les néphrons (D)](figures/nephron.svg)
+
+- [x] En A, le glomérule : une pelote de capillaires où le plasma passe dans le tube
+- [ ] En B, le tube sinueux, où l'urine finale est stockée jusqu'à la miction
+- [ ] En C, l'anse en épingle, où le sang entre directement dans le tube
+- [ ] En D, le tube collecteur, où sont fabriqués les globules rouges
+
+> Le filtrat traverse ensuite le tube (B), qui réabsorbe eau, sel, glucose ; l'anse de Henle (C) permet de concentrer l'urine ; le tube collecteur (D), réglé par une hormone, ajuste la quantité d'eau éliminée. L'urine rejoint ensuite le bassinet puis la vessie.
+
 ## organes-cloze · cloze
 Complétez.
 

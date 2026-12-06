@@ -126,6 +126,18 @@ Pourquoi un antibiotique ne soigne-t-il pas un rhume ou la grippe ?
 
 > Les antibiotiques bloquent la paroi, les ribosomes ou l'ADN des bactéries. Les prendre sans raison favorise les bactéries résistantes et abîme le microbiote. Contre certains virus, il existe des antiviraux spécifiques ; pour les autres, ce sont nos défenses qui guérissent l'infection.
 
+## schema-anticorps · single
+Sur ce schéma d'un anticorps, que représente l'élément A, fixé à l'extrémité de chaque bras ?
+
+![Schéma d'un anticorps en forme de Y : une forme grise (A) fixée au bout de chaque bras, une chaîne courte le long de chaque bras (B) et deux longues chaînes formant le pied et les bras (C), reliées par des pointillés](figures/anticorps.svg)
+
+- [x] L'antigène, la cible reconnue par l'anticorps
+- [ ] Un globule rouge, transporté par l'anticorps
+- [ ] Le noyau du lymphocyte qui a produit l'anticorps
+- [ ] Une molécule d'ATP qui fournit l'énergie de l'anticorps
+
+> Un anticorps est formé de deux chaînes lourdes (C) et de deux chaînes légères (B), reliées par des ponts (pointillés). Les extrémités des bras, très variables d'un anticorps à l'autre, forment les deux sites qui saisissent l'antigène ; le pied, constant, est reconnu par les phagocytes.
+
 ## immunite-cloze · cloze
 Complétez.
 

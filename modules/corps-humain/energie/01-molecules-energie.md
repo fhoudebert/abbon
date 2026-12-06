@@ -46,6 +46,18 @@ L'ATP est la « monnaie énergétique » des cellules. Quelle masse d'ATP un adu
 
 > Chaque molécule d'ATP est cassée et reconstruite des centaines de fois par jour : en libérant un phosphate, elle fournit l'énergie des muscles, des pompes de la membrane, des synthèses. La plus grande part est régénérée dans les mitochondries.
 
+## glucose · single
+Quelle molécule, carburant principal de nos cellules et seul carburant habituel du cerveau, est dessinée ici ?
+
+![Formule topologique du glucose, C6H12O6 : un cycle à six atomes dont un oxygène, portant cinq groupes OH](smiles:OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O)
+
+- [x] Le glucose, un sucre de formule C₆H₁₂O₆
+- [ ] Le cholestérol, un lipide de la membrane
+- [ ] L'urée, un déchet éliminé par les reins
+- [ ] La caféine, un excitant du café et du thé
+
+> Le cycle porte cinq groupes –OH : ce sucre se dissout bien dans l'eau du sang, où sa concentration est maintenue autour de 1 g par litre. Le cerveau consomme environ 120 g de glucose par jour. Il est stocké sous forme de glycogène, une longue chaîne de glucoses, dans le foie et les muscles.
+
 ## glycolyse · single
 Que se passe-t-il pendant la glycolyse, première étape de l'utilisation du glucose ?
 

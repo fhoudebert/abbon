@@ -96,6 +96,18 @@ Pourquoi l'évaluation des perturbateurs endocriniens est-elle délicate ?
 
 > Le principe « la dose fait le poison » s'applique mal à des substances qui imitent des hormones actives en quantités infimes. Les effets observés sur la faune (poissons féminisés en aval de rejets) ont été des signaux d'alerte. Les agences sanitaires évaluent les substances au cas par cas.
 
+## schema-synapse · single
+Sur ce schéma d'une synapse, que représentent les éléments marqués B ?
+
+![Schéma d'une synapse : en haut, l'extrémité du neurone qui envoie le message (A) contient des sphères remplies de points (B) ; un espace étroit (C) la sépare du neurone qui reçoit, dont la membrane porte de petits rectangles (D)](figures/synapse.svg)
+
+- [x] Des vésicules de neurotransmetteurs, prêtes à être libérées par exocytose
+- [ ] Des mitochondries, qui fournissent l'énergie du neurone récepteur
+- [ ] Des noyaux de neurones, qui contiennent l'ADN de la cellule nerveuse
+- [ ] Des globules rouges, qui apportent le dioxygène dans la fente
+
+> A est le neurone présynaptique, C la fente synaptique, D les récepteurs du neurone postsynaptique, souvent des canaux qui s'ouvrent quand un neurotransmetteur s'y fixe. L'arrivée de l'influx fait entrer du calcium, qui déclenche la fusion des vésicules avec la membrane.
+
 ## communication-cloze · cloze
 Complétez.
 

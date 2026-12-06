@@ -214,7 +214,8 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 
 - 0.1.0 Six QCM, thèmes regroupés : cellule (avec pluricellularité et cellules souches), ADN et protéines (avec régulation), molécules, énergie et enzymes (glycolyse, respiration, cofacteurs), communication (neurones, canaux, allostérie, hormones, perturbateurs endocriniens), organes (cœur, plèvre, reins et système rénine-angiotensine, digestion, reproduction), nutrition et microbiote (acides aminés, vitamines, vitamine D et magnésium) ; 64 questions : fait.
 - 0.2.0 « Naître, grandir, vieillir » et « Se défendre : l'immunité » (25 questions) : fait.
-- Ensuite : schémas (cellule, synapse, néphron, anticorps).
+- 0.3.0 Schémas (cellule, synapse, néphron, anticorps), en SVG qui suivent le thème : fait.
+- Ensuite : molécules dessinées (glucose, ATP, acides aminés) avec la syntaxe `smiles:`.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" font-family="sans-serif" font-size="18">
+  <circle cx="80" cy="70" r="34" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M60 58 q10 -14 20 0 q10 14 20 0 M58 76 q12 -12 24 0 q12 12 24 0" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M110 80 C150 90 130 120 165 125 C200 130 175 95 205 100 C225 104 215 120 220 130 L220 270 Q240 300 260 270 L260 140 C262 110 300 105 300 130 C300 150 280 150 290 165 L330 165 L330 300" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M330 40 L330 165" fill="none" stroke="currentColor" stroke-width="3"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="20" y="30">A</text>
+    <text x="150" y="160">B</text>
+    <text x="270" y="300">C</text>
+    <text x="355" y="240">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="36" y1="34" x2="56" y2="48"/>
+    <line x1="160" y1="142" x2="165" y2="128"/>
+    <line x1="266" y1="292" x2="252" y2="285"/>
+    <line x1="351" y1="236" x2="333" y2="230"/>
+  </g>
+</svg>

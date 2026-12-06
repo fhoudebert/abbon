@@ -106,6 +106,18 @@ Quel avantage la vie pluricellulaire apporte-t-elle, apparue indépendamment plu
 
 > Animaux, plantes terrestres, algues rouges et brunes, champignons ont « inventé » la pluricellularité séparément. Le prix à payer : chaque cellule doit renoncer à se multiplier pour son propre compte. Le cancer, c'est justement une cellule qui rompt ce pacte.
 
+## schema-cellule · single
+Sur ce schéma simplifié d'une cellule animale, quelle structure désigne la lettre C ?
+
+![Schéma d'une cellule animale : une membrane (A), un noyau avec son nucléole (B), deux organites ovales à replis internes (C) et des points dispersés dans le cytoplasme (D)](figures/cellule.svg)
+
+- [x] Une mitochondrie, reconnaissable aux replis de sa membrane interne
+- [ ] Le noyau, qui contient l'ADN et un nucléole bien visible
+- [ ] Un ribosome, assez gros ici pour qu'on voie ses replis
+- [ ] La membrane, qui entoure toute la cellule et la protège
+
+> A est la membrane plasmique, B le noyau (le disque foncé est le nucléole, où sont fabriqués les ribosomes), D des ribosomes, minuscules. Les replis internes de la mitochondrie, les crêtes, augmentent la surface où se fabrique l'ATP. Un schéma réel montrerait aussi le réticulum, l'appareil de Golgi, les lysosomes.
+
 ## cellule-cloze · cloze
 Complétez.
 
