@@ -233,8 +233,12 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.8.0 Nouvelle catégorie `mouvement` (« Bouger et se protéger : os, muscles, peau ») : QCM « Os, muscles, peau
   et voies urinaires » (12 questions, 6 schémas : os long et moelle, articulation, biceps et triceps, sarcomère,
   peau en coupe, appareil urinaire) ; os vivant et remodelage, calcium, 600 muscles, courbatures et acide
-  lactique, surface de la peau ; fiche : fait. Pistes : les sens (vue, goût, odorat, toucher), le sommeil,
-  le sang (cellules, coagulation, groupes), la respiration cellulaire à l'effort.
+  lactique, surface de la peau ; fiche : fait.
+- 0.9.0 Catégories `sens` (« Les sens : bien plus que cinq », 12 questions : carte de la langue, goût et odorat,
+  400 récepteurs d'odeurs, schémas du nez et de la rétine, cônes et bâtonnets, daltonisme, TRPV1 et TRPM8,
+  toucher, sons aigus) et `sang` (« Le sang, un tissu liquide », 10 questions : tube centrifugé, cellules,
+  globule sans noyau, sang bleu, fer, EPO, coagulation, hémophilie B des Romanov, don du sang) : fait.
+  Pistes : le sommeil, le métabolisme à l'effort, la douleur.
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 170 340" font-family="sans-serif" font-size="18">
+  <!-- tube : contour et fond arrondi -->
+  <path d="M90 20 L90 300 Q90 330 120 330 Q150 330 150 300 L150 20" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- globules rouges en bas, environ 45 % -->
+  <path d="M90 186 L150 186 L150 300 Q150 330 120 330 Q90 330 90 300 Z" fill="currentColor" fill-opacity="0.45" stroke="none"/>
+  <!-- mince couche blanchâtre -->
+  <rect x="90" y="178" width="60" height="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2"/>
+  <!-- plasma, environ 55 % -->
+  <path d="M90 40 L150 40" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="190" y="116">A</text>
+    <text x="190" y="186">B</text>
+    <text x="190" y="262">C</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="186" y1="110" x2="154" y2="110"/>
+    <line x1="186" y1="182" x2="154" y2="182"/>
+    <line x1="186" y1="256" x2="154" y2="256"/>
+  </g>
+</svg>
