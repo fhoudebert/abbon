@@ -267,3 +267,63 @@ frappant, et l'explication donne le mécanisme.
   image de l'enrichissement en O, N et P, pas une voie de synthèse.
 - Pas de conseil médical ni de dosage : on explique le fonctionnement, on renvoie au médecin pour la santé.
 - Schémas utiles (cellule, synapse, néphron) : l'application accepte les images.
+
+## « Futurs plausibles » : science-fiction réaliste et prospective (étude, 6 décembre 2026)
+
+**Faisabilité : oui, dans Culture générale**, sous une nouvelle catégorie `futurs` (« Futurs plausibles :
+labos, utopies, dystopies »), quitte à en faire un module à part si elle dépasse quatre ou cinq QCM. Le
+sujet se prête au QCM à une condition : chaque bonne réponse repose sur un fait vérifiable (un résultat
+publié, un programme public, une loi physique) ou sur une contrainte posée dans l'énoncé. L'imagination
+passe par les mises en situation, les leurres et les pistes d'écriture des fiches, jamais par une
+« bonne réponse » qui ne serait qu'une opinion sur l'avenir.
+
+**Objectifs** (demande de l'auteur) : donner envie de faire de la recherche ; réfléchir à l'évolution de la
+société ; stimuler l'imagination (jeu de rôle, roman, vidéo, 3D) ; apprendre à faire de la veille.
+
+**Matière vérifiée** (à revérifier à l'écriture, le domaine bouge vite) :
+- Optogénétique : prix Nobel de médecine 2026 (Deisseroth, Hegemann, Nagel) ; essais de restauration
+  partielle de la vue (Sahel et Roska, 2021 puis NEJM 2026 ; Nanoscope MCO-010 en demande d'autorisation).
+- DARPA : programme GO (écrire de l'ADN ou de l'ARN dans une cellule vivante avec la lumière, sans modèle) ;
+  O-Circuit (calcul avec des organoïdes de neurones vivants, début prévu fin 2026).
+- Neuromorphique : Hala Point d'Intel, 1,15 milliard de neurones artificiels pour 2,6 kW (un cerveau
+  humain : environ 86 milliards de neurones pour une vingtaine de watts).
+- Organes : un rein de porc modifié a fonctionné 271 jours chez un patient (2025), qui a ensuite reçu un
+  rein humain ; organoïdes ; chimères homme-animal au stade embryonnaire.
+- Vie miroir : en 2024, 38 chercheurs, dont certains y travaillaient, demandent de ne pas créer de bactéries
+  miroirs ; un précédent rare d'autolimitation, à rapprocher d'Asilomar (1975).
+- Fusion : NIF, ignition en 2022, record de 8,6 MJ pour 2,08 MJ de laser en 2025 (gain de cible 4,1, mais
+  loin du gain « à la prise ») ; ITER en retard.
+- Supraconducteurs : records des hydrures au-delà de 100 GPa ; LK-99 (2023) réfuté ; aucun supraconducteur
+  à température et pression ambiantes confirmé.
+- Prospective française : la Red Team Défense (2019-2023), auteurs de SF et scientifiques mandatés par le
+  ministère des Armées, scénarios publics à horizon 2030-2060 (« Ces guerres qui nous attendent »).
+
+**Leurres « qui ont l'air possibles »** (et pourquoi ils ne le sont pas, ou pas ainsi) : voyage dans le
+passé ; communication plus rapide que la lumière par intrication (théorème de non-communication) ; centrale
+à « rayonnement galactique » (le flux des rayons cosmiques est infime) ; antimatière comme source d'énergie
+(c'est un stockage, très coûteux à remplir) ; mouvement perpétuel ; téléportation de matière (on téléporte
+un état quantique, pas un objet) ; pilotage en direct d'un robot sur Mars (3 à 22 minutes de délai).
+
+**Proposition : cinq QCM d'une douzaine de questions**
+1. **Laboratoires du futur** : réel, en cours ou fiction ? Optogénétique, GO, organoïdes calculants,
+   neuromorphique, xénogreffes, organes bio-imprimés, chimères, vie miroir.
+2. **Énergie et matière** : fusion (gain de cible et gain réel), supraconducteurs, solaire spatial,
+   hélium 3 lunaire, stockage ; la concurrence énergétique comme moteur d'intrigue.
+3. **Possible, improbable, impossible** : les lois qui bornent la fiction (vitesse de la lumière,
+   thermodynamique, Landauer, résistance des matériaux pour l'ascenseur spatial, syndrome de Kessler).
+4. **Sociétés de demain** : dilemme de Collingridge, moratoires, neurodroits (Chili), monnaies et
+   gouvernance climatiques imaginées en fiction, preuve de réalité face aux deepfakes, inégalités de
+   longévité ; utopies et dystopies comme outils de pensée.
+5. **Atelier d'intrigues** (jeu de rôle) : une situation en 2040-2060 et ses contraintes ; la bonne réponse
+   est le rebondissement cohérent avec les contraintes, les leurres les violent (énergie, délai, biologie).
+
+**Forme des questions**
+- Explication en deux temps : le fait, puis une ouverture courte (« et si… »), dans la limite de 450 signes.
+- Fiche de chaque catégorie : sources pour la veille (DARPA, Nobel, revues, Red Team), et une dizaine de
+  pistes d'écriture ou de jeu de rôle, une par thème.
+- Œuvres de hard SF citées sans en reproduire le texte : ce qu'elles ont anticipé, ce qu'elles ont inventé
+  (Seul sur Mars, Projet Dernière Chance, The Expanse, Blindsight, Le Ministère du futur, Mars la rouge).
+- Militaire : programmes publics et enjeux (dissuasion, espace, essaims), sans détail opérationnel.
+- Revue annuelle des chiffres (comme Pépites), chaque question datée par son explication (« en 2026 »).
+
+**Ordre suggéré** : 1 et 3 d'abord (les plus solides), puis 2, 4 et 5.
