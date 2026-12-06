@@ -7,13 +7,14 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.futurs
-# 0.4.1 : question à choix multiple sur neurosciences(Laboratoires du futur, 15 questions).
+# 0.4.2 : question « neurosciences et guerre » (Giordano) : seuls les faits établis sont de bonnes réponses.
+# 0.4.1 : question à choix multiple sur les neurosciences (Laboratoires du futur, 15 questions).
 # 0.4.0 : « Cyberpunk : données, villes et pouvoir » (15 questions) dans Sociétés de demain ; plan achevé (12 QCM).
 # 0.3.0 : « Atelier d'intrigues » (14 questions), nouvelle catégorie.
 # 0.2.0 : « Intelligences artificielles » (14 questions) dans Sociétés de demain.
 # 0.1.0 : six QCM venus de Culture générale 3.8.0 (catégorie « Futurs plausibles »), regroupés en
 #         quatre thèmes ; trois QCM nouveaux : Énergie et matière, Humanité spatiale, Vie ailleurs.
-version: 0.4.1
+version: 0.4.2
 date: 2026-12-06
 title:
   fr: "Futurs plausibles"

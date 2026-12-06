@@ -6,7 +6,7 @@
 | Écrire l'ADN avec la lumière | Programme GO de la DARPA, débuts | Biosécurité |
 | Calcul par organoïdes | Programme O-Circuit (2026) | Statut de neurones qui calculent |
 | Neuromorphique | Hala Point : 1,15 milliard de neurones, 2,6 kW | IA sobres et qui apprennent en continu |
-| Neurosciences | James giordane (2017) : cerveau = champ de bataille du futur | Neurosciences |
+| Neurosciences et guerre | Giordano (West Point, 2018) : le cerveau, « champ de bataille du futur » ; image stockée dans l'ADN de bactéries (2017) ; faux souvenir chez la souris (2013) | Neurodroits, biosécurité |
 | Xénogreffe | Rein de porc modifié : 271 jours (2025) | Éthique animale, religions |
 | Organes imprimés | Tissus simples (oreille, 2022) ; pas d'organe complet | Vaisseaux sanguins |
 | Chimères | Embryons homme-singe (2021), reins humanisés chez le porc (2023) | Statut de l'animal |
