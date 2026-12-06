@@ -1,9 +1,9 @@
 ---
 id: verger-02
 title: { fr: "Un verger insolite : botanique et cueillette" }
-description: { fr: "Figuier et blastophage, figues-fleurs, fruits sans pépins, fruits climactériques, plantes dioïques, glands et marrons, fruits sauvages, cynips et lutte biologique, carat et caroube" }
+description: { fr: "De la fleur au fruit (pomme et poire), tavelure du pommier, figuier et blastophage, figues-fleurs, fruits sans pépins, fruits climactériques, plantes dioïques, glands et marrons, fruits sauvages, cynips et lutte biologique, carat et caroube" }
 level: bases
-tags: [verger, botanique, figuier, fruits sauvages, lutte biologique]
+tags: [verger, botanique, tavelure, figuier, fruits sauvages, lutte biologique]
 ---
 
 ## figue-blastophage · single
@@ -58,6 +58,37 @@ Pour avoir des fruits, lesquelles de ces plantes demandent un pied mâle et un p
 - [ ] Le pommier
 
 > Il faut planter environ un pied mâle pour plusieurs pieds femelles, sauf variétés dites autofertiles. Le noyer, le noisetier et le châtaignier sont **monoïques** : fleurs mâles (chatons) et femelles séparées, sur le même arbre. Le pommier a des fleurs **hermaphrodites**, mais la plupart des variétés ont quand même besoin du pollen d'une autre variété.
+
+## fleur-fruit · single
+Que révèle l'« œil » d'une pomme ou d'une poire, à l'opposé de la queue, et la coupe en travers de son trognon ?
+
+- [x] Les restes séchés de la fleur (sépales, étamines, styles) et une étoile à cinq loges : les cinq carpelles du pistil
+- [ ] Une cicatrice laissée par l'insecte qui a pondu dans le fruit, et les cinq galeries creusées par ses larves
+- [ ] Le point d'attache d'une seconde queue tombée pendant l'été, et cinq nervures qui conduisaient la sève
+- [ ] Une marque de greffe, faite par le pépiniériste, et les cinq rangs de pépins issus de variétés différentes
+
+> La fleur, hermaphrodite, a 5 sépales, 5 pétales, une vingtaine d'étamines et 5 styles. Son ovaire, logé sous la fleur, compte 5 carpelles, chacun avec deux ovules : jusqu'à 10 pépins. La chair vient surtout du réceptacle qui l'enveloppe (faux fruit) ; le trognon et ses parois cartilagineuses, des carpelles. Les pommes peu pollinisées, avec peu de pépins, sont souvent bossues.
+
+## tavelure-cycle · single
+Comment la tavelure du pommier (champignon *Venturia inaequalis*) se propage-t-elle au fil de l'année ?
+
+- [x] Elle hiverne dans les feuilles mortes ; au printemps, la pluie projette des ascospores (contaminations primaires), puis les taches produisent des conidies, propagées par l'eau tout l'été
+- [ ] Elle hiverne dans les racines ; à l'automne, le vent emporte ses graines d'arbre en arbre, puis elles germent sur les fruits mûrs pendant la conservation au cellier
+- [ ] Elle est transportée chaque printemps par les abeilles, qui la déposent sur les fleurs en même temps que le pollen, puis elle disparaît avec les grandes chaleurs
+- [ ] Elle vit uniquement dans le sol, et contamine les arbres par les racines lors des arrosages d'été, sans jamais toucher les feuilles ni les fruits
+
+> Les ascospores, issues d'une reproduction sexuée dans de petits organes des feuilles tombées, sont éjectées lors des pluies de mars à juin : l'infection dépend de la durée d'humectation et de la température. Chaque tache (feuille ou fruit) libère ensuite des conidies, qui relancent l'infection à chaque pluie. Les jeunes feuilles et les fruits en croissance sont les plus sensibles.
+
+## tavelure-lutte · multiple
+Quelles pratiques aident à limiter la tavelure dans un verger d'amateur ?
+
+- [x] Ramasser, broyer ou enfouir les feuilles mortes à l'automne, réserve des spores du printemps
+- [x] Tailler pour aérer la ramure, afin que les feuilles sèchent vite après la pluie
+- [x] Choisir des variétés peu sensibles, sans compter sur un seul gène de résistance
+- [ ] Arroser le feuillage chaque soir au printemps, pour laver les spores des feuilles
+- [ ] Planter des poiriers à côté : ils attirent la tavelure du pommier et protègent ainsi les pommes
+
+> Moins de feuilles au sol, c'est moins d'ascospores au printemps. Le gène de résistance Vf, très utilisé depuis les années 1980 (Priam, Florina…), a été contourné par de nouvelles souches du champignon : on préfère des résistances multiples ou des variétés anciennes tolérantes. La tavelure du poirier est due à une autre espèce, *Venturia pirina*, qui ne passe pas au pommier. Ramasser les fruits pourris limite surtout la moniliose.
 
 ## glands · single
 Peut-on manger des glands ?
