@@ -64,9 +64,8 @@ En 2018, devant les cadets de West Point, le neuroéthicien James Giordano annon
 - [ ] Implanter à distance un souvenir dans le cerveau d'une personne
 - [ ] Fabriquer un microbe qui ne s'attaque qu'à une seule personne, d'après son ADN
 - [ ] Donner des pouvoirs de télékinésie grâce à des substances psychotropes
-- [ ] Contrôler quelqu'un par télépathie
 
-> En 2017, une équipe de Harvard a inscrit grâce à CRISPR un court film de cheval au galop dans l'ADN de bactéries ; en 2013, un faux souvenir de peur a été créé chez la souris par optogénétique, avec une fibre implantée. Le reste relève de craintes discutées en neuroéthique et en biosécurité, ou de la pure fiction. Et si le droit devait protéger nos pensées comme notre corps ?
+> En 2017, une équipe de Harvard a inscrit grâce à CRISPR un court film de cheval au galop dans l'ADN de bactéries ; en 2013, un faux souvenir de peur a été créé chez la souris par optogénétique, avec une fibre implantée. La télékinésie est de la fiction, Le reste relève de craintes en neuroéthique et en biosécurité révélant une faisabilité de principe. Et si le droit devait protéger nos pensées comme notre corps ?
 
 ## rein-porc · single
 En 2025, un patient américain a vécu 271 jours avec un rein de porc génétiquement modifié. Pourquoi modifier ce porc ?
