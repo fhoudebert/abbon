@@ -605,6 +605,11 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - « Premiers textes : traduire des phrases d'auteurs » (12 questions, niveau approfondissement) : méthode (verbe, sujet, cas), *Agnum lupus videt*, César, Phèdre, Cicéron (*Quousque tandem*), Virgile, Catulle, Horace (*Nunc est bibendum* et l'adjectif verbal), Sénèque, Ovide, Vulgate.
 
+### 0.6.0 (7 décembre 2026)
+
+- « Quatrième et cinquième déclinaisons » (12 questions, approfondissement), demande de l'auteur : exercitus, us et cornu, us (neutre), manus et domus féminins, res, rei, dies, fides, species ; traces en français (statu quo, manu militari, rien, république, carpe diem, sine die, bona fide, espèce et épice).
+- La troisième déclinaison latine (rex, regis ; corpus, corporis) n'a pas encore de QCM : à faire.
+
 ### Reste à faire
 
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
@@ -638,7 +643,8 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - Fait en 0.5.0 : « Encore des dieux et des héros » (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone, Atlas, Persée, Sisyphe, Midas, Cronos.
 - Fait en 0.6.0 : « Premières phrases grecques » (12 questions, approfondissement) : ἡ χώρα, τὸ δῶρον, article décliné, augment et aoriste ; Jean, Hippocrate, Homère, χαλεπὰ τὰ καλά, μέν… δέ, χαῖρε, Socrate.
-- Suite : troisième déclinaison (ὁ φύλαξ, τὸ σῶμα), participes, un court texte suivi (fable d'Ésope).
+- Fait en 0.7.0 : « La troisième déclinaison grecque » (12 questions, approfondissement) : φύλαξ, σῶμα, neutres en -μα, -ματος (thème, thématique), radicaux cachés.
+- Suite : participes, un court texte suivi (fable d'Ésope).
 - Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.
 
 ## Petits élevages (rubrique jardin)

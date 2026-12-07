@@ -36,3 +36,19 @@
 | ἄνδρα μοι ἔννεπε, Μοῦσα | Homère, *Odyssée* | Dis-moi, Muse, l'homme… |
 | ὁ μὲν γελᾷ, ὁ δὲ κλαίει | | L'un rit, l'autre pleure |
 | Χαῖρε ! | | Réjouis-toi ! (bonjour, adieu) |
+
+## Troisième déclinaison
+
+Le nominatif cache le radical, que révèle le génitif : on apprend toujours les deux formes.
+
+| Cas | ὁ φύλαξ (gardien) sg. | pl. | τὸ σῶμα (corps) sg. | pl. |
+| --- | --- | --- | --- | --- |
+| Nominatif | φύλαξ | φύλακες | σῶμα | σώματα |
+| Vocatif | φύλαξ | φύλακες | σῶμα | σώματα |
+| Accusatif | φύλακα | φύλακας | σῶμα | σώματα |
+| Génitif | φύλακος | φυλάκων | σώματος | σωμάτων |
+| Datif | φύλακι | φύλαξι | σώματι | σώμασι |
+
+**Neutres en -μα, -ματος** : thème → thématique, problème → problématique, drame → dramatique, schéma → schématique.
+
+**Radicaux cachés** : πατήρ, πατρός (patriarche) ; μήτηρ, μητρός (métropole) ; ἀνήρ, ἀνδρός (Alexandre, androïde) ; παῖς, παιδός (pédagogue, pédiatre) ; πούς, ποδός (antipodes, podologue) ; νύξ, νυκτός (nyctalope) ; ὄνομα, ὀνόματος (onomatopée, anonyme) ; γάλα, γάλακτος (galaxie).

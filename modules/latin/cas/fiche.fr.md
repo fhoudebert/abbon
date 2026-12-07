@@ -29,3 +29,20 @@
 L'ordre des mots est libre : *Paulus Iuliam amat* = *Iuliam Paulus amat* = Paul aime Julie.
 
 **En français**, les pronoms gardent la trace des cas : il / le / lui ; qui / que / dont.
+
+**4e déclinaison** (génitif en *-us*) :
+
+| Cas | *exercitus* (m.) sg. | pl. | *cornu* (n.) sg. | pl. |
+| --- | --- | --- | --- | --- |
+| Nominatif | *exercitus* | *exercitus* | *cornu* | *cornua* |
+| Vocatif | *exercitus* | *exercitus* | *cornu* | *cornua* |
+| Accusatif | *exercitum* | *exercitus* | *cornu* | *cornua* |
+| Génitif | *exercitus* | *exercituum* | *cornus* | *cornuum* |
+| Datif | *exercitui* | *exercitibus* | *cornu* | *cornibus* |
+| Ablatif | *exercitu* | *exercitibus* | *cornu* | *cornibus* |
+
+*Manus* et *domus* sont féminins. Traces : *statu quo*, *manu militari* (ablatifs en *-u*) ; senatus, consensus, lapsus.
+
+**5e déclinaison** (génitif en *-ei*) : *res, res, rem, rei, rei, re* ; pluriel *res, res, res, rerum, rebus, rebus*. Aussi *dies* (jour), *spes* (espoir), *fides* (foi), *species* (aspect). Traces : rien (*rem*), république (*res publica*), rébus, *carpe diem*, *sine die*, *bona fide*, espèce et épice.
+
+**Repérer la déclinaison au génitif** : -ae (1re), -i (2e), -is (3e), -us (4e), -ei (5e).
