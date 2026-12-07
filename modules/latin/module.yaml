@@ -8,7 +8,9 @@ id: org.abbon.latin
 # 0.1.0 : initiation (15 questions), les cas et les déclinaisons (12), locutions latines (12), avec fiches.
 # 0.2.0 : conjugaison (sum, amo, futur, parfait, impératifs présent et futur), mots latins en famille, vivre à Rome
 #         (36 questions de plus, avec fiches).
-version: 0.2.0
+# 0.3.0 : dominus et templum, la deuxième déclinaison et le neutre ; perte du neutre en français (10 questions,
+#         demande de l'auteur) ; fiche des cas complétée.
+version: 0.3.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"

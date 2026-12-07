@@ -591,6 +591,10 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Les mots latins en famille » (12 questions) : aqua, manus, pes, cor, frater, lux, nox, terra et mare, liber ; le génitif qui révèle le radical ; doublets.
 - « Vivre à Rome » (12 questions) : insula et domus, école, cena et garum, légion, dieux et jours de la semaine, mois, Colisée, clients, toge.
 
+### 0.3.0 (7 décembre 2026)
+
+- « Dominus et templum : la deuxième déclinaison et le neutre » (10 questions) : pluriel de dominus, ambiguïté de domini, templum et la règle du neutre, perte du neutre en français (temple masculin ; feuille, arme, joie, la voile venues de pluriels neutres ; traces : ce, cela, « je le sais »).
+
 ### Reste à faire
 
 - Cartes recto-verso (flashcards) pour mémoriser déclinaisons et conjugaisons.
@@ -608,9 +612,13 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Cités, héros et sanctuaires » (15 questions), volet ludique demandé par l'auteur : Lycurgue et l'agogè, réponses laconiques, Thermopyles, Dracon, Solon, ostracisme, Delphes et la Pythie, *gnôthi seauton*, Olympie, Ulysse, Mentor, Socrate, théâtre et banquet.
 - Évite les doublons : histoire de l'alphabet (culture-generale), Archimède et eurêka (sciences-histoire), marathon (culture-generale).
 
+### 0.2.0 (7 décembre 2026)
+
+- « Mythes et tragédies » (14 questions) : Antigone (le conflit entre la loi de Créon et le devoir moral d'enterrer son frère, demande de l'auteur ; les arguments des deux camps ; la fin ; Anouilh), Œdipe et le Sphinx, Prométhée, Pandore, Achille, Danaïdes, Tantale, Ariane et Égée, Icare, écuries d'Augias, Narcisse et Écho.
+
 ### Reste à faire
 
-- Mythes et dieux : l'Olympe, Héraclès et ses travaux, Prométhée, Œdipe, Thésée et le Minotaure, Orphée ; expressions françaises (tonneau des Danaïdes, boîte de Pandore, talon d'Achille, supplice de Tantale).
+- Les dieux de l'Olympe et leurs attributs ; Orphée et Eurydice ; la guerre de Troie (Hélène, Pâris, le cheval).
 - Locutions et mots célèbres : *panta rhei*, *kalos kagathos*, *mêden agan*, eurêka (sans reprendre l'anecdote d'Archimède).
 - Première grammaire : l'article (ὁ, ἡ, τό), une déclinaison, le verbe λύω, sur le modèle du latin.
 - Cartes recto-verso pour l'alphabet (lettre ↔ nom ↔ son).

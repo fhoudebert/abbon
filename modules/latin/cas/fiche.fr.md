@@ -11,7 +11,20 @@
 
 **1re déclinaison** (*rosa*, la rose) : singulier *rosa, rosa, rosam, rosae, rosae, rosā* ; pluriel *rosae, rosae, rosas, rosarum, rosis, rosis*.
 
-**2e déclinaison** (*dominus*, le maître) : singulier *dominus, domine, dominum, domini, domino, domino* ; pluriel *domini, domini, dominos, dominorum, dominis, dominis*.
+**2e déclinaison**, masculin (*dominus*) et neutre (*templum*) :
+
+| Cas | *dominus* sg. | *dominus* pl. | *templum* sg. | *templum* pl. |
+| --- | --- | --- | --- | --- |
+| Nominatif | *dominus* | *domini* | *templum* | *templa* |
+| Vocatif | *domine* | *domini* | *templum* | *templa* |
+| Accusatif | *dominum* | *dominos* | *templum* | *templa* |
+| Génitif | *domini* | *dominorum* | *templi* | *templorum* |
+| Datif | *domino* | *dominis* | *templo* | *templis* |
+| Ablatif | *domino* | *dominis* | *templo* | *templis* |
+
+**Règle du neutre** : nominatif = vocatif = accusatif ; pluriel en *-a*.
+
+**Perte du neutre en français** : la plupart des neutres deviennent masculins (le temple, le vin) ; des pluriels neutres en *-a* deviennent des féminins singuliers (*folia* → la feuille, *arma* → l'arme, *gaudia* → la joie, *vela* → la voile, mais *velum* → le voile). Traces : ce, cela, ça, rien, quoi ; « je le sais » ; « quelque chose de beau ».
 
 L'ordre des mots est libre : *Paulus Iuliam amat* = *Iuliam Paulus amat* = Paul aime Julie.
 
