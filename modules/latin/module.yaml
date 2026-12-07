@@ -21,7 +21,9 @@ id: org.abbon.latin
 #         infinitive, ablatif absolu, questions.
 # 0.9.0 : les autres temps et le passif (14 questions, approfondissement) : imparfait, plus-que-parfait, futur
 #         antérieur, passif, déponents ; demande de l'auteur.
-version: 0.9.0
+# 0.10.0 : les pronoms-adjectifs hic, iste, ille, is et idem (15 questions, approfondissement), d'après les notes
+#          de l'auteur ; tableau de déclinaison dans la fiche.
+version: 0.10.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"

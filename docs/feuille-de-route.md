@@ -623,6 +623,11 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Les autres temps et le passif » (14 questions, approfondissement), demande de l'auteur : imparfait en -ba- (et « il aimait »), eram, infectum et perfectum, plus-que-parfait, futur antérieur, passif présent, imparfait, futur et parfait (alea iacta est, ite missa est), tempora mutantur, déponents, infinitif passif.
 - Suite possible : le subjonctif (*sit*, *vivat*, *requiescat in pace*), les participes, l'adjectif verbal.
 
+### 0.10.0 (7 décembre 2026)
+
+- « Les pronoms-adjectifs : hic, iste, ille, is (et idem) » (15 questions, approfondissement), d'après les notes de l'auteur : double nature pronom ou adjectif, génitif en -ius et datif en -i, nuances de proximité, is pronom de rappel et annonce d'une relative, se ou eum (y compris dans la proposition infinitive), idem et ses héritiers (idem, identique, ibidem) ; héritages français (le, la, il, leur, oui, oc, celui) ; cui prodest.
+- Suite possible : le relatif *qui, quae, quod*, *ipse*, les pronoms personnels complets.
+
 ### Reste à faire
 
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
