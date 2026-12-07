@@ -33,12 +33,14 @@ id: org.abbon.corps-humain
 # 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
 # 0.15.1 : question sur les conséquences d'un manque sévère d'iode (goitre, hypothyroïdie, cerveau du fœtus et de
 #         l'enfant), demande de l'auteur.
-version: 0.15.1
-date: 2026-12-06
+# 0.16.0 : schéma « De l'ADN à la protéine » (noyau, ADN, ARN messager, ribosome, chaîne d'acides aminés) et sa
+#          question : la catégorie « genes » n'avait pas de schéma.
+version: 0.16.0
+date: 2026-12-07
 title:
   fr: "Le corps humain, une machine étonnante"
 description:
-  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote, de l'œuf à l'adulte (gène SRY, apoptose, télomères), et l'immunité (anticorps, vaccination, allergies, groupes sanguins), os, muscles et peau, les sens (bien plus que cinq) le sang (plasma, globules, coagulation, don), l'énergie à l'effort, le vieillissement, le microbiote, le sommeil, la douleur, le cerveau et ses régions, les glandes et le stress, la voix et la lymphe, et les grands équilibres (température, glycémie, eau). Des schémas à légender (cellule, synapse, cœur, œil, néphron, alvéole, rein, os, articulation, sarcomère, peau, nez, rétine, cellules du sang, hypnogramme, filières énergétiques, réflexe, boucle de régulation, lobes du cerveau, glandes, gorge, cordes vocales, lymphe, squelette, dent, circulation, digestion, respiration, oreille, encéphale, reproduction) et des fiches de révision illustrées."
+  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote, de l'œuf à l'adulte (gène SRY, apoptose, télomères), et l'immunité (anticorps, vaccination, allergies, groupes sanguins), os, muscles et peau, les sens (bien plus que cinq) le sang (plasma, globules, coagulation, don), l'énergie à l'effort, le vieillissement, le microbiote, le sommeil, la douleur, le cerveau et ses régions, les glandes et le stress, la voix et la lymphe, et les grands équilibres (température, glycémie, eau). Des schémas à légender (cellule, de l'ADN à la protéine, synapse, cœur, œil, néphron, alvéole, rein, os, articulation, sarcomère, peau, nez, rétine, cellules du sang, hypnogramme, filières énergétiques, réflexe, boucle de régulation, lobes du cerveau, glandes, gorge, cordes vocales, lymphe, squelette, dent, circulation, digestion, respiration, oreille, encéphale, reproduction) et des fiches de révision illustrées."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]

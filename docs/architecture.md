@@ -130,7 +130,7 @@ Voir [modules.md](modules.md) pour l'usage et le format des sources.
 - Le texte saisi est gardé en mémoire à chaque frappe et écrit en base avec le chrono, au changement de question,
   à la validation et à la fin.
 - Migration 5 (colonnes) ; la contrainte `CHECK` de `question.type` a été élargie dans la migration 1, aucune base
-  n'étant à reprendre (voir [feuille-de-route.md](feuille-de-route.md)).
+  n'étant à reprendre.
 
 ## Textes à trous (lot 6 ter)
 

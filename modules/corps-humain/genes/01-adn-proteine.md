@@ -46,6 +46,18 @@ Comment le code génétique fait-il correspondre les lettres de l'ARN aux acides
 
 > Plusieurs codons désignent souvent le même acide aminé : le code est redondant, ce qui amortit certaines mutations. AUG marque le départ, UAA, UAG et UGA l'arrêt. Ce code est presque le même chez tous les êtres vivants, preuve de leur origine commune ; on l'a déchiffré dans les années 1960.
 
+## schema-traduction · single
+Sur ce schéma, où l'information d'un gène est-elle traduite en protéine ?
+
+![Schéma d'une cellule : dans le noyau, une double hélice (A) ; un brin unique en pointillés (B) part de la double hélice et sort du noyau par un pore ; dans le cytoplasme, un objet à deux parties (C) est posé sur ce brin ; une chaîne de petits cercles (D) en sort](figures/adn-proteine.svg)
+
+- [x] En C, le ribosome, qui lit l'ARN messager codon par codon et assemble les acides aminés
+- [ ] En A, l'ADN, qui fabrique lui-même la protéine dans le noyau
+- [ ] En B, l'ARN messager, qui se replie de lui-même pour devenir la protéine
+- [ ] En D, la chaîne, qui recopie le gène lettre par lettre
+
+> A est l'ADN, qui ne quitte jamais le noyau ; B l'ARN messager, copie d'un gène faite dans le noyau (la transcription), qui sort par un pore ; C un ribosome, formé de deux sous-unités ; D la protéine en cours de fabrication, chaîne d'acides aminés. Plusieurs ribosomes lisent souvent le même ARN messager à la suite.
+
 ## acide-amine · single
 Voici l'alanine, l'un des vingt acides aminés de nos protéines. Qu'ont en commun tous les acides aminés ?
 
