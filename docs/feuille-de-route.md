@@ -639,9 +639,12 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 ### 0.5.0 (7 décembre 2026)
 
-- Abeilles : question illustrée sur la nasse à frelons asiatiques posée sur la ruche (cône inversé et cheminée de 9 à 10 cm, grillage à mailles de 6 à 6,3 mm au plus, grille à reine entre la hausse et le piège, hausse à lécher), d'après le document de l'ADAIF fourni par l'auteur ; image libre de droits fournie par l'auteur. Fiche complétée.
+- Abeilles : question illustrée sur la nasse à frelons asiatiques posée sur la ruche (cône inversé et cheminée de 9 à 10 cm, grillage à mailles de 6 à 6,3 mm au plus, toit en grille à reine, hausse à lécher), d'après le document de l'ADAIF fourni par l'auteur ; image libre de droits fournie par l'auteur. Fiche complétée.
+
+### 0.5.1 (7 décembre 2026)
+
+- Nasse corrigée d'après l'auteur : la grille à reine sert de toit (laisse passer la lumière et les abeilles, retient les frelons ; tenue par un poids, amovible pour vider le piège) ; rien en bas, le cône est ouvert sur la hausse.
 
 ### Reste à faire
 
 - Le QCM « La vie de la ruche » compte 16 questions : le scinder en deux (la colonie ; ennemis et récolte) en ajoutant quelques questions (piégeage de printemps des fondatrices, harpes électriques, muselières d'entrée).
-- Relire la question de la nasse avec le document de l'ADAIF (non consultable en ligne depuis l'outil de rédaction).
