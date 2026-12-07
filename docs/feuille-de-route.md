@@ -272,6 +272,8 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
   système lymphatique, lymphœdème, ganglions, rate, lymphatiques du cerveau) ; schémas du squelette (fémur) et
   de la dent (émail), ajoutés aux QCM existants : fait.
 
+0.15.1 (7 décembre 2026) : question sur les conséquences d'un manque sévère d'iode, dans « Les glandes, le stress et la puberté ».
+
 **État au 6 décembre 2026 (0.15.0)** : 14 catégories, 22 QCM, 260 questions, 48 images (dont 6 molécules),
 une fiche par catégorie. 21 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
 

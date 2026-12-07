@@ -38,6 +38,17 @@ Pourquoi a-t-on ajouté de l'iode au sel de table dans de nombreux pays, dont la
 
 > Au début du XXe siècle, le goitre, gonflement de la thyroïde, était fréquent dans certaines régions de montagne. Chez l'enfant à naître, une carence sévère abîme le développement du cerveau. Tous les sels ne sont pas iodés (fleur de sel, sel gris) ; poissons, fruits de mer, produits laitiers et œufs apportent aussi de l'iode.
 
+## carence-iode · multiple
+Que provoque un manque sévère et prolongé d'iode ? Cochez les conséquences exactes.
+
+- [x] Un goitre : la thyroïde grossit pour capter le peu d'iode disponible
+- [x] Une hypothyroïdie : fatigue, frilosité, ralentissement, prise de poids
+- [x] Pendant la grossesse et la petite enfance, une atteinte du développement du cerveau et de la croissance
+- [ ] Une thyroïde trop active, qui accélère le cœur et fait maigrir
+- [ ] Des caries, l'iode servant surtout à durcir l'émail des dents
+
+> Sans iode, la thyroïde ne fabrique plus assez d'hormones ; l'hypophyse la stimule davantage, et elle gonfle. Chez le fœtus, la carence sévère cause une déficience intellectuelle et un retard de croissance, autrefois appelés crétinisme. Pour l'OMS, c'est la première cause évitable de lésions cérébrales dans le monde. Les besoins augmentent pendant la grossesse.
+
 ## adrenaline · single
 Une voiture freine brusquement devant vous. En quelques secondes, le cœur s'accélère et la respiration aussi. Qu'est-ce qui déclenche cette réaction ?
 

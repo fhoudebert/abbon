@@ -29,7 +29,7 @@
 | Glande ou hormone | À retenir |
 | --- | --- |
 | Hypophyse | Commande thyroïde, surrénales, ovaires et testicules, sous les ordres de l'hypothalamus ; hormone de croissance (surtout la nuit) |
-| Thyroïde | Hormones du métabolisme ; besoin d'iode (sel iodé, produits de la mer) ; goitre en cas de carence |
+| Thyroïde | Hormones du métabolisme ; besoin d'iode (sel iodé, produits de la mer) ; goitre en cas de carence ; carence sévère : hypothyroïdie, et chez le fœtus et le jeune enfant atteinte du cerveau et de la croissance (première cause évitable de lésions cérébrales selon l'OMS) |
 | Surrénales | Adrénaline (secondes : « combat ou fuite ») ; cortisol (minutes à heures) |
 | Stress | Utile s'il est bref ; nuisible s'il est intense et prolongé (sommeil, immunité, mémoire) |
 | Leptine | Le tissu graisseux est une glande (Friedman, 1994) |
