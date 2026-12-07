@@ -25,7 +25,10 @@ id: org.abbon.boucherie
 # 0.3.2 : filet mignon : retrait du rapprochement avec le filet de bœuf, source de confusion (avis de l'auteur).
 # 0.3.3 : légende du schéma du porc validée par l'auteur (7 décembre 2026) : 10 est le ventre (bacon, lardons),
 #         11 les côtelettes (le travers, bout des côtes, est cité à part) ; oreilles et pieds au pluriel.
-version: 0.3.3
+# 0.4.0 : porc : nouvelle zone 15, l'épaule, tracée par l'auteur entre la palette et le jarret avant (trait
+#         redressé) ; 12 devient la palette ; 10 reste la poitrine (ventre en second nom). Question ajoutée sur
+#         l'épaule (16 questions).
+version: 0.4.0
 date: 2026-12-07
 title:
   fr: "Boucherie : les morceaux et leur cuisine"
