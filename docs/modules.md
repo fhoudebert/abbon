@@ -15,6 +15,7 @@ dans le catalogue d'Abbon gardent leurs sources dans `modules/`.
 ```sh
 npm run module:check                    # vérifie tous les modules (ou : npm run module:check anglais-verbes)
 npm run module:build                    # vérifie puis écrit dist/modules/Abbon-<nom>-<version>.qcm
+npm run module:build && npm run module:questionnaires #  pour obtenir dist/questionnaires/.
 npm run build:site                      # construit le lecteur du site web (build-site/), une fois
 npm run module:site maths-specialite    # site web du module dans dist/sites/maths-specialite/
 npm run module:site -- --entrainement anglais-grammaire               # entraînement seulement
