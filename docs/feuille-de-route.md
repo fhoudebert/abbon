@@ -563,6 +563,10 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - Le porc : schéma de découpe à 14 zones (tête, oreille, bajoue, échine, carré, longe, croupe, queue, jambon, poitrine, côtelettes et travers, épaule, jarret, pied), d'après une image générée par IA sur les consignes de l'auteur, inspirée de jeretiens.net. Lignes de découpe redessinées ; la zone « 12 » en double de l'image d'origine, au milieu du flanc, est rattachée à la poitrine (10).
 - 14 questions (9 sur le schéma, choucroute, rillettes, jambon cuit et sec, « tout est bon dans le cochon ») et une fiche.
 
+### 0.3.1 (7 décembre 2026)
+
+- Porc : question sur le filet mignon (psoas, sous la colonne vertébrale), distinct de la longe ; fiche corrigée.
+
 ### Reste à faire
 
 - Faire valider par l'auteur le schéma du porc (zone 12 en double, limites de la poitrine et des côtelettes).
@@ -570,3 +574,20 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - Fait : légende des 26 zones validée par l'auteur (6 décembre 2026). Reste : relecture des usages (questions de cuisson) ; noms régionaux.
 - Publier `Abbon-boucherie-0.2.2.qcm` dans `questionnaires/fr/cuisine/` (le catalogue ne montrait encore que `transformation` le 6 décembre au soir).
 - Autres animaux : veau, agneau, porc, volaille.
+
+## Latin (rubrique langues)
+
+### 0.1.0 (7 décembre 2026)
+
+- Nouveau module `latin`, niveau initiation, pour francophones sans prérequis ; but : donner envie d'aller plus loin.
+- « Le latin est partout : premiers pas » (15 questions) : mots latins du français (lavabo, omnibus, alibi, veto, agenda), langues romanes, Virgile, Juvénal, Horace, César, cursus honorum, thermes, calendes et ides, tria nomina, SPQR, première déclinaison, impératif futur (memento mori).
+- « Les six cas, expliqués par le français » (12 questions) : rôle de chaque cas avec les questions du français (qui, quoi, de qui, à qui, avec quoi), rosa et dominus, ordre des mots libre, traces dans les pronoms français.
+- « Locutions latines » (12 questions) : veni vidi vici, alea jacta est, a priori, in extremis, sine qua non, statu quo, mea culpa, P.-S., N.B., etc., errare humanum est, in vino veritas, dura lex sed lex.
+
+### Reste à faire
+
+- Conjugaison : présent de *sum* et de *amo*, parfait, impératif présent et futur, en QCM et en flashcards.
+- Vocabulaire de base par familles de mots (aqua, pater, mater, manus…) et faux amis.
+- Vie quotidienne et histoire : la domus et l'insula, l'école, l'armée (légion, centurion), les dieux, les jeux.
+- Textes courts à traduire mot à mot (César, Phèdre), niveau approfondissement.
+- Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
