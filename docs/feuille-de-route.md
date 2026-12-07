@@ -285,25 +285,16 @@ une fiche par catégorie. 21 QCM sont de niveau « bases », 1 d'« approfondiss
    - Vérifier les schémas dans l'application en thème sombre et sur téléphone (≈ 330 px de large) : les
      figures larges (réflexe, hypnogramme, filières, espérance de vie) ont des textes de 13 à 15 px réduits
      de moitié ; agrandir les textes ou simplifier si besoin.
-2. *Thèmes absents* (un QCM chacun, avec un ou deux schémas) :
-   - **Le cancer** : cellules qui échappent aux contrôles, mutations, facteurs de risque (tabac, UV, alcool),
-     dépistage, traitements (chirurgie, chimiothérapie, immunothérapie) ; sans conseil médical individuel.
-   - ~~Les glandes et le stress~~ et ~~le cerveau en régions~~ : faits en 0.14.0.
-   - **Médicaments** : du principe actif à la cible, dose et effet, placebo et essais en double aveugle,
-     résistance aux antibiotiques, foie et élimination ; aucune posologie.
-   - ~~Voix, déglutition, lymphe~~ : fait en 0.15.0.
-   - Puberté et contraception : au programme de SVT (collège et lycée) ; à traiter seulement si l'auteur le
-     souhaite, sur des sources officielles (Santé publique France), sans conseil individuel.
-3. *Approfondissement* : un deuxième niveau pour les catégories qui n'ont qu'un QCM de « bases »
+2. *Approfondissement* : un deuxième niveau pour les catégories qui n'ont qu'un QCM de « bases »
    (cellule, gènes, énergie, immunité, sang, sommeil, équilibres ; communication en a désormais trois) : 8 QCM d'une douzaine de
    questions, plus proches du programme de SVT de terminale et de première année de licence (mécanismes,
    expériences historiques, lecture de graphiques et de documents).
-4. *Schémas* : squelette, dent, système lymphatique, lobes, glandes et appareil urinaire faits. Restent
+3. *Schémas* : squelette, dent, système lymphatique, lobes, glandes et appareil urinaire faits. Restent
    possibles : mains et pieds (petits os), oreille interne détaillée, coupe de la moelle épinière.
-5. *Recoupements à surveiller* : Culture générale (corps humain : os, dents, foie) et SVT (réflexe, muscle,
+4. *Recoupements à surveiller* : Culture générale (corps humain : os, dents, foie) et SVT (réflexe, muscle,
    stress, génétique) traitent des sujets voisins ; garder des angles différents, ou renvoyer d'un module à
    l'autre dans les fiches.
-6. *Entretien* :
+5. *Entretien* :
    - Revue annuelle des chiffres en janvier (bilan démographique de l'Insee pour l'espérance de vie ;
      recommandations EFSA, AASM, EFS) ; dater les chiffres dans les explications.
    - Relire les textes alternatifs des 41 images (qu'ils décrivent sans donner la réponse).
