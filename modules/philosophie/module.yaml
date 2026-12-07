@@ -3,12 +3,14 @@
 
 id: org.abbon.philosophie
 # 0.1.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
-version: 0.1.1
-date: 2026-11-22
+# 0.2.0 : catégorie « Les concepts clés » : 30 notions à définir avec précision (définition, notion opposée, exemple,
+#          philosophe), en 3 QCM et 34 questions, avec leur fiche.
+version: 0.2.0
+date: 2026-12-07
 title:
   fr: "Philosophie, terminale générale"
 description:
-  fr: "Révision du bac : les 17 notions du programme, réparties selon ses trois perspectives (l'existence humaine et la culture, la morale et la politique, la connaissance), les thèses des grands auteurs et les repères conceptuels. Version pilote : 40 questions et leurs fiches."
+  fr: "Révision du bac : les 17 notions du programme, réparties selon ses trois perspectives (l'existence humaine et la culture, la morale et la politique, la connaissance), les thèses des grands auteurs et les repères conceptuels. Avec les concepts clés à savoir définir : 74 questions et leurs fiches."
 level: terminale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -28,3 +30,5 @@ categories:
     name: { fr: "La connaissance" }
   - id: reperes
     name: { fr: "Les repères" }
+  - id: concepts
+    name: { fr: "Les concepts clés" }
