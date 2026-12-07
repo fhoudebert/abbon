@@ -69,8 +69,6 @@ détail technique ni opérationnel.
 
 ## Boucherie (`boucherie`, rubrique cuisine)
 
-- Faire valider par l'auteur le schéma du porc (zone 12 en double de l'image d'origine, limites de la
-  poitrine et des côtelettes).
 - Relecture des usages (questions de cuisson) ; noms régionaux des morceaux.
 - Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone `z-…` du SVG
   (les anciennes versions gardent les lettres).
