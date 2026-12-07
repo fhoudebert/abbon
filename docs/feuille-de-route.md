@@ -637,7 +637,8 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 ### Reste à faire
 
 - Fait en 0.5.0 : « Encore des dieux et des héros » (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone, Atlas, Persée, Sisyphe, Midas, Cronos.
-- Grammaire, suite : première déclinaison (ἡ χώρα), l'aoriste, premières phrases à traduire.
+- Fait en 0.6.0 : « Premières phrases grecques » (12 questions, approfondissement) : ἡ χώρα, τὸ δῶρον, article décliné, augment et aoriste ; Jean, Hippocrate, Homère, χαλεπὰ τὰ καλά, μέν… δέ, χαῖρε, Socrate.
+- Suite : troisième déclinaison (ὁ φύλαξ, τὸ σῶμα), participes, un court texte suivi (fable d'Ésope).
 - Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.
 
 ## Petits élevages (rubrique jardin)

@@ -15,7 +15,9 @@ id: org.abbon.grec-ancien
 # 0.4.0 : paroles grecques célèbres et mots de philosophes (12 questions) ; premiers pas en grammaire (10).
 # 0.5.0 : encore des dieux et des héros (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone,
 #         Atlas, Persée, Sisyphe, Midas, Cronos.
-version: 0.5.0
+# 0.6.0 : premières phrases grecques, niveau approfondissement (12 questions) : première déclinaison, neutre,
+#         article, augment ; Jean, Hippocrate, Homère, proverbe sans verbe, μέν… δέ, χαῖρε.
+version: 0.6.0
 date: 2026-12-07
 title:
   fr: "Grec ancien : première découverte"
