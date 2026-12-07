@@ -1,7 +1,11 @@
 # Module « Pépites du logiciel libre » — un domaine à explorer, pas une liste de recommandations.
 # Logiciels libres récents ou peu connus qui préfigurent des usages ; chaque projet est vérifié sur son dépôt
-# (licence, activité) à la date indiquée. Sélection et critères : docs/feuille-de-route.md.
-# Mise à jour prévue tous les six mois (projets abandonnés ou renommés).
+# (licence, activité) à la date indiquée. Mise à jour prévue tous les six mois (projets abandonnés ou renommés).
+# Règles de rédaction : une question porte sur une idée ou un usage, le projet sert d'exemple (les questions
+# « nom → fonction » restent minoritaires) ; tout est daté ; licence libre reconnue (OSI) et activité vérifiées sur
+# le dépôt au moment de l'écriture ; pas de leurre au nom d'un vrai projet sans que l'affirmation soit fausse pour
+# lui ; une question de sécurité par QCM d'approfondissement (serveurs MCP, extensions, binaires). Niveau « bases »
+# (incontournables) : logiciels libres mûrs ; niveau « approfondissement » : projets récents ou peu visibles.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.pepites
@@ -11,12 +15,15 @@ id: org.abbon.pepites
 # 0.2.0 : « Un projet, une idée » (27 projets) et « Juger un projet libre ».
 # 0.1.0 : la suite ArtCraft (dépôts vérifiés le 4 décembre 2026).
 # 0.4.1 : Penzene (chimie) et repérage dans le catalogue AppImageHub.
-version: 0.4.1
-date: 2026-12-04
+# 0.5.0 : catégorie « Les incontournables du libre » (niveau bases, 2 QCM, 23 questions : créer ; travailler,
+#         apprendre et garder ses données) ; Graphite, Ghostty, Radicle et Bevy dans « Un projet, une idée »
+#         (vérifiés le 7 décembre 2026). Plan du module achevé ; prochaine étape : revue de juin 2027.
+version: 0.5.0
+date: 2026-12-07
 title:
   fr: "Pépites du logiciel libre"
 description:
-  fr: "Un tour d'horizon des logiciels libres émergents, pour explorer plutôt que pour recommander : ce qu'ils font, les idées qu'ils portent, et comment juger leur maturité. La suite ArtCraft, applications créatives et bureautiques natives écrites en Rust, pilotables par des agents d'IA ; une sélection de projets récents, chacun pour l'idée qu'il apporte (documents, données, IA, cartes, bâtiment, 3D, sciences, auto-hébergement, web indépendant, communs numériques et outils de l'État, IA locale) ; une méthode pour juger un projet libre : licences, open core, vitalité, sécurité ; et les tendances qu'ils préfigurent : local-first, logiciels pilotables par IA, logiciel génératif, jumeaux numériques. Situation au 4 décembre 2026. Avec des fiches de révision."
+  fr: "Un tour d'horizon des logiciels libres émergents, pour explorer plutôt que pour recommander : ce qu'ils font, les idées qu'ils portent, et comment juger leur maturité. Pour commencer, les incontournables du libre (Blender, Inkscape, LibreOffice, Firefox, VLC, Anki, Syncthing, Home Assistant…) et les idées qu'ils portent : formats ouverts, fondations, droit de forker. La suite ArtCraft, applications créatives et bureautiques natives écrites en Rust, pilotables par des agents d'IA ; une sélection de projets récents, chacun pour l'idée qu'il apporte (documents, données, IA, cartes, bâtiment, 3D, sciences, auto-hébergement, web indépendant, communs numériques et outils de l'État, IA locale, graphisme par nœuds, jeux, terminal, forge pair à pair) ; une méthode pour juger un projet libre : licences, open core, vitalité, sécurité ; et les tendances qu'ils préfigurent : local-first, logiciels pilotables par IA, logiciel génératif, jumeaux numériques. Situation au 7 décembre 2026. Avec des fiches de révision."
 level: culture numérique
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -26,6 +33,8 @@ requires:
   app: ">=0.2.0"
 
 categories:
+  - id: incontournables
+    name: { fr: "Les incontournables du libre" }
   - id: artcraft
     name: { fr: "La suite ArtCraft" }
   - id: projets

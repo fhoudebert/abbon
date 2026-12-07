@@ -1,4 +1,4 @@
-## Un projet, une idée (vérifiés le 4 décembre 2026)
+## Un projet, une idée (vérifiés le 4 décembre 2026 ; Graphite, Bevy, Ghostty et Radicle le 7 décembre)
 
 | Projet | Licence | L'idée |
 | --- | --- | --- |
@@ -35,6 +35,10 @@
 | YunoHost | AGPL | auto-hébergement en quelques clics |
 | llama.cpp, Ollama, whisper.cpp | MIT | IA et transcription sur son ordinateur |
 | LocalSend, Ente | Apache 2.0, AGPL | partage local sans Internet ; photos chiffrées |
+| Graphite | MIT, Apache 2.0 | graphisme 2D non destructif, calques sur un graphe de nœuds |
+| Bevy | MIT, Apache 2.0 | moteur de jeu en Rust, modèle ECS |
+| Ghostty | MIT | terminal rapide, projet à but non lucratif (Hack Club) |
+| Radicle | MIT, Apache 2.0 | forge de code pair à pair, tickets et revues dans Git |
 
 ## Fils conducteurs
 

@@ -1,7 +1,7 @@
 ---
 id: projets-03
 title: { fr: "Pépites : web indépendant, communs numériques et IA locale" }
-description: { fr: "Un projet, une idée : Ladybird, La Suite numérique, Grist, PeerTube, Kiwix, CoMaps, YunoHost, llama.cpp et Ollama, whisper.cpp, LocalSend, Ente" }
+description: { fr: "Un projet, une idée : Ladybird, La Suite numérique, Grist, PeerTube, Kiwix, CoMaps, YunoHost, llama.cpp et Ollama, whisper.cpp, LocalSend, Ente, Graphite, Ghostty, Radicle" }
 level: approfondissement
 tags: [logiciel libre, pépites, souveraineté numérique, "v:2026-12"]
 ---
@@ -115,6 +115,36 @@ Lequel de ces couples projet et usage est exact ?
 - [ ] LocalSend : messagerie par satellite pour les randonneurs ; Ente : navigateur web pour les enfants
 
 > LocalSend fonctionne entre Windows, macOS, Linux, Android et iOS, sur le réseau local : une alternative ouverte à AirDrop. Ente stocke les photos chiffrées sur ses serveurs, qui ne peuvent pas les voir ; son code, serveur compris, est publié et peut être auto-hébergé. Une alternative à Google Photos qui protège la vie privée.
+
+## graphite · single
+Graphite (MIT et Apache 2.0), éditeur graphique 2D écrit en Rust, encore en alpha, porte quelle idée ?
+
+- [x] Chaque calque est un nœud d'un graphe : on peut revenir sur toute étape, et même générer des formes
+- [ ] Chaque image est envoyée à un serveur, qui la redessine et renvoie une version plus nette
+- [ ] Chaque dessin est imprimé puis scanné, pour garder un rendu fait main sur le papier
+- [ ] Chaque trait est enregistré dans une chaîne de blocs, pour prouver l'auteur de l'œuvre
+
+> C'est l'édition non destructive : les calques que l'on manipule cachent un graphe de nœuds, que l'on peut ouvrir et modifier, comme dans Blender, dont Graphite veut être l'équivalent en 2D (vectoriel, matriciel, puis animation et mise en page). Il tourne hors ligne dans le navigateur, en WebAssembly ; des versions de bureau étaient en préparation fin 2026.
+
+## ghostty · single
+Le terminal Ghostty (MIT), lancé en 2023 par Mitchell Hashimoto, cofondateur de HashiCorp, a pris en décembre 2025 une décision rare. Laquelle ?
+
+- [x] Passer sous un parrainage à but non lucratif (Hack Club), qui reçoit ses dons et détient son nom
+- [ ] Fermer son code et vendre une licence annuelle, réservée aux entreprises clientes de HashiCorp
+- [ ] Interdire son usage aux développeurs qui travaillent avec une intelligence artificielle générative
+- [ ] Fusionner avec le terminal de Windows, dont il devient le moteur pour tous les ordinateurs
+
+> L'auteur, aussi principal donateur, voulait écarter tout « rachat » futur : la mission ne peut plus changer, les fonds ne peuvent pas lui profiter. Ghostty, écrit en Zig, utilise la carte graphique et l'interface propre à chaque système (GTK sous Linux, SwiftUI sous macOS) ; sa bibliothèque `libghostty` sert à d'autres programmes. HashiCorp avait, lui, quitté une licence libre pour la BSL en 2023.
+
+## radicle · single
+Radicle (MIT et Apache 2.0) est une forge de code. En quoi diffère-t-elle de GitHub ou de GitLab ?
+
+- [x] Elle est pair à pair : chaque nœud garde les dépôts, et tickets et revues sont stockés dans Git, signés
+- [ ] Elle est réservée aux projets d'État : seuls les agents publics peuvent y publier du code
+- [ ] Elle n'accepte que du code écrit par une IA, vérifié ensuite par des relecteurs humains
+- [ ] Elle remplace Git par un nouveau format de fichiers, incompatible avec les outils existants
+
+> Aucune entreprise ne contrôle le réseau : les nœuds échangent les nouveautés par un protocole de « bavardage » (gossip) et chaque contribution est signée par une identité cryptographique. Les tickets, discussions et propositions de modification sont des objets Git, qui fonctionnent aussi hors ligne (local-first). Version 1.10 en septembre 2026.
 
 ## communs-cloze · cloze
 Complétez.

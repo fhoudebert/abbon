@@ -3,36 +3,23 @@
 Idées retenues, pas encore réalisées. Ce qui est fait est décrit dans le `module.yaml` de chaque module
 (historique des versions en commentaire) ; l'historique de cette feuille reste dans Git.
 
-Dernière revue : 7 décembre 2026. Retirés à cette date, car terminés : Linux (plan achevé avec la 0.5.0 :
-LPIC-1, CompTIA Linux+ et RHCSA), le troisième QCM « Un projet, une idée » de Pépites (0.4.0), le plan en
-douze QCM de Futurs plausibles (0.4.0), les schémas du Corps humain (0.16.0), la publication de
-`withIntrinsicSize` (Abbon 1.1.8) et celle de la Boucherie sur le site (catalogue produit par
-`npm run module:questionnaires`).
+Dernière revue : 7 décembre 2026. Retirés à cette date, car terminés : Pépites (plan achevé avec la 0.5.0 :
+niveau « Les incontournables » et derniers candidats de la liste du 4 décembre), Linux (plan achevé avec la
+0.5.0 : LPIC-1, CompTIA Linux+ et RHCSA), le plan en douze QCM de Futurs plausibles (0.4.0), les schémas du
+Corps humain (0.16.0), la publication de `withIntrinsicSize` (Abbon 1.1.8) et celle de la Boucherie sur le
+site (catalogue produit par `npm run module:questionnaires`).
 
 ## Revues périodiques
 
 - **Juin 2027** : Pépites (projets abandonnés, renommés ou passés sous une licence non libre : ils sortent du
-  module, en version mineure ; licence, dernier commit et versions revérifiés sur chaque dépôt).
+  module, en version mineure ; licence, dernier commit et versions revérifiés sur chaque dépôt ; règles de
+  rédaction dans `modules/pepites/module.yaml`). Nouveaux projets : relever les sources de veille (AppImageHub,
+  GitHub Trending, sujets `local-first` et `mcp-server`, Awesome Selfhosted).
 - **Juin ou décembre 2027** : Futurs plausibles (arbitrage Próspera, application du règlement européen sur
   l'IA, records de la fusion et des supraconducteurs, programmes de la DARPA) ; chaque chiffre reste daté
   dans son explication.
 - **Janvier, chaque année** : Corps humain (bilan démographique de l'Insee pour l'espérance de vie ;
   recommandations EFSA, AASM, EFS).
-
-## « Pépites du logiciel libre » (`pepites`)
-
-- Niveau « Les incontournables » (bases) : les logiciels libres confirmés, pour qui découvre le libre
-  (Audacity, Moodle, Home Assistant, JupyterLab, FreeCAD, OpenSCAD, Kdenlive, darktable, Anki, Syncthing,
-  Rclone, Restic, Excalidraw, Penpot, Mermaid, draw.io, Joplin, Logseq, Paperless-ngx…). Le module actuel
-  garde les projets récents ou peu visibles.
-- Candidats restants pour un prochain « Un projet, une idée » (les autres de la liste du 4 décembre 2026 sont
-  dans la 0.4.0) : Graphite, Bevy, Ghostty, Radicle ; licence et activité à revérifier.
-
-Règles à garder pour toute nouvelle question : une question porte sur une idée ou un usage, le projet sert
-d'exemple ; tout est daté ; licence libre reconnue (OSI) et activité vérifiées sur le dépôt au moment de
-l'écriture ; pas de leurre au nom d'un vrai projet sans que l'affirmation soit fausse pour lui ; une question
-de sécurité par QCM (serveurs MCP, extensions, binaires). Sources de veille : AppImageHub, GitHub Trending,
-sujets `local-first` et `mcp-server`, Awesome Selfhosted.
 
 ## FabLab (`fablab`)
 

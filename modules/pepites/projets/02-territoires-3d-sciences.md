@@ -1,7 +1,7 @@
 ---
 id: projets-02
 title: { fr: "Pépites : cartes, bâtiment, 3D, sciences et auto-hébergement" }
-description: { fr: "Un projet, une idée : PMTiles, QField, IFC et Bonsai, IFClite, Pascal Editor, ArchLang, mesh2cad, build123d, Penzene, Ladybug, F3D, Material Maker, napari, Beszel, Headscale, Kopia" }
+description: { fr: "Un projet, une idée : PMTiles, QField, IFC et Bonsai, IFClite, Pascal Editor, ArchLang, mesh2cad, build123d, Penzene, Ladybug, F3D, Material Maker, napari, Beszel, Headscale, Kopia, Bevy" }
 level: approfondissement
 tags: [logiciel libre, pépites, "v:2026-12"]
 ---
@@ -145,3 +145,13 @@ Kopia (Apache 2.0) est un outil de sauvegarde. Quel mécanisme lui permet de gar
 - [ ] L'envoi des fichiers à plusieurs amis, qui en gardent chacun une petite partie sur leur ordinateur
 
 > Les données sont aussi chiffrées avant de partir vers un disque, un serveur ou un stockage en ligne : le fournisseur ne peut pas les lire. Restic suit les mêmes principes en ligne de commande ; Kopia ajoute une interface graphique. Le meilleur outil ne dispense pas de tester une restauration.
+
+## bevy · single
+Bevy (MIT et Apache 2.0), moteur de jeu en Rust, est organisé selon le modèle ECS. De quoi s'agit-il ?
+
+- [x] Entités, composants, systèmes : des données rangées à part, traitées par des fonctions qui les parcourent
+- [ ] Écran, clavier, souris : les trois périphériques que le moteur sait gérer sans module supplémentaire
+- [ ] Édition, compilation, sauvegarde : les trois boutons de l'éditeur, sur lequel tout le moteur repose
+- [ ] Effets, couleurs, sons : les trois bibliothèques payantes qu'il faut acheter pour publier un jeu
+
+> Une entité n'est qu'un identifiant (un joueur, un arbre) ; ses composants sont des données (position, vie) ; les systèmes agissent sur toutes les entités qui ont tels composants, en parallèle. Bevy, entièrement libre et sans redevance, change d'interface à chaque version, environ tous les trois mois (0.19 en 2026) : jeune, mais très actif. Godot (MIT) reste le moteur libre le plus établi.
