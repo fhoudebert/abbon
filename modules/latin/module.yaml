@@ -6,12 +6,14 @@
 
 id: org.abbon.latin
 # 0.1.0 : initiation (15 questions), les cas et les déclinaisons (12), locutions latines (12), avec fiches.
-version: 0.1.0
+# 0.2.0 : conjugaison (sum, amo, futur, parfait, impératifs présent et futur), mots latins en famille, vivre à Rome
+#         (36 questions de plus, avec fiches).
+version: 0.2.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"
 description:
-  fr: "Pour les francophones curieux, sans prérequis : le latin caché dans le français (lavabo, alibi, omnibus, agenda), Rome et ses auteurs (Virgile, Horace, Juvénal, César), la vie quotidienne (thermes, cursus honorum, calendes et ides), les six cas et les déclinaisons expliqués par le français (COD, COI, complément du nom), l'impératif futur de memento mori, et les locutions de tous les jours (a priori, in extremis, alea jacta est, carpe diem)."
+  fr: "Pour les francophones curieux, sans prérequis : le latin caché dans le français (lavabo, alibi, omnibus, agenda), Rome et ses auteurs (Virgile, Horace, Juvénal, César), la vie quotidienne (thermes, cursus honorum, calendes et ides), les six cas et les déclinaisons expliqués par le français (COD, COI, complément du nom), l'impératif futur de memento mori, la conjugaison de sum et amo, les familles de mots latins sous le français, la vie à Rome (maison, école, repas, armée, dieux, jeux) et les locutions de tous les jours (a priori, in extremis, alea jacta est, carpe diem)."
 level: initiation
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -27,5 +29,11 @@ categories:
     name: { fr: "Premiers pas : le latin est partout" }
   - id: cas
     name: { fr: "Les cas et les déclinaisons" }
+  - id: conjugaison
+    name: { fr: "Conjuguer : sum, amo et les impératifs" }
+  - id: vocabulaire
+    name: { fr: "Les mots latins en famille" }
+  - id: rome
+    name: { fr: "Vivre à Rome" }
   - id: locutions
     name: { fr: "Locutions latines" }

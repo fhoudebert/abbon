@@ -585,10 +585,15 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Les six cas, expliqués par le français » (12 questions) : rôle de chaque cas avec les questions du français (qui, quoi, de qui, à qui, avec quoi), rosa et dominus, ordre des mots libre, traces dans les pronoms français.
 - « Locutions latines » (12 questions) : veni vidi vici, alea jacta est, a priori, in extremis, sine qua non, statu quo, mea culpa, P.-S., N.B., etc., errare humanum est, in vino veritas, dura lex sed lex.
 
+### 0.2.0 (7 décembre 2026)
+
+- « Conjuguer : sum, amo et les impératifs » (12 questions) : terminaisons personnelles, sum, amo, quatre conjugaisons, futur en -bo, parfait, impératif présent (ave, vade retro) et futur (esto, memento).
+- « Les mots latins en famille » (12 questions) : aqua, manus, pes, cor, frater, lux, nox, terra et mare, liber ; le génitif qui révèle le radical ; doublets.
+- « Vivre à Rome » (12 questions) : insula et domus, école, cena et garum, légion, dieux et jours de la semaine, mois, Colisée, clients, toge.
+
 ### Reste à faire
 
-- Conjugaison : présent de *sum* et de *amo*, parfait, impératif présent et futur, en QCM et en flashcards.
-- Vocabulaire de base par familles de mots (aqua, pater, mater, manus…) et faux amis.
-- Vie quotidienne et histoire : la domus et l'insula, l'école, l'armée (légion, centurion), les dieux, les jeux.
+- Cartes recto-verso (flashcards) pour mémoriser déclinaisons et conjugaisons.
 - Textes courts à traduire mot à mot (César, Phèdre), niveau approfondissement.
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
+- Grec ancien : module séparé envisagé (`grec-ancien`, rubrique langues), voir l'analyse du 7 décembre 2026.
