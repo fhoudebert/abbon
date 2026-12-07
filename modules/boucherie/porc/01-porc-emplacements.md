@@ -1,7 +1,7 @@
 ---
 id: porc-morceaux
 title: { fr: "Le porc : les morceaux et leurs usages" }
-description: { fr: "Situer sur un schéma de découpe l'échine, le carré, le jambon, la poitrine, le travers, l'épaule, le jarret et la bajoue ; de la choucroute au jambon sec, ce qu'on fait de chaque morceau ; « tout est bon dans le cochon »" }
+description: { fr: "Situer sur un schéma de découpe la tête, les oreilles, la bajoue, l'échine, le carré, la longe, la croupe, le jambon, la poitrine, les côtelettes, la palette, l'épaule, le jarret et les pieds ; de la choucroute au jambon sec, ce qu'on fait de chaque morceau ; « tout est bon dans le cochon »" }
 level: bases
 tags: [cuisine, boucherie, porc, viande, charcuterie, schémas]
 ---
@@ -9,7 +9,7 @@ tags: [cuisine, boucherie, porc, viande, charcuterie, schémas]
 ## schema-echine · single
 Sur ce schéma de découpe du porc, où se trouve l'échine ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 4
 - [ ] En 5
@@ -21,7 +21,7 @@ Sur ce schéma de découpe du porc, où se trouve l'échine ?
 ## schema-carre · single
 Où se trouve le carré, d'où l'on tire les côtes de porc ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 5
 - [ ] En 4
@@ -33,55 +33,67 @@ Où se trouve le carré, d'où l'on tire les côtes de porc ?
 ## schema-jambon · single
 Où se trouve le jambon ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 9
 - [ ] En 7
 - [ ] En 10
 - [ ] En 12
 
-> Le jambon (9) est la cuisse arrière. Frais, il se rôtit ou se découpe en rouelle ; cuit, il devient le jambon blanc ; salé puis séché pendant des mois, il donne le jambon sec, comme celui de Bayonne. À l'avant, l'épaule (12) donne aussi des produits appelés jambon d'épaule ou jambonneau.
+> Le jambon (9) est la cuisse arrière. Frais, il se rôtit ou se découpe en rouelle ; cuit, il devient le jambon blanc ; salé puis séché pendant des mois, il donne le jambon sec, comme celui de Bayonne. À l'avant, l'épaule (15) donne aussi le jambon d'épaule.
 
 ## schema-poitrine · single
-Où se trouve la poitrine, d'où viennent les lardons ?
+Où se trouve la poitrine, d'où viennent le bacon et les lardons ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 10
 - [ ] En 11
 - [ ] En 12
 - [ ] En 3
 
-> La poitrine, ou ventre (10), est le bas du corps, sous les côtelettes. Elle alterne couches de gras et de maigre : fraîche, salée ou fumée, elle donne lardons, lard et bacon, et entre dans les rillettes, les saucisses et le petit salé aux lentilles.
+> La poitrine (10), appelée aussi ventre, est le bas du corps, sous les côtelettes. Elle alterne couches de gras et de maigre : fraîche, salée ou fumée, elle donne le bacon, les lardons et le lard, et entre dans les rillettes, les saucisses et le petit salé aux lentilles.
 
 ## schema-travers · single
-Où se trouvent les côtelettes et le travers, que l'on grille souvent au barbecue ?
+Où se trouvent les côtelettes ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 11
 - [ ] En 5
 - [ ] En 10
 - [ ] En 4
 
-> Les côtelettes et le travers (11) sont sous le carré, au-dessus de la poitrine : des os de côtes avec peu de viande, mais goûteuse. Le travers se marine, se grille ou se cuit longuement au four ; il entre aussi dans les potées et la choucroute.
+> Les côtelettes (11) sont sous le carré (5), au-dessus de la poitrine (10) : des os de côtes avec peu de viande, mais goûteuse. Plus bas, le travers, bout des côtes, se marine, se grille au barbecue ou se cuit longuement au four ; il entre aussi dans les potées et la choucroute.
 
-## schema-epaule · single
-Où se trouve l'épaule, avec la palette ?
+## schema-palette · single
+Où se trouve la palette ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 12
+- [ ] En 15
 - [ ] En 4
 - [ ] En 3
-- [ ] En 9
 
-> L'épaule (12) est à l'avant, sous l'échine (4). On y trouve la palette, qui se rôtit, se braise ou se fume, et des morceaux pour les sautés et les ragoûts. Salée, la palette est un classique de la choucroute et de la potée.
+> La palette (12) est le haut de l'épaule, autour de l'omoplate, sous l'échine (4). Elle se rôtit, se braise ou se fume ; salée, c'est un classique de la choucroute et de la potée.
+
+## schema-epaule · single
+Où se trouve l'épaule ?
+
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+
+- [x] En 15
+- [ ] En 12
+- [ ] En 13
+- [ ] En 10
+
+> L'épaule (15) est le haut de la patte avant, entre la palette (12) et le jarret (13). On la vend en rôti, en morceaux pour les sautés et les ragoûts ; cuite, elle donne le jambon d'épaule. Grasse et goûteuse, elle entre aussi dans les rillettes et les saucisses.
 
 ## schema-jarret · single
 Où se trouve le jarret (le jambonneau) ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 13
 - [ ] En 14
@@ -93,7 +105,7 @@ Où se trouve le jarret (le jambonneau) ?
 ## schema-bajoue · single
 Où se trouve la bajoue, appelée aussi « gras noble » ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] En 3
 - [ ] En 1
@@ -105,7 +117,7 @@ Où se trouve la bajoue, appelée aussi « gras noble » ?
 ## schema-queue · single
 Sur ce schéma, que désigne la zone 8, à l'arrière du porc ?
 
-![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 (tête) à 14 (pieds) ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
+![Silhouette d'un porc vu de côté, la tête à droite, découpée en zones numérotées de 1 à 15 ; la zone 8, la queue en tire-bouchon, est à l'arrière](figures/porc.svg)
 
 - [x] La queue, riche en cartilage et en gélatine
 - [ ] Le filet mignon
@@ -169,6 +181,6 @@ Quelle est la différence entre un jambon blanc et un jambon sec (cru) ?
 ## porc-cloze · cloze
 Compléter.
 
-= Les côtes de porc sont découpées dans le {carré ~jambon ~jarret}. Les lardons viennent de la {poitrine ~bajoue ~croupe}. Le jambon est la {cuisse arrière ~patte avant ~nuque}.
+= Les côtes de porc sont découpées dans le {carré ~jambon ~jarret}. Le bacon et les lardons viennent de la {poitrine ~bajoue ~croupe}. Le jambon est la {cuisse arrière ~patte avant ~nuque}.
 
 > Tous ces morceaux se retrouvent sur le schéma : il suffit de suivre le porc de la tête à la queue.

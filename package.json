@@ -1,6 +1,6 @@
 {
   "name": "abbon",
-  "version": "1.1.4",
+  "version": "1.1.9",
   "description": "Abbon — application de QCM multiplateforme (Tauri + Svelte)",
   "type": "module",
   "scripts": {
@@ -20,6 +20,7 @@
     "module:build": "node scripts/modules/cli.mjs build",
     "module:site": "node scripts/modules/cli.mjs site",
     "module:catalogue": "node scripts/modules/catalogue.ts",
+    "module:questionnaires": "node scripts/modules/questionnaires.ts",
     "build:site": "vite build --mode site && node scripts/site/pack.ts",
     "portail": "npm run build:site && node scripts/portail/pack.ts",
     "atelier": "vite build --config tools/atelier/vite.config.ts && node tools/atelier/pack.ts",

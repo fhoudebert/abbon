@@ -86,7 +86,7 @@ Comment la glande thyroïde évite-t-elle de produire trop d'hormones ?
 - [ ] Le cœur mesure le taux d'hormones et coupe la thyroïde au-delà d'un seuil fixé
 - [ ] Elle ne s'arrête jamais : l'excès d'hormones est éliminé chaque jour par la sueur
 
-> C'est le principe du thermostat. L'hypophyse produit la TSH, qui stimule la thyroïde ; quand le taux d'hormones thyroïdiennes monte, la TSH baisse. Le dosage de la TSH sert d'ailleurs à surveiller la thyroïde. Ces hormones ont besoin d'iode : sa carence provoque le goitre, d'où le sel iodé.
+> C'est le principe du thermostat. L'hypophyse produit la TSH, qui stimule la thyroïde ; quand le taux d'hormones thyroïdiennes monte, la TSH baisse. Le dosage de la TSH sert d'ailleurs à surveiller la thyroïde. Ces hormones ont besoin d'iode : sa carence provoque le goitre, d'où le sel iodé (instable et fluoré) ou les compléments (iodix).
 
 ## perturbateurs · single
 Qu'est-ce qu'un perturbateur endocrinien, selon la définition de l'OMS (2002) ?
