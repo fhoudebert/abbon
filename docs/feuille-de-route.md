@@ -613,6 +613,11 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - « La troisième déclinaison : consul et fulgur » (12 questions, approfondissement) : consul (masculin) et fulgur (neutre), radical du génitif (corpus, iter, homo), on et homme, habeas corpus, vox populi, datif et ablatif, lex, rex, pax, génitifs pluriels en -ium. Les cinq déclinaisons ont désormais leur QCM.
 
+### 0.8.0 (7 décembre 2026)
+
+- « Entraînement : reconnaître et écrire les formes des cinq déclinaisons » (11 questions, dont 4 réponses à saisir).
+- « Perfectionnement : les notions essentielles de la phrase latine » (11 questions), nouvelle catégorie « syntaxe » : accord de l'adjectif (bonus, fortis), prépositions et cas, pronoms, comparatif et superlatif, passif et complément d'agent, proposition infinitive, ablatif absolu, questions (-ne, nonne, num), *non scholae sed vitae*.
+
 ### Reste à faire
 
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
@@ -647,7 +652,8 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - Fait en 0.5.0 : « Encore des dieux et des héros » (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone, Atlas, Persée, Sisyphe, Midas, Cronos.
 - Fait en 0.6.0 : « Premières phrases grecques » (12 questions, approfondissement) : ἡ χώρα, τὸ δῶρον, article décliné, augment et aoriste ; Jean, Hippocrate, Homère, χαλεπὰ τὰ καλά, μέν… δέ, χαῖρε, Socrate.
 - Fait en 0.7.0 : « La troisième déclinaison grecque » (12 questions, approfondissement) : φύλαξ, σῶμα, neutres en -μα, -ματος (thème, thématique), radicaux cachés.
-- Suite : participes, un court texte suivi (fable d'Ésope).
+- Fait en 0.8.0 : « Entraînement : reconnaître les formes grâce à l'article » (10 questions) et « Perfectionnement : les notions essentielles de la phrase grecque » (10 questions : position de l'adjectif, prépositions, οὐ et μή, voix moyenne, aspect, infinitif, participe, impératif, τὸ καλόν).
+- Suite : un court texte suivi (fable d'Ésope), les verbes contractes.
 - Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.
 
 ## Petits élevages (rubrique jardin)

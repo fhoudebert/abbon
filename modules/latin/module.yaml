@@ -16,7 +16,10 @@ id: org.abbon.latin
 # 0.6.0 : quatrième et cinquième déclinaisons (12 questions, approfondissement) : exercitus, cornu, manus et domus,
 #         res, dies, fides, species ; statu quo, manu militari, rien, république.
 # 0.7.0 : la troisième déclinaison, consul et fulgur (12 questions, approfondissement), demande de l'auteur.
-version: 0.7.0
+# 0.8.0 : entraînement sur les cinq déclinaisons (11 questions, dont 4 à saisir) ; perfectionnement, notions
+#         essentielles de la phrase (11 questions) : accord, prépositions, pronoms, comparatif, passif, proposition
+#         infinitive, ablatif absolu, questions.
+version: 0.8.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"
@@ -45,6 +48,8 @@ categories:
     name: { fr: "Vivre à Rome" }
   - id: locutions
     name: { fr: "Locutions latines" }
+  - id: syntaxe
+    name: { fr: "Perfectionnement : la phrase latine" }
   - id: textes
     name: { fr: "Premiers textes" }
   - id: memo

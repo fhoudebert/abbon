@@ -19,7 +19,9 @@ id: org.abbon.grec-ancien
 #         article, augment ; Jean, Hippocrate, Homère, proverbe sans verbe, μέν… δέ, χαῖρε.
 # 0.7.0 : la troisième déclinaison (12 questions, approfondissement) : φύλαξ, σῶμα, neutres en -μα, radicaux
 #         cachés (πατήρ, ἀνήρ, παῖς, πούς, νύξ, ὄνομα, γάλα).
-version: 0.7.0
+# 0.8.0 : entraînement sur les formes grâce à l'article (10 questions) ; perfectionnement, notions essentielles
+#         (10 questions) : position de l'adjectif, prépositions, négations, voix moyenne, aspect, participe.
+version: 0.8.0
 date: 2026-12-07
 title:
   fr: "Grec ancien : première découverte"
