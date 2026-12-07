@@ -624,9 +624,13 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Les dieux de l'Olympe et la guerre de Troie » (13 questions) : l'Olympe, Zeus, Athéna, Hermès, Héphaïstos, Dionysos et le théâtre, Hadès et l'obole, pomme de discorde, siège de dix ans, colère d'Achille, cheval de Troie, Cassandre.
 - « Cartes de l'alphabet grec » (10 cartes recto-verso) : six groupes de lettres et quatre mots à lire (ΚΟΣΜΟΣ, ΔΗΜΟΚΡΑΤΙΑ, θέατρον, Ὅμηρος).
 
+### 0.4.0 (7 décembre 2026)
+
+- « Paroles grecques célèbres et mots de philosophes » (12 questions) : panta rhei, kalos kagathos, l'hirondelle d'Aristote, Hippocrate, kairos, catharsis, hubris et némésis, « Thalatta ! », stoïque, cynique, académie, philippique, prénoms grecs. Évite ce que traite déjà le module philosophie (animal politique, Protagoras, ataraxie).
+- « Premiers pas en grammaire grecque » (10 questions) : article, cinq cas, λόγος comparé à dominus, λύω, εἰμί, esprits, point d'interrogation, duel, neutre pluriel et verbe au singulier.
+
 ### Reste à faire
 
 - Orphée et Eurydice ; Héra, Apollon, Artémis, Aphrodite.
-- Locutions et mots célèbres : *panta rhei*, *kalos kagathos*, *mêden agan*, eurêka (sans reprendre l'anecdote d'Archimède).
-- Première grammaire : l'article (ὁ, ἡ, τό), une déclinaison, le verbe λύω, sur le modèle du latin.
+- Grammaire, suite : première déclinaison (ἡ χώρα), l'aoriste, premières phrases à traduire.
 - Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.
