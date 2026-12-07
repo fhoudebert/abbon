@@ -55,7 +55,7 @@
     installed = null;
   }
 
-  /** « Importer un autre fichier » : repart d'un formulaire vierge, sans l'adresse précédente. */
+  /** « Annuler » et « Importer un autre fichier » : repart d'un formulaire vierge, sans l'adresse précédente. */
   function again() {
     reset();
     fileName = '';
@@ -239,7 +239,7 @@
 
     {#if error}<p class="error" role="alert">{error}</p>{/if}
     <div class="actions">
-      <button class="secondary" onclick={reset} disabled={stage === 'running'}>{t('common.cancel')}</button>
+      <button class="secondary" onclick={again} disabled={stage === 'running'}>{t('common.cancel')}</button>
       <button onclick={install} disabled={stage === 'running' || !requirements?.ok || !modulePlan.quizzes.length}>
         {stage === 'running' ? t('module.installing') : installLabel}
       </button>
@@ -290,7 +290,7 @@
 
     {#if error}<p class="error" role="alert">{error}</p>{/if}
     <div class="actions">
-      <button class="secondary" onclick={reset} disabled={stage === 'running'}>{t('common.cancel')}</button>
+      <button class="secondary" onclick={again} disabled={stage === 'running'}>{t('common.cancel')}</button>
       <button onclick={run} disabled={stage === 'running' || toImport === 0}>
         {stage === 'running' ? t('import.running') : `${t('import.run')} (${toImport})`}
       </button>
