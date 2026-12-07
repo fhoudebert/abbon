@@ -601,9 +601,12 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - « Cartes de révision » (12 cartes recto-verso) : les six cas, rosa, dominus, templum, terminaisons, sum, amo, futur, parfait, impératifs, quatre conjugaisons, devenir du neutre.
 
+### 0.5.0 (7 décembre 2026)
+
+- « Premiers textes : traduire des phrases d'auteurs » (12 questions, niveau approfondissement) : méthode (verbe, sujet, cas), *Agnum lupus videt*, César, Phèdre, Cicéron (*Quousque tandem*), Virgile, Catulle, Horace (*Nunc est bibendum* et l'adjectif verbal), Sénèque, Ovide, Vulgate.
+
 ### Reste à faire
 
-- Textes courts à traduire mot à mot (César, Phèdre), niveau approfondissement.
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
 - Grec ancien : module séparé `grec-ancien` (rubrique langues), commencé le 7 décembre 2026.
 
@@ -633,7 +636,7 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 ### Reste à faire
 
-- Orphée et Eurydice ; Héra, Apollon, Artémis, Aphrodite.
+- Fait en 0.5.0 : « Encore des dieux et des héros » (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone, Atlas, Persée, Sisyphe, Midas, Cronos.
 - Grammaire, suite : première déclinaison (ἡ χώρα), l'aoriste, premières phrases à traduire.
 - Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.
 
