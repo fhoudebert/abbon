@@ -11,7 +11,8 @@ id: org.abbon.grec-ancien
 #         avec fiches.
 # 0.2.0 : mythes et tragédies (14 questions) : Antigone et le conflit entre la loi et le devoir moral (demande de
 #         l'auteur), Œdipe, Prométhée, expressions nées des mythes.
-version: 0.2.0
+# 0.3.0 : les dieux de l'Olympe et la guerre de Troie (13 questions) ; cartes recto-verso de l'alphabet (10).
+version: 0.3.0
 date: 2026-12-07
 title:
   fr: "Grec ancien : première découverte"
@@ -34,5 +35,7 @@ categories:
     name: { fr: "Le grec caché dans le français" }
   - id: cites
     name: { fr: "Cités, héros et sanctuaires" }
+  - id: olympe
+    name: { fr: "Les dieux de l'Olympe et la guerre de Troie" }
   - id: mythes
     name: { fr: "Mythes et tragédies" }

@@ -595,9 +595,12 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - « Dominus et templum : la deuxième déclinaison et le neutre » (10 questions) : pluriel de dominus, ambiguïté de domini, templum et la règle du neutre, perte du neutre en français (temple masculin ; feuille, arme, joie, la voile venues de pluriels neutres ; traces : ce, cela, « je le sais »).
 
+### 0.4.0 (7 décembre 2026)
+
+- « Cartes de révision » (12 cartes recto-verso) : les six cas, rosa, dominus, templum, terminaisons, sum, amo, futur, parfait, impératifs, quatre conjugaisons, devenir du neutre.
+
 ### Reste à faire
 
-- Cartes recto-verso (flashcards) pour mémoriser déclinaisons et conjugaisons.
 - Textes courts à traduire mot à mot (César, Phèdre), niveau approfondissement.
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
 - Grec ancien : module séparé `grec-ancien` (rubrique langues), commencé le 7 décembre 2026.
@@ -616,10 +619,14 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 
 - « Mythes et tragédies » (14 questions) : Antigone (le conflit entre la loi de Créon et le devoir moral d'enterrer son frère, demande de l'auteur ; les arguments des deux camps ; la fin ; Anouilh), Œdipe et le Sphinx, Prométhée, Pandore, Achille, Danaïdes, Tantale, Ariane et Égée, Icare, écuries d'Augias, Narcisse et Écho.
 
+### 0.3.0 (7 décembre 2026)
+
+- « Les dieux de l'Olympe et la guerre de Troie » (13 questions) : l'Olympe, Zeus, Athéna, Hermès, Héphaïstos, Dionysos et le théâtre, Hadès et l'obole, pomme de discorde, siège de dix ans, colère d'Achille, cheval de Troie, Cassandre.
+- « Cartes de l'alphabet grec » (10 cartes recto-verso) : six groupes de lettres et quatre mots à lire (ΚΟΣΜΟΣ, ΔΗΜΟΚΡΑΤΙΑ, θέατρον, Ὅμηρος).
+
 ### Reste à faire
 
-- Les dieux de l'Olympe et leurs attributs ; Orphée et Eurydice ; la guerre de Troie (Hélène, Pâris, le cheval).
+- Orphée et Eurydice ; Héra, Apollon, Artémis, Aphrodite.
 - Locutions et mots célèbres : *panta rhei*, *kalos kagathos*, *mêden agan*, eurêka (sans reprendre l'anecdote d'Archimède).
 - Première grammaire : l'article (ὁ, ἡ, τό), une déclinaison, le verbe λύω, sur le modèle du latin.
-- Cartes recto-verso pour l'alphabet (lettre ↔ nom ↔ son).
 - Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.

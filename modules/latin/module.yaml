@@ -10,7 +10,8 @@ id: org.abbon.latin
 #         (36 questions de plus, avec fiches).
 # 0.3.0 : dominus et templum, la deuxième déclinaison et le neutre ; perte du neutre en français (10 questions,
 #         demande de l'auteur) ; fiche des cas complétée.
-version: 0.3.0
+# 0.4.0 : cartes de révision recto-verso : cas, rosa, dominus, templum, sum, amo, futur, parfait, impératifs.
+version: 0.4.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"
@@ -39,3 +40,5 @@ categories:
     name: { fr: "Vivre à Rome" }
   - id: locutions
     name: { fr: "Locutions latines" }
+  - id: memo
+    name: { fr: "Cartes de révision" }
