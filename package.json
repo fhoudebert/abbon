@@ -1,6 +1,6 @@
 {
   "name": "abbon",
-  "version": "1.1.9",
+  "version": "1.2.1",
   "description": "Abbon — application de QCM multiplateforme (Tauri + Svelte)",
   "type": "module",
   "scripts": {
