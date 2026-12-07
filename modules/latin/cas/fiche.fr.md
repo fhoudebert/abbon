@@ -30,6 +30,19 @@ L'ordre des mots est libre : *Paulus Iuliam amat* = *Iuliam Paulus amat* = Paul 
 
 **En français**, les pronoms gardent la trace des cas : il / le / lui ; qui / que / dont.
 
+**3e déclinaison** (génitif en *-is*) :
+
+| Cas | *consul* (m.) sg. | pl. | *fulgur* (n.) sg. | pl. |
+| --- | --- | --- | --- | --- |
+| Nominatif | *consul* | *consules* | *fulgur* | *fulgura* |
+| Vocatif | *consul* | *consules* | *fulgur* | *fulgura* |
+| Accusatif | *consulem* | *consules* | *fulgur* | *fulgura* |
+| Génitif | *consulis* | *consulum* | *fulguris* | *fulgurum* |
+| Datif | *consuli* | *consulibus* | *fulguri* | *fulguribus* |
+| Ablatif | *consule* | *consulibus* | *fulgure* | *fulguribus* |
+
+Le génitif donne le radical : *corpus, corporis* (corporel), *tempus, temporis* (temporel), *iter, itineris* (itinéraire), *lex, legis* (légal). Radicaux en -i : génitif pluriel *-ium* (*civium*). *Homo* → on, *hominem* → homme.
+
 **4e déclinaison** (génitif en *-us*) :
 
 | Cas | *exercitus* (m.) sg. | pl. | *cornu* (n.) sg. | pl. |

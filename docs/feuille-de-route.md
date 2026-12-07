@@ -608,7 +608,10 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 ### 0.6.0 (7 décembre 2026)
 
 - « Quatrième et cinquième déclinaisons » (12 questions, approfondissement), demande de l'auteur : exercitus, us et cornu, us (neutre), manus et domus féminins, res, rei, dies, fides, species ; traces en français (statu quo, manu militari, rien, république, carpe diem, sine die, bona fide, espèce et épice).
-- La troisième déclinaison latine (rex, regis ; corpus, corporis) n'a pas encore de QCM : à faire.
+
+### 0.7.0 (7 décembre 2026)
+
+- « La troisième déclinaison : consul et fulgur » (12 questions, approfondissement) : consul (masculin) et fulgur (neutre), radical du génitif (corpus, iter, homo), on et homme, habeas corpus, vox populi, datif et ablatif, lex, rex, pax, génitifs pluriels en -ium. Les cinq déclinaisons ont désormais leur QCM.
 
 ### Reste à faire
 

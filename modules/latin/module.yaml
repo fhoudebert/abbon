@@ -15,7 +15,8 @@ id: org.abbon.latin
 #         Catulle, Horace, Sénèque, Ovide, Vulgate.
 # 0.6.0 : quatrième et cinquième déclinaisons (12 questions, approfondissement) : exercitus, cornu, manus et domus,
 #         res, dies, fides, species ; statu quo, manu militari, rien, république.
-version: 0.6.0
+# 0.7.0 : la troisième déclinaison, consul et fulgur (12 questions, approfondissement), demande de l'auteur.
+version: 0.7.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"
