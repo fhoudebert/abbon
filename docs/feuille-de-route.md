@@ -596,4 +596,22 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - Cartes recto-verso (flashcards) pour mémoriser déclinaisons et conjugaisons.
 - Textes courts à traduire mot à mot (César, Phèdre), niveau approfondissement.
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
-- Grec ancien : module séparé envisagé (`grec-ancien`, rubrique langues), voir l'analyse du 7 décembre 2026.
+- Grec ancien : module séparé `grec-ancien` (rubrique langues), commencé le 7 décembre 2026.
+
+## Grec ancien (rubrique langues)
+
+### 0.1.0 (7 décembre 2026)
+
+- Nouveau module `grec-ancien`, niveau initiation, frère du module latin (module séparé : autre alphabet, progression propre, choix de la langue sur le site).
+- « Lire l'alphabet grec » (12 questions) : π, Σ, Δ, Ω, les pièges (ρ, η, ν), les lettres doubles (θ, φ, χ, ψ), sigma final, iota, boustrophédon ; déchiffrer ΑΘΗΝΑ, ψυχή, φιλοσοφία.
+- « Le grec caché dans le français » (12 questions) : démocratie, téléphone, hippopotame, dinosaure, -logie, -phobe, école, idiot, panique, musée, mots hybrides.
+- « Cités, héros et sanctuaires » (15 questions), volet ludique demandé par l'auteur : Lycurgue et l'agogè, réponses laconiques, Thermopyles, Dracon, Solon, ostracisme, Delphes et la Pythie, *gnôthi seauton*, Olympie, Ulysse, Mentor, Socrate, théâtre et banquet.
+- Évite les doublons : histoire de l'alphabet (culture-generale), Archimède et eurêka (sciences-histoire), marathon (culture-generale).
+
+### Reste à faire
+
+- Mythes et dieux : l'Olympe, Héraclès et ses travaux, Prométhée, Œdipe, Thésée et le Minotaure, Orphée ; expressions françaises (tonneau des Danaïdes, boîte de Pandore, talon d'Achille, supplice de Tantale).
+- Locutions et mots célèbres : *panta rhei*, *kalos kagathos*, *mêden agan*, eurêka (sans reprendre l'anecdote d'Archimède).
+- Première grammaire : l'article (ὁ, ἡ, τό), une déclinaison, le verbe λύω, sur le modèle du latin.
+- Cartes recto-verso pour l'alphabet (lettre ↔ nom ↔ son).
+- Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.

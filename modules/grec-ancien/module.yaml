@@ -1,0 +1,34 @@
+# Module « Grec ancien » — initiation pour francophones, rubrique du site : langues. Module frère du module latin, même
+# plan. Demande de l'auteur (7 décembre 2026) : alphabet, mots grecs du français, et des questions culturelles
+# ludiques (Sparte et Lycurgue, l'agogè, Athènes et Solon, Delphes…).
+# Grec écrit en caractères Unicode, avec une transcription en lettres latines pour les débutants.
+# Pas de doublon avec culture-generale (histoire de l'alphabet, mot « alphabet », marathon), sciences-histoire
+# (Archimède et eurêka), histoire (Troie historique), histoire-monnaie (Athènes et le Laurion).
+# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
+
+id: org.abbon.grec-ancien
+# 0.1.0 : lire l'alphabet (12 questions), le grec caché dans le français (12), cités, héros et sanctuaires (15),
+#         avec fiches.
+version: 0.1.0
+date: 2026-12-07
+title:
+  fr: "Grec ancien : première découverte"
+description:
+  fr: "Pour les francophones curieux, sans prérequis : apprendre à lire l'alphabet grec à partir de π, Σ et Ω, déchiffrer ses premiers mots (ΑΘΗΝΑ, φιλοσοφία), retrouver le grec caché dans le français (démocratie, téléphone, école, idiot, panique), et voyager dans le monde grec : Sparte et Lycurgue, l'agogè, Athènes de Solon à Clisthène, l'oracle de Delphes, les Jeux d'Olympie, Homère et Ulysse."
+level: initiation
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=0.2.0"
+defaults:
+  passThreshold: 0.6
+
+categories:
+  - id: alphabet
+    name: { fr: "Lire l'alphabet grec" }
+  - id: mots
+    name: { fr: "Le grec caché dans le français" }
+  - id: cites
+    name: { fr: "Cités, héros et sanctuaires" }
