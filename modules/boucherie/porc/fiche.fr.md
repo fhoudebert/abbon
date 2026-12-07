@@ -19,6 +19,6 @@
 | 13 | Jarret (jambonneau) | Poché, braisé, salé ; choucroute |
 | 14 | Pied | Pané et grillé, en gelée |
 
-**Filet mignon** : le psoas (muscle ilio-psoas), long, fin et très tendre, caché sous la colonne vertébrale, à l'intérieur du corps ; il ne figure pas sur le schéma. C'est le même muscle que le filet du bœuf. À ne pas confondre avec la longe, plus grosse, le muscle du dos.
+**Filet mignon** : le psoas (muscle ilio-psoas), long, fin et très tendre, caché sous la colonne vertébrale, à l'intérieur du corps ; il ne figure pas sur le schéma. C'est le morceau le plus tendre du porc. À ne pas confondre avec la longe, plus grosse, le muscle du dos.
 
 Le schéma est simplifié ; les noms et les découpes varient selon les régions. Les morceaux gras ou gélatineux (poitrine, jarret, pied, queue) aiment les cuissons longues ; les morceaux maigres (filet, filet mignon, carré) se cuisent plus vite et sèchent s'ils cuisent trop.

@@ -566,6 +566,7 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 ### 0.3.1 (7 décembre 2026)
 
 - Porc : question sur le filet mignon (psoas, sous la colonne vertébrale), distinct de la longe ; fiche corrigée.
+- 0.3.2 : retrait du rapprochement avec le filet de bœuf, jugé source de confusion.
 
 ### Reste à faire
 

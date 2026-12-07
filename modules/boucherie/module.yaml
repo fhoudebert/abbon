@@ -22,7 +22,8 @@ id: org.abbon.boucherie
 #         inspirée de jeretiens.net ; lignes redessinées), 14 questions et une fiche.
 # 0.3.1 : porc : question sur le filet mignon (psoas, sous la colonne vertébrale), distinct de la longe (précision
 #         de l'auteur) ; fiche corrigée.
-version: 0.3.1
+# 0.3.2 : filet mignon : retrait du rapprochement avec le filet de bœuf, source de confusion (avis de l'auteur).
+version: 0.3.2
 date: 2026-12-06
 title:
   fr: "Boucherie : les morceaux et leur cuisine"

@@ -122,7 +122,7 @@ Le filet mignon de porc, à ne pas confondre avec la longe, correspond à quel m
 - [ ] Le muscle de la cuisse arrière, qui donne le jambon
 - [ ] Le muscle de la joue, qui donne la bajoue
 
-> Le psoas relie la colonne au fémur ; il travaille peu, d'où sa tendreté. Chez le bœuf, le même muscle s'appelle simplement le filet (chateaubriand, tournedos). La longe, plus grosse, est le muscle du dos, vendu en rôti ou en côtes. Le filet mignon cuit vite et sèche s'il cuit trop.
+> Le psoas relie la colonne au fémur ; il travaille peu, d'où sa tendreté : c'est le morceau le plus tendre du porc. La longe, plus grosse, est le muscle du dos, vendu en rôti ou en côtes. Le filet mignon cuit vite et sèche s'il cuit trop.
 
 ## choucroute · multiple
 Lesquels de ces produits du porc trouve-t-on souvent dans une choucroute garnie ?
