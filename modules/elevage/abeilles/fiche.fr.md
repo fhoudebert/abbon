@@ -16,6 +16,7 @@
 
 - **Varroa** : acarien, se reproduit dans le couvain operculé, préfère le couvain de mâles ; population doublée en 3-4 semaines l'été.
 - **Frelon asiatique** (*Vespa velutina*, en France depuis 2004) : seules les fondatrices hivernent ; plus de 10 000 individus pour un grand nid ; inactif la nuit. Le frelon européen a un impact limité sur les ruchers.
+- **Nasse à frelons** sur la ruche : toit, cage cylindrique en grillage (mailles de 6 à 6,3 mm au plus : les abeilles sortent, les frelons restent), cône inversé avec une cheminée de 9 à 10 cm. Posée sur une hausse à lécher, avec une grille à reine entre la hausse et le piège pour que la reine n'y monte pas. Relever souvent, relâcher les frelons européens (d'après le document de l'ADAIF sur les nasses à frelons).
 
 ## Du nectar au miel
 
