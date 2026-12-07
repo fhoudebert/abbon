@@ -1,0 +1,69 @@
+<svg width="450" height="165" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 165" font-family="sans-serif" font-size="18">
+  <!-- paroi du thorax, avec les côtes coupées -->
+  <path d="M10 8 L270 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <ellipse cx="50" cy="38" rx="26" ry="14"/>
+    <ellipse cx="130" cy="38" rx="26" ry="14"/>
+    <ellipse cx="210" cy="38" rx="26" ry="14"/>
+  </g>
+  <path d="M10 78 L270 78" fill="none" stroke="currentColor" stroke-width="3"/>
+  <g fill="currentColor">
+    <circle cx="16" cy="86" r="1.8"/>
+    <circle cx="26" cy="86" r="1.8"/>
+    <circle cx="36" cy="86" r="1.8"/>
+    <circle cx="46" cy="86" r="1.8"/>
+    <circle cx="56" cy="86" r="1.8"/>
+    <circle cx="66" cy="86" r="1.8"/>
+    <circle cx="76" cy="86" r="1.8"/>
+    <circle cx="86" cy="86" r="1.8"/>
+    <circle cx="96" cy="86" r="1.8"/>
+    <circle cx="106" cy="86" r="1.8"/>
+    <circle cx="116" cy="86" r="1.8"/>
+    <circle cx="126" cy="86" r="1.8"/>
+    <circle cx="136" cy="86" r="1.8"/>
+    <circle cx="146" cy="86" r="1.8"/>
+    <circle cx="156" cy="86" r="1.8"/>
+    <circle cx="166" cy="86" r="1.8"/>
+    <circle cx="176" cy="86" r="1.8"/>
+    <circle cx="186" cy="86" r="1.8"/>
+    <circle cx="196" cy="86" r="1.8"/>
+    <circle cx="206" cy="86" r="1.8"/>
+    <circle cx="216" cy="86" r="1.8"/>
+    <circle cx="226" cy="86" r="1.8"/>
+    <circle cx="236" cy="86" r="1.8"/>
+    <circle cx="246" cy="86" r="1.8"/>
+    <circle cx="256" cy="86" r="1.8"/>
+    <circle cx="266" cy="86" r="1.8"/>
+  </g>
+  <path d="M10 94 L270 94" fill="none" stroke="currentColor" stroke-width="3"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="22" cy="122" r="9"/>
+    <circle cx="22" cy="146" r="9"/>
+    <circle cx="46" cy="122" r="9"/>
+    <circle cx="46" cy="146" r="9"/>
+    <circle cx="70" cy="122" r="9"/>
+    <circle cx="70" cy="146" r="9"/>
+    <circle cx="94" cy="122" r="9"/>
+    <circle cx="94" cy="146" r="9"/>
+    <circle cx="118" cy="122" r="9"/>
+    <circle cx="118" cy="146" r="9"/>
+    <circle cx="142" cy="122" r="9"/>
+    <circle cx="142" cy="146" r="9"/>
+    <circle cx="166" cy="122" r="9"/>
+    <circle cx="166" cy="146" r="9"/>
+    <circle cx="190" cy="122" r="9"/>
+    <circle cx="190" cy="146" r="9"/>
+    <circle cx="214" cy="122" r="9"/>
+    <circle cx="214" cy="146" r="9"/>
+    <circle cx="238" cy="122" r="9"/>
+    <circle cx="238" cy="146" r="9"/>
+  </g>
+  <g fill="currentColor" font-size="15">
+    <text x="290" y="43">paroi du thorax, côtes</text>
+    <text x="290" y="70">plèvre pariétale</text>
+    <text x="290" y="91">liquide pleural</text>
+    <text x="290" y="112">plèvre viscérale</text>
+    <text x="290" y="140">poumon (alvéoles)</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1"><line x1="274" y1="78" x2="286" y2="66"/><line x1="274" y1="86" x2="286" y2="86"/><line x1="274" y1="94" x2="286" y2="106"/></g>
+</svg>

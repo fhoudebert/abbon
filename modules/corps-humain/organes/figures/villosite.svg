@@ -1,0 +1,31 @@
+<svg width="410" height="280" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 280" font-family="sans-serif" font-size="18">
+  <!-- 1. paroi de l'intestin grêle et ses plis -->
+  <path d="M10 60 Q25 20 40 60 Q55 20 70 60 Q85 20 100 60 Q115 20 130 60" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M10 80 L130 80" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- 2. une villosité -->
+  <path d="M180 220 L180 60 Q180 20 210 20 Q240 20 240 60 L240 220" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M192 220 L192 64 Q192 40 210 40 Q228 40 228 64 L228 220" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M210 220 L210 70" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- 3. une cellule et ses microvillosités -->
+  <rect x="300" y="80" width="90" height="140" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M306 80 L306 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M314 80 L314 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M322 80 L322 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M330 80 L330 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M338 80 L338 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M346 80 L346 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M354 80 L354 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M362 80 L362 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M370 80 L370 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M378 80 L378 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M386 80 L386 56" fill="none" stroke="currentColor" stroke-width="2"/>
+  <ellipse cx="345" cy="170" rx="18" ry="24" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"><path d="M100 40 L180 30"/><path d="M110 60 L180 120"/><path d="M236 40 L300 56"/><path d="M240 80 L300 120"/></g>
+  <g fill="currentColor" font-size="14" text-anchor="middle">
+    <text x="70" y="110">plis</text><text x="70" y="128">(≈ 1 cm)</text>
+    <text x="210" y="248">villosité</text>
+    <text x="210" y="266">(≈ 1 mm)</text>
+    <text x="345" y="248">microvillosités</text>
+    <text x="345" y="266">(≈ 1 µm)</text>
+  </g>
+</svg>

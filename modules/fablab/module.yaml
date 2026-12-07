@@ -5,9 +5,10 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.fablab
+# 0.2.1 : schéma de la LED affiché dans Abbon 1.1.4 et antérieurs (width et height ajoutés).
 # 0.2.0 : « Souder et câbler » (avec un schéma de LED) et « Vinyle, brodeuse, fraiseuse ».
 # 0.1.0 : cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi), avec fiches.
-version: 0.2.0
+version: 0.2.1
 date: 2026-12-06
 title:
   fr: "FabLab"

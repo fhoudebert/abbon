@@ -1,0 +1,38 @@
+<svg width="260" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 10 260 400" font-family="sans-serif" font-size="18">
+  <!-- profil : nez, lèvres, menton, cou -->
+  <path d="M70 20 L40 80 C36 88 44 92 52 90 L60 92 L56 112 C50 118 52 126 60 128 L56 140 C52 160 70 170 90 168 C100 200 104 230 108 260 L108 400" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- fosses nasales et palais -->
+  <path d="M62 60 C110 54 160 58 196 70" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M62 96 C110 92 150 94 178 104" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- langue -->
+  <path d="M64 120 C90 102 140 104 166 124 C176 140 174 170 160 190" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- paroi arrière du nez et du pharynx -->
+  <path d="M196 70 C208 110 212 160 214 260 L214 400" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- épiglotte -->
+  <path d="M160 190 C150 204 150 222 160 232" fill="none" stroke="currentColor" stroke-width="5"/>
+  <!-- larynx et trachée (avant), avec ses anneaux -->
+  <path d="M128 236 L128 400 M168 236 L168 400" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M128 276 L148 268 L168 276" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M128 300 L168 300" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M128 316 L168 316" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M128 332 L168 332" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M128 348 L168 348" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M128 364 L168 364" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M128 380 L168 380" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M128 396 L168 396" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <!-- œsophage (arrière), tube aplati -->
+  <path d="M180 250 L180 400 M204 250 L204 400" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M180 250 C186 244 198 244 204 250" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="84" y="214">A</text>
+    <text x="60" y="272">B</text>
+    <text x="60" y="350">C</text>
+    <text x="240" y="350">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="100" y1="212" x2="152" y2="212"/>
+    <line x1="76" y1="270" x2="130" y2="272"/>
+    <line x1="76" y1="346" x2="130" y2="346"/>
+    <line x1="236" y1="346" x2="204" y2="346"/>
+  </g>
+</svg>

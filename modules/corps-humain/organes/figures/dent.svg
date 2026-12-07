@@ -1,0 +1,23 @@
+<svg width="230" height="290" xmlns="http://www.w3.org/2000/svg" viewBox="10 20 230 290" font-family="sans-serif" font-size="18">
+  <!-- contour de la dent : couronne et deux racines -->
+  <path d="M70 60 C70 30 100 30 110 46 C120 30 140 30 150 46 C160 30 190 30 190 60 L186 140 C186 200 176 260 160 300 C150 300 146 250 140 200 L120 200 C114 250 110 300 100 300 C84 260 74 200 74 140 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- émail : couche externe de la couronne (zone grisée) -->
+  <path d="M70 60 C70 30 100 30 110 46 C120 30 140 30 150 46 C160 30 190 30 190 60 L187 130 L176 130 L178 64 C178 48 162 46 152 60 C142 48 120 48 110 60 C98 46 82 48 82 64 L84 130 L73 130 Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+  <!-- pulpe : cavité centrale qui descend dans les racines -->
+  <path d="M104 82 C110 70 150 70 156 82 L152 150 C150 190 152 236 156 280 C150 282 146 280 144 274 L140 196 L120 196 L116 274 C114 280 110 282 104 280 C108 236 110 190 108 150 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- gencive et os -->
+  <path d="M20 140 C50 128 64 132 76 140 M184 140 C196 132 210 128 240 140" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M20 180 L74 180 M186 180 L240 180" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="214" y="60">A</text>
+    <text x="214" y="110">B</text>
+    <text x="214" y="224">C</text>
+    <text x="20" y="250">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="210" y1="56" x2="186" y2="70"/>
+    <line x1="210" y1="106" x2="170" y2="110"/>
+    <line x1="210" y1="220" x2="154" y2="220"/>
+    <line x1="36" y1="246" x2="90" y2="246"/>
+  </g>
+</svg>

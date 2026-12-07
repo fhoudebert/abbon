@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { looksLikeSvg, sanitizeSvg, svgProblem } from './svg';
+import { looksLikeSvg, sanitizeSvg, svgProblem, withIntrinsicSize } from './svg';
 
 const wrap = (inner: string, attrs = 'viewBox="0 0 10 10"') => `<svg xmlns="http://www.w3.org/2000/svg" ${attrs}>${inner}</svg>`;
 const clean = (inner: string, attrs?: string) => sanitizeSvg(wrap(inner, attrs)) ?? '';
@@ -81,5 +81,20 @@ describe('nettoyage SVG', () => {
     expect(out).toContain('&lt;script&gt;alert(1)&lt;/script&gt;');
     expect(out).toContain('&lt;img src=x onerror=1&gt;');
     expect(out).not.toMatch(/onload|<script|<img/);
+  });
+});
+
+describe('taille naturelle des figures', () => {
+  it('reprend la taille du viewBox quand width et height manquent', () => {
+    expect(withIntrinsicSize(clean('<rect width="5" height="5"/>', 'viewBox="40 10 230 380"'))).toBe(
+      '<svg width="230" height="380" xmlns="http://www.w3.org/2000/svg" viewBox="40 10 230 380"><rect width="5" height="5"></rect></svg>',
+    );
+  });
+  it('ne touche pas une figure qui a déjà une taille, ou un viewBox inutilisable', () => {
+    const sized = clean('<rect/>', 'width="20" viewBox="0 0 10 10"');
+    expect(withIntrinsicSize(sized)).toBe(sized);
+    const flat = clean('<rect/>', 'viewBox="0 0 0 10"');
+    expect(withIntrinsicSize(flat)).toBe(flat);
+    expect(withIntrinsicSize('')).toBe('');
   });
 });

@@ -1,0 +1,51 @@
+<svg width="260" height="570" xmlns="http://www.w3.org/2000/svg" viewBox="20 0 260 570" font-family="sans-serif" font-size="18">
+  <!-- crâne et mâchoire -->
+  <ellipse cx="150" cy="44" rx="30" ry="34" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M132 70 C136 86 164 86 168 70" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- colonne vertébrale -->
+  <rect x="144" y="90" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="102" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="114" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="126" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="138" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="150" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="162" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="174" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="186" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="198" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="210" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="222" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="234" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="144" y="246" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <!-- clavicules -->
+  <path d="M146 98 C120 96 100 100 86 106 M154 98 C180 96 200 100 214 106" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- côtes -->
+  <path d="M146 112 C110 108 96 126 104 142 M154 112 C190 108 204 126 196 142" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M146 126 C110 122 96 140 104 156 M154 126 C190 122 204 140 196 156" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M146 140 C110 136 96 154 104 170 M154 140 C190 136 204 154 196 170" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M146 154 C110 150 96 168 104 184 M154 154 C190 150 204 168 196 184" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M146 168 C110 164 96 182 104 198 M154 168 C190 164 204 182 196 198" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <!-- bras : humérus, puis radius et cubitus -->
+  <path d="M86 108 L72 206 M214 108 L228 206" fill="none" stroke="currentColor" stroke-width="4"/>
+  <path d="M72 208 L60 300 M76 208 L70 300 M228 208 L240 300 M224 208 L230 300" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- bassin -->
+  <path d="M116 250 C100 258 102 290 128 296 L150 300 L172 296 C198 290 200 258 184 250 C170 266 130 266 116 250 Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- fémurs, puis tibias et péronés -->
+  <path d="M128 296 L118 420 M172 296 L182 420" fill="none" stroke="currentColor" stroke-width="5"/>
+  <circle cx="118" cy="428" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="182" cy="428" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M118 436 L114 550 M126 436 L124 550 M182 436 L186 550 M174 436 L176 550" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M100 554 L128 554 M172 554 L200 554" fill="none" stroke="currentColor" stroke-width="3"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="30" y="150">A</text>
+    <text x="250" y="150">B</text>
+    <text x="250" y="276">C</text>
+    <text x="40" y="360">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="46" y1="146" x2="78" y2="150"/>
+    <line x1="246" y1="146" x2="202" y2="148"/>
+    <line x1="246" y1="272" x2="192" y2="272"/>
+    <line x1="56" y1="356" x2="122" y2="356"/>
+  </g>
+</svg>

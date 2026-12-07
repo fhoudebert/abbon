@@ -1,0 +1,28 @@
+<svg width="600" height="260" xmlns="http://www.w3.org/2000/svg" viewBox="-20 10 600 260" font-family="sans-serif" font-size="15">
+  <!-- axes -->
+  <path d="M110 24 L110 214 L570 214" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor" text-anchor="end">
+    <text x="102" y="45">éveil</text>
+    <text x="102" y="85">paradoxal</text>
+    <text x="102" y="125">endormissement</text>
+    <text x="102" y="165">léger</text>
+    <text x="102" y="205">profond</text>
+  </g>
+  <g fill="currentColor" text-anchor="middle">
+    <text x="110" y="234">23 h</text>
+    <text x="222" y="234">1 h</text>
+    <text x="335" y="234">3 h</text>
+    <text x="448" y="234">5 h</text>
+    <text x="560" y="234">7 h</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 4">
+    <line x1="260" y1="24" x2="260" y2="214"/>
+    <line x1="410" y1="24" x2="410" y2="214"/>
+  </g>
+  <path d="M110.0 40 L119.6 40 L119.6 120 L129.3 120 L129.3 160 L148.6 160 L148.6 200 L187.1 200 L187.1 160 L200.0 160 L200.0 80 L209.6 80 L209.6 160 L228.9 160 L228.9 200 L264.3 200 L264.3 160 L277.1 160 L277.1 80 L296.4 80 L296.4 160 L328.6 160 L328.6 200 L344.6 200 L344.6 160 L360.7 160 L360.7 80 L386.4 80 L386.4 40 L389.6 40 L389.6 160 L428.2 160 L428.2 120 L434.6 120 L434.6 80 L470.0 80 L470.0 160 L508.6 160 L508.6 80 L550.4 80 L550.4 120 L556.8 120 L556.8 40 L560.0 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <g fill="currentColor" font-weight="bold" font-size="18" text-anchor="middle">
+    <text x="185" y="258">A</text>
+    <text x="335" y="258">B</text>
+    <text x="485" y="258">C</text>
+  </g>
+</svg>

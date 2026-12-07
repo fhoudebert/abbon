@@ -1,0 +1,30 @@
+<svg width="320" height="240" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" font-family="sans-serif" font-size="18">
+  <!-- profil : front, arête du nez, pointe, narine, lèvre supérieure -->
+  <path d="M150 6 C124 18 112 48 114 82 L62 168 C54 180 60 190 74 188 C82 188 88 194 92 198 L92 214 C86 220 88 230 98 232" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- cavité nasale : plafond, fond, plancher (palais) -->
+  <path d="M116 84 C160 80 220 82 262 90 L272 204" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M92 202 C150 200 220 202 272 204" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- cornets, qui réchauffent et humidifient l'air -->
+  <path d="M132 120 C170 106 220 110 240 124 C214 130 170 130 132 120 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M120 158 C170 144 232 148 256 164 C224 170 170 170 120 158 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <!-- muqueuse olfactive, au plafond de la cavité -->
+  <path d="M168 84 C196 82 222 84 244 88" fill="none" stroke="currentColor" stroke-width="6" stroke-opacity="0.5"/>
+  <!-- os percé de petits trous, bulbe olfactif, cerveau -->
+  <path d="M150 74 L258 80" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 3"/>
+  <ellipse cx="206" cy="62" rx="34" ry="8" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M240 60 C262 56 272 46 292 36" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M150 40 C170 10 260 4 300 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M78.9 195.4 L71.0 202.9 L69.0 191.1 Z" fill="currentColor"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="20" y="214">A</text>
+    <text x="290" y="150">B</text>
+    <text x="296" y="110">C</text>
+    <text x="150" y="30">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+    <line x1="32" y1="208" x2="72" y2="194"/>
+    <line x1="286" y1="146" x2="254" y2="158"/>
+    <line x1="292" y1="106" x2="232" y2="88"/>
+    <line x1="160" y1="34" x2="186" y2="58"/>
+  </g>
+</svg>

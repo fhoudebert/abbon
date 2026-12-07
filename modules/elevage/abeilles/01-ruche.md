@@ -108,6 +108,19 @@ Le frelon asiatique (*Vespa velutina*) est arrivé en France en 2004. Cochez les
 
 > Les grands nids, souvent haut dans les arbres, produisent plusieurs centaines de futures fondatrices. Le frelon européen (*Vespa crabro*), plus gros, chasse aussi quelques abeilles, mais surtout d'autres insectes, y compris des papillons de nuit : son impact sur les ruchers reste limité, et il fait partie de nos écosystèmes.
 
+## nasse-frelons · multiple
+Cette nasse cylindrique, posée directement sur une hausse, piège les frelons asiatiques au rucher. Elle comporte un toit, une cage en grillage et un cône d'entrée inversé, terminé par une cheminée. Cochez les affirmations exactes.
+
+![Nasse cylindrique de 38 cm de diamètre et environ 65 cm de haut : toit circulaire, cage en grillage à petites mailles, et à l'intérieur un cône posé à l'envers, pointe en haut, terminé par une cheminée de 9 à 10 cm de diamètre](figures/nasse-frelons.webp)
+
+- [x] Ouvert en bas, le cône guide vers le haut les frelons qui sont venus attirés par l'odeur de la hausse ; une fois passés par la cheminée, ils ne retrouvent pas la sortie
+- [x] Les mailles du grillage, de 6 à 6,3 mm au plus, laissent ressortir les abeilles mais retiennent les frelons
+- [x] Le toit peut être une grille à reine : elle laisse passer la lumière, qui attire les insectes vers le haut, et les abeilles, mais pas les frelons
+- [ ] Une maille de 10 mm conviendrait aussi bien, les frelons étant bien plus gros que les abeilles
+- [ ] Le piège ne fonctionne que s'il est carré
+
+> La nasse peut rester cylindrique et être stabilisée sur une hausse à lécher (une hausse récoltée, rendue aux abeilles pour qu'elles la nettoient). La grille à reine du toit, en vente chez les fournisseurs apicoles, tient avec un simple poids et s'enlève pour vider le piège.
+
 ## miel-eau · single
 Le nectar contient environ 60 % d'eau. Quelle est la teneur en eau d'un miel mûr, que les abeilles operculent ?
 

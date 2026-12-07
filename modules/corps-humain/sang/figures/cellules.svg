@@ -1,0 +1,25 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg" viewBox="0 20 400 200" font-family="sans-serif" font-size="18">
+  <!-- A : disque creusé au centre, vu de face et de profil, sans noyau -->
+  <circle cx="60" cy="70" r="34" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="60" cy="70" r="14" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M30 150 C30 132 54 136 60 144 C66 136 90 132 90 150 C90 168 66 164 60 156 C54 164 30 168 30 150 Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <!-- B : cellule plus grande, noyau en plusieurs lobes -->
+  <circle cx="170" cy="100" r="46" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M146 92 C140 76 160 72 164 86 C168 72 188 74 182 90 C198 92 196 112 180 110 C176 124 156 122 158 108 C142 110 138 96 146 92 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2"/>
+  <!-- C : cellule ronde presque remplie par un gros noyau rond -->
+  <circle cx="280" cy="100" r="36" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="282" cy="100" r="28" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2"/>
+  <!-- D : minuscules fragments sans noyau -->
+  <ellipse cx="350" cy="70" rx="7" ry="4" transform="rotate(20 350 70)" fill="none" stroke="currentColor" stroke-width="2"/>
+  <ellipse cx="366" cy="92" rx="7" ry="4" transform="rotate(-30 366 92)" fill="none" stroke="currentColor" stroke-width="2"/>
+  <ellipse cx="348" cy="112" rx="7" ry="4" transform="rotate(60 348 112)" fill="none" stroke="currentColor" stroke-width="2"/>
+  <ellipse cx="372" cy="126" rx="7" ry="4" transform="rotate(10 372 126)" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="52" y="206">A</text>
+    <text x="162" y="206">B</text>
+    <text x="272" y="206">C</text>
+    <text x="352" y="206">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+  </g>
+</svg>

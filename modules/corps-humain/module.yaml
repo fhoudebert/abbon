@@ -5,18 +5,40 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.corps-humain
+# 0.15.0 : « Voix, déglutition et lymphe » (12 questions, schémas de la gorge, des cordes vocales et du système
+#          lymphatique) ; schémas du squelette et de la dent, chacun avec sa question.
+# 0.14.0 : « Le cerveau en régions » (11 questions, schéma des lobes) et « Les glandes, le stress et la puberté »
+#          (10 questions, schéma des glandes) dans « Communiquer ».
+# 0.13.0 : catégorie « Synthèse » (15 questions, niveau approfondissement : trajets, régulations, tailles, idées fausses).
+# 0.12.0 : « Vieillir » (11 questions, graphique de l'espérance de vie) et « Le microbiote, un écosystème »
+#          (10 questions, graphique de la densité de bactéries).
+# 0.11.1 : schémas affichés dans Abbon 1.1.4 et antérieurs (width et height ajoutés aux SVG).
+# 0.11.0 : « La douleur, un signal d'alarme » (10 questions, schéma du réflexe) dans « Percevoir » ; nouvelle catégorie
+#          « Garder l'équilibre » (10 questions, schéma d'une boucle de régulation).
+# 0.10.0 : catégorie « Dormir » (QCM « Sommeil et horloge biologique », 11 questions, hypnogramme) ; « L'énergie à
+#          l'effort » (10 questions, graphique des filières) dans « Bouger et se protéger ».
+# 0.9.0 : nouvelles catégories « Percevoir : les sens » (12 questions, schémas du nez et de la rétine) et « Le sang,
+#         un tissu liquide » (10 questions, schémas du tube centrifugé et des cellules du sang).
+# 0.8.0 : nouvelle catégorie « Bouger et se protéger » : QCM « Os, muscles, peau et voies urinaires » (12 questions,
+#         6 schémas : os long, articulation, biceps et triceps, sarcomère, peau, appareil urinaire).
+# 0.7.0 : QCM « Organes en schémas » (10 questions, 9 schémas) : circulation double, tube digestif, glandes
+#         digestives, respiration, vaisseaux, oreille, encéphale, appareils reproducteurs.
+# 0.6.0 : néphron redessiné (capsule, artérioles, tubes) ; schémas de l'alvéole et du rein en coupe, chacun avec sa question ;
+#         fiche « Organes » illustrée (plèvre, villosités, système rénine-angiotensine-aldostérone).
 # 0.5.0 : schémas du cœur et de l'œil, chacun avec sa question.
 # 0.4.1 : unités internationales et vitamine D du soleil.
 # 0.4.0 : molécules dessinées (ATP, alanine, dopamine, cholestérol), chacune avec sa question.
 # 0.3.0 : quatre schémas (cellule, synapse, néphron, anticorps) et une molécule dessinée (glucose), chacun avec sa question.
 # 0.2.0 : « Naître, grandir, vieillir » et « Se défendre : l'immunité ».
 # 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
-version: 0.5.0
+# 0.15.1 : question sur les conséquences d'un manque sévère d'iode (goitre, hypothyroïdie, cerveau du fœtus et de
+#         l'enfant), demande de l'auteur.
+version: 0.15.1
 date: 2026-12-06
 title:
   fr: "Le corps humain, une machine étonnante"
 description:
-  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote, de l'œuf à l'adulte (gène SRY, apoptose, télomères), et l'immunité (anticorps, vaccination, allergies, groupes sanguins). Avec des fiches de révision."
+  fr: "La biologie humaine par les curiosités : 30 000 milliards de cellules et autant de bactéries, deux mètres d'ADN par cellule, son poids d'ATP recyclé chaque jour, neurones et hormones, le rein qui filtre 180 litres par jour, la plèvre, le système rénine-angiotensine, vitamines (la vitamine D activée grâce au magnésium), acides aminés essentiels et microbiote, de l'œuf à l'adulte (gène SRY, apoptose, télomères), et l'immunité (anticorps, vaccination, allergies, groupes sanguins), os, muscles et peau, les sens (bien plus que cinq) le sang (plasma, globules, coagulation, don), l'énergie à l'effort, le vieillissement, le microbiote, le sommeil, la douleur, le cerveau et ses régions, les glandes et le stress, la voix et la lymphe, et les grands équilibres (température, glycémie, eau). Des schémas à légender (cellule, synapse, cœur, œil, néphron, alvéole, rein, os, articulation, sarcomère, peau, nez, rétine, cellules du sang, hypnogramme, filières énergétiques, réflexe, boucle de régulation, lobes du cerveau, glandes, gorge, cordes vocales, lymphe, squelette, dent, circulation, digestion, respiration, oreille, encéphale, reproduction) et des fiches de révision illustrées."
 level: culture générale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -42,3 +64,15 @@ categories:
     name: { fr: "Naître, grandir, vieillir" }
   - id: immunite
     name: { fr: "Se défendre : l'immunité" }
+  - id: mouvement
+    name: { fr: "Bouger et se protéger : os, muscles, peau" }
+  - id: sens
+    name: { fr: "Percevoir : les sens et la douleur" }
+  - id: sang
+    name: { fr: "Le sang, un tissu liquide" }
+  - id: sommeil
+    name: { fr: "Dormir : sommeil et horloge biologique" }
+  - id: equilibres
+    name: { fr: "Garder l'équilibre : température, sucre, eau" }
+  - id: synthese
+    name: { fr: "Synthèse : le corps, un tout" }

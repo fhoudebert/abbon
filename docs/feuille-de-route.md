@@ -222,6 +222,83 @@ images. Lien avec les modules Linux (Raspberry Pi), Informatique (Python, élect
 - 0.4.0 Molécules dessinées avec `smiles:` (glucose, ATP, alanine, dopamine, cholestérol) : fait.
 - 0.5.0 Schémas du cœur (quatre cavités, paroi épaisse du ventricule gauche, vue de face) et de l'œil
   (cornée, cristallin, rétine, nerf optique), chacun avec sa question : fait.
+- 0.6.0 « Organes en action » mieux illustré : néphron redessiné (artérioles, glomérule dans sa capsule,
+  tube proximal, anse de Henle, tube distal, tube collecteur) ; schémas de l'alvéole et de son capillaire, et
+  du rein en coupe (cortex, pyramides, bassinet, uretère), chacun avec sa question (QCM à 15 questions) ;
+  fiche illustrée : plèvre, villosités, système rénine-angiotensine-aldostérone : fait.
+- 0.7.0 Second QCM de la catégorie `organes`, « Organes en schémas » (10 questions, 9 schémas à lettres) :
+  circulation double, tube digestif, foie, vésicule et pancréas, appareil respiratoire et diaphragme, artère,
+  veine et capillaire en coupe, oreille, encéphale, appareils reproducteurs féminin et masculin ; fiche
+  complétée (« Lire les schémas ») : fait.
+- 0.8.0 Nouvelle catégorie `mouvement` (« Bouger et se protéger : os, muscles, peau ») : QCM « Os, muscles, peau
+  et voies urinaires » (12 questions, 6 schémas : os long et moelle, articulation, biceps et triceps, sarcomère,
+  peau en coupe, appareil urinaire) ; os vivant et remodelage, calcium, 600 muscles, courbatures et acide
+  lactique, surface de la peau ; fiche : fait.
+- 0.9.0 Catégories `sens` (« Les sens : bien plus que cinq », 12 questions : carte de la langue, goût et odorat,
+  400 récepteurs d'odeurs, schémas du nez et de la rétine, cônes et bâtonnets, daltonisme, TRPV1 et TRPM8,
+  toucher, sons aigus) et `sang` (« Le sang, un tissu liquide », 10 questions : tube centrifugé, cellules,
+  globule sans noyau, sang bleu, fer, EPO, coagulation, hémophilie B des Romanov, don du sang) : fait.
+- 0.10.0 Catégorie `sommeil` (« Dormir : sommeil et horloge biologique », 11 questions : hypnogramme, cycles,
+  sommeil paradoxal, horloge et Nobel 2017, mélatonine, adolescents, Randy Gardner, mémoire, somnambulisme,
+  décalage horaire) et « L'énergie à l'effort » dans `mouvement` (10 questions : graphique des filières, ATP,
+  lactate carburant, fibres, VO2max, « 220 − âge », rendement, mur du marathon, entraînement) : fait.
+- 0.11.0 « La douleur, un signal d'alarme » dans `sens` (10 questions : nocicepteurs, schéma du réflexe de
+  retrait, deux douleurs, SCN9A, portillon, douleur projetée, cerveau insensible, membre fantôme, placebo) et
+  catégorie `equilibres` (« Garder l'équilibre », 10 questions : milieu intérieur, schéma d'une boucle de
+  régulation, 37 °C remis en question, hypothermie et coup de chaleur, insuline et glucagon, diabète de type 2,
+  eau et soif, repères EFSA, pH du sang) : fait.
+  Pistes : le vieillissement (compléter « Naître, grandir, vieillir »), le microbiote approfondi, un QCM
+  « bases » de révision générale du module.
+- 0.11.1 Correctif : les schémas SVG n'avaient qu'un `viewBox` et s'affichaient avec une taille nulle dans
+  l'application (cœur, néphron et tous les schémas dessinés ; les molécules, elles, avaient une taille) ;
+  `width` et `height` ajoutés. L'application déduit désormais la taille du `viewBox` (`withIntrinsicSize`).
+- 0.12.0 « Vieillir » dans `developpement` (11 questions : graphique Insee de l'espérance de vie, définition,
+  Jeanne Calment, presbytie, sarcopénie, cerveau et Alzheimer, sénescence, horloge épigénétique, *Turritopsis*,
+  restriction calorique) et « Le microbiote, un écosystème » dans `nutrition` (10 questions : densité des
+  bactéries en échelle logarithmique, plaque dentaire, naissance, lait maternel, B12 du côlon, souris
+  axéniques, gaz, probiotiques, axe intestin-cerveau) : fait.
+- 0.13.0 Catégorie `synthese` (« Synthèse : le corps, un tout », 15 questions, premier QCM de niveau
+  approfondissement : trajets du dioxygène et du glucose, nerfs et hormones, tailles, régulations,
+  renouvellement, surfaces d'échange, barrières, idées fausses, hérédité liée à l'X, calcium, une réponse
+  numérique et une réponse courte) : fait.
+
+- 0.14.0 « Le cerveau en régions » (11 questions : schéma des lobes, 86 milliards de neurones, 20 % de l'énergie,
+  Broca, Gage, H. M., cerveau gauche et droit, cerveaux divisés, taxis de Londres, cervelet) et « Les glandes,
+  le stress et la puberté » (10 questions : schéma des glandes, hypophyse, iode, adrénaline, stress aigu,
+  hormone de croissance, leptine, ocytocine, puberté) dans `communication`, sans reprendre l'axe du cortisol
+  déjà traité dans le module SVT : fait.
+- 0.15.0 « Voix, déglutition et lymphe » dans `organes` (12 questions : schéma de la gorge, fausse route et
+  gestes de premiers secours, péristaltisme, schéma des cordes vocales, hauteur de la voix, hélium, schéma du
+  système lymphatique, lymphœdème, ganglions, rate, lymphatiques du cerveau) ; schémas du squelette (fémur) et
+  de la dent (émail), ajoutés aux QCM existants : fait.
+
+0.15.1 (7 décembre 2026) : question sur les conséquences d'un manque sévère d'iode, dans « Les glandes, le stress et la puberté ».
+
+**État au 6 décembre 2026 (0.15.0)** : 14 catégories, 22 QCM, 260 questions, 48 images (dont 6 molécules),
+une fiche par catégorie. 21 QCM sont de niveau « bases », 1 d'« approfondissement », aucun d'« expert ».
+
+**Reste à faire**, par ordre de priorité proposé :
+
+1. *Publication et vérification.*
+   - Publier l'application avec `withIntrinsicSize` (figures sans taille) ; d'ici là, garder `width` et
+     `height` dans tous les SVG (rappel dans docs/modules.md).
+   - Vérifier les schémas dans l'application en thème sombre et sur téléphone (≈ 330 px de large) : les
+     figures larges (réflexe, hypnogramme, filières, espérance de vie) ont des textes de 13 à 15 px réduits
+     de moitié ; agrandir les textes ou simplifier si besoin.
+2. *Approfondissement* : un deuxième niveau pour les catégories qui n'ont qu'un QCM de « bases »
+   (cellule, gènes, énergie, immunité, sang, sommeil, équilibres ; communication en a désormais trois) : 8 QCM d'une douzaine de
+   questions, plus proches du programme de SVT de terminale et de première année de licence (mécanismes,
+   expériences historiques, lecture de graphiques et de documents).
+3. *Schémas* : squelette, dent, système lymphatique, lobes, glandes et appareil urinaire faits. Restent
+   possibles : mains et pieds (petits os), oreille interne détaillée, coupe de la moelle épinière.
+4. *Recoupements à surveiller* : Culture générale (corps humain : os, dents, foie) et SVT (réflexe, muscle,
+   stress, génétique) traitent des sujets voisins ; garder des angles différents, ou renvoyer d'un module à
+   l'autre dans les fiches.
+5. *Entretien* :
+   - Revue annuelle des chiffres en janvier (bilan démographique de l'Insee pour l'espérance de vie ;
+     recommandations EFSA, AASM, EFS) ; dater les chiffres dans les explications.
+   - Relire les textes alternatifs des 41 images (qu'ils décrivent sans donner la réponse).
+   - Version anglaise éventuelle (le module est en français seulement).
 
 **Demande.** Un module de biologie humaine fondé sur des curiosités, à partir d'une liste de thèmes : la
 cellule, procaryotes et eucaryotes, ribosome, mitochondrie et ATP, endocytose et exocytose, ADN et ARN
@@ -450,3 +527,146 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 10. Effondrements et résilience (fait).
 11. Énergie et matière (fait).
 12. Atelier d'intrigues (fait).
+
+## Boucherie (rubrique cuisine)
+
+### 0.1.0 (6 décembre 2026)
+
+- Nouveau module `boucherie`, niveau loisir : le bœuf.
+- « Les morceaux du bœuf : où sont-ils ? » : 14 questions sur un schéma de découpe original (17 zones lettrées, dont onglet, araignée et filet en pointillés), quartiers avant et arrière, morceaux du boucher.
+- « Quel morceau pour quelle cuisson ? » : 11 questions (pot-au-feu, bourguignon, collagène et gélatine, rôti, tartare, étiquette « à griller, à rôtir, à mijoter » et étoiles, chateaubriand, trancher une bavette).
+- Chaque zone du schéma porte un identifiant `z-…`, pour une future question où l'on clique sur l'image.
+
+### 0.2.0 (6 décembre 2026)
+
+- Nouveau schéma, retracé d'après une image générée par IA sur les consignes de l'auteur : 27 zones numérotées, tête à droite, découpe française (filet, onglet, hampe, aiguillette baronne ; gîte à la noix, rond et plat de tranche, araignée).
+- Questions de placement et fiche adaptées à la nouvelle numérotation.
+
+### 0.2.1 (6 décembre 2026)
+
+- Zones redécoupées et nommées par l'auteur : 28 zones (macreuse à bifteck ajoutée devant l'épaule, jumeaux à bifteck et à pot-au-feu, filet, onglet, hampe et aiguillette baronne, gîte à la noix, rond et plat de tranche). L'araignée reste un petit ovale en pointillés, placé à l'estime.
+
+### 0.2.2 (6 décembre 2026)
+
+- Corrections de l'auteur : l'araignée devient la bande 24 de la cuisse, plat de tranche, rond de tranche et mouvant forment la zone 25 ; les pattes avant ne sont plus une zone. 26 zones en tout.
+- Les traits tracés à la main sont régularisés (courbes lissées).
+
+### 0.3.0 (7 décembre 2026)
+
+- Le porc : schéma de découpe à 14 zones (tête, oreille, bajoue, échine, carré, longe, croupe, queue, jambon, poitrine, côtelettes et travers, épaule, jarret, pied), d'après une image générée par IA sur les consignes de l'auteur, inspirée de jeretiens.net. Lignes de découpe redessinées ; la zone « 12 » en double de l'image d'origine, au milieu du flanc, est rattachée à la poitrine (10).
+- 14 questions (9 sur le schéma, choucroute, rillettes, jambon cuit et sec, « tout est bon dans le cochon ») et une fiche.
+
+### 0.3.1 (7 décembre 2026)
+
+- Porc : question sur le filet mignon (psoas, sous la colonne vertébrale), distinct de la longe ; fiche corrigée.
+- 0.3.2 : retrait du rapprochement avec le filet de bœuf, jugé source de confusion.
+
+### Reste à faire
+
+- Faire valider par l'auteur le schéma du porc (zone 12 en double, limites de la poitrine et des côtelettes).
+- Image cliquable dans l'application : relier chaque réponse d'une question `single` à une zone du SVG (les anciennes versions gardent les lettres).
+- Fait : légende des 26 zones validée par l'auteur (6 décembre 2026). Reste : relecture des usages (questions de cuisson) ; noms régionaux.
+- Publier `Abbon-boucherie-0.2.2.qcm` dans `questionnaires/fr/cuisine/` (le catalogue ne montrait encore que `transformation` le 6 décembre au soir).
+- Autres animaux : veau, agneau, porc, volaille.
+
+## Latin (rubrique langues)
+
+### 0.1.0 (7 décembre 2026)
+
+- Nouveau module `latin`, niveau initiation, pour francophones sans prérequis ; but : donner envie d'aller plus loin.
+- « Le latin est partout : premiers pas » (15 questions) : mots latins du français (lavabo, omnibus, alibi, veto, agenda), langues romanes, Virgile, Juvénal, Horace, César, cursus honorum, thermes, calendes et ides, tria nomina, SPQR, première déclinaison, impératif futur (memento mori).
+- « Les six cas, expliqués par le français » (12 questions) : rôle de chaque cas avec les questions du français (qui, quoi, de qui, à qui, avec quoi), rosa et dominus, ordre des mots libre, traces dans les pronoms français.
+- « Locutions latines » (12 questions) : veni vidi vici, alea jacta est, a priori, in extremis, sine qua non, statu quo, mea culpa, P.-S., N.B., etc., errare humanum est, in vino veritas, dura lex sed lex.
+
+### 0.2.0 (7 décembre 2026)
+
+- « Conjuguer : sum, amo et les impératifs » (12 questions) : terminaisons personnelles, sum, amo, quatre conjugaisons, futur en -bo, parfait, impératif présent (ave, vade retro) et futur (esto, memento).
+- « Les mots latins en famille » (12 questions) : aqua, manus, pes, cor, frater, lux, nox, terra et mare, liber ; le génitif qui révèle le radical ; doublets.
+- « Vivre à Rome » (12 questions) : insula et domus, école, cena et garum, légion, dieux et jours de la semaine, mois, Colisée, clients, toge.
+
+### 0.3.0 (7 décembre 2026)
+
+- « Dominus et templum : la deuxième déclinaison et le neutre » (10 questions) : pluriel de dominus, ambiguïté de domini, templum et la règle du neutre, perte du neutre en français (temple masculin ; feuille, arme, joie, la voile venues de pluriels neutres ; traces : ce, cela, « je le sais »).
+
+### 0.4.0 (7 décembre 2026)
+
+- « Cartes de révision » (12 cartes recto-verso) : les six cas, rosa, dominus, templum, terminaisons, sum, amo, futur, parfait, impératifs, quatre conjugaisons, devenir du neutre.
+
+### 0.5.0 (7 décembre 2026)
+
+- « Premiers textes : traduire des phrases d'auteurs » (12 questions, niveau approfondissement) : méthode (verbe, sujet, cas), *Agnum lupus videt*, César, Phèdre, Cicéron (*Quousque tandem*), Virgile, Catulle, Horace (*Nunc est bibendum* et l'adjectif verbal), Sénèque, Ovide, Vulgate.
+
+### 0.6.0 (7 décembre 2026)
+
+- « Quatrième et cinquième déclinaisons » (12 questions, approfondissement), demande de l'auteur : exercitus, us et cornu, us (neutre), manus et domus féminins, res, rei, dies, fides, species ; traces en français (statu quo, manu militari, rien, république, carpe diem, sine die, bona fide, espèce et épice).
+
+### 0.7.0 (7 décembre 2026)
+
+- « La troisième déclinaison : consul et fulgur » (12 questions, approfondissement) : consul (masculin) et fulgur (neutre), radical du génitif (corpus, iter, homo), on et homme, habeas corpus, vox populi, datif et ablatif, lex, rex, pax, génitifs pluriels en -ium. Les cinq déclinaisons ont désormais leur QCM.
+
+### 0.8.0 (7 décembre 2026)
+
+- « Entraînement : reconnaître et écrire les formes des cinq déclinaisons » (11 questions, dont 4 réponses à saisir).
+- « Perfectionnement : les notions essentielles de la phrase latine » (11 questions), nouvelle catégorie « syntaxe » : accord de l'adjectif (bonus, fortis), prépositions et cas, pronoms, comparatif et superlatif, passif et complément d'agent, proposition infinitive, ablatif absolu, questions (-ne, nonne, num), *non scholae sed vitae*.
+
+### 0.9.0 (7 décembre 2026)
+
+- « Les autres temps et le passif » (14 questions, approfondissement), demande de l'auteur : imparfait en -ba- (et « il aimait »), eram, infectum et perfectum, plus-que-parfait, futur antérieur, passif présent, imparfait, futur et parfait (alea iacta est, ite missa est), tempora mutantur, déponents, infinitif passif.
+- Suite possible : le subjonctif (*sit*, *vivat*, *requiescat in pace*), les participes, l'adjectif verbal.
+
+### 0.10.0 (7 décembre 2026)
+
+- « Les pronoms-adjectifs : hic, iste, ille, is (et idem) » (15 questions, approfondissement), d'après les notes de l'auteur : double nature pronom ou adjectif, génitif en -ius et datif en -i, nuances de proximité, is pronom de rappel et annonce d'une relative, se ou eum (y compris dans la proposition infinitive), idem et ses héritiers (idem, identique, ibidem) ; héritages français (le, la, il, leur, oui, oc, celui) ; cui prodest.
+- Suite possible : le relatif *qui, quae, quod*, *ipse*, les pronoms personnels complets.
+
+### Reste à faire
+
+- Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).
+- Grec ancien : module séparé `grec-ancien` (rubrique langues), commencé le 7 décembre 2026.
+
+## Grec ancien (rubrique langues)
+
+### 0.1.0 (7 décembre 2026)
+
+- Nouveau module `grec-ancien`, niveau initiation, frère du module latin (module séparé : autre alphabet, progression propre, choix de la langue sur le site).
+- « Lire l'alphabet grec » (12 questions) : π, Σ, Δ, Ω, les pièges (ρ, η, ν), les lettres doubles (θ, φ, χ, ψ), sigma final, iota, boustrophédon ; déchiffrer ΑΘΗΝΑ, ψυχή, φιλοσοφία.
+- « Le grec caché dans le français » (12 questions) : démocratie, téléphone, hippopotame, dinosaure, -logie, -phobe, école, idiot, panique, musée, mots hybrides.
+- « Cités, héros et sanctuaires » (15 questions), volet ludique demandé par l'auteur : Lycurgue et l'agogè, réponses laconiques, Thermopyles, Dracon, Solon, ostracisme, Delphes et la Pythie, *gnôthi seauton*, Olympie, Ulysse, Mentor, Socrate, théâtre et banquet.
+- Évite les doublons : histoire de l'alphabet (culture-generale), Archimède et eurêka (sciences-histoire), marathon (culture-generale).
+
+### 0.2.0 (7 décembre 2026)
+
+- « Mythes et tragédies » (14 questions) : Antigone (le conflit entre la loi de Créon et le devoir moral d'enterrer son frère, demande de l'auteur ; les arguments des deux camps ; la fin ; Anouilh), Œdipe et le Sphinx, Prométhée, Pandore, Achille, Danaïdes, Tantale, Ariane et Égée, Icare, écuries d'Augias, Narcisse et Écho.
+
+### 0.3.0 (7 décembre 2026)
+
+- « Les dieux de l'Olympe et la guerre de Troie » (13 questions) : l'Olympe, Zeus, Athéna, Hermès, Héphaïstos, Dionysos et le théâtre, Hadès et l'obole, pomme de discorde, siège de dix ans, colère d'Achille, cheval de Troie, Cassandre.
+- « Cartes de l'alphabet grec » (10 cartes recto-verso) : six groupes de lettres et quatre mots à lire (ΚΟΣΜΟΣ, ΔΗΜΟΚΡΑΤΙΑ, θέατρον, Ὅμηρος).
+
+### 0.4.0 (7 décembre 2026)
+
+- « Paroles grecques célèbres et mots de philosophes » (12 questions) : panta rhei, kalos kagathos, l'hirondelle d'Aristote, Hippocrate, kairos, catharsis, hubris et némésis, « Thalatta ! », stoïque, cynique, académie, philippique, prénoms grecs. Évite ce que traite déjà le module philosophie (animal politique, Protagoras, ataraxie).
+- « Premiers pas en grammaire grecque » (10 questions) : article, cinq cas, λόγος comparé à dominus, λύω, εἰμί, esprits, point d'interrogation, duel, neutre pluriel et verbe au singulier.
+
+### Reste à faire
+
+- Fait en 0.5.0 : « Encore des dieux et des héros » (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone, Atlas, Persée, Sisyphe, Midas, Cronos.
+- Fait en 0.6.0 : « Premières phrases grecques » (12 questions, approfondissement) : ἡ χώρα, τὸ δῶρον, article décliné, augment et aoriste ; Jean, Hippocrate, Homère, χαλεπὰ τὰ καλά, μέν… δέ, χαῖρε, Socrate.
+- Fait en 0.7.0 : « La troisième déclinaison grecque » (12 questions, approfondissement) : φύλαξ, σῶμα, neutres en -μα, -ματος (thème, thématique), radicaux cachés.
+- Fait en 0.8.0 : « Entraînement : reconnaître les formes grâce à l'article » (10 questions) et « Perfectionnement : les notions essentielles de la phrase grecque » (10 questions : position de l'adjectif, prépositions, οὐ et μή, voix moyenne, aspect, infinitif, participe, impératif, τὸ καλόν).
+- Suite : un court texte suivi (fable d'Ésope), les verbes contractes.
+- Vérifier l'affichage des caractères grecs (accents, esprits) sur téléphone et dans les anciennes versions de l'application.
+
+## Petits élevages (rubrique jardin)
+
+### 0.5.0 (7 décembre 2026)
+
+- Abeilles : question illustrée sur la nasse à frelons asiatiques posée sur la ruche (cône inversé et cheminée de 9 à 10 cm, grillage à mailles de 6 à 6,3 mm au plus, toit en grille à reine, hausse à lécher), d'après le document de l'ADAIF fourni par l'auteur ; image libre de droits fournie par l'auteur. Fiche complétée.
+
+### 0.5.1 (7 décembre 2026)
+
+- Nasse corrigée d'après l'auteur : la grille à reine sert de toit (laisse passer la lumière et les abeilles, retient les frelons ; tenue par un poids, amovible pour vider le piège) ; rien en bas, le cône est ouvert sur la hausse.
+
+### Reste à faire
+
+- Le QCM « La vie de la ruche » compte 16 questions : le scinder en deux (la colonie ; ennemis et récolte) en ajoutant quelques questions (piégeage de printemps des fondatrices, harpes électriques, muselières d'entrée).

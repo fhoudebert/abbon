@@ -1,0 +1,36 @@
+<svg width="360" height="420" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" font-family="sans-serif" font-size="18">
+  <rect x="100" y="20" width="160" height="50" rx="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <text x="180" y="51" text-anchor="middle" fill="currentColor" font-size="16">poumons</text>
+  <rect x="100" y="340" width="160" height="50" rx="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <text x="180" y="371" text-anchor="middle" fill="currentColor" font-size="16">organes</text>
+  <!-- cœur vu de face : oreillettes en haut, ventricules en bas ; côté droit du patient à gauche -->
+  <g fill="none" stroke="currentColor" stroke-width="2.5">
+    <rect x="110" y="160" width="58" height="44" rx="6"/>
+    <rect x="192" y="160" width="58" height="44" rx="6"/>
+    <rect x="110" y="210" width="58" height="54" rx="6"/>
+    <rect x="192" y="210" width="58" height="54" rx="6"/>
+  </g>
+  <!-- A : du ventricule droit aux poumons -->
+  <path d="M164 214 L180 196 L180 70" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="7 5"/>
+  <!-- B : des poumons à l'oreillette gauche -->
+  <path d="M260 45 L305 45 L305 182 L250 182" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- C : du ventricule gauche aux organes -->
+  <path d="M232 264 L232 340" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- D : des organes à l'oreillette droite -->
+  <path d="M100 365 L55 365 L55 182 L110 182" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="7 5"/>
+  <path d="M180.0 101.0 L186.0 110.0 L174.0 110.0 Z" fill="currentColor"/>
+  <path d="M305.0 129.0 L299.0 120.0 L311.0 120.0 Z" fill="currentColor"/>
+  <path d="M232.0 309.0 L226.0 300.0 L238.0 300.0 Z" fill="currentColor"/>
+  <path d="M55.0 261.0 L61.0 270.0 L49.0 270.0 Z" fill="currentColor"/>
+  <g fill="currentColor" font-weight="bold">
+    <text x="190" y="128">A</text>
+    <text x="315" y="128">B</text>
+    <text x="242" y="308">C</text>
+    <text x="26" y="276">D</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.2">
+  </g>
+  <text x="180" y="412" text-anchor="middle" fill="currentColor" font-size="14">pointillés : sang pauvre en dioxygène</text>
+  <text x="139" y="150" text-anchor="middle" fill="currentColor" font-size="12">côté droit</text>
+  <text x="221" y="150" text-anchor="middle" fill="currentColor" font-size="12">côté gauche</text>
+</svg>
