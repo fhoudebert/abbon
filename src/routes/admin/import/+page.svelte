@@ -55,6 +55,13 @@
     installed = null;
   }
 
+  /** « Importer un autre fichier » : repart d'un formulaire vierge, sans l'adresse précédente. */
+  function again() {
+    reset();
+    fileName = '';
+    address = '';
+  }
+
   async function onFile(e: Event) {
     const input = e.currentTarget as HTMLInputElement;
     const file = input.files?.[0];
@@ -296,7 +303,7 @@
       <div class="actions">
         <a class="button" href="/">{t('nav.home')}</a>
         <a class="button secondary" href="/admin">{t('import.toAdmin')}</a>
-        <button class="secondary" onclick={reset}>{t('import.again')}</button>
+        <button class="secondary" onclick={again}>{t('import.again')}</button>
       </div>
     </section>
   {:else if stage === 'done' && report}
@@ -307,7 +314,7 @@
       {#if backupName}<p class="muted small">{t('import.backupDone', { name: backupName })}</p>{/if}
       <div class="actions">
         <a class="button" href="/admin">{t('import.toAdmin')}</a>
-        <button class="secondary" onclick={reset}>{t('import.again')}</button>
+        <button class="secondary" onclick={again}>{t('import.again')}</button>
       </div>
     </section>
   {/if}

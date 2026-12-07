@@ -1,7 +1,7 @@
 ---
 id: cellule-01
 title: { fr: "La cellule, une usine vivante" }
-description: { fr: "Nombre et taille des cellules, procaryotes et eucaryotes, noyau, ribosomes, mitochondries, membrane, endocytose et exocytose, durée de vie des cellules, pluricellularité, cellules souches et tissus" }
+description: { fr: "Nombre et taille des cellules, procaryotes et eucaryotes, noyau, ribosomes, mitochondries, réticulum, appareil de Golgi, membrane, endocytose et exocytose, durée de vie des cellules, pluricellularité, cellules souches et tissus" }
 level: bases
 tags: [corps humain, biologie, cellule]
 ---
@@ -109,14 +109,38 @@ Quel avantage la vie pluricellulaire apporte-t-elle, apparue indépendamment plu
 ## schema-cellule · single
 Sur ce schéma simplifié d'une cellule animale, quelle structure désigne la lettre C ?
 
-![Schéma d'une cellule animale : une membrane (A), un noyau avec son nucléole (B), deux organites ovales à replis internes (C) et des points dispersés dans le cytoplasme (D)](figures/cellule.svg)
+![Schéma d'une cellule animale : la membrane qui l'entoure (A), le noyau à double enveloppe percée de pores (B) et son nucléole (E), deux organites ovales dont la membrane interne forme des replis, l'un désigné par la lettre C, des points dispersés dans le cytoplasme (D), des citernes en arc bordées de points autour du noyau (F), une pile de saccules courbes entourée de petites vésicules (G) et une vésicule grisée au contenu granuleux (H)](figures/cellule.svg)
 
 - [x] Une mitochondrie, reconnaissable aux replis de sa membrane interne
 - [ ] Le noyau, qui contient l'ADN et un nucléole bien visible
 - [ ] Un ribosome, assez gros ici pour qu'on voie ses replis
 - [ ] La membrane, qui entoure toute la cellule et la protège
 
-> A est la membrane plasmique, B le noyau (le disque foncé est le nucléole, où sont fabriqués les ribosomes), D des ribosomes, minuscules. Les replis internes de la mitochondrie, les crêtes, augmentent la surface où se fabrique l'ATP. Un schéma réel montrerait aussi le réticulum, l'appareil de Golgi, les lysosomes.
+> A est la membrane plasmique, B le noyau et E son nucléole (où sont fabriqués les ribosomes), D des ribosomes libres, F le réticulum endoplasmique rugueux, G l'appareil de Golgi, H un lysosome. Les replis internes de la mitochondrie, les crêtes, augmentent la surface où se fabrique l'ATP.
+
+## schema-cellule-golgi · single
+Sur le même schéma, quelle structure désigne la lettre G ?
+
+![Schéma d'une cellule animale : la membrane qui l'entoure (A), le noyau à double enveloppe percée de pores (B) et son nucléole (E), deux organites ovales dont la membrane interne forme des replis, l'un désigné par la lettre C, des points dispersés dans le cytoplasme (D), des citernes en arc bordées de points autour du noyau (F), une pile de saccules courbes entourée de petites vésicules (G) et une vésicule grisée au contenu granuleux (H)](figures/cellule.svg)
+
+- [x] L'appareil de Golgi, qui trie et emballe les protéines dans des vésicules
+- [ ] Le réticulum endoplasmique, couvert de ribosomes et accolé au noyau
+- [ ] Une mitochondrie coupée en tranches, vue par le travers
+- [ ] Le centre de la cellule, d'où partent les chromosomes à la division
+
+> Ses saccules empilés reçoivent les protéines du réticulum, les modifient (ajout de sucres) et les expédient dans les petites vésicules dessinées autour : vers la membrane pour être sécrétées (exocytose), ou vers les lysosomes. Camillo Golgi l'a décrit en 1898 dans des neurones.
+
+## schema-cellule-reticulum · single
+Sur le même schéma, pourquoi dit-on que le réticulum endoplasmique désigné par F est « rugueux » ?
+
+![Schéma d'une cellule animale : la membrane qui l'entoure (A), le noyau à double enveloppe percée de pores (B) et son nucléole (E), deux organites ovales dont la membrane interne forme des replis, l'un désigné par la lettre C, des points dispersés dans le cytoplasme (D), des citernes en arc bordées de points autour du noyau (F), une pile de saccules courbes entourée de petites vésicules (G) et une vésicule grisée au contenu granuleux (H)](figures/cellule.svg)
+
+- [x] Des ribosomes sont fixés sur sa face externe : il fabrique des protéines
+- [ ] Sa membrane est hérissée de pointes qui protègent le noyau
+- [ ] Il est rempli de cristaux de calcium qui le rendent dur
+- [ ] Il est formé de vieilles membranes usées, en attente de recyclage
+
+> Les points qui bordent ses citernes sont les ribosomes. Les protéines qu'ils fabriquent entrent dans le réticulum, puis passent à l'appareil de Golgi (G). Le réticulum prolonge l'enveloppe du noyau ; sa partie sans ribosomes, dite lisse, fabrique surtout des lipides.
 
 ## cellule-cloze · cloze
 Complétez.

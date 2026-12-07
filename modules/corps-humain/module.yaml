@@ -35,7 +35,11 @@ id: org.abbon.corps-humain
 #         l'enfant), demande de l'auteur.
 # 0.16.0 : schéma « De l'ADN à la protéine » (noyau, ADN, ARN messager, ribosome, chaîne d'acides aminés) et sa
 #          question : la catégorie « genes » n'avait pas de schéma.
-version: 0.16.0
+# 0.17.0 : schéma de la cellule redessiné (membrane simple, enveloppe du noyau double à pores, nucléole, réticulum
+#          rugueux, appareil de Golgi, lysosome) et deux questions sur le Golgi et le réticulum rugueux.
+# 0.17.1 : schéma du tube digestif redessiné : intestin grêle en anses serrées et sinueuses, côlon bosselé avec
+#          cæcum et appendice, rectum au milieu (il partait en bas à gauche), duodénum passant derrière le côlon.
+version: 0.17.1
 date: 2026-12-07
 title:
   fr: "Le corps humain, une machine étonnante"
