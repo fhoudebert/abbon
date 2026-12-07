@@ -114,6 +114,16 @@ Sur ce schéma, que désigne la zone 8, à l'arrière du porc ?
 
 > La queue (8) se grille, se cuit à la vapeur ou mijote dans les bouillons et les potées, auxquels elle donne du corps. La croupe (7), au-dessus du jambon, est une autre zone, maigre et tendre.
 
+## filet-mignon · single
+Le filet mignon de porc, à ne pas confondre avec la longe, correspond à quel muscle ?
+
+- [x] Le psoas (muscle ilio-psoas) : long, fin et très tendre, il est caché sous la colonne vertébrale, à l'intérieur du corps
+- [ ] Le grand muscle du dos, qui donne les côtes et les rôtis de longe
+- [ ] Le muscle de la cuisse arrière, qui donne le jambon
+- [ ] Le muscle de la joue, qui donne la bajoue
+
+> Le psoas relie la colonne au fémur ; il travaille peu, d'où sa tendreté. Chez le bœuf, le même muscle s'appelle simplement le filet (chateaubriand, tournedos). La longe, plus grosse, est le muscle du dos, vendu en rôti ou en côtes. Le filet mignon cuit vite et sèche s'il cuit trop.
+
 ## choucroute · multiple
 Lesquels de ces produits du porc trouve-t-on souvent dans une choucroute garnie ?
 

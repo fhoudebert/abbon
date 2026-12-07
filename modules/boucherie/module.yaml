@@ -20,7 +20,9 @@ id: org.abbon.boucherie
 #         sur les pattes avant (26 zones) ; traits tracés à la main régularisés.
 # 0.3.0 : le porc : schéma de découpe (14 zones, d'après une image générée par IA sur les consignes de l'auteur,
 #         inspirée de jeretiens.net ; lignes redessinées), 14 questions et une fiche.
-version: 0.3.0
+# 0.3.1 : porc : question sur le filet mignon (psoas, sous la colonne vertébrale), distinct de la longe (précision
+#         de l'auteur) ; fiche corrigée.
+version: 0.3.1
 date: 2026-12-06
 title:
   fr: "Boucherie : les morceaux et leur cuisine"
