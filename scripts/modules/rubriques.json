@@ -1,0 +1,13 @@
+{
+  "fr/cuisine": ["boucherie", "transformation"],
+  "fr/culture-generale": ["culture-generale", "futurs"],
+  "fr/histoire": ["explorateurs", "histoire", "histoire-monnaie", "histoire-terminale", "sciences-histoire"],
+  "fr/jardin": ["elevage", "jardin", "verger"],
+  "fr/langues": ["anglais-grammaire", "anglais-verbes", "espagnol", "etymologie", "grec-ancien", "latin"],
+  "fr/nature": ["nature-animaux", "nature-arbres", "nature-geologie", "nature-invasives", "nature-mer"],
+  "fr/philosophie": ["philosophie"],
+  "fr/sciences": ["corps-humain", "energie-nucleaire", "enseignement-scientifique", "maths-expertes", "maths-specialite", "physique-chimie", "svt"],
+  "fr/technologie": ["fablab", "informatique", "linux", "pepites", "sciences-ingenieur"],
+  "en/demo": ["showcase"],
+  "en/languages": ["french-traps", "word-stories"]
+}
