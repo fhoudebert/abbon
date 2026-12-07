@@ -21,7 +21,7 @@ Sur ce schéma de la circulation double, quel vaisseau conduit le sang pauvre en
 ## schema-digestif · single
 Sur ce schéma du tube digestif, où la plupart des nutriments passent-ils dans le sang ?
 
-![Schéma du tube digestif : sous la bouche, un tube vertical (A) descend vers une poche (B) ; de la poche part un tube fin replié en nombreux zigzags au centre (C), entouré sur trois côtés par un tube plus large en forme de cadre (D), qui se termine en bas à gauche](figures/digestif.svg)
+![Schéma du tube digestif vu de face : sous la bouche, un tube fin (A) descend jusqu'à une grande poche recourbée en J (B) ; de la poche part un tube fin qui passe derrière un gros tube bosselé, puis se replie en anses serrées et sinueuses qui remplissent le centre (C) ; le gros tube bosselé (D) encadre ces anses sur trois côtés, de son départ en cul-de-sac en bas à gauche, muni d'un petit appendice, jusqu'en bas à droite, d'où il serpente vers le bas, au milieu](figures/digestif.svg)
 
 - [x] En C, l'intestin grêle, long et replié, tapissé de villosités
 - [ ] En A, l'œsophage, que les aliments parcourent lentement pour être absorbés

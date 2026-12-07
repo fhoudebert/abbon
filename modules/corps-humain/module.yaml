@@ -37,7 +37,9 @@ id: org.abbon.corps-humain
 #          question : la catégorie « genes » n'avait pas de schéma.
 # 0.17.0 : schéma de la cellule redessiné (membrane simple, enveloppe du noyau double à pores, nucléole, réticulum
 #          rugueux, appareil de Golgi, lysosome) et deux questions sur le Golgi et le réticulum rugueux.
-version: 0.17.0
+# 0.17.1 : schéma du tube digestif redessiné : intestin grêle en anses serrées et sinueuses, côlon bosselé avec
+#          cæcum et appendice, rectum au milieu (il partait en bas à gauche), duodénum passant derrière le côlon.
+version: 0.17.1
 date: 2026-12-07
 title:
   fr: "Le corps humain, une machine étonnante"
