@@ -618,6 +618,11 @@ qui ramènent à un « âge sombre ». Ancrages vérifiés :
 - « Entraînement : reconnaître et écrire les formes des cinq déclinaisons » (11 questions, dont 4 réponses à saisir).
 - « Perfectionnement : les notions essentielles de la phrase latine » (11 questions), nouvelle catégorie « syntaxe » : accord de l'adjectif (bonus, fortis), prépositions et cas, pronoms, comparatif et superlatif, passif et complément d'agent, proposition infinitive, ablatif absolu, questions (-ne, nonne, num), *non scholae sed vitae*.
 
+### 0.9.0 (7 décembre 2026)
+
+- « Les autres temps et le passif » (14 questions, approfondissement), demande de l'auteur : imparfait en -ba- (et « il aimait »), eram, infectum et perfectum, plus-que-parfait, futur antérieur, passif présent, imparfait, futur et parfait (alea iacta est, ite missa est), tempora mutantur, déponents, infinitif passif.
+- Suite possible : le subjonctif (*sit*, *vivat*, *requiescat in pace*), les participes, l'adjectif verbal.
+
 ### Reste à faire
 
 - Éviter les doublons avec le module etymologie (salaire, calcul, copain, sincère, toponymes latins).

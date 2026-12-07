@@ -19,7 +19,9 @@ id: org.abbon.latin
 # 0.8.0 : entraînement sur les cinq déclinaisons (11 questions, dont 4 à saisir) ; perfectionnement, notions
 #         essentielles de la phrase (11 questions) : accord, prépositions, pronoms, comparatif, passif, proposition
 #         infinitive, ablatif absolu, questions.
-version: 0.8.0
+# 0.9.0 : les autres temps et le passif (14 questions, approfondissement) : imparfait, plus-que-parfait, futur
+#         antérieur, passif, déponents ; demande de l'auteur.
+version: 0.9.0
 date: 2026-12-07
 title:
   fr: "Latin : première découverte"
