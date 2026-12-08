@@ -1,7 +1,7 @@
 ---
 id: matiere-03
 title: { fr: "Constitution et transformations de la matière : niveau expert" }
-description: { fr: "pH d'un acide faible, titrages, conductimétrie, cinétique d'ordre 1, décroissance radioactive, électrolyse, spectroscopie infrarouge" }
+description: { fr: "pH d'un acide faible, titrages, conductimétrie, cinétique d'ordre 1, décroissance radioactive, gaz parfaits, spectroscopie infrarouge" }
 level: expert
 tags: [chimie, bac, prog-2019]
 ---
@@ -51,13 +51,6 @@ Le carbone 14 a une demi-vie de 5730 ans. Un bois ancien n'a plus que 25 % de l'
 
 > 25 % $= \left(\dfrac{1}{2}\right)^2$ : deux demi-vies se sont écoulées, soit $2 \times 5730 = 11\,460$ ans. En général, $A = A_0\,e^{-\lambda t}$ avec $\lambda = \dfrac{\ln 2}{t_{1/2}}$, d'où $t = \dfrac{t_{1/2}}{\ln 2}\ln\dfrac{A_0}{A}$.
 
-## electrolyse · numeric
-On dépose du cuivre par électrolyse d'une solution de sulfate de cuivre ($\ce{Cu^2+ + 2 e- -> Cu}$), avec un courant de $\pu{2,0 A}$ pendant 30 minutes. Quelle masse de cuivre se dépose, en grammes ? ($F = \pu{96 500 C.mol-1}$, $M(\ce{Cu}) = \pu{63,5 g.mol-1}$.)
-
-= 1,18 ± 0,02 g
-
-> Charge : $Q = I\,\Delta t = 2,0 \times 1800 = \pu{3600 C}$, soit $n(e^-) = \dfrac{Q}{F} \approx \pu{3,73e-2 mol}$. Il faut 2 électrons par atome : $n(\ce{Cu}) \approx \pu{1,87e-2 mol}$, d'où $m \approx \pu{1,18 g}$. Le facteur 2 et la conversion des minutes en secondes sont les deux pièges.
-
 ## rendement-esterification · single
 Comment augmenter le rendement d'une estérification, transformation non totale ?
 
@@ -84,3 +77,10 @@ Une solution d'acide éthanoïque ($\mathrm{p}K_A = 4,76$) est ajustée à $\mat
 = 174 ± 3
 
 > $\mathrm{pH} = \mathrm{p}K_A + \log\dfrac{[\ce{A-}]}{[\ce{AH}]}$, donc le rapport vaut $10^{7,0 - 4,76} = 10^{2,24} \approx 174$ : à pH neutre, l'acide éthanoïque est presque entièrement sous forme d'ion éthanoate.
+
+## gaz-parfaits-plongee · numeric
+Une bouteille de plongée de 12 L contient de l'air comprimé à 200 bar, à 20 °C. Quelle quantité de matière de gaz contient-elle, en moles ? ($R = \pu{8,314 J.mol-1.K-1}$.)
+
+= 98 ± 2 mol
+
+> On convertit d'abord : $P = 200 \times \pu{1e5 Pa} = \pu{2,00e7 Pa}$, $V = \pu{12e-3 m3}$, $T = 20 + 273 = \pu{293 K}$. Puis $n = \dfrac{PV}{RT} = \dfrac{\pu{2,00e7} \times \pu{1,2e-2}}{8,314 \times 293} \approx \pu{98,5 mol}$, soit près de 2,4 m³ d'air à pression atmosphérique. Garder les litres et les bars sans conversion donne un résultat faux d'un facteur 100 ; à 200 bar, l'air s'écarte déjà un peu du gaz parfait, d'où une valeur approchée.

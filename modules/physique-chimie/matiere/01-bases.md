@@ -1,7 +1,7 @@
 ---
 id: matiere-01
-title: { fr: "Titrages, acides et bases, oxydoréduction : les bases" }
-description: { fr: "Équivalence, Beer-Lambert, pH, Brønsted, oxydant et réducteur, équilibre, estérification" }
+title: { fr: "Constitution et transformations de la matière : les bases" }
+description: { fr: "Équivalence, Beer-Lambert, pH, Brønsted, équilibre, estérification et esters, groupe carbonyle, décroissance radioactive, gaz parfaits, densité d'un médicament, antiacide" }
 level: bases
 tags: [chimie, bac, prog-2019]
 ---
@@ -63,40 +63,6 @@ Selon Brønsted, qu'est-ce qu'un acide ?
 
 > Un acide cède un proton, une base le capte : ils forment un couple acide-base, par exemple $\ce{CH3COOH}/\ce{CH3COO-}$. Céder ou capter des électrons définit le réducteur et l'oxydant, en oxydoréduction.
 
-## oxydant · single
-Qu'est-ce qu'un oxydant ?
-
-- [x] Une espèce capable de capter des électrons
-- [ ] Une espèce capable de céder des électrons
-- [ ] Une espèce capable de céder uniquement des protons
-- [ ] Une espèce qui produit toujours du dioxygène
-
-> L'oxydant capte des électrons : il est réduit. Le réducteur en cède : il est oxydé. Moyen mnémotechnique : « l'oxydant gagne des électrons, le réducteur les perd ». Un oxydant ne contient pas forcément d'oxygène, comme l'ion $\ce{Cu^2+}$.
-
-## oxydee · single
-Dans la réaction $\ce{Cu^2+ + Fe -> Cu + Fe^2+}$, quelle espèce est oxydée ?
-
-- [x] $\ce{Fe}$
-- [ ] $\ce{Cu^2+}$
-- [ ] $\ce{Cu}$
-- [ ] $\ce{Fe^2+}$
-
-> Le fer perd deux électrons, $\ce{Fe -> Fe^2+ + 2e-}$ : il est oxydé, c'est le réducteur. L'ion cuivre(II) les gagne, $\ce{Cu^2+ + 2e- -> Cu}$ : il est réduit, c'est l'oxydant. $\ce{Cu}$ et $\ce{Fe^2+}$ sont des produits.
-
-## argent-noirci · single
-Un objet en argent noircit : à sa surface s'est formé du sulfure d'argent $\ce{Ag2S}$, par réaction avec des composés soufrés de l'air. Pour lui rendre son éclat, on le pose au contact d'une feuille d'aluminium, dans une cuvette en plastique remplie d'eau salée très chaude. Quel est le rôle de l'aluminium ?
-
-- [x] Réducteur : il cède des électrons qui réduisent $\ce{Ag2S}$ en argent métallique
-- [ ] Oxydant : il capte des électrons de l'argent
-- [ ] Catalyseur : il accélère la réaction sans être consommé
-- [ ] Abrasif : il détache le dépôt noir par frottement
-
-> L'aluminium, métal très réducteur, s'oxyde : $\ce{Al -> Al^3+ + 3e-}$. Ses électrons réduisent le sulfure d'argent, $\ce{Ag2S + 2e- -> 2Ag + S^2-}$ : l'argent est régénéré sur l'objet, au lieu d'être arraché comme avec un produit abrasif. Les ions $\ce{Al^3+}$ précipitent en hydroxyde d'aluminium, qui ternit la feuille. Bilan :
->
-> $$\begin{gathered}\ce{3Ag2S + 2Al + 6H2O}\\ \ce{-> 6Ag + 2Al(OH)3 + 3H2S}\end{gathered}$$
->
-> Les deux métaux en contact forment une pile : envelopper l'objet dans la feuille améliore l'échange d'électrons (d'où la cuvette en plastique, pour éviter un autre métal). Le sel dissous rend l'eau conductrice sans intervenir dans le bilan ; la chaleur accélère la réaction. L'odeur d'œuf pourri vient du sulfure d'hydrogène $\ce{H2S}$ formé ; une pincée de bicarbonate maintient le pH vers 8,3 et limite son dégagement. D'après Médiachimie, « Nettoyer l'argenterie par une recette de grand-mère ».
-
 ## equilibre · single
 Que peut-on dire d'un système chimique à l'équilibre dynamique ?
 
@@ -132,3 +98,64 @@ Quel groupe caractéristique porte la molécule ci-dessous ?
 - [ ] Alcool
 
 > L'atome de carbone doublement lié à un oxygène est aussi lié à un second oxygène, lui-même relié à une chaîne carbonée : c'est le groupe ester $\ce{-COO-}$. Un acide carboxylique porterait $\ce{-COOH}$ (un hydrogène à la place de la chaîne) ; une cétone n'a qu'un oxygène, doublement lié. Cette molécule est l'éthanoate d'éthyle, formé par estérification de l'acide éthanoïque et de l'éthanol.
+
+## groupe-c-o · single
+Comment nomme-t-on le groupe d'atomes $\ce{C=O}$, un atome de carbone doublement lié à un atome d'oxygène ?
+
+- [x] Carbonyle
+- [ ] Carboxyle
+- [ ] Carboxylate
+- [ ] Dioxine
+
+> Le groupe **carbonyle** $\ce{C=O}$ caractérise les aldéhydes (en bout de chaîne, lié à un hydrogène) et les cétones (dans la chaîne). Le **carboxyle** $\ce{-COOH}$ ajoute un groupe $\ce{-OH}$ sur le même carbone : c'est le groupe des acides carboxyliques. Le **carboxylate** $\ce{-COO-}$ est l'ion obtenu quand l'acide a cédé son proton, sa base conjuguée. Les **dioxines** ne sont pas un groupe d'atomes, mais une famille de polluants chlorés, issus de combustions.
+
+## ester-definition · single
+Qu'est-ce qu'un ester ?
+
+- [x] Un composé dont le groupe $\ce{-COO-}$ relie deux chaînes carbonées, issu d'un acide carboxylique et d'un alcool
+- [ ] Le sel d'un acide carboxylique, dont l'hydrogène acide a été remplacé par un ion métallique comme l'ion $\ce{Na+}$
+- [ ] Un alcool qui a perdu une molécule d'eau sous l'effet de la chaleur, en présence d'un acide concentré
+- [ ] Un composé dont le groupe $\ce{C=O}$, situé en bout de chaîne, est lié à un atome d'hydrogène
+
+> Dans un ester $\ce{R-COO-R'}$, le carbone du groupe carbonyle est lié à un second oxygène, lui-même relié à une autre chaîne $\ce{R'}$. Il se forme par estérification, acide carboxylique + alcool $\rightleftharpoons$ ester + eau ; la réaction inverse est l'hydrolyse. Les esters sont souvent odorants : l'éthanoate de 3-méthylbutyle sent la banane. Les graisses et les huiles sont des triesters du glycérol ; les savons s'obtiennent en les faisant réagir avec de la soude (saponification). Le deuxième leurre décrit un carboxylate de sodium (un sel), le quatrième un aldéhyde.
+
+## decroissance-radioactive · single
+L'iode 131, utilisé en médecine nucléaire, a une demi-vie de 8 jours. Quelle fraction des noyaux d'iode 131 d'un échantillon reste-t-il au bout de 24 jours ?
+
+- [x] Un huitième
+- [ ] Un tiers
+- [ ] Un sixième
+- [ ] Aucun : ils ont tous disparu
+
+> 24 jours font trois demi-vies : il reste $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$ des noyaux. La loi de décroissance radioactive s'écrit $N(t) = N_0\,e^{-\lambda t}$, avec $\lambda = \dfrac{\ln 2}{t_{1/2}}$ ; l'activité $A = \lambda N$ suit la même loi. La décroissance n'est pas linéaire : la moitié disparaît en 8 jours, mais il en reste toujours, de moins en moins. Chaque désintégration est aléatoire ; la loi est statistique.
+
+## gaz-parfaits · single
+Pour appliquer la loi des gaz parfaits, $PV = nRT$ avec $R = \pu{8,314 J.mol-1.K-1}$, dans quelles unités faut-il exprimer la pression, le volume et la température ?
+
+- [x] En pascals, en mètres cubes et en kelvins
+- [ ] En bars, en litres et en degrés Celsius
+- [ ] En pascals, en litres et en degrés Celsius
+- [ ] En hectopascals, en mètres cubes et en degrés Celsius
+
+> Avec $R$ en unités du Système international, il faut $P$ en $\pu{Pa}$, $V$ en $\pu{m3}$, $T$ en $\pu{K}$ ($T = \theta + 273,15$) et $n$ en moles. Exemple : à 20 °C ($\pu{293 K}$) et $\pu{1,013e5 Pa}$, une mole de gaz occupe $V = \dfrac{nRT}{P} \approx \pu{2,4e-2 m3}$, soit 24 L, quel que soit le gaz. Les pièges : $\pu{1 L} = \pu{1e-3 m3}$ et $\pu{1 bar} = \pu{1e5 Pa}$ ; en degrés Celsius, la loi donne n'importe quoi (un volume nul à 0 °C).
+
+## densite-medicament · numeric
+Un médicament en solution buvable a une densité de 1,10 et contient 2,0 % en masse de principe actif. Quelle masse de principe actif contient une dose de 10 mL, en milligrammes ?
+
+= 220 ± 2 mg
+
+> Densité 1,10 : la masse volumique vaut $\rho = 1,10 \times \pu{1,00 g.mL-1} = \pu{1,10 g.mL-1}$. La dose de 10 mL pèse donc $m = \rho V = \pu{11,0 g}$, dont 2,0 % de principe actif : $\pu{0,22 g}$, soit $\pu{220 mg}$. Piège : confondre le volume et la masse, ce qui donnerait 200 mg ; la densité n'a pas d'unité, elle compare la masse volumique à celle de l'eau.
+
+## antiacide · single
+Pourquoi un médicament antiacide, à base d'hydrogénocarbonate de sodium ou d'hydroxyde de magnésium, soulage-t-il les brûlures d'estomac ?
+
+- [x] Il contient une base qui réagit avec l'acide de l'estomac et fait remonter le pH
+- [ ] Il empêche les cellules de l'estomac de fabriquer de l'acide chlorhydrique
+- [ ] Il anesthésie la paroi de l'œsophage, qui ne ressent plus la brûlure
+- [ ] Il dilue l'acide de l'estomac en y apportant une grande quantité d'eau à chaque prise
+
+> Le suc gastrique contient de l'acide chlorhydrique (pH 1 à 2) ; quand il remonte dans l'œsophage, il le brûle. L'antiacide le neutralise par une réaction acide-base :
+>
+> $$\ce{HCO3- + H3O+ -> CO2 + 2H2O}$$
+>
+> d'où le renvoi de dioxyde de carbone après la prise. L'hydroxyde de magnésium réagit de même : $\ce{Mg(OH)2 + 2H3O+ -> Mg^2+ + 4H2O}$. Empêcher la production d'acide est le rôle d'une autre famille de médicaments, les inhibiteurs de la pompe à protons. Diluer ne suffirait pas : il faudrait des litres d'eau pour gagner une unité de pH.
