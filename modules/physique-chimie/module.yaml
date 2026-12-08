@@ -6,12 +6,13 @@ id: org.abbon.physique-chimie
 #          couples, demi-équations, permanganate, pile à combustible, électrozingage, électroraffinage) ; QCM de chimie
 #          complétés (carbonyle, ester, décroissance radioactive, gaz parfaits, densité d'un médicament, antiacide,
 #          loi de Kohlrausch).
-version: 0.10.0
+# 0.10.1 : deux questions sur le quotient de réaction (son expression) et la constante d'équilibre (approfondissement).
+version: 0.10.1
 date: 2026-12-08
 title:
   fr: "Physique-chimie, terminale spécialité"
 description:
-  fr: "Révisions du bac : matière (dont un QCM d'oxydoréduction), mouvement, ondes et signaux, énergie (niveaux bases, approfondissement et expert), mécanique des fluides ; 152 questions et leurs fiches de révision."
+  fr: "Révisions du bac : matière (dont un QCM d'oxydoréduction), mouvement, ondes et signaux, énergie (niveaux bases, approfondissement et expert), mécanique des fluides ; 154 questions et leurs fiches de révision."
 level: terminale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]

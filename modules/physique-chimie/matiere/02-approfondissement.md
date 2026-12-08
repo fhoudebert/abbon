@@ -1,7 +1,7 @@
 ---
 id: matiere-02
 title: { fr: "Constitution et transformations de la matière : approfondissement" }
-description: { fr: "pH et pKa, prédominance, demi-équivalence, cinétique, quotient de réaction, rendement, dosage, loi de Kohlrausch, groupe carbonyle" }
+description: { fr: "pH et pKa, prédominance, demi-équivalence, cinétique, quotient de réaction et constante d'équilibre, rendement, dosage, loi de Kohlrausch, groupe carbonyle" }
 level: approfondissement
 tags: [chimie, bac, prog-2019]
 ---
@@ -46,6 +46,30 @@ Une réaction suit une loi de vitesse d'ordre 1 de constante $k = \pu{1,0e-2 s-1
 = 69 ± 1
 
 > Pour l'ordre 1, $[A](t) = [A]_0\,e^{-kt}$ ; $[A] = \frac{[A]_0}{2}$ pour $t_{1/2} = \dfrac{\ln 2}{k} = \dfrac{0,693}{0,010} \approx \pu{69 s}$. Ce temps ne dépend pas de la concentration initiale.
+
+## quotient-reaction-expression · single
+Pour la réaction $\ce{2Fe^3+ + 2I- <=> 2Fe^2+ + I2}$, en solution aqueuse, quelle est l'expression du quotient de réaction $Q_r$ ?
+
+- [x] $Q_r = \dfrac{[\ce{Fe^2+}]^2\,[\ce{I2}]}{[\ce{Fe^3+}]^2\,[\ce{I-}]^2}$
+- [ ] $Q_r = \dfrac{[\ce{Fe^3+}]^2\,[\ce{I-}]^2}{[\ce{Fe^2+}]^2\,[\ce{I2}]}$
+- [ ] $Q_r = \dfrac{2[\ce{Fe^2+}] + [\ce{I2}]}{2[\ce{Fe^3+}] + 2[\ce{I-}]}$
+- [ ] $Q_r = \dfrac{[\ce{Fe^2+}]\,[\ce{I2}]}{[\ce{Fe^3+}]\,[\ce{I-}]}$
+
+> Pour $a\,A + b\,B \rightleftharpoons c\,C + d\,D$ :
+>
+> $$Q_r = \frac{[C]^c \times [D]^d}{[A]^a \times [B]^b}$$
+>
+> Les **produits** au numérateur, les **réactifs** au dénominateur, et les **coefficients** de l'équation en **exposants** (concentrations en $\pu{mol.L-1}$, sans unité dans le calcul). Le deuxième choix inverse produits et réactifs ; le troisième fait des sommes au lieu de produits ; le dernier oublie les exposants. Le solvant (l'eau) et les solides n'apparaissent pas dans $Q_r$. $Q_r$ change au cours de la réaction, puisque les concentrations changent.
+
+## quotient-constante · single
+Quelle est la différence entre le quotient de réaction $Q_r$ et la constante d'équilibre $K$ ?
+
+- [x] $Q_r$ varie au cours de la réaction ; $K$ est sa valeur à l'équilibre, fixée par la température
+- [ ] Aucune : ce sont deux noms de la même grandeur, l'un employé en chimie, l'autre en physique
+- [ ] $K$ varie au cours de la réaction, alors que $Q_r$ reste constant tant que la température ne change pas
+- [ ] $Q_r$ dépend seulement de la température ; $K$ dépend des quantités de réactifs introduites au départ
+
+> $Q_r$ se calcule à n'importe quel instant avec les concentrations du moment : c'est une photographie de l'avancement. À l'équilibre, il prend une valeur particulière, $Q_{r,\text{éq}} = K$, qui ne dépend que de la réaction et de la température, et non des quantités introduites. Comparer $Q_r$ à $K$ indique le sens d'évolution : si $Q_r < K$, le système forme des produits (sens direct) ; si $Q_r > K$, il forme des réactifs (sens inverse) ; si $Q_r = K$, il est à l'équilibre. Un $K$ très grand (supérieur à $10^4$ environ) signale une réaction quasi totale.
 
 ## quotient-reaction · single
 Pour une réaction de constante d'équilibre $K = 2$, le quotient de réaction initial vaut $Q_{r,i} = 0,5$. Comment le système évolue-t-il ?
