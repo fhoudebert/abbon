@@ -43,3 +43,43 @@
 - Un patient sous stimulation cérébrale commet un délit : lui, son médecin ou le réglage ?
 - Cent cerveaux en réseau prennent une décision : à qui revient la responsabilité ?
 - La copie numérique d'une défunte réclame son héritage.
+
+## L'hydre, l'animal qui se refait
+
+| Fait | Où on en est | Question ouverte |
+| --- | --- | --- |
+| Régénération | Trembley (1744) : chaque morceau redevient une hydre ; cellules dissociées qui se réassemblent (1972) | Faire repousser un organe ? |
+| Pas de vieillissement | Mortalité basse et constante (1998 ; Max-Planck, 2015) ; *H. oligactis*, elle, vieillit | Ce qui distingue les deux espèces |
+| Cellules souches | Trois lignées ; corps renouvelé en une vingtaine de jours | Renouveler sans cancer |
+| Organisateur de la tête | Gène Wnt3, actif au bout coupé | Réveiller un organisateur chez l'homme ? |
+| Système nerveux | Pas de cerveau ; réseaux distincts filmés en entier (Yuste, 2017) ; IA qui classe ses comportements | Un réseau sans chef pour piloter un robot ? |
+| Interfaces | Puces microfluidiques et nano-aiguilles (Rice, 2018) | Suivre un réseau nerveux qui se refait |
+| Nanotechnologies | Nanoparticules de P3HT : lumière et régénération (2017, 2022) ; nanoparticules magnétiques chauffées à distance | Soigner à la lampe, télécommande sans fil |
+
+### Pistes d'écriture
+
+- Une colonie d'hydres modifiées sert de capteur vivant dans le réservoir d'une ville : un matin, elles s'allument.
+- Un implant cicatrise et repousse s'il est arraché : qui en est propriétaire ?
+- Une hydre géante de laboratoire, découpée par accident, se met à se multiplier.
+
+## Hydres de demain : prospectives
+
+| Promesse | Niveau | Ce qui existe en 2026 | Verrou |
+| --- | --- | --- | --- |
+| Robot à muscles vivants | Réel, au laboratoire | Main de 18 cm à muscles humains cultivés (Tokyo, 2025) | Nourrir les tissus, les faire durer |
+| Robots qui s'assemblent seuls | Réel en boîte de culture | Xénobots (2020), anthrobots de cellules humaines (2023) | Les guider, les rendre utiles dans le corps |
+| Hydre-robot | Spéculatif | Briques séparées : régénération, nanoparticules, robots biohybrides | Pas de vaisseaux sanguins : impossible de grandir |
+| Interface cerveau-machine vivante | Réel chez la souris, plausible chez l'humain | Implant à neurones cultivés (Science Corp, 2024) ; capteur humain en préparation (2026) | Durée de vie, sécurité |
+| Hydre greffée dans un cerveau | Spéculatif | Rien | Rejet, 37 °C, risque de tumeur |
+| Interface qui se renouvelle | Plausible, sur des décennies | Cellules iPS du patient, gène FoxO étudié chez l'hydre | Renouveler sans oublier ni déraper |
+| Régénération humaine | Plausible pour des tissus simples | Foie, bout du doigt chez le jeune enfant | Réveiller un organisateur |
+| Capteur vivant de pollution | Réel pour les tests | Invertébrés d'eau douce sentinelles | Capteurs lumineux à construire |
+| Pilule anti-âge | Spéculatif | Gène FOXO3 associé à la longévité humaine | Un corps entier qui se renouvelle |
+
+**Méthode** : partir d'une brique réelle, nommer le verrou, puis imaginer le monde où il a sauté. Échelle TRL : de 1 (idée) à 9 (produit éprouvé).
+
+### Pistes d'écriture
+
+- 2070 : un robot mou en tissu d'hydre cicatrise de toutes ses blessures, mais meurt s'il grandit trop vite.
+- Une interface vivante se renouvelle chaque mois : la patiente se demande ce qu'elle oublie à chaque fois.
+- Une greffe d'hydre a échoué il y a vingt ans ; il en reste quelque chose dans le cerveau du premier patient.
