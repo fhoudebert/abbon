@@ -21,10 +21,20 @@ $$\frac{n_A}{a} = \frac{n_B}{b} \quad\text{soit}\quad C_A = \frac{a\,C_B\,V_E}{b
 
 ## Oxydoréduction
 
-- L'**oxydant** capte des électrons (il est réduit) ; le **réducteur** en cède (il est oxydé). Couple $\mathrm{Ox}/\mathrm{Red}$ : $\mathrm{Ox} + n\,e^- = \mathrm{Red}$.
+- L'**oxydant** capte des électrons (il finit **réduit**) ; le **réducteur** en cède (il finit **oxydé**). Oxydation = perte d'électrons, réduction = gain. Couple $\mathrm{Ox}/\mathrm{Red}$, la forme oxydée en premier : $\mathrm{Ox} + n\,e^- = \mathrm{Red}$.
 - Équation d'oxydoréduction : combiner deux demi-équations pour que les électrons s'éliminent. Exemple : $\ce{Cu^2+ + Fe -> Cu + Fe^2+}$, le fer est oxydé.
-- Pile : l'oxydation a lieu à l'anode (borne −), la réduction à la cathode (borne +).
+- Astuce : l'espèce qui **finit en métal** a été réduite, c'était l'oxydant (à vérifier par la demi-équation).
+- Oxydant fort courant au laboratoire : le **permanganate** $\ce{MnO4-}$, violet, réduit en $\ce{Mn^2+}$ incolore ; dans un titrage, l'équivalence se repère à la persistance de la teinte violette.
+- **Anode** : oxydation, et les électrons libérés partent vers la borne + (de la pile ou du générateur). **Cathode** : réduction.
+- **Pile** : l'anode est la borne −, la cathode la borne + ; les électrons circulent dans le circuit extérieur, les ions dans le pont salin. Pile à combustible : $\ce{H2}$ oxydé à l'anode, $\ce{O2}$ réduit à la cathode, bilan $\ce{2H2 + O2 -> 2H2O}$.
+- **Électrolyse** : transformation forcée par un générateur ; quantité d'électrons $n(e^-) = \dfrac{I\,\Delta t}{F}$, $F = \pu{96 500 C.mol-1}$. Le métal se dépose à la cathode, reliée à la borne − : **électrozingage** d'une pièce d'acier (bain de chlorure de zinc et de chlorure d'ammonium), **électroraffinage** du cuivre (anode de cuivre impur, cathode de cuivre pur ; l'argent et l'or tombent dans les boues anodiques).
 - Exemple : un objet en argent noirci par du sulfure d'argent retrouve son éclat au contact d'une feuille d'aluminium, dans de l'eau salée chaude. L'aluminium, réducteur, s'oxyde en ions $\ce{Al^3+}$ et réduit $\ce{Ag2S}$ en argent.
+
+## Gaz, densité, médicaments
+
+- Loi des **gaz parfaits** : $PV = nRT$, avec $P$ en $\pu{Pa}$, $V$ en $\pu{m3}$, $T$ en $\pu{K}$ et $R = \pu{8,314 J.mol-1.K-1}$ ; à 20 °C et pression atmosphérique, une mole de gaz occupe environ 24 L.
+- **Densité** d'un liquide : $d = \dfrac{\rho}{\rho_{\text{eau}}}$, sans unité ; masse d'une dose $m = \rho\,V$, puis masse de principe actif par le pourcentage massique.
+- **Antiacide** : une base (hydrogénocarbonate, hydroxyde de magnésium ou d'aluminium) neutralise l'acide chlorhydrique de l'estomac et fait remonter le pH : $\ce{HCO3- + H3O+ -> CO2 + 2H2O}$.
 
 ## Évolution et équilibre
 
@@ -37,7 +47,6 @@ $$\frac{n_A}{a} = \frac{n_B}{b} \quad\text{soit}\quad C_A = \frac{a\,C_B\,V_E}{b
 - Temps de demi-réaction $t_{1/2}$ : durée pour que l'avancement atteigne la moitié de sa valeur finale.
 - Loi de vitesse d'ordre 1 : $v = k\,[A]$, d'où $[A](t) = [A]_0\,e^{-kt}$ et $t_{1/2} = \dfrac{\ln 2}{k}$, indépendant de $[A]_0$.
 - **Décroissance radioactive** : même loi, $N(t) = N_0\,e^{-\lambda t}$, $A = \lambda N$, demi-vie $t_{1/2} = \dfrac{\ln 2}{\lambda}$ ; au bout de $n$ demi-vies, il reste $\left(\frac{1}{2}\right)^n$ des noyaux (datation au carbone 14).
-- **Électrolyse** : transformation forcée par un générateur ; quantité d'électrons $n(e^-) = \dfrac{I\,\Delta t}{F}$, $F = \pu{96 500 C.mol-1}$.
 
 ## Chimie organique
 
@@ -45,11 +54,13 @@ $$\frac{n_A}{a} = \frac{n_B}{b} \quad\text{soit}\quad C_A = \frac{a\,C_B\,V_E}{b
 
 - **Estérification** : acide carboxylique + alcool $\rightleftharpoons$ ester + eau ; lente et limitée. On l'accélère par un catalyseur acide et la chaleur ; on augmente le rendement en mettant un réactif en excès ou en retirant l'eau.
 - Rendement : quantité de produit obtenue divisée par la quantité maximale (celle que donnerait le réactif limitant entièrement consommé).
-- Groupes caractéristiques : hydroxyle (alcool), carbonyle (aldéhyde en bout de chaîne, cétone dans la chaîne), carboxyle (acide carboxylique), ester, amine, amide.
+- Groupes caractéristiques : hydroxyle (alcool), carbonyle $\ce{C=O}$ (aldéhyde en bout de chaîne, cétone dans la chaîne), carboxyle $\ce{-COOH}$ (acide carboxylique, dont la base conjuguée est l'ion carboxylate $\ce{-COO-}$), ester, amine, amide.
+- **Ester** $\ce{R-COO-R'}$ : le groupe $\ce{-COO-}$ relie deux chaînes carbonées ; formé par estérification, souvent odorant (arômes) ; les graisses sont des triesters du glycérol.
 
 ## Pièges classiques
 
 - Oublier les coefficients stœchiométriques à l'équivalence ($n_A = n_B$ seulement si $a = b$).
 - Confondre $[\ce{H3O+}]$ et $[\ce{HO-}]$ ; oublier le signe moins du pH.
 - Confondre oxydant et réducteur : l'oxydant est **réduit**.
+- Confondre carbonyle ($\ce{C=O}$), carboxyle ($\ce{-COOH}$) et carboxylate ($\ce{-COO-}$).
 - Croire qu'à l'équilibre les concentrations sont égales, ou que les réactions s'arrêtent.

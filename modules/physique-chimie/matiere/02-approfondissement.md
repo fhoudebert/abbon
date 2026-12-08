@@ -1,7 +1,7 @@
 ---
 id: matiere-02
 title: { fr: "Constitution et transformations de la matière : approfondissement" }
-description: { fr: "pH et pKa, prédominance, demi-équivalence, cinétique, quotient de réaction, rendement, dosage, pile, groupe carbonyle" }
+description: { fr: "pH et pKa, prédominance, demi-équivalence, cinétique, quotient de réaction, rendement, dosage, loi de Kohlrausch, groupe carbonyle" }
 level: approfondissement
 tags: [chimie, bac, prog-2019]
 ---
@@ -71,16 +71,6 @@ Une solution a une absorbance $A = 0,60$ dans une cuve de $\pu{1,0 cm}$. Le coef
 
 > $c = \dfrac{A}{\varepsilon\,\ell} = \dfrac{0,60}{1,2 \times 10^4 \times 1,0} = \pu{5,0e-5 mol.L-1}$, soit $\pu{50 \mu mol.L-1}$. La loi de Beer-Lambert n'est valable que pour des solutions diluées.
 
-## pile-electrons · single
-Dans une pile cuivre-zinc, le zinc est oxydé et les ions cuivre(II) sont réduits. Comment circulent les électrons dans le circuit extérieur ?
-
-- [x] De l'électrode de zinc vers l'électrode de cuivre
-- [ ] De l'électrode de cuivre vers l'électrode de zinc
-- [ ] Dans le pont salin
-- [ ] Ils ne circulent pas
-
-> L'oxydation du zinc, $\ce{Zn -> Zn^2+ + 2e-}$, libère des électrons à l'anode (borne −) ; ils traversent le circuit extérieur et sont consommés à la cathode (borne +) par $\ce{Cu^2+ + 2e- -> Cu}$. Dans le pont salin, ce sont des ions qui circulent, pas des électrons.
-
 ## groupe-carbonyle · single
 À quelle famille appartient la molécule ci-dessous ?
 
@@ -92,3 +82,13 @@ Dans une pile cuivre-zinc, le zinc est oxydé et les ions cuivre(II) sont rédui
 - [ ] Acide carboxylique
 
 > Le groupe carbonyle $\ce{C=O}$ est porté par un atome de carbone lié à deux autres atomes de carbone : c'est une cétone, ici la propanone (l'acétone). Dans un aldéhyde, le groupe carbonyle est en bout de chaîne, lié à un atome d'hydrogène.
+
+## kohlrausch · single
+Selon la loi de Kohlrausch, comment varie la conductivité d'une solution diluée de chlorure de sodium quand on double sa concentration ?
+
+- [x] Elle double, car elle est proportionnelle à la concentration des ions
+- [ ] Elle est multipliée par quatre, car il y a deux sortes d'ions
+- [ ] Elle ne change pas : elle ne dépend que de la nature des ions présents en solution
+- [ ] Elle est divisée par deux, car les ions se gênent davantage
+
+> Loi de Kohlrausch : $\sigma = \sum \lambda_i\,[X_i]$, soit ici $\sigma = \left(\lambda_{\ce{Na+}} + \lambda_{\ce{Cl-}}\right) c$. Doubler $c$ double chaque terme, donc la conductivité. C'est ce qui permet un dosage par étalonnage : on trace $\sigma$ en fonction de $c$ pour des solutions connues, puis on lit la concentration inconnue sur la droite. Unités : $\sigma$ en $\pu{S.m-1}$, $\lambda$ en $\pu{S.m2.mol-1}$, concentrations en $\pu{mol.m-3}$ ($\pu{1 mol.L-1} = \pu{1000 mol.m-3}$, piège classique). La loi ne vaut que pour des solutions diluées : au-delà, les ions se gênent, et c'est là qu'elle cesse d'être proportionnelle.
