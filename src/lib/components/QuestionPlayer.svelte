@@ -1,7 +1,7 @@
 <script lang="ts">
   import ClozeText from '$lib/components/ClozeText.svelte';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
-  import { greekInputMode } from '$lib/components/greekKeyboard.svelte';
+  import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
   import { gapResults } from '$lib/domain/cloze';
   import { isCorrect } from '$lib/domain/leitner';
   import { mathLabel, pick } from '$lib/domain/rich';

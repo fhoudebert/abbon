@@ -1,7 +1,7 @@
 <script lang="ts">
   import { applyGreekMark, GREEK_MARKS, type GreekMark } from '$lib/domain/greek';
   import { t } from '$lib/i18n/index.svelte';
-  import { greekKeyboard } from './greekKeyboard.svelte';
+  import { greekKeyboard } from './greek-keyboard-state.svelte';
 
   /**
    * Clavier grec à l'écran, pour les réponses à saisir en lettres grecques.
