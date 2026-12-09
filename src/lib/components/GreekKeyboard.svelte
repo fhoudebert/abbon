@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { applyGreekMark, GREEK_MARKS, type GreekMark } from '$lib/domain/greek';
   import { t } from '$lib/i18n/index.svelte';
   import { greekKeyboard } from './greekKeyboard.svelte';
 
@@ -9,19 +10,43 @@
    * du champ (bind:value, oninput) et la sauvegarde de la tentative suivent sans rien savoir du clavier.
    * Les touches ne prennent pas le focus. Un bouton masque ou rouvre le clavier (choix retenu pour la
    * session) : masqué, le champ rend la main au clavier du système.
+   * En mode complet (`full`, pour les auteurs et l'outil de copie), une rangée de plus pose esprits, accents,
+   * iota souscrit et tréma sur la lettre qui précède le curseur (α, puis ̓, puis ́ : ἄ).
    */
   let {
     target,
     disabled = false,
+    full = false,
+    toggle = true,
   }: {
     /** Champ où écrire (null : clavier inactif). */
-    target: HTMLInputElement | null;
+    target: HTMLInputElement | HTMLTextAreaElement | null;
     disabled?: boolean;
+    /** Mode complet : esprits, accents, iota souscrit, tréma, ponctuation grecque. */
+    full?: boolean;
+    /** Afficher le bouton qui masque ou rouvre le clavier. */
+    toggle?: boolean;
   } = $props();
+
+  const MARKS: readonly GreekMark[] = ['smooth', 'rough', 'acute', 'grave', 'circumflex', 'iota', 'diaeresis'];
+  const shown = $derived(!toggle || greekKeyboard.open);
 
   const ROWS = ['αβγδεζηθ', 'ικλμνξοπ', 'ρσςτυφχψω'];
   let upper = $state(false);
   const off = $derived(disabled || !target || target.readOnly);
+
+  /** Pose un signe sur la lettre qui précède le curseur. */
+  function mark(m: GreekMark) {
+    const el = target;
+    if (!el || off) return;
+    const pos = el.selectionStart ?? el.value.length;
+    const before = el.value.slice(0, pos);
+    const after = applyGreekMark(before, m);
+    if (after === before) return;
+    el.setRangeText(after, 0, pos, 'end');
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+  }
 
   /** Remplace la sélection du champ (ou rien, au curseur) par `text`, puis prévient le champ. */
   function write(text: string, deleteBefore = false) {
@@ -52,6 +77,7 @@
   }
 </script>
 
+{#if toggle}
 <button
   type="button"
   class="toggle secondary"
@@ -64,7 +90,8 @@
 >
   ⌨ {greekKeyboard.open ? t('kb.hide') : t('kb.show')}
 </button>
-{#if greekKeyboard.open}
+{/if}
+{#if shown}
 <div class="kb" role="group" aria-label={t('kb.greek')}>
   {#each ROWS as row (row)}
     <div class="row" lang="el">
@@ -74,6 +101,17 @@
       {/each}
     </div>
   {/each}
+  {#if full}
+    <div class="row marks">
+      {#each MARKS as m (m)}
+        <button type="button" title={t(`kb.mark.${m}`)} aria-label={t(`kb.mark.${m}`)} disabled={off} onpointerdown={keepFocus} onclick={() => mark(m)}>
+          <span aria-hidden="true">◌{GREEK_MARKS[m]}</span>
+        </button>
+      {/each}
+      <button type="button" title={t('kb.anoTeleia')} aria-label={t('kb.anoTeleia')} disabled={off} onpointerdown={keepFocus} onclick={() => write('·')}>·</button>
+      <button type="button" title={t('kb.elision')} aria-label={t('kb.elision')} disabled={off} onpointerdown={keepFocus} onclick={() => write('’')}>’</button>
+    </div>
+  {/if}
   <div class="row">
     <button type="button" class="wide" class:on={upper} aria-pressed={upper} disabled={off} onpointerdown={keepFocus} onclick={() => (upper = !upper)}>
       ⇧ <span class="visually-hidden">{t('kb.shift')}</span>
@@ -134,6 +172,9 @@
     max-inline-size: 14rem;
     flex-grow: 5;
     font-size: 1rem;
+  }
+  .marks button {
+    font-size: 1.4rem;
   }
   .on {
     border-color: var(--accent);
