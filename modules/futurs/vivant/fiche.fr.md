@@ -102,3 +102,33 @@
 - Chaque matin, la pharmacie du quartier « compile » le médicament de chaque habitant à partir de son génome.
 - Un marché noir de « mises à jour » génétiques prospère dans une ville où les soins officiels coûtent trop cher.
 - Une maladie rare n'a qu'un seul patient au monde : faut-il écrire un traitement pour lui seul ?
+
+## Cerveau transparent : les capteurs de pensée de demain
+
+| Piste | Niveau | Ce qui existe en 2026 | Verrou |
+| --- | --- | --- | --- |
+| Fatigue et sommeil par EEG | Réel | Casquette SmartCap (conducteurs, mines) ; EEG dans l'oreille pour le sommeil | Signal brouillé par les yeux et les muscles |
+| Émotions et attention | Discutable | Casques d'ouvriers (Chine, 2018) ; bandeau BrainCo en classe (2019), suspendu | Indices grossiers, peu fiables |
+| Écouteurs à EEG | Plausible | Demande de brevet Apple (2023) ; rien en vente | Signal faible, mâchoire |
+| Tatouage électronique | Réel au laboratoire | Encre imprimée sur le cuir chevelu (Texas, 2024) | Cheveux longs, durée |
+| MEG portable | Réel en recherche | Capteurs à pompage optique dans un casque (Nottingham) | Pièce blindée |
+| Phrases tapées décodées | Réel au laboratoire | Brain2Qwerty (Meta, 2025-2026) : environ 6 mots sur 10 en MEG | Scanner de la taille d'une pièce |
+| Sens d'une histoire | Réel au laboratoire | Décodeur sémantique (Texas, 2023), IRM | Coopération, heures d'entraînement |
+| Images vues | Réel au laboratoire | IRM + Stable Diffusion (Takagi et Nishimoto, 2023) | Milliers d'images par volontaire |
+| Légende mentale | Réel au laboratoire | *Mind captioning* (Horikawa, 2025) : vu ou remémoré | IRM, 17 h par personne |
+| Rêves | Réel pour des catégories | Objets rêvés à l'endormissement (2013) | Film du rêve : spéculatif |
+| Parole intérieure | Réel avec implant | Stanford (2025) : mot de passe mental reconnu à 98 % | Sans implant : spéculatif |
+| Lecture à distance, sans entraînement | Spéculatif | Rien | Physique du signal, « code » propre à chaque cerveau |
+
+**Pour suivre le sujet** : Nita Farahany, *The Battle for Your Brain* (2023) et sa séance de Davos « Ready for
+Brain Transparency? » (2023) ; laboratoires de Jean-Rémi King (Meta, Paris), Alexander Huth (Texas), Yukiyasu
+Kamitani et Tomoyasu Horikawa (Japon). Chercher l'étude publiée, le nombre de volontaires et le matériel
+utilisé (IRM, MEG, EEG, implant) avant de croire un titre « l'IA lit dans les pensées ».
+
+### Pistes d'écriture et de jeu de rôle
+
+- 2040 : des écouteurs « bien-être » mesurent l'attention ; une start-up revend les courbes d'une ville entière.
+- Un lycée de 2045 affiche à chaque élève son graphique d'attention ; un groupe apprend à le tromper.
+- Une patiente privée de parole retrouve la voix grâce à un décodeur, mais se méfie de ce qu'il entend malgré elle.
+- Un festival propose d'« enregistrer vos rêves » : le résumé du matin ressemble étrangement à une publicité.
+- Un détective du futur doit prouver qu'un « décodage » présenté comme preuve n'est qu'une image inventée par l'IA.
