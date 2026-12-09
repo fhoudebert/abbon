@@ -67,6 +67,13 @@ Déchiffrez : ψυχή (ψ = ps, υ = u ou y, χ = kh, η = ê).
 
 > De *psukhê* viennent psychologie, psychiatre, psychique. Dans le mythe, Psyché est une jeune mortelle aimée d'Éros. Le υ, upsilon, est notre « y », l'« i grec » : on le retrouve dans les mots savants comme physique ou hypothèse.
 
+## ecrire-psyche · short · accent-insensitive · greek-keyboard
+Avec le clavier grec, écrivez en lettres grecques le mot *psukhê*, psyché, « l'âme ».
+
+= ψυχή
+
+> ψ (psi) pour *ps*, υ (upsilon) pour *u*, χ (chi) pour *kh*, η (êta) pour le *ê* long : ψυχη, quatre lettres seulement. Avec son accent : ψυχή. Le piège : écrire *ps* avec deux lettres (π et σ), alors que le grec a une lettre pour ce son, comme pour *ks* (ξ).
+
 ## philosophia · single
 Déchiffrez : φιλοσοφία. Que signifie ce mot, formé de *philos* et *sophia* ?
 

@@ -24,7 +24,9 @@ id: org.abbon.grec-ancien
 # 0.8.1 : première question à écrire en grec, avec le clavier grec à l'écran (écrire λόγος).
 # 0.9.0 : « Lire de vrais textes grecs » : une fable d'Ésope, le renard et les raisins (12 questions), avec sa fiche.
 # 0.10.0 : « Citations célèbres de la Grèce antique » (14 questions), en version originale, avec la fiche.
-version: 0.10.0
+# 0.10.1 : entraînement au clavier grec : écrire ψυχή (alphabet), génitifs de la troisième déclinaison et
+#          articles (entraînement) à écrire, au lieu de les choisir.
+version: 0.10.1
 date: 2026-12-09
 title:
   fr: "Grec ancien : première découverte"

@@ -96,9 +96,9 @@ Dans ἡ μήτηρ φιλεῖ τὴν ψυχήν… quel est le rôle de τὴ
 
 > L'accusatif singulier grec finit souvent par -ν : τὸν λόγον, τὴν χώραν, τὴν ψυχήν. La troisième déclinaison fait -α : τὸν φύλακα. ἡ μήτηρ, nominatif, est le sujet ; φιλεῖ, « aime ».
 
-## forme-cloze · cloze
-Compléter avec le bon article.
+## forme-cloze · cloze · accent-insensitive · greek-keyboard
+Écrivez le bon article avec le clavier grec (les accents ne sont pas demandés).
 
-= {τῆς ~τοῦ ~τῇ} χώρας (génitif singulier) ; {τοῖς ~τῷ ~τῶν} λόγοις (datif pluriel) ; {τὰ ~τὸ ~τοὺς} σώματα (accusatif pluriel).
+= {τῆς} χώρας (génitif singulier) ; {τοῖς} λόγοις (datif pluriel) ; {τὰ} σώματα (accusatif pluriel).
 
-> L'article est la meilleure aide pour lire le grec : apprendre ses formes, c'est apprendre la moitié de la déclinaison.
+> τῆς, féminin (χώρα, le pays) ; τοῖς, masculin (λόγος) ; τά, neutre (σῶμα). L'article est la meilleure aide pour lire le grec : apprendre ses formes, c'est apprendre la moitié de la déclinaison. Avec ses accents, chaque forme s'écrit τῆς, τοῖς, τά (τὰ devant un autre mot).

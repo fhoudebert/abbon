@@ -116,9 +116,9 @@ Pourquoi dit-on « thème » mais « thématique », « problème » mais « pro
 
 > Pour les Grecs, la Voie lactée était du lait répandu par Héra en allaitant Héraclès. Le latin *lac, lactis* donne lacté et lactose : deux langues, la même image. Le gala, lui, vient du vieux français « gale », réjouissance.
 
-## troisieme-cloze · cloze
-Compléter.
+## troisieme-cloze · cloze · accent-insensitive · greek-keyboard
+Écrivez les génitifs avec le clavier grec (les accents ne sont pas demandés).
 
-= Le génitif de φύλαξ est {φύλακος ~φύλαξος ~φυλακοῦ}. Le génitif de σῶμα est {σώματος ~σώμου ~σώματι}. Le radical de νύξ est {νυκτ- ~νυξ- ~νυχ-}.
+= Le génitif de φύλαξ est {φύλακος}. Le génitif de σῶμα est {σώματος}. Le génitif de νύξ, « la nuit », est {νυκτός}.
 
-> Le génitif révèle le radical : c'est la clé de la troisième déclinaison, en grec comme en latin.
+> Le génitif révèle le radical : φυλακ-, σωματ-, νυκτ-, auxquels on ajoute -ος. Au nominatif, le radical se cache : κ + σ s'écrit ξ (φύλαξ), et le τ final tombe (σῶμα, νύξ). C'est la clé de la troisième déclinaison, en grec comme en latin (*nox, noctis*). Le radical νυκτ- se retrouve dans *nyctalope*, celui qui voit la nuit.
