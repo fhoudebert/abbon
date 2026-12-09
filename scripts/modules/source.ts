@@ -70,9 +70,14 @@ interface RawQuestion {
   caseSensitive?: boolean;
   /** Réponse courte ou trous à saisir : ignorer les accents (« · short · accent-insensitive »). */
   ignoreAccents?: boolean;
+  /** Réponse courte ou trous à saisir : clavier grec à l'écran (« · short · greek-keyboard »). */
+  greekKeyboard?: boolean;
   /** Texte brut par langue ; `answers` : lignes « = réponse » des questions à saisie. */
   langs: Map<string, { prompt: string; choices: { correct: boolean; text: string }[]; answers: string[]; explanation: string }>;
 }
+
+/** Vrai si le texte porte des signes diacritiques (accents, esprits, iota souscrit…). */
+const hasDiacritics = (s: string) => /\p{M}/u.test(s.normalize('NFD'));
 
 const TYPES: readonly string[] = ['single', 'multiple', 'short', 'numeric', 'cloze', 'expression', 'flashcard'];
 
@@ -144,15 +149,17 @@ export function splitQuestions(body: string, mainLang: string): RawQuestion[] {
       if (type && !TYPES.includes(type)) throw new Error(`${id} : type « ${type} » inconnu (${TYPES.join(', ')})`);
       for (const option of options) {
         const ok =
-          (option === 'case-sensitive' && type === 'short') || (option === 'accent-insensitive' && (type === 'short' || type === 'cloze'));
+          (option === 'case-sensitive' && type === 'short') ||
+          ((option === 'accent-insensitive' || option === 'greek-keyboard') && (type === 'short' || type === 'cloze'));
         if (!ok)
-          throw new Error(`${id} : option « ${option} » inconnue (options : « short · case-sensitive », « short · accent-insensitive », « cloze · accent-insensitive »)`);
+          throw new Error(`${id} : option « ${option} » inconnue (options : « short · case-sensitive », « short · accent-insensitive », « cloze · accent-insensitive », « short · greek-keyboard », « cloze · greek-keyboard »)`);
       }
       q = {
         id,
         type: type as RawQuestion['type'],
         caseSensitive: options.includes('case-sensitive') || undefined,
         ignoreAccents: options.includes('accent-insensitive') || undefined,
+        greekKeyboard: options.includes('greek-keyboard') || undefined,
         langs: new Map(),
       };
       out.push(q);
@@ -403,14 +410,30 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
               err(f.path, `texte à trous : les trous en « ${l} » diffèrent de ceux en « ${main} »`, ref);
             text[l] = other.text;
           }
-          expected = { text, gaps: raw.ignoreAccents ? main0.gaps.map((g) => (g.kind === 'text' ? { ...g, ignoreAccents: true } : g)) : main0.gaps };
+          expected = {
+            text,
+            gaps: main0.gaps.map((g) =>
+              g.kind === 'text'
+                ? { ...g, ...(raw.ignoreAccents ? { ignoreAccents: true } : {}), ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}) }
+                : g,
+            ),
+          };
+          if (raw.greekKeyboard && !raw.ignoreAccents && main0.gaps.some((g) => g.kind === 'text' && g.accepted.some(hasDiacritics)))
+            err(f.path, 'clavier grec : il n\'a ni esprits ni accents ; ajouter « accent-insensitive », ou attendre une réponse sans accents', ref);
         } else if (typed) {
           const all = [...new Set(languages.flatMap((l) => raw.langs.get(l)?.answers ?? []).map((a) => a.trim()))];
           if (flags.length) err(f.path, `question « ${type} » : pas de réponses à cocher (« - [ ] »), seulement des lignes « = réponse »`, ref);
           if (!all.length) err(f.path, 'réponse attendue manquante (ligne « = réponse »)', ref);
-          if (type === 'short')
-            expected = { accepted: all, ...(raw.caseSensitive ? { caseSensitive: true } : {}), ...(raw.ignoreAccents ? { ignoreAccents: true } : {}) };
-          else if (type === 'expression') {
+          if (type === 'short') {
+            expected = {
+              accepted: all,
+              ...(raw.caseSensitive ? { caseSensitive: true } : {}),
+              ...(raw.ignoreAccents ? { ignoreAccents: true } : {}),
+              ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}),
+            };
+            if (raw.greekKeyboard && !raw.ignoreAccents && all.some(hasDiacritics))
+              err(f.path, 'clavier grec : il n\'a ni esprits ni accents ; ajouter « accent-insensitive », ou attendre une réponse sans accents', ref);
+          } else if (type === 'expression') {
             if (all.length > 1) err(f.path, 'expression : une seule formule attendue (la même dans chaque langue)', ref);
             else if (all.length) {
               const r = parseExpressionAnswer(all[0]);

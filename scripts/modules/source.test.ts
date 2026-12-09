@@ -249,6 +249,30 @@ Value of *g*?
     ]);
   });
 
+  it('clavier grec (« · greek-keyboard ») : réponse courte et trous à saisir ; accents exigés refusés', () => {
+    const greek = TYPED.replace(
+      "## cleo · short · accent-insensitive\nReine d'Égypte ?\n\n= Cléopâtre\n",
+      "## cleo · short · accent-insensitive · greek-keyboard\nRenard ?\n\n= ἀλώπηξ\n",
+    );
+    const c = compileModule(files(greek));
+    expect(c.issues.filter((i) => i.level === 'error')).toEqual([]);
+    expect(c.quizzes[0].questions[3].expected).toEqual({ accepted: ['ἀλώπηξ'], ignoreAccents: true, keyboard: 'greek' });
+    const cloze = TYPED.replace(
+      "## cleo · short · accent-insensitive\nReine d'Égypte ?\n\n= Cléopâtre\n",
+      "## cleo · cloze · accent-insensitive · greek-keyboard\nMots ?\n\n= {λογος} et {Égypte ~Grèce}\n",
+    );
+    const cz = compileModule(files(cloze));
+    expect(cz.issues.filter((i) => i.level === 'error')).toEqual([]);
+    expect(cz.quizzes[0].questions[3].expected?.gaps).toEqual([
+      { kind: 'text', accepted: ['λογος'], ignoreAccents: true, keyboard: 'greek' },
+      { kind: 'select', accepted: ['Égypte'], options: ['Grèce'] },
+    ]);
+    const accents = compileModule(files(greek.replace('· accent-insensitive · greek-keyboard', '· greek-keyboard')));
+    expect(accents.issues.some((i) => i.level === 'error' && /clavier grec/.test(i.message))).toBe(true);
+    const numeric = compileModule(files(TYPED.replace('## g · numeric', '## g · numeric · greek-keyboard')));
+    expect(numeric.issues.some((i) => i.level === 'error' && /greek-keyboard/.test(i.message))).toBe(true);
+  });
+
   it('lit les réponses numériques', () => {
     expect(parseNumericAnswer('4')).toEqual({ value: 4, tolerance: 0 });
     expect(parseNumericAnswer('-1,5e3 +/- 10')).toEqual({ value: -1500, tolerance: 10 });

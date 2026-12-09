@@ -38,7 +38,9 @@ $$\frac{n_A}{a} = \frac{n_B}{b} \quad\text{soit}\quad C_A = \frac{a\,C_B\,V_E}{b
 
 ## Évolution et équilibre
 
-- Quotient de réaction $Q_r$, constante d'équilibre $K$. Si $Q_r < K$, le système évolue dans le sens direct ; si $Q_r > K$, dans le sens inverse ; à l'équilibre, $Q_r = K$.
+- Quotient de réaction, pour $a\,A + b\,B \rightleftharpoons c\,C + d\,D$ : $Q_r = \dfrac{[C]^c\,[D]^d}{[A]^a\,[B]^b}$ (produits en haut, réactifs en bas, coefficients en exposants ; ni solvant ni solides). $Q_r$ évolue avec les concentrations.
+- Constante d'équilibre $K$ : la valeur de $Q_r$ à l'équilibre, qui ne dépend que de la température.
+- Si $Q_r < K$, le système évolue dans le sens direct ; si $Q_r > K$, dans le sens inverse ; à l'équilibre, $Q_r = K$.
 - L'équilibre est **dynamique** : réactions directe et inverse à la même vitesse ; les concentrations ne varient plus, sans être égales.
 
 ## Cinétique

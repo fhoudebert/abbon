@@ -72,6 +72,8 @@ export const ExpectedSchema = z.object({
   accepted: z.array(z.string().max(500)).max(50).optional(),
   caseSensitive: z.boolean().optional(),
   ignoreAccents: z.boolean().optional(),
+  /** Réponse courte : clavier à l'écran proposé. */
+  keyboard: z.enum(['greek']).optional(),
   /** Réponse numérique : valeur, écart toléré (absolu), unité affichée. */
   value: z.number().optional(),
   tolerance: z.number().min(0).optional(),
@@ -85,6 +87,7 @@ export const ExpectedSchema = z.object({
         accepted: z.array(z.string().max(500)).max(50),
         caseSensitive: z.boolean().optional(),
         ignoreAccents: z.boolean().optional(),
+        keyboard: z.enum(['greek']).optional(),
         options: z.array(z.string().max(500)).max(50).optional(),
       }),
     )

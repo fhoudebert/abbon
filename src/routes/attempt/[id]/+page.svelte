@@ -9,6 +9,8 @@
   import { expectedText, FLASH_KNOWN, FLASH_UNKNOWN, isTyped } from '$lib/domain/typed';
   import BoxToggle from '$lib/components/BoxToggle.svelte';
   import ClozeText from '$lib/components/ClozeText.svelte';
+  import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
+  import { greekInputMode } from '$lib/components/greekKeyboard.svelte';
   import { gapResults } from '$lib/domain/cloze';
   import { mathLabel, pick } from '$lib/domain/rich';
   import { localize } from '$lib/domain/text';
@@ -32,6 +34,9 @@
   /** Correction affichée pour la question courante (entraînement, après « Valider »). */
   const checked = $derived(instant && answer?.correct != null);
   const needsValidation = $derived(attempt?.mode === 'training' && !checked && instant);
+  /** Réponse courte en grec : champ ciblé par le clavier grec à l'écran. */
+  const greek = $derived(question?.type === 'short' && question.expected?.keyboard === 'greek');
+  let typedInput = $state<HTMLInputElement | null>(null);
   const unanswered = $derived(total - session.answeredCount);
   /** Recto-verso : cartes retournées (une carte déjà notée montre son verso). */
   let flipped = $state<Record<string, boolean>>({});
@@ -217,7 +222,9 @@
             <span class="visually-hidden">{t('play.yourAnswer')}</span>
             <input
               type="text"
-              inputmode={question.type === 'numeric' ? 'decimal' : 'text'}
+              inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek)}
+              lang={greek ? 'el' : undefined}
+              bind:this={typedInput}
               autocomplete="off"
               autocapitalize="off"
               spellcheck="false"
@@ -231,6 +238,7 @@
             />
             {#if question.type === 'numeric' && question.expected?.unit}<span class="unit">{question.expected.unit}</span>{/if}
           </label>
+          {#if greek && !session.locked && !checked}<GreekKeyboard target={typedInput} />{/if}
         {/key}
       {:else}
       <div

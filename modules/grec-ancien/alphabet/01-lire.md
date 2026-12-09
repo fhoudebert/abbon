@@ -67,6 +67,13 @@ Déchiffrez : ψυχή (ψ = ps, υ = u ou y, χ = kh, η = ê).
 
 > De *psukhê* viennent psychologie, psychiatre, psychique. Dans le mythe, Psyché est une jeune mortelle aimée d'Éros. Le υ, upsilon, est notre « y », l'« i grec » : on le retrouve dans les mots savants comme physique ou hypothèse.
 
+## ecrire-psyche · short · accent-insensitive · greek-keyboard
+Avec le clavier grec, écrivez en lettres grecques le mot *psukhê*, psyché, « l'âme ».
+
+= ψυχή
+
+> ψ (psi) pour *ps*, υ (upsilon) pour *u*, χ (chi) pour *kh*, η (êta) pour le *ê* long : ψυχη, quatre lettres seulement. Avec son accent : ψυχή. Le piège : écrire *ps* avec deux lettres (π et σ), alors que le grec a une lettre pour ce son, comme pour *ks* (ξ).
+
 ## philosophia · single
 Déchiffrez : φιλοσοφία. Que signifie ce mot, formé de *philos* et *sophia* ?
 
@@ -86,6 +93,13 @@ Dans ΣΩΚΡΑΤΗΣ, Socrate, écrit en minuscules σωκράτης, pourquoi 
 - [ ] Le ς marque un nom de personne
 
 > C'est la seule lettre grecque à deux formes de minuscule. Les minuscules sont d'ailleurs tardives : elles se répandent au Moyen Âge, dans les manuscrits byzantins. Les Grecs de l'Antiquité écrivaient en capitales.
+
+## ecrire-logos · short · accent-insensitive · greek-keyboard
+À vous d'écrire ! Avec le clavier grec, écrivez en lettres grecques le mot *logos*, « la parole, la raison », qu'on retrouve dans biologie, logique et dialogue.
+
+= λόγος
+
+> λ (lambda) + ο (omicron) + γ (gamma) + ο + ς : le sigma s'écrit ς en fin de mot (σ est accepté aussi). Les accents et les esprits ne sont pas demandés ici ; le mot s'écrit en entier λόγος, avec un accent aigu sur le premier ο. Le suffixe *-logie*, « l'étude de », vient de ce mot : biologie, l'étude du vivant (βίος).
 
 ## iota · single
 On dit « ne pas changer un iota » pour dire « ne rien changer du tout ». Pourquoi le iota ?

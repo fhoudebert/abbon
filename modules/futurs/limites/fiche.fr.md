@@ -76,3 +76,25 @@ a-t-elle été reproduite ?
 - Une ruée vers l'hélium 3 lunaire tourne à la guerre froide.
 - Une centrale solaire spatiale peut viser n'importe quelle ville : qui la contrôle ?
 - Un métal inconnu du grand public devient le pétrole du XXIe siècle.
+
+## Matériaux de demain
+
+| Matériau | Ce qui existe | Verrou | Accroche SF |
+| --- | --- | --- | --- |
+| Graphène | Feuille de carbone d'un atome (2004, Nobel 2010) ; implant cérébral testé chez huit patients (Manchester, 2024) | Grandes feuilles parfaites | La peau des machines |
+| Oxyde de graphène et hydrogels | Gels mous, conducteurs, pleins d'eau | Durer des années dans le corps | La « dentelle neurale » (Iain M. Banks) |
+| Muscles artificiels | Fibres d'oxyde de graphène réduit : 10 000 cycles | Force, vitesse | Une main sans moteur |
+| MOF (Nobel 2025) | Quelques litres d'eau par jour tirés de l'air du désert | Coût, échelle | Les distilles de *Dune* |
+| Métal liquide | Robot en gallium qui fond et sort d'une cage (2023) | Se reformer seul | Le T-1000 |
+| Béton aux bactéries | Spores qui colmatent les fissures avec du calcaire (Delft) | Prix | Une ville qui cicatrise |
+| ADN | 215 pétaoctets par gramme (2017) | Écrire vite et pas cher | Les archives dans une graine |
+| Machines moléculaires (Nobel 2016) | Anneaux, moteurs, « nanovoiture » | Les assembler en machines utiles | Les nanorobots |
+| Métamatériaux | Cape pour micro-ondes (2006) | La lumière visible | L'invisibilité |
+| Aérogel | Isolant des rovers, capteur de poussières de comète | Fragilité | La maison martienne |
+
+### Pistes d'écriture et de jeu de rôle
+
+- Une ville du désert boit l'air grâce à des tours de MOF : qui possède l'eau ?
+- Un implant en hydrogel se fond si bien dans le cerveau que plus personne ne sait comment le retirer.
+- Les archives d'une civilisation disparue sont retrouvées… dans l'ADN d'une plante.
+

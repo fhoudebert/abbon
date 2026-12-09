@@ -6,6 +6,7 @@
   import type { ClozeGap, ExpectedAnswer, Question, QuestionType, RichDoc } from '$lib/domain/types';
   import { t } from '$lib/i18n/index.svelte';
   import RichEditor from '$lib/rich/RichEditor.svelte';
+  import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import MathFieldDialog from '$lib/rich/MathFieldDialog.svelte';
   import { renderMath } from '$lib/rich/math';
   import { expressionProblem } from '$lib/domain/expr';
@@ -51,6 +52,14 @@
 
   // ---- Expression -----------------------------------------------------------
   let mathDialog = $state<MathFieldDialog>();
+
+  /** Clavier grec complet (accents, esprits) : il écrit dans le dernier champ de réponse qui a eu le focus. */
+  let greekOpen = $state(false);
+  let greekTarget = $state<HTMLInputElement | HTMLTextAreaElement | null>(null);
+  function trackGreekTarget(e: FocusEvent) {
+    const el = e.target;
+    if (el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && el.type === 'text')) greekTarget = el;
+  }
   const exprProblem = $derived(
     question.type === 'expression' && expected.latex?.trim() ? expressionProblem(expected.latex, { constant: expected.constant }) : null,
   );
@@ -133,7 +142,7 @@
   </div>
 
   {#if question.type === 'short'}
-    <div class="field">
+    <div class="field" onfocusin={trackGreekTarget}>
       <span class="label">{t('qe.accepted')}</span>
       <p class="hint muted">{t('qe.acceptedHint')}</p>
       <ol class="accepted">
@@ -161,9 +170,19 @@
           <input type="checkbox" checked={expected.ignoreAccents ?? false} onchange={(e) => patchExpected({ ignoreAccents: e.currentTarget.checked || undefined })} />
           {t('qe.ignoreAccents')}
         </label>
+        <label class="check">
+          <input
+            type="checkbox"
+            checked={expected.keyboard === 'greek'}
+            onchange={(e) => patchExpected({ keyboard: e.currentTarget.checked ? 'greek' : undefined })}
+          />
+          {t('qe.greekKeyboard')}
+        </label>
       </div>
+      {@render greekKeyboardField()}
     </div>
   {:else if question.type === 'cloze'}
+    <div class="greek-zone" onfocusin={trackGreekTarget}>
     <div class="field">
       <label class="label" for="cloze-{question.id}">{t('qe.clozeText')}</label>
       <p class="hint muted">{t('qe.clozeHint')}</p>
@@ -190,11 +209,14 @@
               <label>{t('qe.gapAccepted')} <input type="text" value={g.accepted.join(' | ')} onchange={(e) => patchGap(i, { accepted: list(e.currentTarget.value) })} /></label>
               <label class="check"><input type="checkbox" checked={g.caseSensitive ?? false} onchange={(e) => patchGap(i, { caseSensitive: e.currentTarget.checked })} /> {t('qe.caseSensitive')}</label>
               <label class="check"><input type="checkbox" checked={g.ignoreAccents ?? false} onchange={(e) => patchGap(i, { ignoreAccents: e.currentTarget.checked || undefined })} /> {t('qe.ignoreAccents')}</label>
+              <label class="check"><input type="checkbox" checked={g.keyboard === 'greek'} onchange={(e) => patchGap(i, { keyboard: e.currentTarget.checked ? 'greek' : undefined })} /> {t('qe.greekKeyboard')}</label>
             {/if}
             <button type="button" class="ghost danger" aria-label={t('qe.gapDelete', { n: i + 1 })} title={t('qe.gapDelete', { n: i + 1 })} onclick={() => removeGap(i)}>✕</button>
           </li>
         {/each}
       </ol>
+      {@render greekKeyboardField()}
+    </div>
     </div>
   {:else if question.type === 'expression'}
     <div class="field">
@@ -287,7 +309,22 @@
   </div>
 </div>
 
+{#snippet greekKeyboardField()}
+  <div class="greek-kb">
+    <button type="button" class="secondary" aria-expanded={greekOpen} onclick={() => (greekOpen = !greekOpen)}>
+      ⌨ {greekOpen ? t('kb.hide') : t('kb.show')}
+    </button>
+    {#if greekOpen}
+      {#if !greekTarget}<p class="hint muted">{t('qe.greekKeyboardHint')}</p>{/if}
+      <GreekKeyboard target={greekTarget} full toggle={false} />
+    {/if}
+  </div>
+{/snippet}
+
 <style>
+  .greek-kb {
+    margin-block-start: 0.6rem;
+  }
   .qe {
     display: grid;
     gap: 1.1rem;

@@ -13,6 +13,10 @@
     <h2><a href={to('/tools/formulas')}>{t('atelier.title')}</a></h2>
     <p>{t('atelier.summary')}</p>
   </li>
+  <li class="panel">
+    <h2><a href={to('/tools/greek')}>{t('greekTool.title')}</a></h2>
+    <p>{t('greekTool.summary')}</p>
+  </li>
 </ul>
 
 <style>

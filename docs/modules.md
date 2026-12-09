@@ -210,7 +210,12 @@ What is the past simple of *to go*?
   en français, `= London` en anglais : les deux sont acceptées partout). `· short · case-sensitive` fait
   respecter les majuscules ; `· short · accent-insensitive` (ou `· cloze · accent-insensitive`, pour ses trous à
   saisir) accepte la réponse sans ses accents (« cleopatre vii » pour « Cléopâtre VII ») : à réserver aux questions
-  où l'orthographe n'est pas l'objet de l'exercice. Les deux options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
+  où l'orthographe n'est pas l'objet de l'exercice. `· short · greek-keyboard` (ou `· cloze · greek-keyboard`)
+  affiche sous le champ un clavier grec à l'écran (les 24 lettres dans l'ordre de l'alphabet, ς, majuscules,
+  espace, effacement), qui remplace sur téléphone le clavier du système : l'élève écrit en grec sans rien
+  installer. Ce clavier n'a ni esprits ni accents : on l'associe à `accent-insensitive` dès que la réponse
+  attendue en porte (`= λόγος` accepte alors « λογος »), sinon la compilation le signale. Le sigma final ς et σ
+  sont toujours équivalents. Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
   à la fin.
 - **Textes à trous** : `· cloze`, avec le texte sur une ou plusieurs lignes `=` et les trous entre accolades :
 

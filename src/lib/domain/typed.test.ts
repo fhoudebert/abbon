@@ -43,6 +43,16 @@ describe('réponse courte', () => {
     expect(matchesExpected(short(['Cléopâtre VII']), 'cleopatre vii')).toBe(false);
   });
 
+  it('grec : esprits, accents et iota souscrit ignorés sur demande ; le sigma final vaut σ', () => {
+    expect(normalizeText('ὁδός', false, true)).toBe('οδοσ');
+    expect(normalizeText('ᾠδή', false, true)).toBe('ωδη');
+    expect(normalizeText('ΛΟΓΟΣ')).toBe('λογοσ');
+    const q: Question = { ...short(['λόγος']), expected: { accepted: ['λόγος'], ignoreAccents: true, keyboard: 'greek' } };
+    expect(['λογος', 'λογοσ', 'ΛΟΓΟΣ', 'λόγος'].map((t) => matchesExpected(q, t))).toEqual([true, true, true, true]);
+    expect(matchesExpected(q, 'λογοι')).toBe(false);
+    expect(matchesExpected(short(['λόγος']), 'λογος')).toBe(false);
+  });
+
   it('une forme acceptée vide ne valide pas une réponse vide', () => {
     expect(matchesExpected(short(['']), '')).toBe(false);
   });
