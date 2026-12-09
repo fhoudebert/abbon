@@ -72,6 +72,8 @@ export const fr = {
   'kb.shift': 'Majuscules',
   'kb.space': 'espace',
   'kb.backspace': 'Effacer',
+  'kb.show': 'Afficher le clavier grec',
+  'kb.hide': 'Masquer le clavier grec',
   'play.expected': 'Réponse attendue : {answer}',
   'play.prev': 'Précédente',
   'play.next': 'Suivante',

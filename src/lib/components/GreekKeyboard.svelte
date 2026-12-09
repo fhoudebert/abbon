@@ -1,12 +1,14 @@
 <script lang="ts">
   import { t } from '$lib/i18n/index.svelte';
+  import { greekKeyboard } from './greekKeyboard.svelte';
 
   /**
    * Clavier grec à l'écran, pour les réponses à saisir en lettres grecques.
    * Les lettres suivent l'ordre de l'alphabet, celui qu'on apprend en premier. Chaque touche écrit dans
    * le champ ciblé, à la place du curseur, puis y émet les évènements « input » et « change » : la liaison
    * du champ (bind:value, oninput) et la sauvegarde de la tentative suivent sans rien savoir du clavier.
-   * Les touches ne prennent pas le focus.
+   * Les touches ne prennent pas le focus. Un bouton masque ou rouvre le clavier (choix retenu pour la
+   * session) : masqué, le champ rend la main au clavier du système.
    */
   let {
     target,
@@ -50,6 +52,19 @@
   }
 </script>
 
+<button
+  type="button"
+  class="toggle secondary"
+  aria-expanded={greekKeyboard.open}
+  disabled={disabled || !target || target.readOnly}
+  onclick={() => {
+    greekKeyboard.open = !greekKeyboard.open;
+    target?.focus();
+  }}
+>
+  ⌨ {greekKeyboard.open ? t('kb.hide') : t('kb.show')}
+</button>
+{#if greekKeyboard.open}
 <div class="kb" role="group" aria-label={t('kb.greek')}>
   {#each ROWS as row (row)}
     <div class="row" lang="el">
@@ -69,8 +84,17 @@
     </button>
   </div>
 </div>
+{/if}
 
 <style>
+  .toggle {
+    display: block;
+    margin-block-start: 0.6rem;
+    max-inline-size: none;
+    min-block-size: 2.2rem;
+    padding: 0.2rem 0.8rem;
+    font-size: 0.95rem;
+  }
   .kb {
     display: grid;
     gap: 0.35rem;

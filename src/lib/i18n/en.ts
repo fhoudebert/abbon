@@ -69,6 +69,8 @@ export const en: Messages = {
   'kb.shift': 'Capitals',
   'kb.space': 'space',
   'kb.backspace': 'Backspace',
+  'kb.show': 'Show the Greek keyboard',
+  'kb.hide': 'Hide the Greek keyboard',
   'play.expected': 'Expected answer: {answer}',
   'play.prev': 'Previous',
   'play.next': 'Next',

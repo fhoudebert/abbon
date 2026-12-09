@@ -1,6 +1,7 @@
 <script lang="ts">
   import ClozeText from '$lib/components/ClozeText.svelte';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
+  import { greekInputMode } from '$lib/components/greekKeyboard.svelte';
   import { gapResults } from '$lib/domain/cloze';
   import { isCorrect } from '$lib/domain/leitner';
   import { mathLabel, pick } from '$lib/domain/rich';
@@ -145,7 +146,7 @@
     <span class="visually-hidden">{t('play.yourAnswer')}</span>
     <input
       type="text"
-      inputmode={question.type === 'numeric' ? 'decimal' : greek ? 'none' : 'text'}
+      inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek)}
       lang={greek ? 'el' : undefined}
       autocomplete="off"
       autocapitalize="off"

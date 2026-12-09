@@ -1,5 +1,6 @@
 <script lang="ts">
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
+  import { greekInputMode } from '$lib/components/greekKeyboard.svelte';
   import { clozeSegments, gapExpected, gapOptions } from '$lib/domain/cloze';
   import { shuffled } from '$lib/domain/session';
   import type { Question } from '$lib/domain/types';
@@ -80,7 +81,7 @@
           <input
             type="text"
             aria-label={label(i)}
-            inputmode={gap.keyboard === 'greek' ? 'none' : 'text'}
+            inputmode={greekInputMode(gap.keyboard === 'greek')}
             lang={gap.keyboard === 'greek' ? 'el' : undefined}
             bind:this={inputs[i]}
             onfocus={() => (active = i)}
