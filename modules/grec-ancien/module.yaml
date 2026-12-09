@@ -23,12 +23,13 @@ id: org.abbon.grec-ancien
 #         (10 questions) : position de l'adjectif, prépositions, négations, voix moyenne, aspect, participe.
 # 0.8.1 : première question à écrire en grec, avec le clavier grec à l'écran (écrire λόγος).
 # 0.9.0 : « Lire de vrais textes grecs » : une fable d'Ésope, le renard et les raisins (12 questions), avec sa fiche.
-version: 0.9.0
+# 0.10.0 : « Citations célèbres de la Grèce antique » (14 questions), en version originale, avec la fiche.
+version: 0.10.0
 date: 2026-12-09
 title:
   fr: "Grec ancien : première découverte"
 description:
-  fr: "Pour les francophones curieux, sans prérequis : apprendre à lire l'alphabet grec à partir de π, Σ et Ω, déchiffrer ses premiers mots (ΑΘΗΝΑ, φιλοσοφία), retrouver le grec caché dans le français (démocratie, téléphone, école, idiot, panique), et voyager dans le monde grec : Sparte et Lycurgue, l'agogè, Athènes de Solon à Clisthène, l'oracle de Delphes, les Jeux d'Olympie, Homère et Ulysse ; Antigone face à Créon, Œdipe, Prométhée et les expressions nées des mythes (boîte de Pandore, talon d'Achille) ; enfin, lire un premier texte authentique, une fable d'Ésope."
+  fr: "Pour les francophones curieux, sans prérequis : apprendre à lire l'alphabet grec à partir de π, Σ et Ω, déchiffrer ses premiers mots (ΑΘΗΝΑ, φιλοσοφία), retrouver le grec caché dans le français (démocratie, téléphone, école, idiot, panique), et voyager dans le monde grec : Sparte et Lycurgue, l'agogè, Athènes de Solon à Clisthène, l'oracle de Delphes, les Jeux d'Olympie, Homère et Ulysse ; Antigone face à Créon, Œdipe, Prométhée et les expressions nées des mythes (boîte de Pandore, talon d'Achille) ; enfin, lire un premier texte authentique, une fable d'Ésope, et les citations célèbres en version originale (Archimède, Μολὼν λαβέ, Protagoras, Diogène)."
 level: initiation
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
