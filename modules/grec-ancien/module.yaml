@@ -21,8 +21,9 @@ id: org.abbon.grec-ancien
 #         cachés (πατήρ, ἀνήρ, παῖς, πούς, νύξ, ὄνομα, γάλα).
 # 0.8.0 : entraînement sur les formes grâce à l'article (10 questions) ; perfectionnement, notions essentielles
 #         (10 questions) : position de l'adjectif, prépositions, négations, voix moyenne, aspect, participe.
-version: 0.8.0
-date: 2026-12-07
+# 0.8.1 : première question à écrire en grec, avec le clavier grec à l'écran (écrire λόγος).
+version: 0.8.1
+date: 2026-12-09
 title:
   fr: "Grec ancien : première découverte"
 description:

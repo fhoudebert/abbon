@@ -312,6 +312,12 @@
                   "ignoreAccents": {
                     "type": "boolean"
                   },
+                  "keyboard": {
+                    "type": "string",
+                    "enum": [
+                      "greek"
+                    ]
+                  },
                   "value": {
                     "type": "number"
                   },
@@ -366,6 +372,12 @@
                         },
                         "ignoreAccents": {
                           "type": "boolean"
+                        },
+                        "keyboard": {
+                          "type": "string",
+                          "enum": [
+                            "greek"
+                          ]
                         },
                         "options": {
                           "maxItems": 50,

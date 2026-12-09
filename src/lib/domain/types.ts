@@ -37,6 +37,9 @@ export type I18nRich = Record<Lang, RichValue>;
  * flashcard : carte recto-verso ; le verso est `explanation` ; l'élève dit lui-même s'il savait
  *   (`answer.text` = « known » ou « unknown »).
  */
+/** Clavier à l'écran proposé pour une saisie (« greek » : lettres grecques). */
+export type VirtualKeyboard = 'greek';
+
 export type QuestionType = 'single' | 'multiple' | 'short' | 'numeric' | 'cloze' | 'expression' | 'flashcard';
 
 /** Un trou d'un texte à trous. */
@@ -49,6 +52,8 @@ export interface ClozeGap {
   caseSensitive?: boolean;
   /** Saisie : accepter la réponse sans ses accents, ou avec d'autres (« cleopatre » pour « Cléopâtre »). */
   ignoreAccents?: boolean;
+  /** Saisie : clavier à l'écran proposé (lettres grecques). */
+  keyboard?: VirtualKeyboard;
   /** Liste déroulante : les autres propositions. */
   options?: string[];
 }
@@ -61,6 +66,8 @@ export interface ExpectedAnswer {
   caseSensitive?: boolean;
   /** Réponse courte : ignorer les accents (faux par défaut : « a » et « à » diffèrent). */
   ignoreAccents?: boolean;
+  /** Réponse courte : clavier à l'écran proposé (lettres grecques). */
+  keyboard?: VirtualKeyboard;
   /** Réponse numérique : valeur exacte attendue. */
   value?: number;
   /** Réponse numérique : écart toléré, en valeur absolue (0 par défaut). */

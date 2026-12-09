@@ -1,5 +1,6 @@
 <script lang="ts">
   import ClozeText from '$lib/components/ClozeText.svelte';
+  import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { gapResults } from '$lib/domain/cloze';
   import { isCorrect } from '$lib/domain/leitner';
   import { mathLabel, pick } from '$lib/domain/rich';
@@ -41,6 +42,9 @@
   let texts = $state<string[]>([]);
   let correct = $state<boolean | null>(null);
   let nextButton = $state<HTMLButtonElement | null>(null);
+  /** Champ de la réponse courte (le clavier grec y écrit). */
+  let typedInput = $state<HTMLInputElement | null>(null);
+  const greek = $derived(question.type === 'short' && question.expected?.keyboard === 'greek');
   /** Recto-verso : la carte est-elle retournée ? */
   let flipped = $state(false);
   let knewButton = $state<HTMLButtonElement | null>(null);
@@ -141,7 +145,8 @@
     <span class="visually-hidden">{t('play.yourAnswer')}</span>
     <input
       type="text"
-      inputmode={question.type === 'numeric' ? 'decimal' : 'text'}
+      inputmode={question.type === 'numeric' ? 'decimal' : greek ? 'none' : 'text'}
+      lang={greek ? 'el' : undefined}
       autocomplete="off"
       autocapitalize="off"
       spellcheck="false"
@@ -149,10 +154,12 @@
       placeholder={t('play.yourAnswer')}
       readonly={checked}
       bind:value={text}
+      bind:this={typedInput}
       {@attach focusIfDesktop}
     />
     {#if question.type === 'numeric' && question.expected?.unit}<span class="unit">{question.expected.unit}</span>{/if}
   </label>
+  {#if greek && !checked}<GreekKeyboard target={typedInput} />{/if}
 {:else}
   <div class="choices" role={question.type === 'single' ? 'radiogroup' : 'group'} aria-labelledby="lp-{question.id}">
     {#each choices as choice (choice.id)}

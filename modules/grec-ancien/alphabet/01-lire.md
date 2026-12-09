@@ -87,6 +87,13 @@ Dans ΣΩΚΡΑΤΗΣ, Socrate, écrit en minuscules σωκράτης, pourquoi 
 
 > C'est la seule lettre grecque à deux formes de minuscule. Les minuscules sont d'ailleurs tardives : elles se répandent au Moyen Âge, dans les manuscrits byzantins. Les Grecs de l'Antiquité écrivaient en capitales.
 
+## ecrire-logos · short · accent-insensitive · greek-keyboard
+À vous d'écrire ! Avec le clavier grec, écrivez en lettres grecques le mot *logos*, « la parole, la raison », qu'on retrouve dans biologie, logique et dialogue.
+
+= λόγος
+
+> λ (lambda) + ο (omicron) + γ (gamma) + ο + ς : le sigma s'écrit ς en fin de mot (σ est accepté aussi). Les accents et les esprits ne sont pas demandés ici ; le mot s'écrit en entier λόγος, avec un accent aigu sur le premier ο. Le suffixe *-logie*, « l'étude de », vient de ce mot : biologie, l'étude du vivant (βίος).
+
 ## iota · single
 On dit « ne pas changer un iota » pour dire « ne rien changer du tout ». Pourquoi le iota ?
 

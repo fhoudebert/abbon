@@ -1,4 +1,5 @@
 <script lang="ts">
+  import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { clozeSegments, gapExpected, gapOptions } from '$lib/domain/cloze';
   import { shuffled } from '$lib/domain/session';
   import type { Question } from '$lib/domain/types';
@@ -47,6 +48,12 @@
     }),
   );
   const label = (i: number) => t('play.gap', { n: i + 1, total: gaps.length });
+
+  /** Champs de saisie, par trou ; le clavier grec écrit dans le dernier trou grec qui a eu le focus. */
+  let inputs = $state<(HTMLInputElement | null)[]>([]);
+  const greekGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'greek' ? [i] : [])));
+  let active = $state<number | null>(null);
+  const keyboardTarget = $derived(inputs[active !== null && greekGaps.includes(active) ? active : (greekGaps[0] ?? -1)] ?? null);
 </script>
 
 <div class="cloze" role="group" aria-labelledby={labelledby} lang={shownLang}>
@@ -73,6 +80,10 @@
           <input
             type="text"
             aria-label={label(i)}
+            inputmode={gap.keyboard === 'greek' ? 'none' : 'text'}
+            lang={gap.keyboard === 'greek' ? 'el' : undefined}
+            bind:this={inputs[i]}
+            onfocus={() => (active = i)}
             autocomplete="off"
             autocapitalize="off"
             spellcheck="false"
@@ -87,6 +98,7 @@
     {/if}
   {/each}
 </div>
+{#if greekGaps.length && !locked}<GreekKeyboard target={keyboardTarget} />{/if}
 
 <style>
   .cloze {
