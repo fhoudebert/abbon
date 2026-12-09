@@ -1,6 +1,6 @@
 [package]
 name = "abbon"
-version = "1.2.3"
+version = "1.2.4"
 description = "Abbon — application de QCM multiplateforme"
 authors = ["Contributeurs Abbon"]
 license = "MIT"
