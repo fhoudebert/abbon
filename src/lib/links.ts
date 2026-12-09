@@ -13,6 +13,9 @@ export const MODULES_URL = 'https://fhoudebert.github.io/abbon/questionnaires/';
 /** Atelier de formules en page web autonome (même code que l'écran Outils → Atelier de formules). */
 export const ATELIER_URL = 'https://fhoudebert.github.io/abbon/atelier/';
 
+/** Clavier grec en page web autonome (même code que l'écran Outils → Clavier grec). */
+export const GREEK_KEYBOARD_URL = 'https://fhoudebert.github.io/abbon/clavier-grec/';
+
 /**
  * Ouvre une adresse https dans le navigateur du système (plugin opener sous Tauri).
  * À brancher sur le `onclick` d'un vrai lien : dans un simple navigateur, le lien fait son travail.

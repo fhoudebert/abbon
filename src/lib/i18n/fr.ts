@@ -678,6 +678,7 @@ export const fr = {
   'greekTool.clear': 'Effacer',
   'greekTool.copied': 'Copié !',
   'greekTool.help': "Astuce : les signes se posent sur la lettre qui précède le curseur, dans n'importe quel ordre (esprit puis accent, ou l'inverse). Le point en haut · sert de deux-points et de point-virgule ; le point-virgule ; sert de point d'interrogation.",
+  'greekTool.footer': 'Fait avec Abbon — logiciel libre, licence MIT.',
   'atelier.title': 'Atelier de formules',
   'atelier.summary': 'Écrire une formule de mathématiques ou de chimie et la coller dans Word, LibreOffice, en LaTeX ou en image.',
   'atelier.intro': 'Écrire une formule de mathématiques ou de chimie, puis la coller dans un traitement de texte. Tout reste sur cet appareil.',

@@ -35,6 +35,9 @@ Linux, Windows, macOS and Android; no account, no data sent anywhere.
   to write a maths or chemistry formula and paste it into Word (as an editable equation), LibreOffice, LaTeX or
   as an image; formulas can be kept in a Markdown notebook
   ([how to](docs/formula-workshop.md)).
+- **Polytonic Greek keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-grec/),
+  also usable offline), to type Ancient Greek with breathings, accents and iota subscript, then copy it
+  ([how to](docs/clavier-grec.md)).
 - **Accessible** (WCAG 2.1 AA, light and dark, adjustable text size), in English and French, usable on a phone.
 
 ## Download

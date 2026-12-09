@@ -675,6 +675,7 @@ export const en: Messages = {
   'greekTool.clear': 'Clear',
   'greekTool.copied': 'Copied!',
   'greekTool.help': 'Tip: marks go on the letter before the cursor, in any order (breathing then accent, or the reverse). The raised dot · is the Greek colon and semicolon; the semicolon ; is the Greek question mark.',
+  'greekTool.footer': 'Made with Abbon — free software, MIT licence.',
   'atelier.title': 'Formula workshop',
   'atelier.summary': 'Write a maths or chemistry formula and paste it into Word, LibreOffice, as LaTeX or as an image.',
   'atelier.intro': 'Write a maths or chemistry formula, then paste it into a word processor. Everything stays on this device.',
