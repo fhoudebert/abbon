@@ -20,7 +20,8 @@ export const isTyped = (q: Pick<Question, 'type'>) =>
  * Texte ramené à une forme comparable : espaces superflus retirés, apostrophes et espaces
  * typographiques unifiés, majuscules ignorées (sauf demande contraire). Les accents comptent, sauf avec
  * `ignoreAccents` : les signes diacritiques sont alors retirés (é, è, ê → e ; ç → c ; œ reste œ ; en grec,
- * esprits, accents et iota souscrit : ὁδός → οδος). Le sigma final ς vaut σ : seule sa place les distingue.
+ * esprits, accents et iota souscrit : ὁδός → οδος). Le sigma final ς vaut σ : seule sa place les distingue ;
+ * de même, le bêta bouclé ϐ (éditions françaises, au milieu des mots) vaut β.
  */
 export function normalizeText(s: string, caseSensitive = false, ignoreAccents = false): string {
   const t = (ignoreAccents ? s.normalize('NFD').replace(/\p{M}/gu, '') : s)
@@ -29,7 +30,7 @@ export function normalizeText(s: string, caseSensitive = false, ignoreAccents = 
     .replace(/[   ]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  return (caseSensitive ? t : t.toLocaleLowerCase()).replace(/ς/g, 'σ');
+  return (caseSensitive ? t : t.toLocaleLowerCase()).replace(/ς/g, 'σ').replace(/ϐ/g, 'β');
 }
 
 /**

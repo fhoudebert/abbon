@@ -215,7 +215,8 @@ What is the past simple of *to go*?
   espace, effacement), qui remplace sur téléphone le clavier du système : l'élève écrit en grec sans rien
   installer. Ce clavier n'a ni esprits ni accents : on l'associe à `accent-insensitive` dès que la réponse
   attendue en porte (`= λόγος` accepte alors « λογος »), sinon la compilation le signale. Le sigma final ς et σ
-  sont toujours équivalents. Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
+  sont toujours équivalents, comme le bêta bouclé ϐ des éditions françaises et β (le clavier complet des
+  outils et de l'éditeur a une touche ϐ ; celui des élèves s'en tient à β). Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
   à la fin.
 - **Textes à trous** : `· cloze`, avec le texte sur une ou plusieurs lignes `=` et les trous entre accolades :
 

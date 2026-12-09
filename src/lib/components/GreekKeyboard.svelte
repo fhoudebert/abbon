@@ -11,7 +11,8 @@
    * Les touches ne prennent pas le focus. Un bouton masque ou rouvre le clavier (choix retenu pour la
    * session) : masqué, le champ rend la main au clavier du système.
    * En mode complet (`full`, pour les auteurs et l'outil de copie), une rangée de plus pose esprits, accents,
-   * iota souscrit et tréma sur la lettre qui précède le curseur (α, puis ̓, puis ́ : ἄ).
+   * iota souscrit et tréma sur la lettre qui précède le curseur (α, puis ̓, puis ́ : ἄ), plus ·, ’ et ϐ
+   * (bêta bouclé des éditions françaises, compté comme β à la correction).
    */
   let {
     target,
@@ -110,6 +111,7 @@
       {/each}
       <button type="button" title={t('kb.anoTeleia')} aria-label={t('kb.anoTeleia')} disabled={off} onpointerdown={keepFocus} onclick={() => write('·')}>·</button>
       <button type="button" title={t('kb.elision')} aria-label={t('kb.elision')} disabled={off} onpointerdown={keepFocus} onclick={() => write('’')}>’</button>
+      <button type="button" lang="grc" title={t('kb.betaCurl')} aria-label={t('kb.betaCurl')} disabled={off} onpointerdown={keepFocus} onclick={() => write('ϐ')}>ϐ</button>
     </div>
   {/if}
   <div class="row">
