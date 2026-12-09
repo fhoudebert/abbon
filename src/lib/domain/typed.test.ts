@@ -45,6 +45,8 @@ describe('réponse courte', () => {
 
   it('grec : esprits, accents et iota souscrit ignorés sur demande ; le sigma final vaut σ', () => {
     expect(normalizeText('ὁδός', false, true)).toBe('οδοσ');
+    expect(normalizeText('βάρϐαρος')).toBe(normalizeText('βάρβαρος'));
+    expect(normalizeText('βάρϐαρος', false, true)).toBe('βαρβαροσ');
     expect(normalizeText('ᾠδή', false, true)).toBe('ωδη');
     expect(normalizeText('ΛΟΓΟΣ')).toBe('λογοσ');
     const q: Question = { ...short(['λόγος']), expected: { accepted: ['λόγος'], ignoreAccents: true, keyboard: 'greek' } };
