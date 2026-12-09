@@ -10,7 +10,7 @@
   import BoxToggle from '$lib/components/BoxToggle.svelte';
   import ClozeText from '$lib/components/ClozeText.svelte';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
-  import { greekInputMode } from '$lib/components/greekKeyboard.svelte';
+  import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
   import { gapResults } from '$lib/domain/cloze';
   import { mathLabel, pick } from '$lib/domain/rich';
   import { localize } from '$lib/domain/text';

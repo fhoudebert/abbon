@@ -1,6 +1,6 @@
 <script lang="ts">
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
-  import { greekInputMode } from '$lib/components/greekKeyboard.svelte';
+  import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
   import { clozeSegments, gapExpected, gapOptions } from '$lib/domain/cloze';
   import { shuffled } from '$lib/domain/session';
   import type { Question } from '$lib/domain/types';
