@@ -83,3 +83,22 @@
 - 2070 : un robot mou en tissu d'hydre cicatrise de toutes ses blessures, mais meurt s'il grandit trop vite.
 - Une interface vivante se renouvelle chaque mois : la patiente se demande ce qu'elle oublie à chaque fois.
 - Une greffe d'hydre a échoué il y a vingt ans ; il en reste quelque chose dans le cerveau du premier patient.
+
+## Médecines de demain : ARN, gènes et nanorobots
+
+| Piste | Niveau | Ce qui existe en 2026 | Verrou ou débat |
+| --- | --- | --- | --- |
+| Vaccins à ARN messager | Réel | Nobel 2023 (Karikó, Weissman) ; vaccins Covid-19 autorisés fin 2020 | Confiance, conservation |
+| Médicaments « logiciels » | Plausible | Changer la cible, c'est changer la séquence | Règles d'autorisation |
+| CRISPR | Réel | Nobel 2020 (Charpentier, Doudna) ; corriger une seule lettre de l'ADN | Précision, effets inattendus |
+| Traitement sur mesure | Réel pour un patient | KJ (2025) : conçu en six mois pour sa mutation | Généraliser, coût |
+| Immunité reprogrammée dans le corps | Plausible | Premières données humaines (2024-2026) | Contrôle, sécurité |
+| Nanorobots d'ADN | Réel chez l'animal | Origami qui prive une tumeur de sang (2018) | Passer à l'humain |
+| Nanorobots de la SF | Spéculatif | Briques : moteurs moléculaires, origamis | Énergie, déplacement, autonomie |
+| Modifier un embryon | Rejeté | Bébés CRISPR (2018), interdit par la convention d'Oviedo | Soigner ou augmenter |
+
+### Pistes d'écriture
+
+- Chaque matin, la pharmacie du quartier « compile » le médicament de chaque habitant à partir de son génome.
+- Un marché noir de « mises à jour » génétiques prospère dans une ville où les soins officiels coûtent trop cher.
+- Une maladie rare n'a qu'un seul patient au monde : faut-il écrire un traitement pour lui seul ?
