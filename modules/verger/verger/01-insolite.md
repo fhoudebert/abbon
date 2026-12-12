@@ -1,7 +1,7 @@
 ---
 id: verger-01
 title: { fr: "Un verger insolite : quels fruitiers ?" }
-description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier" }
+description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier, poires de garde, pommes de garde" }
 level: bases
 tags: [verger, arboriculture, fruitiers, rusticité, permaculture]
 ---
@@ -127,3 +127,25 @@ Peut-on cultiver un bananier en pleine terre en France pour en manger les banane
 - [ ] Oui, et le bananier du Japon (*Musa basjoo*) donne les meilleures bananes
 
 > Il leur faut un sol drainant, un plant bien développé et une souche protégée l'hiver ; la récolte n'est pas garantie, car le régime met des mois à mûrir. Là où il gèle rarement, sur les côtes et dans le Midi, « Dwarf Namwah » ou « Ice Cream » deviennent possibles. La Cavendish reste tropicale. Le bananier du Japon, très rustique, donne de petits fruits pleins de graines dures, immangeables.
+
+## poires-toute-annee · single
+Sans chambre froide, comment un verger de poiriers bien composé permettait-il de manger ses poires presque toute l'année ?
+
+- [x] En échelonnant variétés d'été, d'automne et de garde, ces dernières finissant de mûrir au fruitier
+- [ ] En plantant une seule variété précoce, dont les fruits cueillis mûrs se conservaient jusqu'au printemps
+- [ ] En taillant les poiriers en été, ce qui leur faisait donner une nouvelle récolte à chaque saison
+- [ ] En laissant les poires d'automne sur l'arbre tout l'hiver, pour les cueillir au fur et à mesure
+
+> De mi-juillet à avril : la « Colorée de juillet » ouvre la saison, la « Williams » et la « Doyenné du Comice » suivent à l'automne, puis la « Doyenné d'hiver », la « Bergamote Esperen » et la « Catillac », une poire à cuire. Les poires de garde se cueillent fermes et attendent dans un local frais, sombre et aéré : le fruitier. On faisait de même avec les pommes.
+
+## pommes-de-garde · multiple
+Pommes de garde et autres variétés : lesquelles se conservent plusieurs mois sans chambre froide, dans de bonnes conditions ?
+
+- [x] Sainte Germaine (Reinette de Brive)
+- [ ] Grand Alexandre
+- [x] Reinette d'Armorique
+- [x] Alfred Jolibois
+- [ ] Transparente de Croncels
+- [x] Granny Smith
+
+> La Sainte Germaine, très bonne, se garde très longtemps, malgré sa robe vert-gris moins attrayante. L'Alfred Jolibois, obtenue dans l'Yonne, peut se conserver de décembre à mai dans les meilleures conditions ; bonne au couteau ou en jus, très productive, elle gagne à être éclaircie. La Grand Alexandre et la Transparente de Croncels se gardent peu. La Reine des reinettes a une conservation moyenne (jusqu'en décembre) ; comme la Granny Smith, c'est un bon pollinisateur.
