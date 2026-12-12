@@ -1,7 +1,7 @@
 ---
 id: verger-02
 title: { fr: "Un verger insolite : botanique et cueillette" }
-description: { fr: "De la fleur au fruit (pomme et poire), tavelure du pommier, figuier et blastophage, figues-fleurs, fruits sans pépins, fruits climactériques, plantes dioïques, glands et marrons, fruits sauvages, cynips et lutte biologique, carat et caroube" }
+description: { fr: "De la fleur au fruit (pomme et poire), tavelure du pommier, figuier et blastophage, figues-fleurs, fruits sans pépins, fruits climactériques, plantes dioïques, glands et marrons, fruits sauvages, cynips et lutte biologique, carat et caroube, caraganier de Sibérie" }
 level: bases
 tags: [verger, botanique, tavelure, figuier, fruits sauvages, lutte biologique]
 ---
@@ -137,3 +137,13 @@ Le carat des pierres précieuses vient du nom de la graine du caroubier, arbre m
 = 0,2 ± 0 g
 
 > Le mot vient de l'arabe *qīrāṭ*, lui-même du grec *kerátion*, la caroube. On croyait les graines de caroube d'un poids très régulier : elles servaient d'étalon pour peser les petites quantités. En réalité, elles varient autant que d'autres graines. Le carat métrique vaut 200 mg depuis le début du 20e siècle. La pulpe de la gousse donne une poudre sucrée, substitut du cacao, et les graines un épaississant alimentaire (E410).
+
+## caragana · single
+Pourquoi plante-t-on des caraganiers de Sibérie (*Caragana arborescens*) dans les vergers ?
+
+- [x] Il fixe l'azote de l'air grâce à des bactéries logées dans ses racines, et enrichit ainsi le sol
+- [ ] Il porte des fruits sucrés qui attirent les oiseaux, qui délaissent alors les autres fruits du verger
+- [ ] Le parfum de ses feuilles et de ses fleurs repousse le carpocapse, papillon du « ver de la pomme »
+- [ ] Ses racines sécrètent de la juglone, qui empêche toute herbe de pousser au pied des arbres fruitiers
+
+> Cette légumineuse s'associe à des bactéries qui fixent l'azote de l'air ; ses voisins en profitent peu à peu. C'est aussi un arbuste très rustique, mellifère et brise-vent, dont les graines se mangent cuites. Intercalé entre des pommiers, il rompt aussi la monoculture : cette barrière végétale peut freiner certains ravageurs et maladies, sans protection totale. La juglone est produite par le noyer, et aucun effet répulsif sur le carpocapse n'est à attendre.
