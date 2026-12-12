@@ -1,31 +1,9 @@
 # Module « Grec ancien » — initiation pour francophones, rubrique du site : langues. Module frère du module latin, même
-# plan. Demande de l'auteur (7 décembre 2026) : alphabet, mots grecs du français, et des questions culturelles
-# ludiques (Sparte et Lycurgue, l'agogè, Athènes et Solon, Delphes…).
-# Grec écrit en caractères Unicode, avec une transcription en lettres latines pour les débutants.
-# Pas de doublon avec culture-generale (histoire de l'alphabet, mot « alphabet », marathon), sciences-histoire
-# (Archimède et eurêka), histoire (Troie historique), histoire-monnaie (Athènes et le Laurion).
+# plan. 
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.grec-ancien
-# 0.1.0 : lire l'alphabet (12 questions), le grec caché dans le français (12), cités, héros et sanctuaires (15),
-#         avec fiches.
-# 0.2.0 : mythes et tragédies (14 questions) : Antigone et le conflit entre la loi et le devoir moral (demande de
-#         l'auteur), Œdipe, Prométhée, expressions nées des mythes.
-# 0.3.0 : les dieux de l'Olympe et la guerre de Troie (13 questions) ; cartes recto-verso de l'alphabet (10).
-# 0.4.0 : paroles grecques célèbres et mots de philosophes (12 questions) ; premiers pas en grammaire (10).
-# 0.5.0 : encore des dieux et des héros (12 questions) : Orphée, Daphné, Artémis, Éros, Héra et Argos, Perséphone,
-#         Atlas, Persée, Sisyphe, Midas, Cronos.
-# 0.6.0 : premières phrases grecques, niveau approfondissement (12 questions) : première déclinaison, neutre,
-#         article, augment ; Jean, Hippocrate, Homère, proverbe sans verbe, μέν… δέ, χαῖρε.
-# 0.7.0 : la troisième déclinaison (12 questions, approfondissement) : φύλαξ, σῶμα, neutres en -μα, radicaux
-#         cachés (πατήρ, ἀνήρ, παῖς, πούς, νύξ, ὄνομα, γάλα).
-# 0.8.0 : entraînement sur les formes grâce à l'article (10 questions) ; perfectionnement, notions essentielles
-#         (10 questions) : position de l'adjectif, prépositions, négations, voix moyenne, aspect, participe.
-# 0.8.1 : première question à écrire en grec, avec le clavier grec à l'écran (écrire λόγος).
-# 0.9.0 : « Lire de vrais textes grecs » : une fable d'Ésope, le renard et les raisins (12 questions), avec sa fiche.
-# 0.10.0 : « Citations célèbres de la Grèce antique » (14 questions), en version originale, avec la fiche.
-# 0.10.1 : entraînement au clavier grec : écrire ψυχή (alphabet), génitifs de la troisième déclinaison et
-#          articles (entraînement) à écrire, au lieu de les choisir.
+
 version: 0.10.1
 date: 2026-12-09
 title:

@@ -2,8 +2,7 @@
 # vérifiable (résultat publié, programme public, loi, ordre de grandeur) ; le scénario passe par l'ouverture
 # « Et si… » de l'explication, les leurres tirés d'œuvres peu réalistes et les pistes d'écriture des fiches.
 # Objectifs : donner envie de faire de la recherche, réfléchir à l'évolution de la société, stimuler
-# l'imagination (jeu de rôle, roman, vidéo, 3D), apprendre à faire de la veille. Pas de détail technique ni
-# opérationnel sur les armes. Analyse et plan : docs/feuille-de-route.md.
+# l'imagination (jeu de rôle, roman, vidéo, 3D), apprendre à faire de la veille.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.futurs

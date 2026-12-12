@@ -1,10 +1,8 @@
 # Module « Étymologie : curiosités méconnues » — culture générale sur l'origine des mots français.
-# Inspiré de deux séries fournies (30 et 100 mots), reformulées : chaque mauvaise réponse est une fausse piste
-# précise et vraisemblable, et les étymologies discutées sont signalées comme telles.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.etymologie
-# 0.5.4 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
+
 version: 0.5.4
 date: 2026-11-28
 title:

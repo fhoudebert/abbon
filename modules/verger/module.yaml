@@ -1,17 +1,12 @@
 # Module « Un verger insolite ».
-# Issu du module « Jardin et petits élevages » (org.abbon.jardin-elevages, 0.1.0 à 0.3.1), éclaté en trois
-# modules en décembre 2026 : élevage, jardin, verger. Rédigé à partir de notes de l'auteur (apiculture.txt,
-# vergerInsolite.txt, oeufs.txt, prompt.txt) ; niveau loisir : rusticité et qualité plutôt que productivité.
-# Pas de démarches administratives ni d'allégations santé.
-# Faits vérifiés en novembre 2026 (INRAE pour le cynips du châtaignier, pépiniéristes pour les rusticités).
-# 0.4.1 : toxicité de l'asiminier (toute la plante sauf la pulpe mûre ; attention au bétail).
+# Pas de démarches administratives.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.verger
-# 0.4.2 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
-# 0.5.0 : de la fleur au fruit (pomme, poire), cycle de la tavelure et lutte au verger.
-version: 0.5.0
-date: 2026-12-06
+# 0.5.1 : Pommes et poires : de garde, rustiques
+# 0.6.0 : Pommes et poires : de garde, rustiques
+version: 0.6.0
+date: 2026-12-12
 title:
   fr: "Un verger insolite"
 description:

@@ -1,9 +1,4 @@
 # Module « Nature : arbres et haies ».
-# Issu du module « Nature » (org.abbon.nature, 0.1.0 à 0.5.2, novembre-décembre 2026), éclaté en quatre modules
-# en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
-# Arbres et arbustes indigènes des haies et des forêts (docs/arbre.txt, notes de l'auteur), biologie des arbres.
-# Faits vérifiés en 2026 (Département de la santé des forêts pour la chalarose ; Jardin des Plantes pour le
-# robinier de Jean Robin). Ni arbres d'ornement ni fruitiers de verger (voir le module Verger).
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature-arbres

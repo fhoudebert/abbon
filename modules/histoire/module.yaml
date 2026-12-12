@@ -3,19 +3,7 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.histoire
-# 0.2.0 : les questions sur la monnaie (papier-monnaie de 1024, Banque de France) rejoignent le module
-# « Histoire de la monnaie ».
-# 0.3.0 : propositions de l'auteur : nouvelle catégorie Préhistoire (Sahara vert, Rubané, Campaniforme, génétique,
-# loi de Grimm) ; anecdotes antiques (murs cyclopéens, Sphinx, Apis, chat sacré, Brennus) ; Bayezid et Tamerlan ;
-# ninjas d'Iga, Westphalie, Vienne 1683, guerres de l'opium.
-# 0.4.0 : 47 questions sur les sujets proposés par l'auteur (Chauvet, Barnenez, Stonehenge, roue, char, arbalète,
-# Hallstatt, Vix, La Tène, étain, Cambrien, Permien, faluns, Néandertal, mammouths, Laschamp, Glozel ; Troie,
-# hiéroglyphes, noms romains, Gracques, Marius, 406, Vouillé, Gupta, Trimurti, Chachapoyas ; Vikings du Groenland,
-# Guiscard, Lalibela, Angkor, servage et édit de 1315 ; Cervantès, Perregaux, Bérézina, Hattori Hanzō, bateau-tortue,
-# Poltava). Gutenberg, cinéma, téléphone et pénicilline passent dans Histoire des sciences.
-# 0.4.1 : Chachapoyas (question recentrée sur leur civilisation) et Glozel (part d'inconnu, contexte de
-# l'archéologie amateur) repris d'après les remarques de l'auteur ; une question de plus sur Glozel.
-# 0.4.2 : Laschamp : explication sur l'aimantation des laves, boussole fossile du champ terrestre.
+
 version: 0.4.2
 date: 2026-12-05
 title:
