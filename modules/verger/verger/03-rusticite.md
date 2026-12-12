@@ -49,7 +49,7 @@ Le plaqueminier, ou kaki, supporte environ −15 à −18 °C une fois installé
 - [ ] Nulle part en pleine terre : il se cultive en bac, rentré l'hiver
 - [ ] Seulement en montagne, car il a besoin d'un hiver très froid pour fleurir
 
-> Le kaki craint moins le froid de l'hiver que le manque de chaleur en été et en automne. Ses fruits, qu'on récolte après la chute des feuilles, sont souvent consommés blets : certaines variétés sont astringentes tant qu'elles ne sont pas très mûres.
+> Le kaki craint moins le froid de l'hiver que le manque de chaleur en été et en automne. Ses fruits, qu'on récolte après la chute des feuilles, sont souvent consommés blets : certaines variétés sont astringentes tant qu'elles ne sont pas très mûres. En climat plus rude, on peut choisir un hybride avec le plaqueminier de Virginie (*Diospyros virginiana*), originaire du sud-est des États-Unis : 'Russian Beauty', 'Kassandra' ou 'Nikita's Gift' supportent au moins −25 °C selon les pépiniéristes, et leurs fruits se mangent blets. L'espèce de Virginie, qui sert aussi de porte-greffe au kaki, est un arbre très vigoureux de 15 à 20 m, dont le fort pivot aide à supporter la chaleur et la sécheresse.
 
 ## abricotier · single
 L'abricotier supporte des hivers à −20 °C. Pourquoi est-il pourtant délicat à cultiver dans bien des régions ?
