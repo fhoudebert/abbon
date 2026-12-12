@@ -66,7 +66,7 @@ Quelles associations entre élevage et culture sont réellement traditionnelles 
 - [x] En Estrémadure, des porcs ibériques mangent les glands sous les chênes verts (dehesa)
 - [ ] Dans le vignoble, des chèvres lâchées après la récolte se chargent de tailler la vigne
 - [x] En Asie, des canards vivent dans les rizières, où ils mangent insectes et herbes
-- [ ] Sous les chênes truffiers, des lapins de garenne sont élevés car leur déjection fertilisent le mycellium des truffes
+- [ ] Sous les chênes truffiers, des lapins de garenne sont élevés, car leurs déjections fertilisent le mycélium des truffes
 - [x] En Normandie, des moutons ou des bovins pâturent sous les pommiers et poiriers de haute tige
 
-> Associer les deux, c'est tirer deux récoltes d'une même terre : les animaux se nourrissent, entretiennent le sol et le fertilisent. On retrouve ce principe au Portugal (montado de chênes-lièges et de chênes verts) et sous les châtaigniers des Cévennes, de l'Ardèche ou de Corse, avec des moutons ou des porcs. Chèvres et lapins rongent volontiers écorces et jeunes pousses : près des arbres et des vignes, il faut s'en méfier.
+> Associer les deux, c'est tirer deux récoltes d'une même terre : les animaux se nourrissent, entretiennent le sol et le fertilisent. On retrouve ce principe au Portugal (montado de chênes-lièges et de chênes verts) et sous les châtaigniers des Cévennes, de l'Ardèche ou de Corse, avec des moutons ou des porcs. Chèvres et lapins rongent volontiers écorces et jeunes pousses : près des arbres et des vignes, il faut s'en méfier. Les jeunes arbres doivent souvent être protégés des moutons aussi. Certaines races s'en prennent moins aux écorces, comme le Shropshire, utilisé sous les sapins de Noël et dans quelques vergers bio.
