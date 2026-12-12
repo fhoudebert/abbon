@@ -1,7 +1,7 @@
 ---
 id: verger-01
 title: { fr: "Un verger insolite : quels fruitiers ?" }
-description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier, poires de garde, pommes de garde" }
+description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier, poires de garde, pommes de garde, poiriers en bio" }
 level: bases
 tags: [verger, arboriculture, fruitiers, rusticité, permaculture]
 ---
@@ -149,3 +149,14 @@ Pommes de garde et autres variétés : lesquelles se conservent plusieurs mois s
 - [x] Granny Smith
 
 > La Sainte Germaine, très bonne, se garde très longtemps, malgré sa robe vert-gris moins attrayante. L'Alfred Jolibois, obtenue dans l'Yonne, peut se conserver de décembre à mai dans les meilleures conditions ; bonne au couteau ou en jus, très productive, elle gagne à être éclaircie. La Grand Alexandre et la Transparente de Croncels se gardent peu. La Reine des reinettes a une conservation moyenne (jusqu'en décembre) ; comme la Granny Smith, c'est un bon pollinisateur.
+
+## poiriers-bio · multiple
+Verger d'amateur en bio : quelles affirmations sur ces poiriers sont exactes ?
+
+- [x] Harrow Sweet : elle résiste bien au feu bactérien
+- [ ] Passe Crassane : poire d'hiver peu exposée au feu bactérien
+- [x] Président Héron : très peu sensible à la tavelure, se garde jusqu'en décembre
+- [ ] Doyenné du Comice : elle produit beaucoup chaque année, avec peu de soins
+- [x] Sucrée de Montluçon : très peu sensible à la tavelure, bonne à croquer
+
+> Faciles ne veut pas dire sans difficultés : tout dépend de la région et des ravageurs présents. La Passe Crassane est très sensible au feu bactérien ; la Doyenné du Comice produit peu et irrégulièrement en bio. Pour étaler la récolte : Harrow Sweet et Président Héron en septembre, Général Leclerc ou Concorde en octobre (la Concorde, croisement de Conférence et de Comice, remplace cette dernière, délicate : sa floraison un peu tardive limite le feu bactérien), et l'Olivier de Serres, poire de garde traditionnelle, de janvier à mars. La conservation dépend de la fraîcheur du local.

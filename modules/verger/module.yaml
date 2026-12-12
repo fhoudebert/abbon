@@ -8,9 +8,9 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.verger
-# 0.4.2 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
 # 0.5.0 : de la fleur au fruit (pomme, poire), cycle de la tavelure et lutte au verger.
-version: 0.5.0
+# 0.5.1 : Pommes et poires : de garde, rustiques
+version: 0.5.1
 date: 2026-12-06
 title:
   fr: "Un verger insolite"
