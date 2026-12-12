@@ -1,0 +1,72 @@
+---
+id: verger-04
+title: { fr: "Patrimoine fruitier" }
+description: { fr: "Variétés anciennes, savoir-faire traditionnels et noms des fruits : cerises, poires et pommes de garde, poiriers en bio, poires tapées, élevage et cultures" }
+level: bases
+tags: [verger, patrimoine, variétés anciennes, cerise, poire, pomme]
+---
+
+## noms-cerises · single
+La Montmorency est une cerise acide à jus clair. Est-ce un bigarreau, une guigne, une morelle ou une amarelle ?
+
+- [x] Une amarelle : une griotte, au sens large, dont le jus est clair
+- [ ] Une morelle : une cerise acide dont le jus est foncé et très coloré
+- [ ] Une guigne : une cerise douce dont la chair est molle et très juteuse
+- [ ] Un bigarreau : une cerise douce dont la chair est ferme et croquante
+- [ ] Une cerise anglaise : un hybride du cerisier doux et du cerisier acide
+
+> Les cerises douces (*Prunus avium*) comprennent les bigarreaux, à chair ferme, et les guignes, à chair molle. Les cerises acides (*Prunus cerasus*), à chair molle, comprennent les griottes (ou morelles selon les régions) et les amarelles, à jus clair. La cerise anglaise, ou cerise vraie, est un hybride naturel des deux espèces. En France, on vend surtout des bigarreaux en fruits frais ; les guignes servent encore au kirsch et au guignolet, mais les cerises à chair molle, autrefois recherchées, ont presque disparu des étals.
+
+## poires-toute-annee · single
+Sans chambre froide, comment un verger de poiriers bien composé permettait-il de manger ses poires presque toute l'année ?
+
+- [x] En échelonnant variétés d'été, d'automne et de garde, ces dernières finissant de mûrir au fruitier
+- [ ] En plantant une seule variété précoce, dont les fruits cueillis mûrs se conservaient jusqu'au printemps
+- [ ] En taillant les poiriers en été, ce qui leur faisait donner une nouvelle récolte à chaque saison
+- [ ] En laissant les poires d'automne sur l'arbre tout l'hiver, pour les cueillir au fur et à mesure
+
+> De mi-juillet à avril : la « Colorée de juillet » ouvre la saison, la « Williams » et la « Doyenné du Comice » suivent à l'automne, puis la « Doyenné d'hiver », la « Bergamote Esperen » et la « Catillac », une poire à cuire. Les poires de garde se cueillent fermes et attendent dans un local frais, sombre et aéré : le fruitier. On faisait de même avec les pommes.
+
+## pommes-de-garde · multiple
+Pommes de garde et autres variétés : lesquelles se conservent plusieurs mois sans chambre froide, dans de bonnes conditions ?
+
+- [x] Sainte Germaine (Reinette de Brive)
+- [ ] Grand Alexandre
+- [x] Reinette d'Armorique
+- [x] Alfred Jolibois
+- [ ] Transparente de Croncels
+- [x] Granny Smith
+
+> La Sainte Germaine, très bonne, se garde très longtemps, malgré sa robe vert-gris moins attrayante. L'Alfred Jolibois, obtenue dans l'Yonne, peut se conserver de décembre à mai dans les meilleures conditions ; bonne au couteau ou en jus, très productive, elle gagne à être éclaircie. La Grand Alexandre et la Transparente de Croncels se gardent peu. La Reine des reinettes a une conservation moyenne (jusqu'en décembre) ; comme la Granny Smith, c'est un bon pollinisateur.
+
+## poiriers-bio · multiple
+Verger d'amateur en bio : quelles affirmations sur ces poiriers sont exactes ?
+
+- [x] Harrow Sweet : elle résiste bien au feu bactérien
+- [ ] Passe Crassane : poire d'hiver peu exposée au feu bactérien
+- [x] Président Héron : très peu sensible à la tavelure, se garde jusqu'en décembre
+- [ ] Doyenné du Comice : elle produit beaucoup chaque année, avec peu de soins
+- [x] Sucrée de Montluçon : très peu sensible à la tavelure, bonne à croquer
+
+> Faciles ne veut pas dire sans difficultés : tout dépend de la région et des ravageurs présents. La Passe Crassane est très sensible au feu bactérien ; la Doyenné du Comice produit peu et irrégulièrement en bio. Pour étaler la récolte : Harrow Sweet et Président Héron en septembre, Général Leclerc ou Concorde en octobre (la Concorde, croisement de Conférence et de Comice, remplace cette dernière, délicate : sa floraison un peu tardive limite le feu bactérien), et l'Olivier de Serres, poire de garde traditionnelle, de janvier à mars. La conservation dépend de la fraîcheur du local.
+
+## poires-tapees · single
+Que sont les « poires tapées », une façon traditionnelle de conserver les poires ?
+
+- [x] Des poires pelées, séchées au four doux et aplaties au maillet, en plusieurs passages successifs
+- [ ] Des poires meurtries à dessein, puis rangées crues au fruitier pour qu'elles y mûrissent plus vite
+- [ ] Des poires écrasées au maillet, cuites longuement avec du sucre, puis conservées dans des bocaux d’eau de vie
+- [ ] Des poires coupées en tranches, salées, puis pressées entre deux planches à l'abri de la chaleur
+
+> On pèle les poires (par exemple des « Giroufle ») en gardant la queue, puis on les passe une heure à four doux (70 à 80 °C). On les aplatit au maillet sans les éclater, et on recommence en montant à chaque fois un peu la température, jusqu'à obtenir des fruits réduits, d'un rose doré. Bien sèches, elles se gardent longtemps en boîte métallique. Rivarennes, en Touraine, perpétue cette tradition.
+
+## elevage-culture · multiple
+Quelles associations entre élevage et culture sont réellement traditionnelles ?
+
+- [x] En Estrémadure, des porcs ibériques mangent les glands sous les chênes verts (dehesa)
+- [ ] Dans le vignoble, des chèvres lâchées après la récolte se chargent de tailler la vigne
+- [x] En Asie, des canards vivent dans les rizières, où ils mangent insectes et herbes
+- [ ] Sous les chênes truffiers, des lapins de garenne sont élevés car leur déjection fertilisent le mycellium des truffes
+- [x] En Normandie, des moutons ou des bovins pâturent sous les pommiers et poiriers de haute tige
+
+> Associer les deux, c'est tirer deux récoltes d'une même terre : les animaux se nourrissent, entretiennent le sol et le fertilisent. On retrouve ce principe au Portugal (montado de chênes-lièges et de chênes verts) et sous les châtaigniers des Cévennes, de l'Ardèche ou de Corse, avec des moutons ou des porcs. Chèvres et lapins rongent volontiers écorces et jeunes pousses : près des arbres et des vignes, il faut s'en méfier.
