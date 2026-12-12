@@ -1,7 +1,7 @@
 ---
 id: verger-04
 title: { fr: "Patrimoine fruitier" }
-description: { fr: "Variétés anciennes, savoir-faire traditionnels et noms des fruits : cerises, poires et pommes de garde, poiriers en bio, poires tapées, élevage et cultures" }
+description: { fr: "Variétés anciennes, savoir-faire traditionnels et noms des fruits : cerises, poires et pommes de garde, poiriers en bio, poires tapées, élevage et cultures, francs de pied, mûrier" }
 level: bases
 tags: [verger, patrimoine, variétés anciennes, cerise, poire, pomme]
 ---
@@ -69,4 +69,26 @@ Quelles associations entre élevage et culture sont réellement traditionnelles 
 - [ ] Sous les chênes truffiers, des lapins de garenne sont élevés, car leurs déjections fertilisent le mycélium des truffes
 - [x] En Normandie, des moutons ou des bovins pâturent sous les pommiers et poiriers de haute tige
 
-> Associer les deux, c'est tirer deux récoltes d'une même terre : les animaux se nourrissent, entretiennent le sol et le fertilisent. On retrouve ce principe au Portugal (montado de chênes-lièges et de chênes verts) et sous les châtaigniers des Cévennes, de l'Ardèche ou de Corse, avec des moutons ou des porcs. Chèvres et lapins rongent volontiers écorces et jeunes pousses : près des arbres et des vignes, il faut s'en méfier. Les jeunes arbres doivent souvent être protégés des moutons aussi. Certaines races s'en prennent moins aux écorces, comme le Shropshire, utilisé sous les sapins de Noël et dans quelques vergers bio.
+> Associer les deux, c'est tirer deux récoltes d'une même terre : les animaux se nourrissent, entretiennent le sol et le fertilisent. On retrouve ce principe au Portugal (montado de chênes-lièges et de chênes verts) et sous les châtaigniers des Cévennes, de l'Ardèche ou de Corse, avec des moutons ou des porcs. Chèvres et lapins rongent volontiers écorces et jeunes pousses : près des arbres et des vignes, il faut s'en méfier. Les jeunes arbres doivent souvent être protégés des moutons aussi. Certaines races s'en prennent moins aux écorces, comme le Shropshire, utilisé sous les sapins de Noël et dans quelques vergers bio : sous des fruitiers, la surveillance reste nécessaire.
+
+## franc-de-pied · multiple
+Un arbre franc de pied (non greffé) donne des fruits appréciés. Quelles méthodes permettent de le multiplier à l'identique ?
+
+- [x] Bouturer un de ses rameaux, comme on le fait pour le figuier ou le grenadier
+- [ ] Semer les pépins ou les noyaux de ses plus beaux fruits, comme pour un légume
+- [x] Séparer et replanter un drageon, comme chez le prunier ou le framboisier
+- [ ] Replanter un drageon né au pied d'un voisin greffé qui porte la même variété
+- [x] Marcotter une branche basse, comme on le fait pour le noisetier ou le mûrier
+
+> Bouture : figuier, grenadier. Drageon : griottier, prunier, framboisier, argousier, noisetier, cognassier. Marcotte : noisetier, mûrier, figuier, amélanchier, feijoa. On garde ainsi le même fruit, sans greffer. Sur un arbre greffé, le drageon vient du porte-greffe et ne donne pas la même variété. Semer reste précieux : les croisements (et peut-être l'épigénétique) font apparaître de nouveaux francs de pied, dont certains peuvent se révéler mieux adaptés au climat, au sol ou aux ravageurs.
+
+## murier · multiple
+Le mûrier est un arbre aux multiples usages. Quelles affirmations à son sujet sont exactes ?
+
+- [x] Ses feuilles nourrissent les vers à soie et peuvent compléter le fourrage du bétail
+- [ ] Ses racines fixent l'azote de l'air et enrichissent ainsi fortement le sol voisin
+- [x] Ses fruits peuvent détourner une partie des oiseaux d'autres fruits mûrs au même moment
+- [ ] Ses fruits ne tachent pas : on peut le planter sans souci au-dessus d'une terrasse
+- [x] Sa large couronne offre de l'ombre en été aux volailles et aux moutons
+
+> En France, Olivier de Serres encouragea sa culture pour la soie sous Henri IV, et les Cévennes en ont gardé la mémoire. Le mûrier noir (*Morus nigra*) est apprécié pour le goût de ses fruits dont la récolte étalée sur plusieurs semaines ; les fruits peuvent être séchés. Le mûrier blanc (*Morus alba*), plus polyvalent, supporte bien la sécheresse mais peut se ressemer au point d'envahir. Il ne fixe pas l'azote : c'est surtout par ses feuilles tombées qu'il nourrit le sol. Certains se multiplient par bouture ou marcotte. 
