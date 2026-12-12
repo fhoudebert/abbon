@@ -1,7 +1,7 @@
 ---
 id: verger-01
 title: { fr: "Un verger insolite : quels fruitiers ?" }
-description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier, poires de garde, pommes de garde, poiriers en bio" }
+description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier, poires de garde, pommes de garde, poiriers en bio, poires tapées" }
 level: bases
 tags: [verger, arboriculture, fruitiers, rusticité, permaculture]
 ---
@@ -160,3 +160,13 @@ Verger d'amateur en bio : quelles affirmations sur ces poiriers sont exactes ?
 - [x] Sucrée de Montluçon : très peu sensible à la tavelure, bonne à croquer
 
 > Faciles ne veut pas dire sans difficultés : tout dépend de la région et des ravageurs présents. La Passe Crassane est très sensible au feu bactérien ; la Doyenné du Comice produit peu et irrégulièrement en bio. Pour étaler la récolte : Harrow Sweet et Président Héron en septembre, Général Leclerc ou Concorde en octobre (la Concorde, croisement de Conférence et de Comice, remplace cette dernière, délicate : sa floraison un peu tardive limite le feu bactérien), et l'Olivier de Serres, poire de garde traditionnelle, de janvier à mars. La conservation dépend de la fraîcheur du local.
+
+## poires-tapees · single
+Que sont les « poires tapées », une façon traditionnelle de conserver les poires ?
+
+- [x] Des poires pelées, séchées au four doux et aplaties au maillet, en plusieurs passages successifs
+- [ ] Des poires meurtries à dessein, puis rangées crues au fruitier pour qu'elles y mûrissent plus vite
+- [ ] Des poires écrasées au maillet, cuites longuement avec du sucre, puis conservées dans des bocaux d’eau de vie
+- [ ] Des poires coupées en tranches, salées, puis pressées entre deux planches à l'abri de la chaleur
+
+> On pèle les poires (par exemple des « Giroufle ») en gardant la queue, puis on les passe une heure à four doux (70 à 80 °C). On les aplatit au maillet sans les éclater, et on recommence en montant à chaque fois un peu la température, jusqu'à obtenir des fruits réduits, d'un rose doré. Bien sèches, elles se gardent longtemps en boîte métallique. Rivarennes, en Touraine, perpétue cette tradition.
