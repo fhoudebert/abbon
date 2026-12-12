@@ -1,44 +1,9 @@
 # Module « Le corps humain, une machine étonnante » — biologie humaine par les curiosités : chaque question
 # part d'un fait frappant, l'explication donne le mécanisme. Pas de conseil médical. Chiffres vérifiés sur
 # des sources de référence (Sender et al. 2016 pour les cellules et le microbiote, Helander et Fändriks 2014
-# pour la surface intestinale, etc.). Analyse et plan : docs/feuille-de-route.md.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.corps-humain
-# 0.15.0 : « Voix, déglutition et lymphe » (12 questions, schémas de la gorge, des cordes vocales et du système
-#          lymphatique) ; schémas du squelette et de la dent, chacun avec sa question.
-# 0.14.0 : « Le cerveau en régions » (11 questions, schéma des lobes) et « Les glandes, le stress et la puberté »
-#          (10 questions, schéma des glandes) dans « Communiquer ».
-# 0.13.0 : catégorie « Synthèse » (15 questions, niveau approfondissement : trajets, régulations, tailles, idées fausses).
-# 0.12.0 : « Vieillir » (11 questions, graphique de l'espérance de vie) et « Le microbiote, un écosystème »
-#          (10 questions, graphique de la densité de bactéries).
-# 0.11.1 : schémas affichés dans Abbon 1.1.4 et antérieurs (width et height ajoutés aux SVG).
-# 0.11.0 : « La douleur, un signal d'alarme » (10 questions, schéma du réflexe) dans « Percevoir » ; nouvelle catégorie
-#          « Garder l'équilibre » (10 questions, schéma d'une boucle de régulation).
-# 0.10.0 : catégorie « Dormir » (QCM « Sommeil et horloge biologique », 11 questions, hypnogramme) ; « L'énergie à
-#          l'effort » (10 questions, graphique des filières) dans « Bouger et se protéger ».
-# 0.9.0 : nouvelles catégories « Percevoir : les sens » (12 questions, schémas du nez et de la rétine) et « Le sang,
-#         un tissu liquide » (10 questions, schémas du tube centrifugé et des cellules du sang).
-# 0.8.0 : nouvelle catégorie « Bouger et se protéger » : QCM « Os, muscles, peau et voies urinaires » (12 questions,
-#         6 schémas : os long, articulation, biceps et triceps, sarcomère, peau, appareil urinaire).
-# 0.7.0 : QCM « Organes en schémas » (10 questions, 9 schémas) : circulation double, tube digestif, glandes
-#         digestives, respiration, vaisseaux, oreille, encéphale, appareils reproducteurs.
-# 0.6.0 : néphron redessiné (capsule, artérioles, tubes) ; schémas de l'alvéole et du rein en coupe, chacun avec sa question ;
-#         fiche « Organes » illustrée (plèvre, villosités, système rénine-angiotensine-aldostérone).
-# 0.5.0 : schémas du cœur et de l'œil, chacun avec sa question.
-# 0.4.1 : unités internationales et vitamine D du soleil.
-# 0.4.0 : molécules dessinées (ATP, alanine, dopamine, cholestérol), chacune avec sa question.
-# 0.3.0 : quatre schémas (cellule, synapse, néphron, anticorps) et une molécule dessinée (glucose), chacun avec sa question.
-# 0.2.0 : « Naître, grandir, vieillir » et « Se défendre : l'immunité ».
-# 0.1.0 : six QCM regroupés par thème (cellule, gènes, énergie, communication, organes, nutrition et microbiote).
-# 0.15.1 : question sur les conséquences d'un manque sévère d'iode (goitre, hypothyroïdie, cerveau du fœtus et de
-#         l'enfant), demande de l'auteur.
-# 0.16.0 : schéma « De l'ADN à la protéine » (noyau, ADN, ARN messager, ribosome, chaîne d'acides aminés) et sa
-#          question : la catégorie « genes » n'avait pas de schéma.
-# 0.17.0 : schéma de la cellule redessiné (membrane simple, enveloppe du noyau double à pores, nucléole, réticulum
-#          rugueux, appareil de Golgi, lysosome) et deux questions sur le Golgi et le réticulum rugueux.
-# 0.17.1 : schéma du tube digestif redessiné : intestin grêle en anses serrées et sinueuses, côlon bosselé avec
-#          cæcum et appendice, rectum au milieu (il partait en bas à gauche), duodénum passant derrière le côlon.
 version: 0.17.1
 date: 2026-12-07
 title:

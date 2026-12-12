@@ -1,13 +1,9 @@
 # Module « FabLab » — niveau lycée (SNT, technologie, STI2D, SI) et tiers-lieux : comprendre les machines et
 # les règles avant de fabriquer. Sécurité vérifiée sur des sources officielles (charte des fablabs du MIT,
 # listes de matériaux de fablabs et d'universités, documentation Arduino et Raspberry Pi).
-# On s'en tient aux principes stables plutôt qu'aux modèles du moment. Voir docs/feuille-de-route.md.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.fablab
-# 0.2.1 : schéma de la LED affiché dans Abbon 1.1.4 et antérieurs (width et height ajoutés).
-# 0.2.0 : « Souder et câbler » (avec un schéma de LED) et « Vinyle, brodeuse, fraiseuse ».
-# 0.1.0 : cinq QCM (le fablab, découpe laser, impression 3D, Arduino, Raspberry Pi), avec fiches.
 version: 0.2.1
 date: 2026-12-06
 title:

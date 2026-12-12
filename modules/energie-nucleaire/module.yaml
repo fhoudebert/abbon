@@ -1,10 +1,4 @@
-# Module « Énergie nucléaire : de l'atome à la fusion » — point 1 de la feuille de route de novembre 2026
-# (dossier de travail nucleaire/, retiré après usage : voir l'historique git).
-# Rédigé à neuf à partir de : Jean-Christophe de Mestral, « L'atome vert. Le thorium, un nucléaire pour le
-# développement durable » (Favre, 2011) pour la physique du noyau, le cycle du thorium et les réacteurs à sels
-# fondus ; d'un QCM préparatoire (nucleaire_avance_fusion.qcm) pour le cadrage ; et de sources vérifiées en
-# novembre 2026 pour l'actualité (TMSR-LF1 de Wuwei, ASTRID, Natrium, ITER, EAST, BEST). Les arguments du livre,
-# favorable au thorium, sont présentés comme tels, avec leurs limites.
+# Module « Énergie nucléaire : de l'atome à la fusion » 
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.energie-nucleaire

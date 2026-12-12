@@ -1,12 +1,6 @@
 # Module « Physique-chimie, terminale spécialité » — programme du BO spécial n° 8 du 25 juillet 2019 (bac 2027).
-# Questions reprises des ébauches (modules/_ebauches/chimie, physique), reformulées et vérifiées.
-
 id: org.abbon.physique-chimie
-# 0.10.0 : QCM « L'oxydoréduction » (15 questions : les 5 questions redox existantes rassemblées, et dix nouvelles :
-#          couples, demi-équations, permanganate, pile à combustible, électrozingage, électroraffinage) ; QCM de chimie
-#          complétés (carbonyle, ester, décroissance radioactive, gaz parfaits, densité d'un médicament, antiacide,
-#          loi de Kohlrausch).
-# 0.10.1 : deux questions sur le quotient de réaction (son expression) et la constante d'équilibre (approfondissement).
+
 version: 0.10.1
 date: 2026-12-08
 title:

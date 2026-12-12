@@ -1,10 +1,5 @@
 # Module « Histoire de la monnaie » — culture générale. Des pesées d'argent de Mésopotamie aux monnaies numériques
-# de banque centrale. Périmètre proposé par l'auteur (notes prises d'après la série documentaire d'Arte « La
-# fabuleuse histoire de l'argent », 2024, quatre épisodes) ; faits vérifiés et corrigés en décembre 2026
-# (réparations allemandes : 132 milliards de marks-or ; pièces du tombeau de Liu He ; réserve des jiaozi…).
-# Regroupe aussi les deux questions « monnaie » du module Histoire (papier-monnaie de 1024, Banque de France).
-# Évite de reprendre les questions posées ailleurs : étymologie de « monnaie », « pécune » et « banqueroute »
-# (Étymologie) ; papier-monnaie vu par Marco Polo (Explorateurs) ; monnaies-coquillages (Mer).
+# de banque centrale. 
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.histoire-monnaie

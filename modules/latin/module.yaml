@@ -5,24 +5,6 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.latin
-# 0.1.0 : initiation (15 questions), les cas et les déclinaisons (12), locutions latines (12), avec fiches.
-# 0.2.0 : conjugaison (sum, amo, futur, parfait, impératifs présent et futur), mots latins en famille, vivre à Rome
-#         (36 questions de plus, avec fiches).
-# 0.3.0 : dominus et templum, la deuxième déclinaison et le neutre ; perte du neutre en français (10 questions,
-#         demande de l'auteur) ; fiche des cas complétée.
-# 0.4.0 : cartes de révision recto-verso : cas, rosa, dominus, templum, sum, amo, futur, parfait, impératifs.
-# 0.5.0 : premiers textes à traduire, niveau approfondissement (12 questions) : César, Phèdre, Cicéron, Virgile,
-#         Catulle, Horace, Sénèque, Ovide, Vulgate.
-# 0.6.0 : quatrième et cinquième déclinaisons (12 questions, approfondissement) : exercitus, cornu, manus et domus,
-#         res, dies, fides, species ; statu quo, manu militari, rien, république.
-# 0.7.0 : la troisième déclinaison, consul et fulgur (12 questions, approfondissement), demande de l'auteur.
-# 0.8.0 : entraînement sur les cinq déclinaisons (11 questions, dont 4 à saisir) ; perfectionnement, notions
-#         essentielles de la phrase (11 questions) : accord, prépositions, pronoms, comparatif, passif, proposition
-#         infinitive, ablatif absolu, questions.
-# 0.9.0 : les autres temps et le passif (14 questions, approfondissement) : imparfait, plus-que-parfait, futur
-#         antérieur, passif, déponents ; demande de l'auteur.
-# 0.10.0 : les pronoms-adjectifs hic, iste, ille, is et idem (15 questions, approfondissement), d'après les notes
-#          de l'auteur ; tableau de déclinaison dans la fiche.
 version: 0.10.0
 date: 2026-12-07
 title:

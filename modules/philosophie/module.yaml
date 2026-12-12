@@ -2,9 +2,6 @@
 # (BO spécial n° 8 du 25 juillet 2019). Format des sources : docs/modules.md.
 
 id: org.abbon.philosophie
-# 0.1.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur).
-# 0.2.0 : catégorie « Les concepts clés » : 30 notions à définir avec précision (définition, notion opposée, exemple,
-#          philosophe), en 3 QCM et 34 questions, avec leur fiche.
 version: 0.2.0
 date: 2026-12-07
 title:

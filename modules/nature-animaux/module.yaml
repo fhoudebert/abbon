@@ -3,7 +3,6 @@
 # en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
 # Animaux étonnants et bêtes de la litière : repris du module Culture générale (litière d'après les dossiers de
 # science-ecole.fr : Alain Robert, Jeannette Jarlan, Raymond Piolat, licence CC BY-NC-SA 2.0 FR) ; quatre questions
-# ajoutées en décembre 2026 (musaraigne étrusque, sommeil du canard, faucon pèlerin, régénération).
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature-animaux

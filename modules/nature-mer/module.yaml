@@ -1,7 +1,4 @@
 # Module « Nature : la mer ».
-# Issu du module « Nature » (org.abbon.nature, 0.1.0 à 0.5.2, novembre-décembre 2026), éclaté en quatre modules
-# en décembre 2026 : arbres, géologie, mer, animaux. Historique des versions : voir git.
-# La mer : d'après des notes de l'auteur.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.nature-mer

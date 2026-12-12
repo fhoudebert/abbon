@@ -1,19 +1,6 @@
 # Module « Petits élevages : ruche et basse-cour ».
-# Issu du module « Jardin et petits élevages » (org.abbon.jardin-elevages, 0.1.0 à 0.3.1), éclaté en trois
-# modules en décembre 2026 : élevage, jardin, verger. Rédigé à partir de notes de l'auteur (apiculture.txt,
-# vergerInsolite.txt, oeufs.txt, prompt.txt) ; niveau loisir : rusticité et qualité plutôt que productivité.
-# Pas de démarches administratives ni d'allégations santé.
-# Faits vérifiés en novembre 2026 (MNHN pour le frelon asiatique). La couvaison de la cane vient du module
-# Culture générale 2.2.0.
-# Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
-
 id: org.abbon.elevage
-# 0.4.1 : leurres rallongés (la bonne réponse ne se devine plus à sa longueur), explications resserrées.
-# 0.5.0 : nasse à frelons asiatiques sur la ruche (question illustrée : cône et cheminée, maille de 6 à 6,3 mm,
-#         grille à reine, hausse à lécher), d'après le document de l'ADAIF fourni par l'auteur ; image libre de droits
-#         fournie par l'auteur (figures/nasse-frelons.webp).
-# 0.5.1 : nasse : la grille à reine est le toit (lumière, sortie des abeilles par le haut), pas une séparation avec la
-#         hausse ; le cône est ouvert en bas (précision de l'auteur).
+
 version: 0.5.1
 date: 2026-12-07
 title:

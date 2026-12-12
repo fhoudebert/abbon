@@ -1,23 +1,8 @@
 # Module « Pépites du logiciel libre » — un domaine à explorer, pas une liste de recommandations.
 # Logiciels libres récents ou peu connus qui préfigurent des usages ; chaque projet est vérifié sur son dépôt
-# (licence, activité) à la date indiquée. Mise à jour prévue tous les six mois (projets abandonnés ou renommés).
-# Règles de rédaction : une question porte sur une idée ou un usage, le projet sert d'exemple (les questions
-# « nom → fonction » restent minoritaires) ; tout est daté ; licence libre reconnue (OSI) et activité vérifiées sur
-# le dépôt au moment de l'écriture ; pas de leurre au nom d'un vrai projet sans que l'affirmation soit fausse pour
-# lui ; une question de sécurité par QCM d'approfondissement (serveurs MCP, extensions, binaires). Niveau « bases »
-# (incontournables) : logiciels libres mûrs ; niveau « approfondissement » : projets récents ou peu visibles.
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.pepites
-# 0.4.0 : troisième QCM « Un projet, une idée » (web indépendant, communs numériques, IA locale).
-# 0.3.1 : question « liste de veille » retirée de « Juger un projet libre » (peu pertinente).
-# 0.3.0 : « Tendances » (local-first, pilotage par IA, logiciel génératif, jumeaux numériques…).
-# 0.2.0 : « Un projet, une idée » (27 projets) et « Juger un projet libre ».
-# 0.1.0 : la suite ArtCraft (dépôts vérifiés le 4 décembre 2026).
-# 0.4.1 : Penzene (chimie) et repérage dans le catalogue AppImageHub.
-# 0.5.0 : catégorie « Les incontournables du libre » (niveau bases, 2 QCM, 23 questions : créer ; travailler,
-#         apprendre et garder ses données) ; Graphite, Ghostty, Radicle et Bevy dans « Un projet, une idée »
-#         (vérifiés le 7 décembre 2026). Plan du module achevé ; prochaine étape : revue de juin 2027.
 version: 0.5.0
 date: 2026-12-07
 title:
