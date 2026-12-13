@@ -123,3 +123,13 @@ Qu'appelle-t-on la « ceinture de feu » du Pacifique ?
 - [ ] Une chaîne d'îles volcaniques éteintes, situées exactement au centre de l'océan Pacifique
 
 > Du Chili au Japon, en passant par l'Alaska et l'Indonésie, les plaques océaniques plongent sous leurs voisines. Le séisme et le tsunami de Tōhoku (Japon, 2011) ou l'éruption du Pinatubo (Philippines, 1991) y ont eu lieu. Hawaï, au milieu du Pacifique, doit ses volcans à un point chaud.
+
+## confluence-nil · single
+Quelle ville est située au confluent du Nil Bleu et du Nil Blanc ?
+
+- [x] Khartoum
+- [ ] Atbara
+- [ ] Addis-Abeba
+- [ ] Assouan
+
+> Khartoum, capitale du Soudan, est bâtie là où le Nil Bleu, venu du lac Tana en Éthiopie, rejoint le Nil Blanc, venu de la région des Grands Lacs. Atbara, plus en aval au Soudan, est au confluent du Nil et de la rivière Atbara. Addis-Abeba, capitale de l'Éthiopie, n'est pas sur le Nil Bleu, et Assouan, en Égypte, est connue pour ses barrages.
