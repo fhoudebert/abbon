@@ -1,7 +1,7 @@
 ---
 id: verger-01
 title: { fr: "Un verger insolite : quels fruitiers ?" }
-description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier" }
+description: { fr: "Lire son terrain, asiminier (et pourquoi il ne donne pas), jujubier, camérisier, yuzu, feijoa, oponce, grenadier, avocatier, bananier, Prunus hybrides" }
 level: bases
 tags: [verger, arboriculture, fruitiers, rusticité, permaculture]
 ---
@@ -127,3 +127,25 @@ Peut-on cultiver un bananier en pleine terre en France pour en manger les banane
 - [ ] Oui, et le bananier du Japon (*Musa basjoo*) donne les meilleures bananes
 
 > Il leur faut un sol drainant, un plant bien développé et une souche protégée l'hiver ; la récolte n'est pas garantie, car le régime met des mois à mûrir. Là où il gèle rarement, sur les côtes et dans le Midi, « Dwarf Namwah » ou « Ice Cream » deviennent possibles. La Cavendish reste tropicale. Le bananier du Japon, très rustique, donne de petits fruits pleins de graines dures, immangeables.
+
+## prunus-hybrides · multiple
+Peut-on croiser des *Prunus* entre eux, et comment féconder les hybrides ? Cochez les affirmations exactes.
+
+- [x] Prunier et abricotier peuvent se croiser : le Biricoccolo Bolognese en est un exemple ancien
+- [ ] Un pluot est fécondé à coup sûr par un abricotier, puisque c'est l'un de ses parents
+- [x] Un pluot est souvent fécondé par un autre pluot ou par un prunier japonais fleuri en même temps
+- [ ] Tous les pruniers, européens comme japonais, conviennent pour féconder un pluot
+- [ ] Semer le noyau d'un pluot redonne fidèlement la même variété que l'arbre-mère
+
+> Un hybride ne s'entend pas forcément avec ses deux parents. Le pluot, plus proche du prunier, se féconde avec un pluot ou un prunier japonais (*Prunus salicina*), rarement avec un prunier européen, et l'abricotier ne lui convient pas. L'aprium, plus proche de l'abricotier, se féconde avec un abricotier ou un autre aprium. La compatibilité varie selon la variété : renseignez-vous avant de planter. Aux États-Unis, les pluots se vendent jusqu'en supermarché. Le Biricoccolo et l'Ex-Lian sont des « abricots noirs » (*Prunus × dasycarpa*), croisements entre l'abricotier et le prunier myrobolan, très utilisé comme porte-greffe. Ces abricots noirs ont beaucoup servi à sélectionner des fruitiers résistants au virus de la sharka.
+
+## hybrides-peche-cerise · multiple
+Les croisements de *Prunus* vont au-delà de la prune et de l'abricot. Quelles affirmations sont exactes ?
+
+- [x] Certains hybrides réunissent la prune, l'abricot et la pêche, comme Bella
+- [x] Les « prunes-cerises », comme Candy Heart ou Sweet Treat, croisent la prune et la cerise
+- [ ] Ces hybrides fleurissent en général tard : ils sont à l'abri des gelées de printemps
+- [ ] Ils sont tous autofertiles : un arbre isolé donne toujours une bonne récolte
+- [ ] Les hybrides pomme-abricot sont plus rustiques, car ils échappent à la moniliose
+
+> Les prunes-abricots californiens Dapple Dandy, Flavor King, Flavor Queen et Flavor Supreme sont de bons candidats pour un verger expérimental, pour l'originalité et le goût de leurs fruits. Mais leur floraison précoce, souvent dès mars, les expose au gel. D'autres hybrides, comme l'abricot-prune Black Forest, l'Aprikyra, le Biricoccolo Vesuviano (Prunus × dasycarpa) ou les pruniers de Sibérie (*Prunus × rossica*), sont réputés fleurir tard : ils pourraient avoir plus de chances de fructifier en France, avec un pollinisateur fleurissant en même temps. Quant aux hybrides entre pommier et abricotier, ils n'existent pas : les deux arbres sont trop éloignés pour se croiser.
