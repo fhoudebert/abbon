@@ -1,7 +1,7 @@
 ---
 id: verger-04
 title: { fr: "Patrimoine fruitier" }
-description: { fr: "Variétés anciennes, savoir-faire traditionnels et noms des fruits : cerises, poires et pommes de garde, poiriers en bio, poires tapées, élevage et cultures, francs de pied, mûrier, Prunus hybrides" }
+description: { fr: "Variétés anciennes, savoir-faire traditionnels et noms des fruits : cerises, poires et pommes de garde, poiriers en bio, poires tapées, élevage et cultures, francs de pied, mûrier, Prunus hybrides, greffes sauvages, floraisons tardives" }
 level: bases
 tags: [verger, patrimoine, variétés anciennes, cerise, poire, pomme]
 ---
@@ -108,9 +108,62 @@ Peut-on croiser des *Prunus* entre eux, et comment féconder les hybrides ? Coch
 Les croisements de *Prunus* vont au-delà de la prune et de l'abricot. Quelles affirmations sont exactes ?
 
 - [x] Certains hybrides réunissent la prune, l'abricot et la pêche, comme Bella
-- [x] Les « prunes-cerises », comme Candy Heart ou Sweet Treat, sont issus du croisement de pruniers et de cerisiers
+- [x] Les « prunes-cerises », comme Candy Heart ou Sweet Treat, croisent la prune et la cerise
 - [ ] Ces hybrides fleurissent en général tard : ils sont à l'abri des gelées de printemps
 - [ ] Ils sont tous autofertiles : un arbre isolé donne toujours une bonne récolte
 - [ ] Les hybrides pomme-abricot sont plus rustiques, car ils échappent à la moniliose
 
-> Les prunes-abricots californiens Dapple Dandy, Flavor King, Flavor Queen et Flavor Supreme sont de bons candidats pour un verger expérimental, pour l'originalité et le goût de leurs fruits. Mais leur floraison précoce, souvent dès mars, les expose au gel. D'autres hybrides, comme l'abricot-prune Black Forest, l'Aprikyra ou les pruniers de Sibérie (*Prunus × rossica*), sont réputés fleurir tard : ils pourraient avoir plus de chances de fructifier en France, avec un pollinisateur fleurissant en même temps. Quant aux hybrides entre pommier et abricotier, ils n'existent pas : les deux arbres sont trop éloignés pour se croiser.
+> Les prunes-abricots californiens Dapple Dandy, Flavor King, Flavor Queen et Flavor Supreme sont de bons candidats pour un verger expérimental, pour l'originalité et le goût de leurs fruits. Mais leur floraison précoce, souvent dès mars, les expose au gel. D'autres hybrides, comme l'abricot-prune Black Forest, l'Aprikyra, le Biricoccolo Vesuviano (Prunus × dasycarpa) ou les pruniers de Sibérie (*Prunus × rossica*), sont réputés fleurir tard : ils pourraient avoir plus de chances de fructifier en France, avec un pollinisateur fleurissant en même temps. Quant aux hybrides entre pommier et abricotier, ils n'existent pas : les deux arbres sont trop éloignés pour se croiser.
+
+## greffe-chataignier-chene · single
+Greffes sauvages : peut-on greffer un châtaignier sur un chêne ?
+
+- [x] Oui, mais la greffe est difficile et souvent peu durable : c'est surtout un exploit
+- [ ] Oui, c'est la méthode habituelle pour créer les vergers de châtaigniers
+- [ ] Non, car le chêne et le châtaignier appartiennent à deux familles différentes
+- [ ] Oui, et elle réussit à coup sûr dès que le chêne porte-greffe est assez jeune
+
+> Chêne et châtaignier sont de la même famille (les Fagacées), mais de genres différents. L'intérêt serait réel sur sol calcaire, que le châtaignier supporte mal, contrairement à certains chênes. La réussite à long terme reste toutefois très incertaine. Maurice Chaudière, auteur de « La Forêt fruitière », a contribué à faire connaître ces greffes sauvages.
+
+## greffe-prunellier · multiple
+Que peut-on greffer sur un prunellier ?
+
+- [x] Un prunier
+- [x] Un abricotier
+- [ ] Un cerisier
+- [ ] Un pommier
+
+> Le prunellier convient bien aux pruniers, et peut aussi porter l'abricotier. Le pêcher est possible, mais plus délicat. Les arbres obtenus sont peu vigoureux, avec des fruits souvent plus petits, et le prunellier drageonne beaucoup.
+
+## greffe-aubepine · multiple
+Que peut-on greffer sur une aubépine ?
+
+- [x] Un poirier
+- [ ] Un abricotier
+- [x] Un néflier commun
+- [ ] Un pêcher
+- [x] Un amélanchier
+
+> L'aubépine accepte surtout des cousins à pépins de la famille des Rosacées, et permet de cultiver des poiriers en terrain très calcaire. Toutes les variétés ne prennent pas : la Williams, par exemple, demande une greffe intermédiaire (avec la Beurré Hardy). Le nashi et le cognassier sont parfois cités, le pommier dure souvent peu. Attention : l'aubépine est très sensible au feu bactérien. L'Amélanchier à feuilles d'aulne (Amelanchier alnifolia) est également envisageable expérimentalement mais peu documentée.
+
+## greffes-multiples · multiple
+Peut-on greffer plusieurs fruits différents sur le même arbre ?
+
+- [x] Oui : prunier, abricotier et pêcher peuvent partager un même prunier myrobolan
+- [ ] Oui : un cerisier et un pommier peuvent partager sans difficulté le même tronc
+- [x] Oui : plusieurs variétés de pommes peuvent pousser sur un même pommier
+- [ ] Non : un porte-greffe ne peut jamais nourrir qu'une seule variété à la fois
+- [x] Associer des variétés compatibles sur un arbre peut aider à la pollinisation croisée
+
+> On peut réunir des espèces proches, parfois aussi l'amandier, avec des compatibilités variables selon les variétés. C'est précieux dans un petit jardin, et pour la pollinisation si les floraisons coïncident. Il faut surveiller la forme : une branche plus vigoureuse peut prendre le dessus, on la taille pour équilibrer l'arbre.
+
+## pommiers-floraison-tardive · multiple
+Quelles variétés de pommiers fleurissent tard ?
+
+- [x] Court-Pendu Gris
+- [x] Belle Fille de Salins
+- [ ] Chantecler
+- [x] Belle Fille de l'Indre
+- [ ] Reine des Reinettes
+
+> Ces floraisons tardives, souvent en mai, permettent d'obtenir des fruits en montagne ou en climat continental, et d'échapper le plus souvent aux gelées d'avril. La Chantecler et la Reine des Reinettes fleurissent plutôt en avril. Pensez à un pollinisateur qui fleurit à la même période.
