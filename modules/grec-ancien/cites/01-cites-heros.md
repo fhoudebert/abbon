@@ -54,7 +54,7 @@ En 480 av. J.-C., aux Thermopyles, le roi spartiate Léonidas et ses soldats ret
 - [ ] *Eurêka* : « J'ai trouvé »
 - [ ] *Nikê* : « Victoire »
 
-> Les « 300 » Spartiates, avec quelques milliers d'alliés, tiennent le défilé plusieurs jours avant d'être tournés par un sentier de montagne et tués. Leur sacrifice est devenu un symbole de résistance. La flotte grecque bat ensuite les Perses à Salamine.
+> Les « 300 » Spartiates, avec quelques milliers d'alliés, tiennent le défilé plusieurs jours avant d'être tournés par un sentier de montagne et tués. Leur sacrifice est devenu un symbole de résistance. La flotte grecque bat ensuite les Perses à Salamine. La même année, à l'ouest, Gélon de Syracuse et Théron d'Akragas écrasent les Carthaginois à Himère, en Sicile. Les Grecs ont ainsi fait face sur deux fronts ; selon une tradition rapportée par Hérodote, Himère et Salamine se seraient jouées le même jour.
 
 ## dracon · single
 Vers 620 av. J.-C., Dracon met par écrit les lois d'Athènes. Quel mot français vient de son nom ?

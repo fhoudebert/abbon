@@ -3,12 +3,12 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.espagnol
-version: 0.1.0
-date: 2026-11-22
+version: 0.2.0
+date: 2026-12-16
 title:
   fr: "Espagnol : pièges des francophones"
 description:
-  fr: "Faux amis, ser ou estar, subjonctif, passé simple ou imparfait, expressions idiomatiques : les erreurs typiques des francophones, niveau A2 à B2. Version pilote : 31 questions et leurs fiches de révision."
+  fr: "Faux amis, ser ou estar, subjonctif, impératif, passé simple ou imparfait, expressions idiomatiques : les erreurs typiques des francophones, niveau A2 à B2. Version pilote : 47 questions et leurs fiches de révision."
 level: A2-B2
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]

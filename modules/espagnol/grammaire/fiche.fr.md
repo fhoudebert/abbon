@@ -22,3 +22,17 @@
 ## Manquer à quelqu'un
 
 *Lo echo de menos* (Espagne), *lo extraño* (Amérique latine) : le sujet est la personne qui regrette, comme en anglais *I miss him*.
+
+## Impératif
+
+| Personne | Formation | *hablar* | *comer* | *vivir* |
+| --- | --- | --- | --- | --- |
+| *tú* | 3e personne du singulier du présent | habla | come | vive |
+| *vosotros* | infinitif : *-r* → *-d* | hablad | comed | vivid |
+| *usted* | subjonctif présent | hable | coma | viva |
+| *ustedes* | subjonctif présent | hablen | coman | vivan |
+
+- **Défense** : *no* + subjonctif présent à toutes les personnes : *no hables, no habléis, no hable, no hablen*.
+- **8 irréguliers avec *tú*** : *di* (decir), *haz* (hacer), *ve* (ir), *pon* (poner), *sal* (salir), *sé* (ser), *ten* (tener), *ven* (venir).
+- **Pronoms** : accolés à l'affirmatif (*¡Dímelo!*), placés devant le verbe à la forme négative (*¡No me lo digas!*).
+
