@@ -1,9 +1,9 @@
 ---
 id: histoire-geographie
-title: { fr: "Repères d'histoire et de géographie" }
-description: { fr: "Grands pays, fleuves et lacs, déserts, civilisations anciennes, langues du monde" }
+title: { fr: "Repères de géographie" }
+description: { fr: "Grands pays, fleuves et lacs, déserts, îles, langues du monde" }
 level: bases
-tags: [culture générale, histoire, géographie]
+tags: [culture générale, géographie]
 ---
 
 ## russie · single
@@ -84,34 +84,6 @@ Quel pays compte le plus d'îles, selon les décomptes habituels ?
 - [ ] Le Japon
 
 > On en dénombre plus de 260 000 en Suède, la plupart minuscules et inhabitées, le long des côtes et dans les lacs. Le résultat dépend de la taille minimale retenue pour une île : la Norvège et la Finlande en comptent aussi des centaines de milliers.
-
-## cuneiforme · single
-Quel peuple a inventé l'écriture cunéiforme, l'une des plus anciennes au monde ?
-
-- [x] Les Sumériens, en Mésopotamie
-- [ ] Les Égyptiens
-- [ ] Les Grecs
-- [ ] Les Romains
-
-> Vers 3300 avant notre ère, les Sumériens tracent des signes en forme de clous (*cuneus* en latin) dans l'argile fraîche, avec un roseau taillé. Les hiéroglyphes égyptiens apparaissent à peu près à la même époque.
-
-## cleopatre · short · accent-insensitive
-Quelle reine d'Égypte fut l'alliée, et la compagne, de Jules César puis de Marc Antoine ?
-
-= Cléopâtre
-= Cléopâtre VII
-
-> Cléopâtre VII, dernière reine de la dynastie grecque des Ptolémées, meurt en 30 avant notre ère, après la défaite d'Actium ; l'Égypte devient alors une province romaine.
-
-## moyen-age · single
-Quel événement marque traditionnellement le début du Moyen Âge ?
-
-- [x] La chute de l'Empire romain d'Occident, en 476
-- [ ] Le couronnement de Charlemagne, en 800
-- [ ] La prise de Constantinople, en 1453
-- [ ] La naissance de Jésus-Christ
-
-> En 476, le roi germain Odoacre dépose le dernier empereur d'Occident, Romulus Augustule. La prise de Constantinople par les Ottomans, en 1453, sert souvent de fin au Moyen Âge, avec la découverte de l'Amérique en 1492.
 
 ## mandarin · single
 Quelle langue compte le plus de locuteurs natifs dans le monde ?
