@@ -8,7 +8,18 @@
    * Le ton se pose après la syllabe (ni, puis 3e ton : nǐ). Même fonctionnement que le clavier grec,
    * avec qui il partage l'état ouvert ou masqué.
    */
-  let { target }: { target: HTMLInputElement | null } = $props();
+  let {
+    target,
+    full = false,
+    toggle = true,
+  }: {
+    /** Champ où écrire (null : clavier inactif). */
+    target: HTMLInputElement | HTMLTextAreaElement | null;
+    /** Mode complet (outil de copie) : une rangée de ponctuation en plus. */
+    full?: boolean;
+    /** Afficher le bouton qui masque ou rouvre le clavier. */
+    toggle?: boolean;
+  } = $props();
 
   const ROWS = ['azertyuiop', 'qsdfghjklm', 'wxcübn'];
   const TONES: readonly { tone: PinyinTone; sign: string }[] = [
@@ -20,7 +31,7 @@
   ];
   const off = $derived(!target || target.readOnly);
 
-  function changed(el: HTMLInputElement) {
+  function changed(el: HTMLInputElement | HTMLTextAreaElement) {
     el.dispatchEvent(new Event('input', { bubbles: true }));
     el.dispatchEvent(new Event('change', { bubbles: true }));
   }
@@ -56,6 +67,7 @@
   }
 </script>
 
+{#if toggle}
 <button
   type="button"
   class="toggle secondary"
@@ -68,7 +80,8 @@
 >
   ⌨ {keyboard.open ? t('kb.pinyin.hide') : t('kb.pinyin.show')}
 </button>
-{#if keyboard.open}
+{/if}
+{#if !toggle || keyboard.open}
 <div class="kb" role="group" aria-label={t('kb.pinyin')}>
   {#each ROWS as row (row)}
     <div class="row" lang="zh-Latn">
@@ -90,6 +103,13 @@
       ⌫ <span class="visually-hidden">{t('kb.backspace')}</span>
     </button>
   </div>
+  {#if full}
+    <div class="row">
+      {#each [..."'-.,?!:;…"] as c (c)}
+        <button type="button" disabled={off} onpointerdown={keepFocus} onclick={() => write(c)}>{c}</button>
+      {/each}
+    </div>
+  {/if}
 </div>
 {/if}
 

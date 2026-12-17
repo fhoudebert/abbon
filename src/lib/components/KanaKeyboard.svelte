@@ -7,7 +7,20 @@
    * Clavier kana à l'écran, hiragana ou katakana : une colonne par consonne, lignes a, i, u, e, o.
    * Il partage avec les claviers grec et pinyin l'état ouvert ou masqué.
    */
-  let { target, katakana = false }: { target: HTMLInputElement | null; katakana?: boolean } = $props();
+  let {
+    target,
+    katakana = false,
+    full = false,
+    toggle = true,
+  }: {
+    /** Champ où écrire (null : clavier inactif). */
+    target: HTMLInputElement | HTMLTextAreaElement | null;
+    katakana?: boolean;
+    /** Mode complet (outil de copie) : une rangée de ponctuation en plus. */
+    full?: boolean;
+    /** Afficher le bouton qui masque ou rouvre le clavier. */
+    toggle?: boolean;
+  } = $props();
 
   // svelte-ignore state_referenced_locally
   let kata = $state(katakana);
@@ -22,7 +35,7 @@
   ];
   const off = $derived(!target || target.readOnly);
 
-  function changed(el: HTMLInputElement) {
+  function changed(el: HTMLInputElement | HTMLTextAreaElement) {
     el.dispatchEvent(new Event('input', { bubbles: true }));
     el.dispatchEvent(new Event('change', { bubbles: true }));
   }
@@ -58,6 +71,7 @@
   }
 </script>
 
+{#if toggle}
 <button
   type="button"
   class="toggle secondary"
@@ -70,7 +84,8 @@
 >
   ⌨ {keyboard.open ? t('kb.kana.hide') : t('kb.kana.show')}
 </button>
-{#if keyboard.open}
+{/if}
+{#if !toggle || keyboard.open}
 <div class="kb" role="group" aria-label={t('kb.kana')}>
   <div class="row">
     <button type="button" class="wide" aria-pressed={!kata} onpointerdown={keepFocus} onclick={() => (kata = false)}>{!kata ? '● ' : ''}ひらがな</button>
@@ -92,6 +107,13 @@
       ⌫ <span class="visually-hidden">{t('kb.backspace')}</span>
     </button>
   </div>
+  {#if full}
+    <div class="row" lang="ja">
+      {#each [...'。、「」？！・～…（）'] as c (c)}
+        <button type="button" disabled={off} onpointerdown={keepFocus} onclick={() => write(c)}>{c}</button>
+      {/each}
+    </div>
+  {/if}
 </div>
 {/if}
 

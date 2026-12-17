@@ -17,6 +17,10 @@
     <h2><a href={to('/tools/greek')}>{t('greekTool.title')}</a></h2>
     <p>{t('greekTool.summary')}</p>
   </li>
+  <li class="panel">
+    <h2><a href={to('/tools/asian')}>{t('asianTool.title')}</a></h2>
+    <p>{t('asianTool.summary')}</p>
+  </li>
 </ul>
 
 <style>
