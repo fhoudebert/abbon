@@ -1,4 +1,9 @@
 <script lang="ts">
+  import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
+  import { useScript } from '$lib/rich/script-scope';
+  import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
+  import CjkText from '$lib/rich/CjkText.svelte';
+  import { cjkLang } from '$lib/domain/han';
   import ClozeText from '$lib/components/ClozeText.svelte';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
@@ -37,6 +42,7 @@
     onresult: (correct: boolean) => void;
     onnext: () => void;
   } = $props();
+  const script = useScript();
 
   let selected = $state<string[]>([]);
   let text = $state('');
@@ -46,6 +52,8 @@
   /** Champ de la réponse courte (le clavier grec y écrit). */
   let typedInput = $state<HTMLInputElement | null>(null);
   const greek = $derived(question.type === 'short' && question.expected?.keyboard === 'greek');
+  const pinyin = $derived(question.type === 'short' && question.expected?.keyboard === 'pinyin');
+  const kana = $derived(question.type === 'short' && question.expected?.keyboard === 'kana');
   /** Recto-verso : la carte est-elle retournée ? */
   let flipped = $state(false);
   let knewButton = $state<HTMLButtonElement | null>(null);
@@ -85,6 +93,8 @@
   }
 
   function onKey(e: KeyboardEvent) {
+    // Saisie en cours (pinyin, kana…) : Entrée valide la composition, pas la réponse.
+    if (e.isComposing || e.keyCode === 229) return;
     if (e.key !== 'Enter' || e.ctrlKey || e.metaKey || e.altKey) return;
     if ((e.target as HTMLElement | null)?.closest('button, a, select, textarea')) return;
     e.preventDefault();
@@ -146,8 +156,8 @@
     <span class="visually-hidden">{t('play.yourAnswer')}</span>
     <input
       type="text"
-      inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek)}
-      lang={greek ? 'el' : undefined}
+      inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana)}
+      lang={greek ? 'el' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
       autocomplete="off"
       autocapitalize="off"
       spellcheck="false"
@@ -161,6 +171,8 @@
     {#if question.type === 'numeric' && question.expected?.unit}<span class="unit">{question.expected.unit}</span>{/if}
   </label>
   {#if greek && !checked}<GreekKeyboard target={typedInput} />{/if}
+  {#if pinyin && !checked}<PinyinKeyboard target={typedInput} />{/if}
+  {#if kana && !checked}{#key question.id}<KanaKeyboard target={typedInput} katakana={/\p{Script=Katakana}/u.test(question.expected?.accepted?.[0] ?? '')} />{/key}{/if}
 {:else}
   <div class="choices" role={question.type === 'single' ? 'radiogroup' : 'group'} aria-labelledby="lp-{question.id}">
     {#each choices as choice (choice.id)}
@@ -187,7 +199,7 @@
     <strong>{correct ? t('play.correct') : t('play.wrong')}</strong>
     {#if question.type === 'expression' && !correct}
       <p class="expected">{@html t('play.expected', { answer: renderMath(expectedText(question, lang)) })}</p>
-    {:else if isTyped(question) && question.type !== 'cloze' && !correct}<p class="expected">{t('play.expected', { answer: expectedText(question, lang) })}</p>{/if}
+    {:else if isTyped(question) && question.type !== 'cloze' && !correct}<p class="expected"><CjkText value={t('play.expected', { answer: expectedText(question, lang) })} /></p>{/if}
     {#if question.explanation}
       <div class="expl"><span class="muted">{t('play.explanation')} :</span> <RichContent value={pick(question.explanation, lang, fallback)} /></div>
     {/if}

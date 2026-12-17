@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { scriptOf } from '$lib/domain/han';
+  import { provideScript } from '$lib/rich/script-scope';
+  import CjkText from '$lib/rich/CjkText.svelte';
   import { page } from '$app/state';
   import { app } from '$lib/app.svelte';
   import AdminGate from '$lib/components/AdminGate.svelte';
@@ -33,6 +36,7 @@
   });
 
   const main = $derived(quiz?.languages[0] ?? 'fr');
+  provideScript(() => scriptOf(quiz?.tags));
 </script>
 
 <svelte:head><title>{t('preview.title')} — Abbon</title></svelte:head>
@@ -72,7 +76,7 @@
           <p class="typed">
             {#if q.type === 'expression' && showAnswers}
               <span class="box">{@html renderMath(expectedText(q, lang))}</span>
-            {:else}<span class="box" aria-hidden="true">{showAnswers ? expectedText(q, lang) : '…'}</span>{/if}
+            {:else}<span class="box" aria-hidden="true"><CjkText value={showAnswers ? expectedText(q, lang) : '…'} /></span>{/if}
             {#if showAnswers && q.type !== 'expression'}<span class="visually-hidden">{t('play.expected', { answer: expectedText(q, lang) })}</span>
             {:else if q.type === 'expression' && q.expected?.constant}<span class="muted">{t('play.constant')}</span>
             {:else if q.type === 'numeric' && q.expected?.unit}<span>{q.expected.unit}</span>{/if}

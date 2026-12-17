@@ -1,0 +1,27 @@
+# Module « Chinois : initiation » (mandarin, caractères simplifiés) pour francophones.
+# Progression : reconnaître, puis écrire le pinyin, puis les caractères.
+id: org.abbon.chinois
+version: 0.2.0
+date: 2026-12-17
+title:
+  fr: "Chinois : initiation"
+description:
+  fr: "Mandarin en caractères simplifiés pour francophones : tons, premiers mots, nombres et caractères, puis saisie du pinyin et des caractères."
+level: A1
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=1.2.5"
+defaults:
+  passThreshold: 0.7
+  shuffle: true
+
+categories:
+  - id: reconnaissance
+    name: { fr: "1. Reconnaître" }
+  - id: pinyin
+    name: { fr: "2. Écrire le pinyin" }
+  - id: caracteres
+    name: { fr: "3. Écrire les caractères" }

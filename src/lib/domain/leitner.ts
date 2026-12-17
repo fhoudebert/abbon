@@ -6,6 +6,7 @@
  * premier ; plus le compartiment est élevé, plus la révision est espacée. Une bonne réponse dans le dernier
  * compartiment rend la carte « acquise » : elle sort du planning (on peut l'y remettre). Fonctions pures.
  */
+import { scriptOf, type Script } from './han';
 import { scoreQuestion, type Given } from './scoring';
 import type { I18nText, Lang, Question, Quiz } from './types';
 
@@ -31,7 +32,7 @@ export interface LeitnerCard {
   /** Date d'acquisition : la carte est sortie du planning. Absente ou nulle tant qu'elle y est. */
   acquiredAt?: string | null;
   /** Copie de la question au moment de l'ajout, avec ce qu'il faut pour l'afficher. */
-  snapshot: { question: Question; quizTitle: I18nText; languages: Lang[] };
+  snapshot: { question: Question; quizTitle: I18nText; languages: Lang[]; script?: Script };
 }
 
 const startOfDay = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -50,8 +51,14 @@ export const isAcquired = (card: Pick<LeitnerCard, 'acquiredAt'>) => !!card.acqu
 export const isDue = (card: Pick<LeitnerCard, 'dueAt' | 'acquiredAt'>, now = new Date()) =>
   !isAcquired(card) && card.dueAt <= now.toISOString();
 
+/** Ce qu'une carte garde d'une question pour l'afficher sans son QCM. */
+function snapshotOf(quiz: Pick<Quiz, 'title' | 'languages'> & Partial<Pick<Quiz, 'tags'>>, question: Question): LeitnerCard['snapshot'] {
+  const script = scriptOf(quiz.tags);
+  return { question: structuredClone(question), quizTitle: { ...quiz.title }, languages: [...quiz.languages], ...(script ? { script } : {}) };
+}
+
 /** Nouvelle carte : compartiment 1, à revoir tout de suite. */
-export function newCard(quiz: Pick<Quiz, 'id' | 'title' | 'languages'>, question: Question, now = new Date()): LeitnerCard {
+export function newCard(quiz: Pick<Quiz, 'id' | 'title' | 'languages'> & Partial<Pick<Quiz, 'tags'>>, question: Question, now = new Date()): LeitnerCard {
   return {
     questionId: question.id,
     quizId: quiz.id,
@@ -62,7 +69,7 @@ export function newCard(quiz: Pick<Quiz, 'id' | 'title' | 'languages'>, question
     reviews: 0,
     lapses: 0,
     acquiredAt: null,
-    snapshot: { question: structuredClone(question), quizTitle: { ...quiz.title }, languages: [...quiz.languages] },
+    snapshot: snapshotOf(quiz, question),
   };
 }
 
@@ -118,9 +125,9 @@ export const isCorrect = (question: Question, given: Given) =>
  * Question à afficher : la version actuelle du QCM si elle existe encore (un module mis à jour
  * corrige ainsi ses cartes), sinon la copie gardée à l'ajout.
  */
-export function cardQuestion(card: LeitnerCard, current: Quiz | null | undefined): { question: Question; languages: Lang[]; quizTitle: I18nText } {
+export function cardQuestion(card: LeitnerCard, current: Quiz | null | undefined): LeitnerCard['snapshot'] {
   const live = current?.questions.find((q) => q.id === card.questionId);
-  return live && current ? { question: live, languages: current.languages, quizTitle: current.title } : card.snapshot;
+  return live && current ? { question: live, languages: current.languages, quizTitle: current.title, script: scriptOf(current.tags) } : card.snapshot;
 }
 
 /**
@@ -134,7 +141,7 @@ export function refreshedCards(cards: readonly LeitnerCard[], quiz: Quiz): Leitn
   for (const card of cards) {
     const question = byId.get(card.questionId);
     if (!question) continue;
-    const snapshot = { question: structuredClone(question), quizTitle: { ...quiz.title }, languages: [...quiz.languages] };
+    const snapshot = snapshotOf(quiz, question);
     if (card.quizId === quiz.id && JSON.stringify(snapshot) === JSON.stringify(card.snapshot)) continue;
     out.push({ ...card, quizId: quiz.id, snapshot });
   }
@@ -149,11 +156,11 @@ export const isOrphan = (card: Pick<LeitnerCard, 'questionId'>, quiz: Pick<Quiz,
  * Carte rattachée à une nouvelle question (copie de la sienne, dans « Mes cartes de révision ») : compartiment,
  * dates et compteurs gardés.
  */
-export function adoptedCard(card: LeitnerCard, quiz: Pick<Quiz, 'id' | 'title' | 'languages'>, question: Question): LeitnerCard {
+export function adoptedCard(card: LeitnerCard, quiz: Pick<Quiz, 'id' | 'title' | 'languages'> & Partial<Pick<Quiz, 'tags'>>, question: Question): LeitnerCard {
   return {
     ...card,
     questionId: question.id,
     quizId: quiz.id,
-    snapshot: { question: structuredClone(question), quizTitle: { ...quiz.title }, languages: [...quiz.languages] },
+    snapshot: snapshotOf(quiz, question),
   };
 }

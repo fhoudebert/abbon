@@ -315,7 +315,9 @@
                   "keyboard": {
                     "type": "string",
                     "enum": [
-                      "greek"
+                      "greek",
+                      "pinyin",
+                      "kana"
                     ]
                   },
                   "value": {
@@ -376,7 +378,9 @@
                         "keyboard": {
                           "type": "string",
                           "enum": [
-                            "greek"
+                            "greek",
+                            "pinyin",
+                            "kana"
                           ]
                         },
                         "options": {

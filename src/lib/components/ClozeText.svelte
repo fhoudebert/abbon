@@ -1,4 +1,9 @@
 <script lang="ts">
+  import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
+  import { useScript } from '$lib/rich/script-scope';
+  import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
+  import CjkText from '$lib/rich/CjkText.svelte';
+  import { cjkLang } from '$lib/domain/han';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
   import { clozeSegments, gapExpected, gapOptions } from '$lib/domain/cloze';
@@ -37,6 +42,7 @@
     /** Fin de saisie d'un champ (perte du focus) ou choix dans une liste. */
     oncommit?: () => void;
   } = $props();
+  const script = useScript();
 
   const gaps = $derived(question.expected?.gaps ?? []);
   const texts = $derived(question.expected?.text ?? {});
@@ -48,6 +54,8 @@
       return seed ? shuffled(all, `${seed}:${i}`) : [...all].sort((a, b) => a.localeCompare(b));
     }),
   );
+  const pinyinGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'pinyin' ? [i] : [])));
+  const kanaGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'kana' ? [i] : [])));
   const label = (i: number) => t('play.gap', { n: i + 1, total: gaps.length });
 
   /** Champs de saisie, par trou ; le clavier grec écrit dans le dernier trou grec qui a eu le focus. */
@@ -59,7 +67,7 @@
 
 <div class="cloze" role="group" aria-labelledby={labelledby} lang={shownLang}>
   {#each segments as s, k (k)}
-    {#if 'text' in s}{s.text}{:else if gaps[s.gap]}
+    {#if 'text' in s}<CjkText value={s.text} />{:else if gaps[s.gap]}
       {@const i = s.gap}
       {@const gap = gaps[i]}
       {@const wrong = results ? !results[i] : false}
@@ -75,14 +83,14 @@
             }}
           >
             <option value="">{t('play.gapChoose')}</option>
-            {#each options[i] as o (o)}<option value={o}>{o}</option>{/each}
+            {#each options[i] as o (o)}<option value={o} lang={cjkLang(o, script())}>{o}</option>{/each}
           </select>
         {:else}
           <input
             type="text"
             aria-label={label(i)}
-            inputmode={greekInputMode(gap.keyboard === 'greek')}
-            lang={gap.keyboard === 'greek' ? 'el' : undefined}
+            inputmode={greekInputMode(gap.keyboard !== undefined)}
+            lang={gap.keyboard === 'greek' ? 'el' : cjkLang(gap.accepted.join(' '), script())}
             bind:this={inputs[i]}
             onfocus={() => (active = i)}
             autocomplete="off"
@@ -94,12 +102,14 @@
             onchange={() => oncommit?.()}
           />
         {/if}
-        {#if wrong}<span class="expected"><span aria-hidden="true">→</span> <span class="visually-hidden">{t('review.expected')} :</span> {gapExpected(gap)}</span>{/if}
+        {#if wrong}<span class="expected"><span aria-hidden="true">→</span> <span class="visually-hidden">{t('review.expected')} :</span> <CjkText value={gapExpected(gap)} /></span>{/if}
       </span>
     {/if}
   {/each}
 </div>
 {#if greekGaps.length && !locked}<GreekKeyboard target={keyboardTarget} />{/if}
+{#if pinyinGaps.length && !locked}<PinyinKeyboard target={inputs[active !== null && pinyinGaps.includes(active) ? active : pinyinGaps[0]] ?? null} />{/if}
+{#if kanaGaps.length && !locked}<KanaKeyboard target={inputs[active !== null && kanaGaps.includes(active) ? active : kanaGaps[0]] ?? null} />{/if}
 
 <style>
   .cloze {

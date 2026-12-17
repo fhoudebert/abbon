@@ -1,4 +1,5 @@
 <script lang="ts">
+  import CjkText from './CjkText.svelte';
   import type { RichNode as Node } from '$lib/domain/types';
   import { t } from '$lib/i18n/index.svelte';
   import Hast from './Hast.svelte';
@@ -36,7 +37,7 @@
 {/snippet}
 
 {#snippet text(marks: NonNullable<Node['marks']>, value: string)}
-  {#if marks.length === 0}{value}{:else}
+  {#if marks.length === 0}<CjkText {value} />{:else}
     {@const [m, ...rest] = marks}
     {#if m.type === 'bold'}<strong>{@render text(rest, value)}</strong>
     {:else if m.type === 'italic'}<em>{@render text(rest, value)}</em>

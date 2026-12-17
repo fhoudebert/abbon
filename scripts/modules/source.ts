@@ -8,6 +8,7 @@
  * Le format est décrit dans docs/modules.md.
  */
 import { parse as parseYaml } from 'yaml';
+import { SCRIPTS } from '$lib/domain/han';
 import { isEmptyRich } from '$lib/domain/rich';
 import { quizVersionOf } from '$lib/domain/semver';
 import { expressionProblem, stripConstant } from '$lib/domain/expr';
@@ -72,6 +73,10 @@ interface RawQuestion {
   ignoreAccents?: boolean;
   /** Réponse courte ou trous à saisir : clavier grec à l'écran (« · short · greek-keyboard »). */
   greekKeyboard?: boolean;
+  /** Clavier pinyin à l'écran (« · short · pinyin-keyboard »). */
+  pinyinKeyboard?: boolean;
+  /** Clavier kana à l'écran (« · short · kana-keyboard »). */
+  kanaKeyboard?: boolean;
   /** Texte brut par langue ; `answers` : lignes « = réponse » des questions à saisie. */
   langs: Map<string, { prompt: string; choices: { correct: boolean; text: string }[]; answers: string[]; explanation: string }>;
 }
@@ -150,9 +155,9 @@ export function splitQuestions(body: string, mainLang: string): RawQuestion[] {
       for (const option of options) {
         const ok =
           (option === 'case-sensitive' && type === 'short') ||
-          ((option === 'accent-insensitive' || option === 'greek-keyboard') && (type === 'short' || type === 'cloze'));
+          ((option === 'accent-insensitive' || option === 'greek-keyboard' || option === 'pinyin-keyboard' || option === 'kana-keyboard') && (type === 'short' || type === 'cloze'));
         if (!ok)
-          throw new Error(`${id} : option « ${option} » inconnue (options : « short · case-sensitive », « short · accent-insensitive », « cloze · accent-insensitive », « short · greek-keyboard », « cloze · greek-keyboard »)`);
+          throw new Error(`${id} : option « ${option} » inconnue (options : « short · case-sensitive », « short · accent-insensitive », « cloze · accent-insensitive », « short · greek-keyboard », « cloze · greek-keyboard », « short · pinyin-keyboard », « cloze · pinyin-keyboard », « short · kana-keyboard », « cloze · kana-keyboard »)`);
       }
       q = {
         id,
@@ -160,6 +165,8 @@ export function splitQuestions(body: string, mainLang: string): RawQuestion[] {
         caseSensitive: options.includes('case-sensitive') || undefined,
         ignoreAccents: options.includes('accent-insensitive') || undefined,
         greekKeyboard: options.includes('greek-keyboard') || undefined,
+        pinyinKeyboard: options.includes('pinyin-keyboard') || undefined,
+        kanaKeyboard: options.includes('kana-keyboard') || undefined,
         langs: new Map(),
       };
       out.push(q);
@@ -370,6 +377,8 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
       if (!level) warn(f.path, `level manquant (${LEVELS.join(', ')})`);
       else if (!LEVELS.includes(level)) warn(f.path, `level « ${level} » inhabituel (${LEVELS.join(', ')})`);
       const opt = <T>(key: string, fallback: T): T => (meta[key] ?? defaults[key] ?? fallback) as T;
+      const script = meta.script == null ? undefined : String(meta.script);
+      if (script && !(SCRIPTS as readonly string[]).includes(script)) err(f.path, `script « ${script} » inconnu (${SCRIPTS.join(', ')})`);
 
       const questions: Question[] = [];
       splitQuestions(body, main).forEach((raw, qPos) => {
@@ -414,10 +423,12 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
             text,
             gaps: main0.gaps.map((g) =>
               g.kind === 'text'
-                ? { ...g, ...(raw.ignoreAccents ? { ignoreAccents: true } : {}), ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}) }
+                ? { ...g, ...(raw.ignoreAccents ? { ignoreAccents: true } : {}), ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}), ...(raw.pinyinKeyboard ? { keyboard: 'pinyin' as const } : {}), ...(raw.kanaKeyboard ? { keyboard: 'kana' as const } : {}) }
                 : g,
             ),
           };
+          if (raw.pinyinKeyboard) features.add('pinyin-keyboard');
+          if (raw.kanaKeyboard) features.add('kana-keyboard');
           if (raw.greekKeyboard && !raw.ignoreAccents && main0.gaps.some((g) => g.kind === 'text' && g.accepted.some(hasDiacritics)))
             err(f.path, 'clavier grec : il n\'a ni esprits ni accents ; ajouter « accent-insensitive », ou attendre une réponse sans accents', ref);
         } else if (typed) {
@@ -430,7 +441,11 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
               ...(raw.caseSensitive ? { caseSensitive: true } : {}),
               ...(raw.ignoreAccents ? { ignoreAccents: true } : {}),
               ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}),
+              ...(raw.pinyinKeyboard ? { keyboard: 'pinyin' as const } : {}),
+              ...(raw.kanaKeyboard ? { keyboard: 'kana' as const } : {}),
             };
+            if (raw.pinyinKeyboard) features.add('pinyin-keyboard');
+            if (raw.kanaKeyboard) features.add('kana-keyboard');
             if (raw.greekKeyboard && !raw.ignoreAccents && all.some(hasDiacritics))
               err(f.path, 'clavier grec : il n\'a ni esprits ni accents ; ajouter « accent-insensitive », ou attendre une réponse sans accents', ref);
           } else if (type === 'expression') {
@@ -515,7 +530,7 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
         description,
         languages,
         level,
-        tags: (Array.isArray(meta.tags) ? meta.tags : []).map(String),
+        tags: [...(Array.isArray(meta.tags) ? meta.tags : []).map(String), ...(script ? [`script:${script}`] : [])],
         timeLimitSec: opt<number | null>('timeLimitSec', null),
         passThreshold: opt('passThreshold', 0.7),
         scoring: opt<Quiz['scoring']>('scoring', 'all_or_nothing'),

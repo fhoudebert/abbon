@@ -1,4 +1,5 @@
 <script lang="ts">
+  import CjkText from './CjkText.svelte';
   import type { RichValue } from '$lib/domain/types';
   import RichNode from './RichNode.svelte';
 
@@ -9,7 +10,7 @@
 {#if value == null || value === ''}
   <!-- vide -->
 {:else if typeof value === 'string'}
-  <span class="plain">{value}</span>
+  <span class="plain"><CjkText {value} /></span>
 {:else}
   <div class="rich" class:inline>
     {#each value.content ?? [] as node, i (i)}

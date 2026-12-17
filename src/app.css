@@ -292,3 +292,16 @@ input[type='search'] {
 .hljs-property {
   color: var(--hl-attr);
 }
+
+/* Chinois simplifié et japonais : polices aux formes propres à chacun, caractères un peu agrandis. */
+:lang(zh-Hans) {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', sans-serif;
+}
+
+:lang(ja) {
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', 'Noto Sans CJK JP', 'Noto Sans JP', 'Source Han Sans JP', sans-serif;
+}
+
+.han {
+  font-size: 1.25em;
+}
