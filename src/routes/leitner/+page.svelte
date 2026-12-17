@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ScriptScope from '$lib/rich/ScriptScope.svelte';
   import { SITE, to } from '$lib/site';
   import { app, MY_CARDS_ID } from '$lib/app.svelte';
   import ConfirmDialog from '$lib/components/ConfirmDialog.svelte';
@@ -129,6 +130,7 @@
   </p>
   <article class="panel">
     {#key card.questionId}
+      <ScriptScope script={shown.script}>
       <QuestionPlayer
         question={shown.question}
         {lang}
@@ -138,6 +140,7 @@
         onresult={record}
         onnext={next}
       />
+      </ScriptScope>
     {/key}
   </article>
   <p class="session-tools">

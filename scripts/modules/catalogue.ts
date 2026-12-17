@@ -39,6 +39,10 @@ export interface QcmInfo {
   version: string;
   level: string;
   license: string;
+  /** Identifiant du module (vide pour un simple export). */
+  id: string;
+  /** Version minimale d’Abbon (`requires.app`), à afficher au-delà de la toute première. */
+  minApp: string;
   quizzes: number;
   questions: number;
   /** Nombre de fiches de révision. */
@@ -52,6 +56,24 @@ const loc = (v: unknown): string => {
     return o.fr ?? o.en ?? Object.values(o)[0] ?? '';
   }
   return '';
+};
+
+/**
+ * Réglages du système à prévoir pour certains modules (HTML écrit ici, sûr) : Abbon ne les installe pas.
+ */
+const SYSTEM_NOTES: Record<string, string> = {
+  'org.abbon.chinois': `<details>
+      <summary>Installation sur l’appareil (seulement pour écrire les caractères, 3e partie)</summary>
+      <p>Les parties « Reconnaître » et « Écrire le pinyin » ne demandent aucune installation. Pour écrire les caractères, ajouter la saisie « chinois simplifié, pinyin » :</p>
+      <ul>
+        <li><strong>Windows</strong> : Paramètres › Heure et langue › Langue et région, ajouter « Chinois (simplifié, Chine) » ; basculer avec Windows + Espace.</li>
+        <li><strong>macOS</strong> : Réglages Système › Clavier › Saisie de texte, ajouter « Pinyin – Simplifié ».</li>
+        <li><strong>iPhone, iPad</strong> : Réglages › Général › Clavier › Claviers, ajouter « Chinois simplifié (Pinyin) ».</li>
+        <li><strong>Android (Gboard)</strong> : réglages du clavier › Langues, ajouter « Chinois (Chine) », disposition Pinyin.</li>
+        <li><strong>Linux (GNOME)</strong> : installer <code>ibus-libpinyin</code>, puis l’ajouter dans les sources de saisie.</li>
+      </ul>
+      <p>Linux : si les caractères ne s’affichent pas, installer aussi une police chinoise (<code>fonts-noto-cjk</code>).</p>
+    </details>`,
 };
 
 /** Lit les informations d'un fichier .qcm (module ou simple export de QCM). */
@@ -71,6 +93,8 @@ export function readQcm(bytes: Uint8Array, file: string): QcmInfo {
     version: typeof mod?.version === 'string' ? mod.version : '',
     level: typeof mod?.level === 'string' ? mod.level : '',
     license: typeof mod?.license === 'string' ? mod.license : '',
+    id: typeof mod?.id === 'string' ? mod.id : '',
+    minApp: /^>=\s*([1-9][\d.]*)$/.exec((mod?.requires as { app?: string } | undefined)?.app ?? '')?.[1] ?? '',
     quizzes: quizzes.length,
     questions: quizzes.reduce((n, q) => n + (q?.questions?.length ?? 0), 0),
     sheets: mod?.sheets && typeof mod.sheets === 'object' ? Object.keys(mod.sheets).length : 0,
@@ -145,6 +169,7 @@ export function indexPage(opts: { title: string; trail: string[]; dirs: DirEntry
     <h2>${esc(f.title)}</h2>
     ${f.description ? `<p>${esc(f.description)}</p>` : ''}
     <p class="muted">${meta.join(' · ')}</p>
+    ${f.minApp ? `<p><strong>Prérequis : Abbon ${esc(f.minApp)} ou plus récent.</strong></p>` : ''}${SYSTEM_NOTES[f.id] ?? ''}
   </div>
   <div class="actions">
     <a class="get" href="${encodeURIComponent(f.file)}" download>Télécharger <span class="muted-on-button">${size(f.bytes)}</span></a>

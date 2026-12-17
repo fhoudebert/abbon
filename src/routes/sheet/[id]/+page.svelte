@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { scriptOf } from '$lib/domain/han';
+  import { provideScript } from '$lib/rich/script-scope';
   import { page } from '$app/state';
   import { app } from '$lib/app.svelte';
   import { mediaHashes, pick } from '$lib/domain/rich';
@@ -12,6 +14,8 @@
   const lang = $derived(i18n.lang);
   const category = $derived(app.categories.find((c) => c.id === id));
   const sheet = $derived(app.sheetOf(id));
+  // La fiche suit l'écriture des QCM de sa catégorie.
+  provideScript(() => scriptOf(app.quizzes.find((q) => q.categoryId === id && scriptOf(q.tags))?.tags));
   const name = $derived(category ? localize(category.name, lang) : '');
   /** Langue réellement affichée (celle de l'interface, sinon la première disponible). */
   const shown = $derived(sheet ? (sheet[lang] ? lang : Object.keys(sheet)[0]) : lang);

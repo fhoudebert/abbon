@@ -21,10 +21,11 @@ export const isTyped = (q: Pick<Question, 'type'>) =>
  * typographiques unifiés, majuscules ignorées (sauf demande contraire). Les accents comptent, sauf avec
  * `ignoreAccents` : les signes diacritiques sont alors retirés (é, è, ê → e ; ç → c ; œ reste œ ; en grec,
  * esprits, accents et iota souscrit : ὁδός → οδος). Le sigma final ς vaut σ : seule sa place les distingue ;
+ * Les signes des kana (dakuten, handakuten) ne sont pas des accents : が reste différent de か.
  * de même, le bêta bouclé ϐ (éditions françaises, au milieu des mots) vaut β.
  */
 export function normalizeText(s: string, caseSensitive = false, ignoreAccents = false): string {
-  const t = (ignoreAccents ? s.normalize('NFD').replace(/\p{M}/gu, '') : s)
+  const t = (ignoreAccents ? s.normalize('NFD').replace(/(?![\u3099\u309A])\p{M}/gu, '') : s)
     .normalize('NFC')
     .replace(/[‘’ʼ]/g, "'")
     .replace(/[   ]/g, ' ')

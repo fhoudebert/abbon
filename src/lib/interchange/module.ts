@@ -16,9 +16,10 @@ export const MODULE_FILE = 'module.json';
 
 /**
  * Fonctions de rendu que cette version sait afficher (`requires.features`) :
- * `math` (formules LaTeX, chimie et unités mhchem) et `svg` (figures SVG).
+ * `math` (formules LaTeX, chimie et unités mhchem), `svg` (figures SVG)
+ * et `pinyin-keyboard` (clavier pinyin à l'écran).
  */
-export const SUPPORTED_FEATURES: readonly string[] = ['math', 'svg'];
+export const SUPPORTED_FEATURES: readonly string[] = ['math', 'svg', 'pinyin-keyboard'];
 
 const itemId = z.string().min(1).max(100).regex(/^[\w-]+$/, 'identifiant invalide');
 

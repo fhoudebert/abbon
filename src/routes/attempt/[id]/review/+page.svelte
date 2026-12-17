@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { scriptOf } from '$lib/domain/han';
+  import { provideScript } from '$lib/rich/script-scope';
+  import CjkText from '$lib/rich/CjkText.svelte';
   import { serverGrading, to } from '$lib/site';
   import { onMount } from 'svelte';
   import { goto } from '$app/navigation';
@@ -23,6 +26,7 @@
 
   const lang = $derived(i18n.lang);
   const quiz = $derived(session.quiz);
+  provideScript(() => scriptOf(quiz?.tags));
   const attempt = $derived(session.attempt);
   const result = $derived(quiz && attempt ? resultOf(quiz, attempt, Object.values(session.answers), serverGrading()) : null);
   const fallback = $derived(quiz?.languages[0]);
@@ -99,9 +103,9 @@
             <dt>{t('review.expected')}</dt>
             <dd class="right">{@html renderMath(expectedText(q, lang))}</dd>
           {:else}
-            <dd class:wrong={outcome !== 'correct' && !!given}>{given || t('review.noAnswer')}</dd>
+            <dd class:wrong={outcome !== 'correct' && !!given}><CjkText value={given || t('review.noAnswer')} /></dd>
             <dt>{t('review.expected')}</dt>
-            <dd class="right">{expectedText(q, lang)}</dd>
+            <dd class="right"><CjkText value={expectedText(q, lang)} /></dd>
           {/if}
         </dl>
       {:else}

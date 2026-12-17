@@ -1,4 +1,6 @@
 <script lang="ts">
+  import ScriptScope from '$lib/rich/ScriptScope.svelte';
+  import CjkText from '$lib/rich/CjkText.svelte';
   import { to } from '$lib/site';
   /**
    * Récapitulatif de la boîte de révision (lot 16) : toutes les cartes par compartiment, puis les acquises,
@@ -122,6 +124,7 @@
             {@const q = s.question}
             {@const fb = s.languages[0]}
             <li class="card">
+              <ScriptScope script={s.script}>
               <div class="prompt" lang={q.prompt[lang] ? lang : fb}><RichContent value={pick(q.prompt, lang, fb)} /></div>
               {#if withAnswers}
                 <div class="answer">
@@ -133,7 +136,7 @@
                   {:else if q.type === 'expression'}
                     {@html renderMath(expectedText(q, lang))}
                   {:else if isTyped(q)}
-                    <strong>{expectedText(q, lang)}</strong>
+                    <strong><CjkText value={expectedText(q, lang)} /></strong>
                   {:else}
                     <ul class="right">
                       {#each correctChoices(q) as ch (ch.id)}<li><RichContent value={pick(ch.content, lang, fb)} inline /></li>{/each}
@@ -149,6 +152,7 @@
                 {g.acquired ? t('recap.acquiredOn', { date: fmtDate(c.acquiredAt ?? c.dueAt) }) : t('recap.next', { date: fmtDate(c.dueAt) })}
                 <button class="ghost danger remove" data-no-export onclick={() => askRemove(c)}>{t('leitner.remove')}</button>
               </p>
+              </ScriptScope>
             </li>
           {/each}
         </ol>
