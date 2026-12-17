@@ -6,10 +6,12 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 ## 1.2.5
 
 ### fr
+- Japonais : clavier kana à l’écran (hiragana ou katakana).
 - Chinois et japonais : un QCM déclare son écriture (`script: cn` ou `script: ja`) et les caractères prennent les formes correspondantes ; « ignorer les accents » ne confond plus les kana (が et か).
 - Chinois simplifié : les caractères sont affichés avec des formes chinoises et un peu agrandis ; clavier pinyin à l’écran (lettres, ü et tons) ; la touche Entrée ne valide plus une réponse pendant une saisie pinyin.
 
 ### en
+- Japanese: on-screen kana keyboard (hiragana or katakana).
 - Chinese and Japanese: a quiz declares its script (`script: cn` or `script: ja`) and characters take the matching glyph forms; “ignore accents” no longer confuses kana (が and か).
 - Simplified Chinese: characters are shown with Chinese glyph forms, slightly larger; on-screen pinyin keyboard (letters, ü and tones); Enter no longer submits an answer while an input method is composing.
 

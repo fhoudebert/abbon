@@ -1,4 +1,5 @@
 <script lang="ts">
+  import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
   import { useScript } from '$lib/rich/script-scope';
   import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
   import CjkText from '$lib/rich/CjkText.svelte';
@@ -54,6 +55,7 @@
     }),
   );
   const pinyinGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'pinyin' ? [i] : [])));
+  const kanaGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'kana' ? [i] : [])));
   const label = (i: number) => t('play.gap', { n: i + 1, total: gaps.length });
 
   /** Champs de saisie, par trou ; le clavier grec écrit dans le dernier trou grec qui a eu le focus. */
@@ -107,6 +109,7 @@
 </div>
 {#if greekGaps.length && !locked}<GreekKeyboard target={keyboardTarget} />{/if}
 {#if pinyinGaps.length && !locked}<PinyinKeyboard target={inputs[active !== null && pinyinGaps.includes(active) ? active : pinyinGaps[0]] ?? null} />{/if}
+{#if kanaGaps.length && !locked}<KanaKeyboard target={inputs[active !== null && kanaGaps.includes(active) ? active : kanaGaps[0]] ?? null} />{/if}
 
 <style>
   .cloze {

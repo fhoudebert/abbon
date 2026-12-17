@@ -218,7 +218,8 @@ What is the past simple of *to go*?
   sont toujours équivalents, comme le bêta bouclé ϐ des éditions françaises et β (le clavier complet des
   outils et de l'éditeur a une touche ϐ ; celui des élèves s'en tient à β). `· short · pinyin-keyboard` (ou `· cloze · pinyin-keyboard`)
   affiche un clavier pinyin (lettres, ü, touches de ton posées après la syllabe) ; le module exige alors la fonction
-  `pinyin-keyboard` de l'application. Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
+  `pinyin-keyboard` de l'application. De même,
+  `kana-keyboard` affiche un clavier hiragana / katakana. Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
   à la fin.
 - **Textes à trous** : `· cloze`, avec le texte sur une ou plusieurs lignes `=` et les trous entre accolades :
 

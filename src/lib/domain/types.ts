@@ -38,7 +38,7 @@ export type I18nRich = Record<Lang, RichValue>;
  *   (`answer.text` = « known » ou « unknown »).
  */
 /** Clavier à l'écran proposé pour une saisie (« greek » : lettres grecques). */
-export type VirtualKeyboard = 'greek' | 'pinyin';
+export type VirtualKeyboard = 'greek' | 'pinyin' | 'kana';
 
 export type QuestionType = 'single' | 'multiple' | 'short' | 'numeric' | 'cloze' | 'expression' | 'flashcard';
 
