@@ -1,12 +1,12 @@
-# Module « Japonais : initiation » pour francophones : hiragana.
+# Module « Japonais : initiation » pour francophones : hiragana et katakana.
 # Progression : reconnaître, puis lire des mots en rōmaji ; saisie en kana et kanji plus tard.
 id: org.abbon.japonais
-version: 0.1.0
+version: 0.2.0
 date: 2026-12-17
 title:
   fr: "Japonais : initiation"
 description:
-  fr: "Les hiragana pour francophones : reconnaître les signes, puis lire des mots en rōmaji."
+  fr: "Hiragana et katakana pour francophones : reconnaître les signes, puis lire des mots en rōmaji."
 level: A1
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -21,5 +21,7 @@ defaults:
 categories:
   - id: reconnaissance
     name: { fr: "1. Reconnaître les hiragana" }
+  - id: katakana
+    name: { fr: "2. Reconnaître les katakana" }
   - id: romaji
-    name: { fr: "2. Lire des mots" }
+    name: { fr: "3. Lire des mots" }
