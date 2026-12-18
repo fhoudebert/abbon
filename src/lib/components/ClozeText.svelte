@@ -4,7 +4,7 @@
   import { useScript } from '$lib/rich/script-scope';
   import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
   import CjkText from '$lib/rich/CjkText.svelte';
-  import { cjkLang } from '$lib/domain/han';
+  import { cjkLang, dirOf } from '$lib/domain/han';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
   import { clozeSegments, gapExpected, gapOptions } from '$lib/domain/cloze';
@@ -93,6 +93,7 @@
             aria-label={label(i)}
             inputmode={greekInputMode(gap.keyboard !== undefined)}
             lang={gap.keyboard === 'greek' ? 'el' : gap.keyboard === 'cyrillic' ? 'ru' : cjkLang(gap.accepted.join(' '), script())}
+            dir={dirOf(cjkLang(gap.accepted.join(' '), script()))}
             bind:this={inputs[i]}
             onfocus={() => (active = i)}
             autocomplete="off"

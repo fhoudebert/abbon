@@ -4,7 +4,7 @@
   import { useScript } from '$lib/rich/script-scope';
   import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
   import CjkText from '$lib/rich/CjkText.svelte';
-  import { cjkLang } from '$lib/domain/han';
+  import { cjkLang, dirOf } from '$lib/domain/han';
   import ClozeText from '$lib/components/ClozeText.svelte';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
@@ -160,6 +160,7 @@
       type="text"
       inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana || cyrillic)}
       lang={greek ? 'el' : cyrillic ? 'ru' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
+      dir={dirOf(cjkLang(question.expected?.accepted?.join(' ') ?? '', script()))}
       autocomplete="off"
       autocapitalize="off"
       spellcheck="false"

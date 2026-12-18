@@ -284,8 +284,10 @@ What is the past simple of *to go*?
   `solutionVisibility`, `shuffle`.
 
 **Chinois et japonais** : l'en-tête du QCM déclare l'écriture avec `script: cn` (chinois simplifié) ou
-`script: ja` (japonais), pour que les caractères s'affichent avec les bonnes formes (conservé en étiquette
-`script:cn` / `script:ja`, modifiable dans l'éditeur).
+`script: ja` (japonais) ou `script: ar` (arabe, écrit de droite à gauche), pour que les caractères s'affichent avec
+les bonnes formes et le bon sens de lecture (conservé en étiquette `script:cn` / `script:ja` / `script:ar`,
+modifiable dans l'éditeur). Avec `accent-insensitive`, les voyelles brèves de l'arabe sont ignorées, mais le hamza
+(أ ≠ ا) est conservé ; les chiffres arabo-indiens (٣) valent les chiffres ordinaires.
 
 Markdown reconnu : `code`, `**gras**`, `*italique*`, blocs de code (```` ```rust ````), listes, citations,
 tableaux à barres verticales, titres `##` et `###` (dans les fiches), formules et images (ci-dessous). Aucun HTML

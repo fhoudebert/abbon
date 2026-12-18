@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { cjkLang, scriptOf, splitCjk } from './han';
-import { normalizeText } from './typed';
+import { cjkLang, dirOf, scriptOf, splitCjk } from './han';
+import { normalizeText, parseNumber } from './typed';
 
 describe('chinois et japonais', () => {
   it('lit l’écriture déclarée dans les étiquettes', () => {
@@ -24,5 +24,32 @@ describe('chinois et japonais', () => {
     expect(splitCjk('nǐ hǎo', 'cn')).toEqual([{ text: 'nǐ hǎo' }]);
     const s = '二十三 = 2 × 10 + 3，好';
     expect(splitCjk(s).map((p) => p.text).join('')).toBe(s);
+  });
+  it('reconnaît l’arabe, l’isole de la phrase et le met de droite à gauche', () => {
+    expect(cjkLang('كتاب')).toBe('ar');
+    expect(cjkLang('كتاب', 'ar')).toBe('ar');
+    expect(dirOf('ar')).toBe('rtl');
+    expect(dirOf('ja')).toBeUndefined();
+    expect(splitCjk('Que signifie كِتَاب ? Et مَدْرَسَة، non.')).toEqual([
+      { text: 'Que signifie ' },
+      { text: 'كِتَاب', lang: 'ar' },
+      { text: ' ? Et ' },
+      { text: 'مَدْرَسَة،', lang: 'ar' },
+      { text: ' non.' },
+    ]);
+  });
+  it('ne perd aucun caractère arabe', () => {
+    const s = 'الْعَرَبِيَّةُ لُغَةٌ';
+    expect(splitCjk(s, 'ar').map((p) => p.text).join('')).toBe(s);
+  });
+  it('arabe : voyelles brèves ignorées, hamza, tatwil et chiffres', () => {
+    expect(normalizeText('كَتَبَ', false, true)).toBe(normalizeText('كتب'));
+    expect(normalizeText('كَتَبَ')).not.toBe(normalizeText('كتب'));
+    expect(normalizeText('أ إ آ ئ ؤ', false, true)).toBe('أ إ آ ئ ؤ');
+    expect(normalizeText('أَ', false, true)).not.toBe(normalizeText('ا', false, true));
+    expect(normalizeText('كـتـاب')).toBe(normalizeText('كتاب'));
+    expect(normalizeText('٣ ۳')).toBe('3 3');
+    expect(parseNumber('٣')).toBe(3);
+    expect(parseNumber('١٢٫٥')).toBe(12.5);
   });
 });
