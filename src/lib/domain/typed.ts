@@ -17,16 +17,39 @@ export const isTyped = (q: Pick<Question, 'type'>) =>
   q.type === 'short' || q.type === 'numeric' || q.type === 'cloze' || q.type === 'expression';
 
 /**
+ * Retire les signes diacritiques, sauf ceux qui font partie de la lettre : dakuten et handakuten des kana
+ * (が ≠ か), brève de « й » et tréma de « ё » en russe (й ≠ и, ё ≠ е), madda et hamza de l'arabe (أ ≠ ا).
+ * L'accent tonique russe et les voyelles brèves de l'arabe (fatha, damma, kasra, sukun, chadda, tanwin) sont retirés.
+ */
+function stripAccents(s: string): string {
+  return s.normalize('NFD').replace(/\p{M}/gu, (mark, at: number, all: string) => {
+    const base = all[at - 1] ?? '';
+    const keep =
+      mark === '\u3099' ||
+      mark === '\u309A' ||
+      (mark === '\u0306' && /[иИ]/.test(base)) ||
+      (mark === '\u0308' && /[еЕ]/.test(base)) ||
+      // Arabe : madda et hamza (أ إ آ ئ ؤ) sont des lettres, pas des voyelles brèves.
+      /[\u0653\u0654\u0655]/.test(mark);
+    return keep ? mark : '';
+  });
+}
+
+/**
  * Texte ramené à une forme comparable : espaces superflus retirés, apostrophes et espaces
  * typographiques unifiés, majuscules ignorées (sauf demande contraire). Les accents comptent, sauf avec
  * `ignoreAccents` : les signes diacritiques sont alors retirés (é, è, ê → e ; ç → c ; œ reste œ ; en grec,
  * esprits, accents et iota souscrit : ὁδός → οδος). Le sigma final ς vaut σ : seule sa place les distingue ;
- * Les signes des kana (dakuten, handakuten) ne sont pas des accents : が reste différent de か.
+ * Les signes des kana (dakuten, handakuten) ne sont pas des accents : が reste différent de か. De même
+ * « й » et « ё » restent distincts de « и » et « е », et le hamza de l'alef. Le tatwil arabe (ـ) est toujours
+ * ignoré, et les chiffres arabo-indiens (٣, ۳) valent les chiffres ordinaires.
  * de même, le bêta bouclé ϐ (éditions françaises, au milieu des mots) vaut β.
  */
 export function normalizeText(s: string, caseSensitive = false, ignoreAccents = false): string {
-  const t = (ignoreAccents ? s.normalize('NFD').replace(/(?![\u3099\u309A])\p{M}/gu, '') : s)
+  const t = (ignoreAccents ? stripAccents(s) : s)
     .normalize('NFC')
+    .replace(/\u0640/g, '')
+    .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - (d.charCodeAt(0) >= 0x06f0 ? 0x06f0 : 0x0660)))
     .replace(/[‘’ʼ]/g, "'")
     .replace(/[   ]/g, ' ')
     .replace(/\s+/g, ' ')
@@ -42,6 +65,9 @@ export function normalizeText(s: string, caseSensitive = false, ignoreAccents = 
 export function parseNumber(s: string): number | null {
   let t = s
     .trim()
+    .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - (d.charCodeAt(0) >= 0x06f0 ? 0x06f0 : 0x0660)))
+    .replace(/\u066B/g, '.')
+    .replace(/\u066C/g, '')
     .replace(/[−–]/g, '-')
     .replace(/[\s   ]/g, '')
     .replace(/×10\^?/i, 'e');

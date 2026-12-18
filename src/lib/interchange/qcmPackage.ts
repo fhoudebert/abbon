@@ -36,7 +36,7 @@ const LeitnerCardSchema = z.object({
   reviews: z.number().int().min(0),
   lapses: z.number().int().min(0),
   acquiredAt: z.string().max(40).nullable().optional(),
-  snapshot: z.object({ question: QuestionSchema, quizTitle: I18nTextSchema, languages: z.array(z.string().max(20)).max(50), script: z.enum(['cn', 'ja']).optional() }),
+  snapshot: z.object({ question: QuestionSchema, quizTitle: I18nTextSchema, languages: z.array(z.string().max(20)).max(50), script: z.enum(['cn', 'ja', 'ar']).optional() }),
 });
 
 const RewardSchema = z.object({

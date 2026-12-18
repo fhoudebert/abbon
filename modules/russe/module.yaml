@@ -1,0 +1,25 @@
+# Module « Russe : initiation » pour francophones : l'alphabet cyrillique.
+# Progression : lire les lettres, puis écrire des mots avec un clavier cyrillique.
+id: org.abbon.russe
+version: 0.1.0
+date: 2026-12-17
+title:
+  fr: "Russe : initiation"
+description:
+  fr: "L'alphabet cyrillique pour francophones : lire les lettres, puis écrire des mots avec un clavier cyrillique."
+level: A1
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=1.2.5"
+defaults:
+  passThreshold: 0.7
+  shuffle: true
+
+categories:
+  - id: alphabet
+    name: { fr: "1. Lire l'alphabet" }
+  - id: ecrire
+    name: { fr: "2. Écrire en cyrillique" }

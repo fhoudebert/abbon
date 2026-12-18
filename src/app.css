@@ -293,9 +293,13 @@ input[type='search'] {
   color: var(--hl-attr);
 }
 
-/* Chinois simplifié et japonais : polices aux formes propres à chacun, caractères un peu agrandis. */
+/* Chinois simplifié, japonais et arabe : polices aux formes propres à chacun, caractères un peu agrandis. */
 :lang(zh-Hans) {
   font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', sans-serif;
+}
+
+:lang(ar) {
+  font-family: 'Noto Naskh Arabic', 'Amiri', 'Geeza Pro', 'Segoe UI', 'Traditional Arabic', 'Arial', sans-serif;
 }
 
 :lang(ja) {

@@ -2,19 +2,19 @@
 # fall into when learning French. Written in English. Format: docs/modules.md.
 
 id: org.abbon.french-traps
-version: 0.1.0
-date: 2026-11-23
+version: 0.2.0
+date: 2026-12-18
 title:
   en: "French for English speakers: classic traps"
 description:
-  en: "False friends (actuellement, librairie, éventuellement, assister…) and the grammar traps English speakers fall into: avoir faim, depuis, en France / au Japon, c'est or il est, être or avoir. 24 questions with revision sheets."
+  en: "False friends (actuellement, librairie, éventuellement, assister…) and the grammar traps English speakers fall into: avoir faim, depuis, en France / au Japon, c'est or il est, être or avoir. 36 questions with revision sheets, including a typing series with an on-screen accent keyboard."
 level: beginner–intermediate
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
 homepage: https://github.com/fhoudebert/Abbon
 languages: [en]
 requires:
-  app: ">=0.2.0"
+  app: ">=1.2.5"
 defaults:
   passThreshold: 0.6
 
@@ -23,3 +23,5 @@ categories:
     name: { en: "False friends" }
   - id: grammar-traps
     name: { en: "Grammar traps" }
+  - id: spelling
+    name: { en: "Typing the French" }

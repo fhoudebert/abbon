@@ -3,7 +3,7 @@
   "fr/culture-generale": ["culture-generale", "futurs"],
   "fr/histoire": ["explorateurs", "histoire", "histoire-monnaie", "histoire-terminale", "sciences-histoire"],
   "fr/jardin": ["elevage", "jardin", "verger"],
-  "fr/langues": ["anglais-grammaire", "anglais-verbes", "chinois", "espagnol", "etymologie", "grec-ancien", "japonais", "latin"],
+  "fr/langues": ["anglais-grammaire", "arabe", "anglais-verbes", "chinois", "espagnol", "etymologie", "grec-ancien", "japonais", "latin", "russe"],
   "fr/nature": ["nature-animaux", "nature-arbres", "nature-geologie", "nature-invasives", "nature-mer"],
   "fr/philosophie": ["philosophie"],
   "fr/sciences": ["corps-humain", "energie-nucleaire", "enseignement-scientifique", "maths-expertes", "maths-specialite", "physique-chimie", "svt"],

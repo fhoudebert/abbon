@@ -25,6 +25,10 @@
     "portail": "npm run build:site && node scripts/portail/pack.ts",
     "atelier": "vite build --config tools/atelier/vite.config.ts && node tools/atelier/pack.ts",
     "clavier-grec": "vite build --config tools/clavier-grec/vite.config.ts && node tools/clavier-grec/pack.ts",
+    "clavier-accents": "vite build --config tools/clavier-accents/vite.config.ts && node tools/clavier-accents/pack.ts",
+    "clavier-arabe": "vite build --config tools/clavier-arabe/vite.config.ts && node tools/clavier-arabe/pack.ts",
+    "clavier-cyrillique": "vite build --config tools/clavier-cyrillique/vite.config.ts && node tools/clavier-cyrillique/pack.ts",
+    "clavier-asiatique": "vite build --config tools/clavier-asiatique/vite.config.ts && node tools/clavier-asiatique/pack.ts",
     "android:apk": "bash scripts/android/build-apk.sh"
   },
   "license": "MIT",

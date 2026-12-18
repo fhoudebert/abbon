@@ -6,12 +6,23 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 ## 1.2.5
 
 ### fr
+- Arabe : clavier arabe à l’écran et dans les Outils.
+- Espagnol et French for English speakers : une série à saisir avec le clavier à accents (ñ, ¿ ¡, é, è, ç, œ…).
+- Clavier latin avec accents (français, espagnol, allemand, polonais…), dans les QCM et dans les Outils.
+- Arabe : module « Arabe : initiation » (alphabet, formes, voyelles, lecture, écriture) ; page web autonome du clavier arabe.
+- Arabe : un QCM déclare `script: ar` ; les passages arabes sont affichés de droite à gauche, « ignorer les accents » retire les voyelles brèves mais garde le hamza, les chiffres arabo-indiens sont compris.
+- Russe : clavier cyrillique à l’écran et dans les Outils ; « ignorer les accents » garde й et ё.
 - Outils : clavier chinois et japonais à copier-coller (pinyin avec tons, hiragana et katakana).
 - Japonais : clavier kana à l’écran (hiragana ou katakana).
 - Chinois et japonais : un QCM déclare son écriture (`script: cn` ou `script: ja`) et les caractères prennent les formes correspondantes ; « ignorer les accents » ne confond plus les kana (が et か).
 - Chinois simplifié : les caractères sont affichés avec des formes chinoises et un peu agrandis ; clavier pinyin à l’écran (lettres, ü et tons) ; la touche Entrée ne valide plus une réponse pendant une saisie pinyin.
 
 ### en
+- Spanish and French for English speakers: a typing series using the accent keyboard (ñ, ¿ ¡, é, è, ç, œ…).
+- Latin keyboard with accents (French, Spanish, German, Polish…), in quizzes and in Tools.
+- Arabic: on-screen Arabic keyboard, also in Tools.
+- Arabic: a quiz declares `script: ar`; Arabic passages are shown right to left, “ignore accents” drops short vowels but keeps hamza, Arabic-Indic digits are understood.
+- Russian: on-screen Cyrillic keyboard, also in Tools; “ignore accents” keeps й and ё.
 - Tools: Chinese and Japanese keyboard to copy and paste (pinyin with tones, hiragana and katakana).
 - Japanese: on-screen kana keyboard (hiragana or katakana).
 - Chinese and Japanese: a quiz declares its script (`script: cn` or `script: ja`) and characters take the matching glyph forms; “ignore accents” no longer confuses kana (が and か).

@@ -1,9 +1,12 @@
 <script lang="ts">
+  import LatinKeyboard from '$lib/components/LatinKeyboard.svelte';
+  import ArabicKeyboard from '$lib/components/ArabicKeyboard.svelte';
+  import CyrillicKeyboard from '$lib/components/CyrillicKeyboard.svelte';
   import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
   import { provideScript } from '$lib/rich/script-scope';
   import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
   import CjkText from '$lib/rich/CjkText.svelte';
-  import { cjkLang, scriptOf } from '$lib/domain/han';
+  import { cjkLang, dirOf, scriptOf } from '$lib/domain/han';
   import { to } from '$lib/site';
   import { onDestroy, onMount } from 'svelte';
   import { goto } from '$app/navigation';
@@ -45,6 +48,9 @@
   const greek = $derived(question?.type === 'short' && question.expected?.keyboard === 'greek');
   const pinyin = $derived(question?.type === 'short' && question.expected?.keyboard === 'pinyin');
   const kana = $derived(question?.type === 'short' && question.expected?.keyboard === 'kana');
+  const cyrillic = $derived(question?.type === 'short' && question.expected?.keyboard === 'cyrillic');
+  const arabic = $derived(question?.type === 'short' && question.expected?.keyboard === 'arabic');
+  const latin = $derived(question?.type === 'short' && question.expected?.keyboard === 'latin');
   let typedInput = $state<HTMLInputElement | null>(null);
   const unanswered = $derived(total - session.answeredCount);
   /** Recto-verso : cartes retournées (une carte déjà notée montre son verso). */
@@ -233,8 +239,9 @@
             <span class="visually-hidden">{t('play.yourAnswer')}</span>
             <input
               type="text"
-              inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana)}
-              lang={greek ? 'el' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
+              inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana || cyrillic || arabic || latin)}
+              lang={greek ? 'el' : cyrillic ? 'ru' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
+              dir={dirOf(cjkLang(question.expected?.accepted?.join(' ') ?? '', script()))}
               bind:this={typedInput}
               autocomplete="off"
               autocapitalize="off"
@@ -252,6 +259,9 @@
           {#if greek && !session.locked && !checked}<GreekKeyboard target={typedInput} />{/if}
           {#if pinyin && !session.locked && !checked}<PinyinKeyboard target={typedInput} />{/if}
           {#if kana && !session.locked && !checked}{#key question.id}<KanaKeyboard target={typedInput} katakana={/\p{Script=Katakana}/u.test(question.expected?.accepted?.[0] ?? '')} />{/key}{/if}
+          {#if cyrillic && !session.locked && !checked}{#key question.id}<CyrillicKeyboard target={typedInput} />{/key}{/if}
+          {#if arabic && !session.locked && !checked}{#key question.id}<ArabicKeyboard target={typedInput} />{/key}{/if}
+          {#if latin && !session.locked && !checked}{#key question.id}<LatinKeyboard target={typedInput} />{/key}{/if}
         {/key}
       {:else}
       <div

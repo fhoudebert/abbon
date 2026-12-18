@@ -1,9 +1,12 @@
 <script lang="ts">
+  import LatinKeyboard from '$lib/components/LatinKeyboard.svelte';
+  import ArabicKeyboard from '$lib/components/ArabicKeyboard.svelte';
+  import CyrillicKeyboard from '$lib/components/CyrillicKeyboard.svelte';
   import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
   import { useScript } from '$lib/rich/script-scope';
   import PinyinKeyboard from '$lib/components/PinyinKeyboard.svelte';
   import CjkText from '$lib/rich/CjkText.svelte';
-  import { cjkLang } from '$lib/domain/han';
+  import { cjkLang, dirOf } from '$lib/domain/han';
   import ClozeText from '$lib/components/ClozeText.svelte';
   import GreekKeyboard from '$lib/components/GreekKeyboard.svelte';
   import { greekInputMode } from '$lib/components/greek-keyboard-state.svelte';
@@ -54,6 +57,9 @@
   const greek = $derived(question.type === 'short' && question.expected?.keyboard === 'greek');
   const pinyin = $derived(question.type === 'short' && question.expected?.keyboard === 'pinyin');
   const kana = $derived(question.type === 'short' && question.expected?.keyboard === 'kana');
+  const cyrillic = $derived(question.type === 'short' && question.expected?.keyboard === 'cyrillic');
+  const arabic = $derived(question.type === 'short' && question.expected?.keyboard === 'arabic');
+  const latin = $derived(question.type === 'short' && question.expected?.keyboard === 'latin');
   /** Recto-verso : la carte est-elle retournée ? */
   let flipped = $state(false);
   let knewButton = $state<HTMLButtonElement | null>(null);
@@ -156,8 +162,9 @@
     <span class="visually-hidden">{t('play.yourAnswer')}</span>
     <input
       type="text"
-      inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana)}
-      lang={greek ? 'el' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
+      inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana || cyrillic || arabic || latin)}
+      lang={greek ? 'el' : cyrillic ? 'ru' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
+      dir={dirOf(cjkLang(question.expected?.accepted?.join(' ') ?? '', script()))}
       autocomplete="off"
       autocapitalize="off"
       spellcheck="false"
@@ -173,6 +180,9 @@
   {#if greek && !checked}<GreekKeyboard target={typedInput} />{/if}
   {#if pinyin && !checked}<PinyinKeyboard target={typedInput} />{/if}
   {#if kana && !checked}{#key question.id}<KanaKeyboard target={typedInput} katakana={/\p{Script=Katakana}/u.test(question.expected?.accepted?.[0] ?? '')} />{/key}{/if}
+  {#if cyrillic && !checked}{#key question.id}<CyrillicKeyboard target={typedInput} />{/key}{/if}
+  {#if arabic && !checked}{#key question.id}<ArabicKeyboard target={typedInput} />{/key}{/if}
+  {#if latin && !checked}{#key question.id}<LatinKeyboard target={typedInput} />{/key}{/if}
 {:else}
   <div class="choices" role={question.type === 'single' ? 'radiogroup' : 'group'} aria-labelledby="lp-{question.id}">
     {#each choices as choice (choice.id)}

@@ -87,7 +87,7 @@ Which pairs really mean the same thing in French and English?
 
 > *Une journée* is **a day** (a journey is **un voyage** or **un trajet**). *La monnaie* is **change** or **currency** (money is **l'argent**). *Un coin* is **a corner** (a coin is **une pièce**). Thousands of French and English words are true friends, mostly thanks to the Norman Conquest: do not distrust them all!
 
-## piece · short
+## piece · short · latin-keyboard
 How do you say "a coin" in French? Write only the noun, without the article.
 
 = pièce

@@ -62,6 +62,8 @@ const loc = (v: unknown): string => {
  * Réglages du système à prévoir pour certains modules (HTML écrit ici, sûr) : Abbon ne les installe pas.
  */
 const SYSTEM_NOTES: Record<string, string> = {
+  'org.abbon.arabe': `<p class="muted">Aucune installation : les réponses en arabe se tapent avec le clavier affiché dans le questionnaire (aussi dans Outils › Clavier arabe). Sous Linux, si les lettres ne s’affichent pas, installer une police arabe (<code>fonts-noto-naskh-arabic</code>).</p>`,
+  'org.abbon.russe': `<p class="muted">Aucune installation : l’écriture en cyrillique se fait avec le clavier affiché dans le questionnaire (aussi dans Outils › Clavier cyrillique).</p>`,
   'org.abbon.japonais': `<p class="muted">Aucune installation : les réponses se tapent en lettres latines. Sous Linux, si les signes ne s’affichent pas, installer une police japonaise (<code>fonts-noto-cjk</code>).</p>`,
   'org.abbon.chinois': `<details>
       <summary>Installation sur l’appareil (seulement pour écrire les caractères, 3e partie)</summary>

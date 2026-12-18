@@ -38,6 +38,16 @@ Linux, Windows, macOS and Android; no account, no data sent anywhere.
 - **Polytonic Greek keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-grec/),
   also usable offline), to type Ancient Greek with breathings, accents and iota subscript, then copy it
   ([how to](docs/clavier-grec.md)).
+- **Latin keyboard with accents** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-accents/),
+  also usable offline): all European accents (French, Spanish, German, Polish…), to copy into a question or a module
+  ([how to](docs/clavier-latin.md)).
+- **Arabic keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-arabe/),
+  also usable offline), to write Arabic with its short vowels, then copy it ([how to](docs/clavier-arabe.md)).
+- **Cyrillic keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-cyrillique/),
+  also usable offline), to write Russian with the stress mark, then copy it ([how to](docs/clavier-cyrillique.md)).
+- **Chinese and Japanese keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-asiatique/),
+  also usable offline): pinyin with tones, hiragana and katakana, to copy into a question or a module
+  ([how to](docs/clavier-asiatique.md)).
 - **Accessible** (WCAG 2.1 AA, light and dark, adjustable text size), in English and French, usable on a phone.
 
 ## Download

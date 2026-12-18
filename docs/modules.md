@@ -219,7 +219,7 @@ What is the past simple of *to go*?
   outils et de l'éditeur a une touche ϐ ; celui des élèves s'en tient à β). `· short · pinyin-keyboard` (ou `· cloze · pinyin-keyboard`)
   affiche un clavier pinyin (lettres, ü, touches de ton posées après la syllabe) ; le module exige alors la fonction
   `pinyin-keyboard` de l'application. De même,
-  `kana-keyboard` affiche un clavier hiragana / katakana. Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
+  `kana-keyboard` affiche un clavier hiragana / katakana, `cyrillic-keyboard` un clavier cyrillique (russe) `arabic-keyboard` un clavier arabe et `latin-keyboard` un clavier AZERTY avec accents (français, espagnol…). Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
   à la fin.
 - **Textes à trous** : `· cloze`, avec le texte sur une ou plusieurs lignes `=` et les trous entre accolades :
 
@@ -284,8 +284,10 @@ What is the past simple of *to go*?
   `solutionVisibility`, `shuffle`.
 
 **Chinois et japonais** : l'en-tête du QCM déclare l'écriture avec `script: cn` (chinois simplifié) ou
-`script: ja` (japonais), pour que les caractères s'affichent avec les bonnes formes (conservé en étiquette
-`script:cn` / `script:ja`, modifiable dans l'éditeur).
+`script: ja` (japonais) ou `script: ar` (arabe, écrit de droite à gauche), pour que les caractères s'affichent avec
+les bonnes formes et le bon sens de lecture (conservé en étiquette `script:cn` / `script:ja` / `script:ar`,
+modifiable dans l'éditeur). Avec `accent-insensitive`, les voyelles brèves de l'arabe sont ignorées, mais le hamza
+(أ ≠ ا) est conservé ; les chiffres arabo-indiens (٣) valent les chiffres ordinaires.
 
 Markdown reconnu : `code`, `**gras**`, `*italique*`, blocs de code (```` ```rust ````), listes, citations,
 tableaux à barres verticales, titres `##` et `###` (dans les fiches), formules et images (ci-dessous). Aucun HTML
