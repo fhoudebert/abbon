@@ -1,0 +1,27 @@
+# Module « Arabe : initiation » (arabe standard) pour francophones.
+# Progression : reconnaître les lettres et leurs formes, lire des mots, puis écrire avec un clavier arabe.
+id: org.abbon.arabe
+version: 0.1.0
+date: 2026-12-18
+title:
+  fr: "Arabe : initiation"
+description:
+  fr: "L'alphabet arabe pour francophones : lettres, formes, voyelles brèves, lecture de mots, puis écriture avec un clavier arabe."
+level: A1
+license: CC-BY-NC-SA-4.0
+authors: [Abbon]
+homepage: https://github.com/fhoudebert/Abbon
+languages: [fr]
+requires:
+  app: ">=1.2.5"
+defaults:
+  passThreshold: 0.7
+  shuffle: true
+
+categories:
+  - id: alphabet
+    name: { fr: "1. L'alphabet" }
+  - id: lecture
+    name: { fr: "2. Lire des mots" }
+  - id: ecrire
+    name: { fr: "3. Écrire en arabe" }

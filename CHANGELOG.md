@@ -7,6 +7,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 
 ### fr
 - Arabe : clavier arabe à l’écran et dans les Outils.
+- Arabe : module « Arabe : initiation » (alphabet, formes, voyelles, lecture, écriture) ; page web autonome du clavier arabe.
 - Arabe : un QCM déclare `script: ar` ; les passages arabes sont affichés de droite à gauche, « ignorer les accents » retire les voyelles brèves mais garde le hamza, les chiffres arabo-indiens sont compris.
 - Russe : clavier cyrillique à l’écran et dans les Outils ; « ignorer les accents » garde й et ё.
 - Outils : clavier chinois et japonais à copier-coller (pinyin avec tons, hiragana et katakana).

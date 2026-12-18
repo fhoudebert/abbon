@@ -38,6 +38,8 @@ Linux, Windows, macOS and Android; no account, no data sent anywhere.
 - **Polytonic Greek keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-grec/),
   also usable offline), to type Ancient Greek with breathings, accents and iota subscript, then copy it
   ([how to](docs/clavier-grec.md)).
+- **Arabic keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-arabe/),
+  also usable offline), to write Arabic with its short vowels, then copy it ([how to](docs/clavier-arabe.md)).
 - **Cyrillic keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-cyrillique/),
   also usable offline), to write Russian with the stress mark, then copy it ([how to](docs/clavier-cyrillique.md)).
 - **Chinese and Japanese keyboard** (Tools menu, or a [single web page](https://fhoudebert.github.io/abbon/clavier-asiatique/),
