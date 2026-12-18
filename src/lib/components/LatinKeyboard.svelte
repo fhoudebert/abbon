@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { applyAccent, LATIN_ACCENTS, LATIN_DIRECT, LATIN_MORE, LATIN_ROWS, upperOf } from '$lib/domain/latin';
+  import { applyAccent, LATIN_ACCENTS, LATIN_DIRECT, LATIN_MORE, LATIN_PUNCT, LATIN_ROWS, upperOf } from '$lib/domain/latin';
   import { t } from '$lib/i18n/index.svelte';
   import { greekKeyboard as keyboard } from './greek-keyboard-state.svelte';
 
@@ -7,7 +7,8 @@
    * Clavier latin à l'écran, proche d'un AZERTY : les 26 lettres, é è à ù ç œ ñ ¿ ¡ « » en touches directes, et dix
    * touches d'accent (grave, aigu, circonflexe, tréma, tilde, caron, rond, cédille, ogonek, macron) qui se posent sur
    * la lettre qui précède. ⇧ met la prochaine lettre en majuscule. Il partage avec les autres claviers l'état ouvert
-   * ou masqué ; en mode complet (outil de copie), une rangée de plus : æ ø å ß ł € et ponctuation.
+   * ou masqué ; en mode complet (outil de copie), une rangée de plus : æ ø å ß ł € et symboles. Une rangée de ponctuation
+   * courante (’ , . ? ! - : ;) est toujours là, pour pouvoir saisir une phrase sans clavier du système.
    */
   const ACCENT_LABELS = ['kb.latin.accent.0', 'kb.latin.accent.1', 'kb.latin.accent.2', 'kb.latin.accent.3', 'kb.latin.accent.4', 'kb.latin.accent.5', 'kb.latin.accent.6', 'kb.latin.accent.7', 'kb.latin.accent.8', 'kb.latin.accent.9'] as const;
 
@@ -18,7 +19,7 @@
   }: {
     /** Champ où écrire (null : clavier inactif). */
     target: HTMLInputElement | HTMLTextAreaElement | null;
-    /** Mode complet : æ ø å ß ł €, apostrophe typographique, points de suspension, tirets. */
+    /** Mode complet : æ ø å ß ł €, points de suspension, tirets. */
     full?: boolean;
     /** Afficher le bouton qui masque ou rouvre le clavier. */
     toggle?: boolean;
@@ -97,6 +98,11 @@
   <div class="row">
     {#each [...LATIN_DIRECT] as l (l)}
       <button type="button" disabled={off} onpointerdown={keepFocus} onclick={() => key(l)}>{letter(l)}</button>
+    {/each}
+  </div>
+  <div class="row">
+    {#each [...LATIN_PUNCT] as c (c)}
+      <button type="button" disabled={off} onpointerdown={keepFocus} onclick={() => write(c)}>{c}</button>
     {/each}
   </div>
   {#if full}

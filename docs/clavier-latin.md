@@ -7,7 +7,8 @@ Page web autonome : <https://fhoudebert.github.io/abbon/clavier-accents/> (un se
 Rien n'est envoyé : tout reste sur l'appareil.
 
 - Les 26 lettres en disposition AZERTY ; **⇧** met la prochaine lettre en majuscule (ß donne ẞ).
-- Touches directes : é è à ù ç œ ñ ¿ ¡ « ». Outil de copie : æ ø å ß ł € ’ … – ·.
+- Touches directes : é è à ù ç œ ñ ¿ ¡ « ». Une rangée de ponctuation courante (’ , . ? ! - : ;).
+  Outil de copie : æ ø å ß ł € … – ·.
 - **Dix accents** qui se posent sur la lettre qui précède (voyelle ou consonne) : grave `` ` ``, aigu ´,
   circonflexe ^, tréma ¨, tilde ~ (ñ, ã, õ), caron ˇ (ě, š, č), rond ˚ (å, ů), cédille ¸ (ç, ş), ogonek ˛ (ą, ę),
   macron ¯ (ā, ō, utile pour le rōmaji).

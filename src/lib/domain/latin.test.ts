@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { applyAccent, LATIN_ACCENTS, LATIN_DIRECT, LATIN_MORE, LATIN_ROWS, upperOf } from './latin';
+import { applyAccent, LATIN_ACCENTS, LATIN_DIRECT, LATIN_MORE, LATIN_PUNCT, LATIN_ROWS, upperOf } from './latin';
 
 const M = Object.fromEntries(LATIN_ACCENTS.map((a) => [a.face, a.mark])) as Record<string, string>;
 
@@ -12,6 +12,9 @@ describe('clavier latin', () => {
   it('propose dix accents et des lettres spéciales', () => {
     expect(LATIN_ACCENTS).toHaveLength(10);
     expect([...LATIN_DIRECT, ...LATIN_MORE].length).toBeGreaterThanOrEqual(20);
+  });
+  it('offre la ponctuation d’une phrase (apostrophe, ? !, virgule, point)', () => {
+    for (const c of "’,.?!") expect(LATIN_PUNCT).toContain(c);
   });
   it.each([
     ['a', '`', 'à'],

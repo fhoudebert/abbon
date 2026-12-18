@@ -3,19 +3,19 @@
 # Format des sources : docs/modules.md. Vérifier : npm run module:check ; construire : npm run module:build
 
 id: org.abbon.espagnol
-version: 0.2.0
-date: 2026-12-16
+version: 0.3.0
+date: 2026-12-18
 title:
   fr: "Espagnol : pièges des francophones"
 description:
-  fr: "Faux amis, ser ou estar, subjonctif, impératif, passé simple ou imparfait, expressions idiomatiques : les erreurs typiques des francophones, niveau A2 à B2. Version pilote : 47 questions et leurs fiches de révision."
+  fr: "Faux amis, ser ou estar, subjonctif, impératif, passé simple ou imparfait, expressions idiomatiques : les erreurs typiques des francophones, niveau A2 à B2. Version pilote : 59 questions, dont une série à écrire avec le clavier à accents (ñ, ¿ ¡, accents écrits), et leurs fiches de révision."
 level: A2-B2
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
 homepage: https://github.com/fhoudebert/Abbon
 languages: [fr]
 requires:
-  app: ">=0.2.0"
+  app: ">=1.2.5"
 defaults:
   passThreshold: 0.7
 
@@ -26,3 +26,5 @@ categories:
     name: { fr: "Grammaire et conjugaison" }
   - id: expressions
     name: { fr: "Expressions idiomatiques" }
+  - id: ecriture
+    name: { fr: "Écrire avec les accents" }

@@ -7,8 +7,10 @@
 export const LATIN_ROWS = ['azertyuiop', 'qsdfghjklm', 'wxcvbn'] as const;
 /** Lettres et signes directs, comme sur un AZERTY français : é è à ù ç œ, plus ñ, ¿ ¡ et les guillemets. */
 export const LATIN_DIRECT = 'éèàùçœñ¿¡«»';
-/** Autres lettres, symboles et ponctuation (outil de copie). */
-export const LATIN_MORE = 'æøåßł€’…–·';
+/** Ponctuation courante : apostrophe, virgule, point, ? ! tiret, deux-points, point-virgule. */
+export const LATIN_PUNCT = '’,.?!-:;';
+/** Autres lettres et symboles (outil de copie). */
+export const LATIN_MORE = 'æøåßł€…–·';
 
 /** Signes combinants : grave, aigu, circonflexe, tréma, tilde, caron, rond, cédille, ogonek, macron. */
 export const LATIN_ACCENTS = [
