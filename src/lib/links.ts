@@ -15,6 +15,7 @@ export const ATELIER_URL = 'https://fhoudebert.github.io/abbon/atelier/';
 
 /** Clavier grec en page web autonome (même code que l'écran Outils → Clavier grec). */
 export const ASIAN_KEYBOARD_URL = 'https://fhoudebert.github.io/abbon/clavier-asiatique/';
+export const ARABIC_KEYBOARD_URL = 'https://fhoudebert.github.io/abbon/clavier-arabe/';
 export const CYRILLIC_KEYBOARD_URL = 'https://fhoudebert.github.io/abbon/clavier-cyrillique/';
 export const GREEK_KEYBOARD_URL = 'https://fhoudebert.github.io/abbon/clavier-grec/';
 

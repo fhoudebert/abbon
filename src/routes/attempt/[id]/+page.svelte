@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ArabicKeyboard from '$lib/components/ArabicKeyboard.svelte';
   import CyrillicKeyboard from '$lib/components/CyrillicKeyboard.svelte';
   import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
   import { provideScript } from '$lib/rich/script-scope';
@@ -47,6 +48,7 @@
   const pinyin = $derived(question?.type === 'short' && question.expected?.keyboard === 'pinyin');
   const kana = $derived(question?.type === 'short' && question.expected?.keyboard === 'kana');
   const cyrillic = $derived(question?.type === 'short' && question.expected?.keyboard === 'cyrillic');
+  const arabic = $derived(question?.type === 'short' && question.expected?.keyboard === 'arabic');
   let typedInput = $state<HTMLInputElement | null>(null);
   const unanswered = $derived(total - session.answeredCount);
   /** Recto-verso : cartes retournées (une carte déjà notée montre son verso). */
@@ -235,7 +237,7 @@
             <span class="visually-hidden">{t('play.yourAnswer')}</span>
             <input
               type="text"
-              inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana || cyrillic)}
+              inputmode={question.type === 'numeric' ? 'decimal' : greekInputMode(greek || pinyin || kana || cyrillic || arabic)}
               lang={greek ? 'el' : cyrillic ? 'ru' : cjkLang(question.expected?.accepted?.join(' ') ?? '', script())}
               dir={dirOf(cjkLang(question.expected?.accepted?.join(' ') ?? '', script()))}
               bind:this={typedInput}
@@ -256,6 +258,7 @@
           {#if pinyin && !session.locked && !checked}<PinyinKeyboard target={typedInput} />{/if}
           {#if kana && !session.locked && !checked}{#key question.id}<KanaKeyboard target={typedInput} katakana={/\p{Script=Katakana}/u.test(question.expected?.accepted?.[0] ?? '')} />{/key}{/if}
           {#if cyrillic && !session.locked && !checked}{#key question.id}<CyrillicKeyboard target={typedInput} />{/key}{/if}
+          {#if arabic && !session.locked && !checked}{#key question.id}<ArabicKeyboard target={typedInput} />{/key}{/if}
         {/key}
       {:else}
       <div

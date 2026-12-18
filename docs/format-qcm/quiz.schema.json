@@ -318,7 +318,8 @@
                       "greek",
                       "pinyin",
                       "kana",
-                      "cyrillic"
+                      "cyrillic",
+                      "arabic"
                     ]
                   },
                   "value": {
@@ -382,7 +383,8 @@
                             "greek",
                             "pinyin",
                             "kana",
-                            "cyrillic"
+                            "cyrillic",
+                            "arabic"
                           ]
                         },
                         "options": {

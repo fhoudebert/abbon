@@ -6,6 +6,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 ## 1.2.5
 
 ### fr
+- Arabe : clavier arabe à l’écran et dans les Outils.
 - Arabe : un QCM déclare `script: ar` ; les passages arabes sont affichés de droite à gauche, « ignorer les accents » retire les voyelles brèves mais garde le hamza, les chiffres arabo-indiens sont compris.
 - Russe : clavier cyrillique à l’écran et dans les Outils ; « ignorer les accents » garde й et ё.
 - Outils : clavier chinois et japonais à copier-coller (pinyin avec tons, hiragana et katakana).
@@ -14,6 +15,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 - Chinois simplifié : les caractères sont affichés avec des formes chinoises et un peu agrandis ; clavier pinyin à l’écran (lettres, ü et tons) ; la touche Entrée ne valide plus une réponse pendant une saisie pinyin.
 
 ### en
+- Arabic: on-screen Arabic keyboard, also in Tools.
 - Arabic: a quiz declares `script: ar`; Arabic passages are shown right to left, “ignore accents” drops short vowels but keeps hamza, Arabic-Indic digits are understood.
 - Russian: on-screen Cyrillic keyboard, also in Tools; “ignore accents” keeps й and ё.
 - Tools: Chinese and Japanese keyboard to copy and paste (pinyin with tones, hiragana and katakana).

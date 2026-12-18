@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ArabicKeyboard from '$lib/components/ArabicKeyboard.svelte';
   import CyrillicKeyboard from '$lib/components/CyrillicKeyboard.svelte';
   import KanaKeyboard from '$lib/components/KanaKeyboard.svelte';
   import { useScript } from '$lib/rich/script-scope';
@@ -58,6 +59,7 @@
   const pinyinGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'pinyin' ? [i] : [])));
   const kanaGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'kana' ? [i] : [])));
   const cyrillicGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'cyrillic' ? [i] : [])));
+  const arabicGaps = $derived(gaps.flatMap((g, i) => (g.kind === 'text' && g.keyboard === 'arabic' ? [i] : [])));
   const label = (i: number) => t('play.gap', { n: i + 1, total: gaps.length });
 
   /** Champs de saisie, par trou ; le clavier grec écrit dans le dernier trou grec qui a eu le focus. */
@@ -114,6 +116,7 @@
 {#if pinyinGaps.length && !locked}<PinyinKeyboard target={inputs[active !== null && pinyinGaps.includes(active) ? active : pinyinGaps[0]] ?? null} />{/if}
 {#if kanaGaps.length && !locked}<KanaKeyboard target={inputs[active !== null && kanaGaps.includes(active) ? active : kanaGaps[0]] ?? null} />{/if}
 {#if cyrillicGaps.length && !locked}<CyrillicKeyboard target={inputs[active !== null && cyrillicGaps.includes(active) ? active : cyrillicGaps[0]] ?? null} />{/if}
+{#if arabicGaps.length && !locked}<ArabicKeyboard target={inputs[active !== null && arabicGaps.includes(active) ? active : arabicGaps[0]] ?? null} />{/if}
 
 <style>
   .cloze {

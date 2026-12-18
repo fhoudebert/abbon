@@ -25,6 +25,10 @@
     <h2><a href={to('/tools/cyrillic')}>{t('cyrillicTool.title')}</a></h2>
     <p>{t('cyrillicTool.summary')}</p>
   </li>
+  <li class="panel">
+    <h2><a href={to('/tools/arabic')}>{t('arabicTool.title')}</a></h2>
+    <p>{t('arabicTool.summary')}</p>
+  </li>
 </ul>
 
 <style>

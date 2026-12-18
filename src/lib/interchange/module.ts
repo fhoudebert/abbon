@@ -19,7 +19,7 @@ export const MODULE_FILE = 'module.json';
  * `math` (formules LaTeX, chimie et unités mhchem), `svg` (figures SVG)
  * et `pinyin-keyboard` (clavier pinyin à l'écran).
  */
-export const SUPPORTED_FEATURES: readonly string[] = ['math', 'svg', 'pinyin-keyboard', 'kana-keyboard', 'cyrillic-keyboard'];
+export const SUPPORTED_FEATURES: readonly string[] = ['math', 'svg', 'pinyin-keyboard', 'kana-keyboard', 'cyrillic-keyboard', 'arabic-keyboard'];
 
 const itemId = z.string().min(1).max(100).regex(/^[\w-]+$/, 'identifiant invalide');
 
