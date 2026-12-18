@@ -6,12 +6,14 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 ## 1.2.5
 
 ### fr
+- Russe : clavier cyrillique à l’écran et dans les Outils ; « ignorer les accents » garde й et ё.
 - Outils : clavier chinois et japonais à copier-coller (pinyin avec tons, hiragana et katakana).
 - Japonais : clavier kana à l’écran (hiragana ou katakana).
 - Chinois et japonais : un QCM déclare son écriture (`script: cn` ou `script: ja`) et les caractères prennent les formes correspondantes ; « ignorer les accents » ne confond plus les kana (が et か).
 - Chinois simplifié : les caractères sont affichés avec des formes chinoises et un peu agrandis ; clavier pinyin à l’écran (lettres, ü et tons) ; la touche Entrée ne valide plus une réponse pendant une saisie pinyin.
 
 ### en
+- Russian: on-screen Cyrillic keyboard, also in Tools; “ignore accents” keeps й and ё.
 - Tools: Chinese and Japanese keyboard to copy and paste (pinyin with tones, hiragana and katakana).
 - Japanese: on-screen kana keyboard (hiragana or katakana).
 - Chinese and Japanese: a quiz declares its script (`script: cn` or `script: ja`) and characters take the matching glyph forms; “ignore accents” no longer confuses kana (が and か).

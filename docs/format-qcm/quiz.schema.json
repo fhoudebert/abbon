@@ -317,7 +317,8 @@
                     "enum": [
                       "greek",
                       "pinyin",
-                      "kana"
+                      "kana",
+                      "cyrillic"
                     ]
                   },
                   "value": {
@@ -380,7 +381,8 @@
                           "enum": [
                             "greek",
                             "pinyin",
-                            "kana"
+                            "kana",
+                            "cyrillic"
                           ]
                         },
                         "options": {

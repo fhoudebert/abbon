@@ -17,15 +17,28 @@ export const isTyped = (q: Pick<Question, 'type'>) =>
   q.type === 'short' || q.type === 'numeric' || q.type === 'cloze' || q.type === 'expression';
 
 /**
+ * Retire les signes diacritiques, sauf ceux qui font partie de la lettre : dakuten et handakuten des kana
+ * (が ≠ か), brève de « й » et tréma de « ё » en russe (й ≠ и, ё ≠ е). L'accent tonique russe est retiré.
+ */
+function stripAccents(s: string): string {
+  return s.normalize('NFD').replace(/\p{M}/gu, (mark, at: number, all: string) => {
+    const base = all[at - 1] ?? '';
+    const keep = mark === '\u3099' || mark === '\u309A' || (mark === '\u0306' && /[иИ]/.test(base)) || (mark === '\u0308' && /[еЕ]/.test(base));
+    return keep ? mark : '';
+  });
+}
+
+/**
  * Texte ramené à une forme comparable : espaces superflus retirés, apostrophes et espaces
  * typographiques unifiés, majuscules ignorées (sauf demande contraire). Les accents comptent, sauf avec
  * `ignoreAccents` : les signes diacritiques sont alors retirés (é, è, ê → e ; ç → c ; œ reste œ ; en grec,
  * esprits, accents et iota souscrit : ὁδός → οδος). Le sigma final ς vaut σ : seule sa place les distingue ;
- * Les signes des kana (dakuten, handakuten) ne sont pas des accents : が reste différent de か.
+ * Les signes des kana (dakuten, handakuten) ne sont pas des accents : が reste différent de か. De même
+ * « й » et « ё » restent distincts de « и » et « е ».
  * de même, le bêta bouclé ϐ (éditions françaises, au milieu des mots) vaut β.
  */
 export function normalizeText(s: string, caseSensitive = false, ignoreAccents = false): string {
-  const t = (ignoreAccents ? s.normalize('NFD').replace(/(?![\u3099\u309A])\p{M}/gu, '') : s)
+  const t = (ignoreAccents ? stripAccents(s) : s)
     .normalize('NFC')
     .replace(/[‘’ʼ]/g, "'")
     .replace(/[   ]/g, ' ')
