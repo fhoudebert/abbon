@@ -87,7 +87,7 @@
 {/if}
 {#if !toggle || keyboard.open}
 <div class="kb" role="group" aria-label={t('kb.kana')}>
-  <div class="row">
+  <div class="row switch">
     <button type="button" class="wide" aria-pressed={!kata} onpointerdown={keepFocus} onclick={() => (kata = false)}>{!kata ? '● ' : ''}ひらがな</button>
     <button type="button" class="wide" aria-pressed={kata} onpointerdown={keepFocus} onclick={() => (kata = true)}>{kata ? '● ' : ''}カタカナ</button>
   </div>
@@ -118,6 +118,14 @@
 {/if}
 
 <style>
+  .row button {
+    white-space: nowrap;
+  }
+  .switch button {
+    flex: 0 1 8rem;
+    max-inline-size: 8rem;
+    font-size: 1rem;
+  }
   .grid {
     display: grid;
     grid-template-columns: repeat(10, minmax(0, 1fr));
