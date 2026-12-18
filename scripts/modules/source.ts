@@ -81,6 +81,8 @@ interface RawQuestion {
   cyrillicKeyboard?: boolean;
   /** Clavier arabe à l'écran (« · short · arabic-keyboard »). */
   arabicKeyboard?: boolean;
+  /** Clavier latin à l'écran, avec accents (« · short · latin-keyboard »). */
+  latinKeyboard?: boolean;
   /** Texte brut par langue ; `answers` : lignes « = réponse » des questions à saisie. */
   langs: Map<string, { prompt: string; choices: { correct: boolean; text: string }[]; answers: string[]; explanation: string }>;
 }
@@ -159,9 +161,9 @@ export function splitQuestions(body: string, mainLang: string): RawQuestion[] {
       for (const option of options) {
         const ok =
           (option === 'case-sensitive' && type === 'short') ||
-          ((option === 'accent-insensitive' || option === 'greek-keyboard' || option === 'pinyin-keyboard' || option === 'kana-keyboard' || option === 'cyrillic-keyboard' || option === 'arabic-keyboard') && (type === 'short' || type === 'cloze'));
+          ((option === 'accent-insensitive' || option === 'greek-keyboard' || option === 'pinyin-keyboard' || option === 'kana-keyboard' || option === 'cyrillic-keyboard' || option === 'arabic-keyboard' || option === 'latin-keyboard') && (type === 'short' || type === 'cloze'));
         if (!ok)
-          throw new Error(`${id} : option « ${option} » inconnue (options : « short · case-sensitive », « short · accent-insensitive », « cloze · accent-insensitive », « short · greek-keyboard », « cloze · greek-keyboard », « short · pinyin-keyboard », « cloze · pinyin-keyboard », « short · kana-keyboard », « cloze · kana-keyboard », « short · cyrillic-keyboard », « cloze · cyrillic-keyboard », « short · arabic-keyboard », « cloze · arabic-keyboard »)`);
+          throw new Error(`${id} : option « ${option} » inconnue (options : « short · case-sensitive », « short · accent-insensitive », « cloze · accent-insensitive », « short · greek-keyboard », « cloze · greek-keyboard », « short · pinyin-keyboard », « cloze · pinyin-keyboard », « short · kana-keyboard », « cloze · kana-keyboard », « short · cyrillic-keyboard », « cloze · cyrillic-keyboard », « short · arabic-keyboard », « cloze · arabic-keyboard », « short · latin-keyboard », « cloze · latin-keyboard »)`);
       }
       q = {
         id,
@@ -173,6 +175,7 @@ export function splitQuestions(body: string, mainLang: string): RawQuestion[] {
         kanaKeyboard: options.includes('kana-keyboard') || undefined,
         cyrillicKeyboard: options.includes('cyrillic-keyboard') || undefined,
         arabicKeyboard: options.includes('arabic-keyboard') || undefined,
+        latinKeyboard: options.includes('latin-keyboard') || undefined,
         langs: new Map(),
       };
       out.push(q);
@@ -429,7 +432,7 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
             text,
             gaps: main0.gaps.map((g) =>
               g.kind === 'text'
-                ? { ...g, ...(raw.ignoreAccents ? { ignoreAccents: true } : {}), ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}), ...(raw.pinyinKeyboard ? { keyboard: 'pinyin' as const } : {}), ...(raw.kanaKeyboard ? { keyboard: 'kana' as const } : {}), ...(raw.cyrillicKeyboard ? { keyboard: 'cyrillic' as const } : {}), ...(raw.arabicKeyboard ? { keyboard: 'arabic' as const } : {}) }
+                ? { ...g, ...(raw.ignoreAccents ? { ignoreAccents: true } : {}), ...(raw.greekKeyboard ? { keyboard: 'greek' as const } : {}), ...(raw.pinyinKeyboard ? { keyboard: 'pinyin' as const } : {}), ...(raw.kanaKeyboard ? { keyboard: 'kana' as const } : {}), ...(raw.cyrillicKeyboard ? { keyboard: 'cyrillic' as const } : {}), ...(raw.arabicKeyboard ? { keyboard: 'arabic' as const } : {}), ...(raw.latinKeyboard ? { keyboard: 'latin' as const } : {}) }
                 : g,
             ),
           };
@@ -437,6 +440,7 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
           if (raw.kanaKeyboard) features.add('kana-keyboard');
           if (raw.cyrillicKeyboard) features.add('cyrillic-keyboard');
           if (raw.arabicKeyboard) features.add('arabic-keyboard');
+          if (raw.latinKeyboard) features.add('latin-keyboard');
           if (raw.greekKeyboard && !raw.ignoreAccents && main0.gaps.some((g) => g.kind === 'text' && g.accepted.some(hasDiacritics)))
             err(f.path, 'clavier grec : il n\'a ni esprits ni accents ; ajouter « accent-insensitive », ou attendre une réponse sans accents', ref);
         } else if (typed) {
@@ -453,11 +457,13 @@ export function compileModule(files: readonly SourceFile[], assets: readonly Ass
               ...(raw.kanaKeyboard ? { keyboard: 'kana' as const } : {}),
               ...(raw.cyrillicKeyboard ? { keyboard: 'cyrillic' as const } : {}),
               ...(raw.arabicKeyboard ? { keyboard: 'arabic' as const } : {}),
+              ...(raw.latinKeyboard ? { keyboard: 'latin' as const } : {}),
             };
             if (raw.pinyinKeyboard) features.add('pinyin-keyboard');
             if (raw.kanaKeyboard) features.add('kana-keyboard');
             if (raw.cyrillicKeyboard) features.add('cyrillic-keyboard');
             if (raw.arabicKeyboard) features.add('arabic-keyboard');
+            if (raw.latinKeyboard) features.add('latin-keyboard');
             if (raw.greekKeyboard && !raw.ignoreAccents && all.some(hasDiacritics))
               err(f.path, 'clavier grec : il n\'a ni esprits ni accents ; ajouter « accent-insensitive », ou attendre une réponse sans accents', ref);
           } else if (type === 'expression') {

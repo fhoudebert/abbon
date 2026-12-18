@@ -219,7 +219,7 @@ What is the past simple of *to go*?
   outils et de l'éditeur a une touche ϐ ; celui des élèves s'en tient à β). `· short · pinyin-keyboard` (ou `· cloze · pinyin-keyboard`)
   affiche un clavier pinyin (lettres, ü, touches de ton posées après la syllabe) ; le module exige alors la fonction
   `pinyin-keyboard` de l'application. De même,
-  `kana-keyboard` affiche un clavier hiragana / katakana, `cyrillic-keyboard` un clavier cyrillique (russe) et `arabic-keyboard` un clavier arabe. Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
+  `kana-keyboard` affiche un clavier hiragana / katakana, `cyrillic-keyboard` un clavier cyrillique (russe) `arabic-keyboard` un clavier arabe et `latin-keyboard` un clavier AZERTY avec accents (français, espagnol…). Les options se cumulent. Une réponse numérique s'écrit `= valeur`, `= valeur ± écart`, avec une unité facultative
   à la fin.
 - **Textes à trous** : `· cloze`, avec le texte sur une ou plusieurs lignes `=` et les trous entre accolades :
 

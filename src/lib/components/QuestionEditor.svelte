@@ -210,6 +210,14 @@
           />
           {t('qe.arabicKeyboard')}
         </label>
+        <label class="check">
+          <input
+            type="checkbox"
+            checked={expected.keyboard === 'latin'}
+            onchange={(e) => patchExpected({ keyboard: e.currentTarget.checked ? 'latin' : undefined })}
+          />
+          {t('qe.latinKeyboard')}
+        </label>
       </div>
       {@render greekKeyboardField()}
     </div>
@@ -246,6 +254,7 @@
               <label class="check"><input type="checkbox" checked={g.keyboard === 'kana'} onchange={(e) => patchGap(i, { keyboard: e.currentTarget.checked ? 'kana' : undefined })} /> {t('qe.kanaKeyboard')}</label>
               <label class="check"><input type="checkbox" checked={g.keyboard === 'cyrillic'} onchange={(e) => patchGap(i, { keyboard: e.currentTarget.checked ? 'cyrillic' : undefined })} /> {t('qe.cyrillicKeyboard')}</label>
               <label class="check"><input type="checkbox" checked={g.keyboard === 'arabic'} onchange={(e) => patchGap(i, { keyboard: e.currentTarget.checked ? 'arabic' : undefined })} /> {t('qe.arabicKeyboard')}</label>
+              <label class="check"><input type="checkbox" checked={g.keyboard === 'latin'} onchange={(e) => patchGap(i, { keyboard: e.currentTarget.checked ? 'latin' : undefined })} /> {t('qe.latinKeyboard')}</label>
             {/if}
             <button type="button" class="ghost danger" aria-label={t('qe.gapDelete', { n: i + 1 })} title={t('qe.gapDelete', { n: i + 1 })} onclick={() => removeGap(i)}>✕</button>
           </li>
