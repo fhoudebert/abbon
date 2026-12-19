@@ -79,6 +79,15 @@ const SYSTEM_NOTES: Record<string, string> = {
     </details>`,
 };
 
+/** Prérequis et réglages du système d'un questionnaire, chacun sur sa ligne (rien s'il n'y en a pas). */
+function prerequisites(f: Pick<QcmInfo, 'id' | 'minApp'>): string {
+  const lines = [
+    f.minApp ? `<p><strong>Prérequis : Abbon ${esc(f.minApp)} ou plus récent.</strong></p>` : '',
+    SYSTEM_NOTES[f.id] ?? '',
+  ].filter(Boolean);
+  return lines.map((l) => `\n    ${l}`).join('');
+}
+
 /** Lit les informations d'un fichier .qcm (module ou simple export de QCM). */
 export function readQcm(bytes: Uint8Array, file: string): QcmInfo {
   const z = unzipSync(bytes);
@@ -171,8 +180,7 @@ export function indexPage(opts: { title: string; trail: string[]; dirs: DirEntry
   <div class="info">
     <h2>${esc(f.title)}</h2>
     ${f.description ? `<p>${esc(f.description)}</p>` : ''}
-    <p class="muted">${meta.join(' · ')}</p>
-    ${f.minApp ? `<p><strong>Prérequis : Abbon ${esc(f.minApp)} ou plus récent.</strong></p>` : ''}${SYSTEM_NOTES[f.id] ?? ''}
+    <p class="muted">${meta.join(' · ')}</p>${prerequisites(f)}
   </div>
   <div class="actions">
     <a class="get" href="${encodeURIComponent(f.file)}" download>Télécharger <span class="muted-on-button">${size(f.bytes)}</span></a>
