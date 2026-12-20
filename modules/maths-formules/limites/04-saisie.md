@@ -1,7 +1,7 @@
 ---
 id: limites-04
 title: { fr: "Limites usuelles : écrire le résultat" }
-description: { fr: "Taper la valeur de chaque limite en $0$ (fraction ou décimal)" }
+description: { fr: "Taper la valeur de chaque limite en 0 (fraction ou décimal)" }
 level: approfondissement
 tags: [maths, bac, formules, analyse]
 ---

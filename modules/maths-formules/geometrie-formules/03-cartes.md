@@ -7,6 +7,8 @@ tags: [maths, bac, formules, géométrie]
 ---
 
 ## c-distance · flashcard
+![Repère orthonormé avec deux points A et B et le triangle rectangle formé par les écarts d'abscisses et d'ordonnées](figures/repere-distance.svg)
+
 Distance $AB$ dans un repère orthonormé ?
 
 > $AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$
@@ -22,6 +24,8 @@ Aire d'un rectangle ?
 > $A = L \times l$
 
 ## c-triangle · flashcard
+![Triangle avec sa base b et sa hauteur h tracée en pointillés](figures/triangle-hauteur.svg)
+
 Aire d'un triangle ?
 
 > $A = \dfrac{b \times h}{2}$
@@ -37,11 +41,15 @@ Volume d'un cube ?
 > $V = a^3$
 
 ## c-pave · flashcard
+![Pavé droit de longueur L, de largeur l et de hauteur h](figures/pave.svg)
+
 Volume d'un pavé droit ?
 
 > $V = L \times l \times h$
 
 ## c-cylindre · flashcard
+![Cylindre de rayon r et de hauteur h](figures/cylindre.svg)
+
 Volume d'un cylindre ?
 
 > $V = \pi r^2 h$

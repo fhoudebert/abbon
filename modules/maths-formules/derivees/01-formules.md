@@ -1,7 +1,7 @@
 ---
 id: derivees-01
 title: { fr: "Dérivation : reconnaître la formule" }
-description: { fr: "Inverse, quotient, racine, logarithme, exponentielle, puissance, sinus et cosinus de $u$" }
+description: { fr: "Inverse, quotient, racine, logarithme, exponentielle, puissance, sinus et cosinus de u" }
 level: bases
 tags: [maths, bac, formules, analyse]
 ---

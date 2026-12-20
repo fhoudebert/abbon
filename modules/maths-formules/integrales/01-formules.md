@@ -1,7 +1,7 @@
 ---
 id: integrales-01
 title: { fr: "Primitives et intégrales : reconnaître la formule" }
-description: { fr: "Primitives de $x^n$, de $e^x$ et de $\\dfrac{1}{x}$, rôle de la constante, calcul d'intégrales" }
+description: { fr: "Primitives de xⁿ, de eˣ et de 1/x, rôle de la constante, calcul d'intégrales" }
 level: bases
 tags: [maths, bac, formules, analyse]
 ---

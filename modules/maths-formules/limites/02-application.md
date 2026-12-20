@@ -1,7 +1,7 @@
 ---
 id: limites-02
 title: { fr: "Limites en 0 : appliquer les formules" }
-description: { fr: "Calculer des limites avec $\\cos(kx)$, $e^{kx}$ et des coefficients, sans refaire la démonstration" }
+description: { fr: "Calculer des limites avec cos(kx), e^(kx) et des coefficients, sans refaire la démonstration" }
 level: approfondissement
 tags: [maths, bac, formules, analyse]
 ---

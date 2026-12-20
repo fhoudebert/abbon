@@ -1,7 +1,7 @@
 ---
 id: complexes-04
 title: { fr: "Nombres complexes : écrire la formule" }
-description: { fr: "Taper modules et arguments à partir de $r_1, \theta_1, r_2, \theta_2$ (forme trigonométrique)" }
+description: { fr: "Taper modules et arguments à partir de r₁, θ₁, r₂, θ₂ (forme trigonométrique)" }
 level: approfondissement
 tags: [maths, bac, formules, complexes]
 ---

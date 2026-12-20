@@ -1,7 +1,7 @@
 ---
 id: suites-04
 title: { fr: "Sommes de termes : écrire la formule" }
-description: { fr: "Taper chaque formule, avec les termes $u_1$, $u_n$ et les lettres $n$, $q$, $r$, $p$" }
+description: { fr: "Taper chaque formule, avec les termes u₁, uₙ et les lettres n, q, r, p" }
 level: approfondissement
 tags: [maths, bac, formules, suites]
 ---

@@ -1,7 +1,7 @@
 ---
 id: integrales-02
 title: { fr: "Primitives : appliquer les formules" }
-description: { fr: "Écrire les primitives de sommes, de puissances, de $e^x$ et de $\\dfrac{1}{x}$ (terminer par $+ C$)" }
+description: { fr: "Écrire les primitives de sommes, de puissances, de eˣ et de 1/x (terminer par + C)" }
 level: approfondissement
 tags: [maths, bac, formules, analyse]
 ---

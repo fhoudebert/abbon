@@ -1,7 +1,7 @@
 ---
 id: integrales-04
 title: { fr: "Primitives : écrire la formule" }
-description: { fr: "Taper les primitives usuelles, avec la constante $C$" }
+description: { fr: "Taper les primitives usuelles, avec la constante C" }
 level: approfondissement
 tags: [maths, bac, formules, analyse]
 ---

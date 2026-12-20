@@ -1,7 +1,7 @@
 ---
 id: limites-01
 title: { fr: "Limites en 0 : reconnaître la formule" }
-description: { fr: "$\\dfrac{1 - \\cos x}{x^2}$ et $\\dfrac{e^x - 1 - x}{x^2}$ en $0$, équivalents de $\\cos x$ et de $e^x$" }
+description: { fr: "(1 − cos x)/x² et (eˣ − 1 − x)/x² en 0, équivalents de cos x et de eˣ" }
 level: bases
 tags: [maths, bac, formules, analyse]
 ---

@@ -1,7 +1,7 @@
 ---
 id: identites-01
 title: { fr: "Identités remarquables : reconnaître la formule" }
-description: { fr: "Carrés, différence de deux carrés, cubes, coefficients $1\\,3\\,3\\,1$, factorisation de $a^3 \\pm b^3$" }
+description: { fr: "Carrés, différence de deux carrés, cubes, coefficients 1 3 3 1, factorisation de a³ ± b³" }
 level: bases
 tags: [maths, bac, formules, algèbre]
 ---

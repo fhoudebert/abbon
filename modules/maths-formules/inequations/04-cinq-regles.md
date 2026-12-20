@@ -1,7 +1,7 @@
 ---
 id: inequations-04
 title: { fr: "Inégalités et valeur absolue : les cinq règles du cours" }
-description: { fr: "Coefficient négatif, $|x| = a$, $|x| < a$, $|x| > a$ et $|ax + b| = c$" }
+description: { fr: "Coefficient négatif, |x| = a, |x| < a, |x| > a et |ax + b| = c" }
 level: bases
 tags: [maths, bac, formules, algèbre]
 ---

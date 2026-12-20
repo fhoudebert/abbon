@@ -1,7 +1,7 @@
 ---
 id: polynomes-04
 title: { fr: "Racines d'un polynôme : écrire la formule" }
-description: { fr: "Taper chaque formule du trinôme $ax^2 + bx + c$ en fonction de $a$, $b$, $c$" }
+description: { fr: "Taper chaque formule du trinôme ax² + bx + c en fonction de a, b, c" }
 level: approfondissement
 tags: [maths, bac, formules, algèbre]
 ---
