@@ -6,6 +6,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 ## 1.2.5
 
 ### fr
+- Maths : module « Formules à connaître par cœur » (dérivation, primitives et intégrales, identités remarquables, inégalités et valeur absolue) : pour chaque thème, un QCM pour reconnaître la formule, un QCM pour l'appliquer (formule saisie à l'écran), des cartes recto-verso et une fiche.
 - Arabe : clavier arabe à l’écran et dans les Outils.
 - Espagnol et French for English speakers : une série à saisir avec le clavier à accents (ñ, ¿ ¡, é, è, ç, œ…).
 - Clavier latin avec accents (français, espagnol, allemand, polonais…), dans les QCM et dans les Outils.
@@ -18,6 +19,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 - Chinois simplifié : les caractères sont affichés avec des formes chinoises et un peu agrandis ; clavier pinyin à l’écran (lettres, ü et tons) ; la touche Entrée ne valide plus une réponse pendant une saisie pinyin.
 
 ### en
+- Maths: “Formulas to know by heart” module (differentiation, antiderivatives and integrals, algebraic identities, inequalities and absolute value): for each topic, a quiz to recognise the formula, a quiz to apply it (typed formula), flashcards and a revision sheet.
 - Spanish and French for English speakers: a typing series using the accent keyboard (ñ, ¿ ¡, é, è, ç, œ…).
 - Latin keyboard with accents (French, Spanish, German, Polish…), in quizzes and in Tools.
 - Arabic: on-screen Arabic keyboard, also in Tools.

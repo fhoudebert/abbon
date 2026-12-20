@@ -6,7 +6,7 @@
   "fr/langues": ["anglais-grammaire", "arabe", "anglais-verbes", "chinois", "espagnol", "etymologie", "grec-ancien", "japonais", "latin", "russe"],
   "fr/nature": ["nature-animaux", "nature-arbres", "nature-geologie", "nature-invasives", "nature-mer"],
   "fr/philosophie": ["philosophie"],
-  "fr/sciences": ["corps-humain", "energie-nucleaire", "enseignement-scientifique", "maths-expertes", "maths-specialite", "physique-chimie", "svt"],
+  "fr/sciences": ["corps-humain", "energie-nucleaire", "enseignement-scientifique", "maths-expertes", "maths-formules", "maths-specialite", "physique-chimie", "svt"],
   "fr/technologie": ["fablab", "informatique", "linux", "pepites", "sciences-ingenieur"],
   "en/demo": ["showcase"],
   "en/languages": ["french-traps", "word-stories"]
