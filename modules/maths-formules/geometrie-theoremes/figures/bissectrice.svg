@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="170" viewBox="0 0 220 170" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="sans-serif" font-size="13">
+<polygon points="100,12 20,142 190,142"/>
+<line x1="100" y1="12" x2="103.5" y2="142"/>
+<path d="M83.2 39.3 A32 32 0 0 0 100.9 44.0"/><path d="M100.9 44.0 A32 32 0 0 0 118.2 38.3"/>
+<text x="100" y="9" text-anchor="middle" fill="currentColor" stroke="none">A</text><text x="10" y="156" text-anchor="middle" fill="currentColor" stroke="none">B</text><text x="200" y="156" text-anchor="middle" fill="currentColor" stroke="none">C</text><text x="103.503677229434" y="158" text-anchor="middle" fill="currentColor" stroke="none">D</text>
+</svg>

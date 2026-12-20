@@ -55,3 +55,13 @@ $|x - a| \leq r$ ?
 $|xy|$ et $|x + y|$ ?
 
 > $|xy| = |x|\,|y|$ ; inégalité triangulaire : $|x + y| \leq |x| + |y|$.
+
+## c-coef-negatif · flashcard
+$ax \leq b$ avec $a < 0$ ?
+
+> $x \geq \dfrac{b}{a}$ : on divise par un nombre négatif, le sens est renversé.
+
+## c-equation-affine · flashcard
+$|ax + b| = c$ avec $c \geq 0$ ?
+
+> $ax + b = c$ ou $ax + b = -c$

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="170" viewBox="0 0 240 170" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="sans-serif" font-size="13">
+<polygon points="20,60 140,60 140,150 20,150"/>
+<polyline points="20,60 60,24 180,24 180,114 140,150"/>
+<line x1="140" y1="60" x2="180" y2="24"/>
+<line x1="60" y1="24" x2="60" y2="114" stroke-dasharray="4 4"/><line x1="60" y1="114" x2="20" y2="150" stroke-dasharray="4 4"/><line x1="60" y1="114" x2="180" y2="114" stroke-dasharray="4 4"/>
+<text x="80" y="166" text-anchor="middle" fill="currentColor" stroke="none">L</text><text x="168" y="142" text-anchor="start" fill="currentColor" stroke="none">l</text><text x="10" y="108" text-anchor="end" fill="currentColor" stroke="none">h</text>
+</svg>
