@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="232" viewBox="0 0 350 232" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="sans-serif" font-size="13">
+<line x1="26" y1="120.0" x2="89" y2="70.0"/>
+<text x="57.5" y="89.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="26" y1="120.0" x2="89" y2="170.0"/>
+<text x="57.5" y="159.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<line x1="101" y1="70.0" x2="164" y2="45.0"/>
+<text x="132.5" y="51.5" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="101" y1="70.0" x2="164" y2="95.0"/>
+<text x="132.5" y="96.5" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<line x1="101" y1="170.0" x2="164" y2="145.0"/>
+<text x="132.5" y="151.5" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="101" y1="170.0" x2="164" y2="195.0"/>
+<text x="132.5" y="196.5" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<line x1="176" y1="45.0" x2="239" y2="32.5"/>
+<text x="207.5" y="32.8" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="176" y1="45.0" x2="239" y2="57.5"/>
+<text x="207.5" y="65.2" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<line x1="176" y1="95.0" x2="239" y2="82.5"/>
+<text x="207.5" y="82.8" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="176" y1="95.0" x2="239" y2="107.5"/>
+<text x="207.5" y="115.2" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<line x1="176" y1="145.0" x2="239" y2="132.5"/>
+<text x="207.5" y="132.8" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="176" y1="145.0" x2="239" y2="157.5"/>
+<text x="207.5" y="165.2" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<line x1="176" y1="195.0" x2="239" y2="182.5"/>
+<text x="207.5" y="182.8" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">S</text>
+<line x1="176" y1="195.0" x2="239" y2="207.5"/>
+<text x="207.5" y="215.2" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">E</text>
+<text x="249.0" y="36.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">SSS : k = 3</text>
+<text x="249.0" y="61.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">SSE : k = 2</text>
+<rect x="245" y="48.5" width="86" height="18" rx="3"/>
+<text x="249.0" y="86.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">SES : k = 2</text>
+<rect x="245" y="73.5" width="86" height="18" rx="3"/>
+<text x="249.0" y="111.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">SEE : k = 1</text>
+<text x="249.0" y="136.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">ESS : k = 2</text>
+<rect x="245" y="123.5" width="86" height="18" rx="3"/>
+<text x="249.0" y="161.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">ESE : k = 1</text>
+<text x="249.0" y="186.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">EES : k = 1</text>
+<text x="249.0" y="211.5" text-anchor="start" fill="currentColor" stroke="none" font-size="11">EEE : k = 0</text>
+</svg>

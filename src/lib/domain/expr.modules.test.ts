@@ -53,6 +53,14 @@ const cases: [string, boolean, string[], string[]][] = [
   ['\\frac{ad - bc}{(cx + d)^2}', false, ['\\frac{ad-bc}{(cx+d)^2}', '\\frac{da-bc}{(d+cx)^2}'], ['\\frac{ad+bc}{(cx+d)^2}', '\\frac{bc-ad}{(cx+d)^2}', '\\frac{a}{c}']],
   ['\\frac{r_1}{r_2}', false, ['r_1/r_2', '\\frac{r_1}{r_2}'], ['r_1r_2', '\\frac{r_2}{r_1}']],
   ['\\theta_1 - \\theta_2', false, ['-\\theta_2+\\theta_1'], ['\\theta_1+\\theta_2', '\\theta_2-\\theta_1', '\\frac{\\theta_1}{\\theta_2}']],
+  // Maths : trigonométrie et loi binomiale (module maths-formules)
+  ['\\sin a\\sin b', false, ['\\sin b\\sin a', '\\sin(a)\\sin(b)'], ['\\cos a\\cos b', '\\sin a\\cos b', '-\\sin a\\sin b']],
+  ['2\\cos^2 a - 1', false, ['\\cos^2 a-\\sin^2 a', '1-2\\sin^2 a'], ['2\\cos^2 a+1', '\\cos^2 a+\\sin^2 a', '2\\cos a-1']],
+  ['am + b', false, ['ma+b', 'b+am'], ['a^2m+b', 'a(m+b)', 'am']],
+  ['a^2 v', false, ['va^2', 'a\\cdot a\\cdot v'], ['av+b', 'av', 'a^2v+b']],
+  ['t - m^2', false, ['-m^2+t', 't-m\\cdot m'], ['t+m^2', 'm^2-t', 't-m']],
+  ['np(1 - p)', false, ['n(p-p^2)', 'pn(1-p)'], ['np', 'n(1-p)', 'np(1+p)']],
+  ['1 - (1 - p)^n', false, ['-(1-p)^n+1'], ['(1-p)^n', '1-p^n', '1+(1-p)^n']],
   // Abbon showcase (English)
   ['3x^2 - 2', false, ['-2+3x^2', "f'(x)=3x^2-2", '3\\cdot x^2-2'], ['3x^2', 'x^2-2', '3x-2']],
   ['x^2 + 2x + 1', false, ['(x+1)^2', '1+2x+x^2'], ['x^2+1', 'x^2+x+1']],

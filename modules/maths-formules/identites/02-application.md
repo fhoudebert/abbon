@@ -7,37 +7,37 @@ tags: [maths, bac, formules, algèbre]
 ---
 
 ## developper-1 · expression
-Développez $(x + 3)^2$.
+Complétez le développement : $(x + 3)^2 = x^2 + \dots + 9$. Écrivez le terme manquant.
 
-= $x^2 + 6x + 9$
+= $6x$
 
 > $a = x$, $b = 3$ : $a^2 + 2ab + b^2 = x^2 + 6x + 9$.
 
 ## developper-2 · expression
-Développez $(2x - 1)^2$.
+Complétez le développement : $(2x - 1)^2 = 4x^2 \dots + 1$. Écrivez le terme manquant, avec son signe.
 
-= $4x^2 - 4x + 1$
+= $-4x$
 
 > $a = 2x$, $b = 1$ : $(2x)^2 - 2 \times 2x \times 1 + 1 = 4x^2 - 4x + 1$. N'oubliez pas de mettre le $2$ au carré : $(2x)^2 = 4x^2$.
 
 ## developper-3 · expression
-Développez $(x - 4)(x + 4)$.
+Complétez le développement : $(x - 4)(x + 4) = \dots - 16$. Écrivez le terme manquant.
 
-= $x^2 - 16$
+= $x^2$
 
 > Différence de deux carrés : $x^2 - 4^2 = x^2 - 16$.
 
 ## developper-cube-1 · expression
-Développez $(x + 2)^3$.
+Complétez le développement : $(x + 2)^3 = x^3 + 6x^2 + \dots + 8$. Écrivez le terme manquant.
 
-= $x^3 + 6x^2 + 12x + 8$
+= $12x$
 
 > $a = x$, $b = 2$ : $x^3 + 3x^2 \times 2 + 3x \times 2^2 + 2^3 = x^3 + 6x^2 + 12x + 8$.
 
 ## developper-cube-2 · expression
-Développez $(2x - 1)^3$.
+Complétez le développement : $(2x - 1)^3 = 8x^3 - 12x^2 + \dots - 1$. Écrivez le terme manquant.
 
-= $8x^3 - 12x^2 + 6x - 1$
+= $6x$
 
 > $a = 2x$, $b = 1$ : $(2x)^3 - 3(2x)^2 \times 1 + 3(2x) \times 1^2 - 1^3 = 8x^3 - 12x^2 + 6x - 1$.
 

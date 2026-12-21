@@ -6,7 +6,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 ## 1.2.5
 
 ### fr
-- Maths : module « Formules à connaître par cœur » (dérivation, primitives et intégrales, limites en 0, sommes de suites, identités remarquables, inégalités et valeur absolue, racines d'un polynôme, nombres complexes, probabilités conditionnelles, binôme de Newton, distances-aires-volumes, théorèmes de géométrie avec schémas) : pour chaque thème, un QCM pour reconnaître la formule, un QCM pour l'appliquer, des cartes recto-verso, une fiche et, quand la formule est courte, un QCM où l'élève l'écrit dans le champ formule (clavier mathématique à l'écran).
+- Maths : module « Formules à connaître par cœur » (dérivation, primitives et intégrales, limites en 0, sommes de suites, identités remarquables, inégalités et valeur absolue, racines d'un polynôme, nombres complexes, probabilités conditionnelles, binôme de Newton, variables aléatoires et loi binomiale, trigonométrie, distances-aires-volumes, théorèmes de géométrie avec schémas) : pour chaque thème, un QCM pour reconnaître la formule, un QCM pour l'appliquer, des cartes recto-verso, une fiche et, quand la formule est courte, un QCM où l'élève l'écrit dans le champ formule (clavier mathématique à l'écran).
 - Arabe : clavier arabe à l’écran et dans les Outils.
 - Espagnol et French for English speakers : une série à saisir avec le clavier à accents (ñ, ¿ ¡, é, è, ç, œ…).
 - Clavier latin avec accents (français, espagnol, allemand, polonais…), dans les QCM et dans les Outils.
@@ -19,7 +19,7 @@ Leur contenu est repris tel quel dans les notes de version (page de télécharge
 - Chinois simplifié : les caractères sont affichés avec des formes chinoises et un peu agrandis ; clavier pinyin à l’écran (lettres, ü et tons) ; la touche Entrée ne valide plus une réponse pendant une saisie pinyin.
 
 ### en
-- Maths: “Formulas to know by heart” module (differentiation, antiderivatives and integrals, limits at 0, sums of sequences, algebraic identities, inequalities and absolute value, polynomial roots, complex numbers, conditional probability, binomial theorem, distances-areas-volumes, geometry theorems with diagrams): for each topic, a quiz to recognise the formula, a quiz to apply it, flashcards, a revision sheet and, when the formula is short, a quiz where the student types it in the formula field (on-screen math keyboard).
+- Maths: “Formulas to know by heart” module (differentiation, antiderivatives and integrals, limits at 0, sums of sequences, algebraic identities, inequalities and absolute value, polynomial roots, complex numbers, conditional probability, binomial theorem, random variables and binomial distribution, trigonometry, distances-areas-volumes, geometry theorems with diagrams): for each topic, a quiz to recognise the formula, a quiz to apply it, flashcards, a revision sheet and, when the formula is short, a quiz where the student types it in the formula field (on-screen math keyboard).
 - Spanish and French for English speakers: a typing series using the accent keyboard (ñ, ¿ ¡, é, è, ç, œ…).
 - Latin keyboard with accents (French, Spanish, German, Polish…), in quizzes and in Tools.
 - Arabic: on-screen Arabic keyboard, also in Tools.

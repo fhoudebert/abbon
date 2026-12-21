@@ -3,12 +3,12 @@
 # Rubriques prévues ensuite : probabilités, trigonométrie, logarithme et exponentielle…
 
 id: org.abbon.maths-formules
-version: 0.3.1
+version: 0.4.0
 date: 2026-12-20
 title:
   fr: "Maths : les formules à connaître par cœur"
 description:
-  fr: "Révisions du bac : dérivation, primitives et intégrales, limites en 0, sommes de suites ; identités remarquables, inégalités et valeur absolue, racines d'un polynôme, nombres complexes (forme trigonométrique, Euler) ; probabilités conditionnelles et binôme de Newton ; distances, aires, volumes et théorèmes de géométrie (avec schémas). Pour chaque thème : reconnaître la formule, l'appliquer, la retenir avec des cartes recto-verso, l'écrire dans un champ formule, et une fiche."
+  fr: "Révisions du bac : dérivation, primitives et intégrales, limites en 0, sommes de suites ; identités remarquables, inégalités et valeur absolue, racines d'un polynôme, nombres complexes (forme trigonométrique, Euler) ; probabilités conditionnelles, binôme de Newton, variables aléatoires et loi binomiale ; trigonométrie (cercle, valeurs remarquables) ; distances, aires, volumes et théorèmes de géométrie (avec schémas). Pour chaque thème : reconnaître la formule, l'appliquer, la retenir avec des cartes recto-verso, l'écrire dans un champ formule, et une fiche."
 level: terminale
 license: CC-BY-NC-SA-4.0
 authors: [Abbon]
@@ -63,3 +63,8 @@ categories:
   - id: binome
     parent: probabilites
     name: { fr: "Binôme de Newton" }
+  - id: loi-binomiale
+    parent: probabilites
+    name: { fr: "Variables aléatoires et loi binomiale" }
+  - id: trigonometrie
+    name: { fr: "Trigonométrie" }

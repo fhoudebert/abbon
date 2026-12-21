@@ -7,23 +7,23 @@ tags: [maths, bac, formules, dénombrement]
 ---
 
 ## developper-1 · expression
-Développez $(x + 1)^4$.
+Complétez : $(x + 1)^4 = x^4 + 4x^3 + \dots + 4x + 1$. Écrivez le terme manquant.
 
-= $x^4 + 4x^3 + 6x^2 + 4x + 1$
+= $6x^2$
 
 > Ligne $1, 4, 6, 4, 1$ du triangle de Pascal, avec $1^k = 1$.
 
 ## developper-2 · expression
-Développez $(x - 1)^5$.
+Complétez : $(x - 1)^5 = x^5 - 5x^4 + 10x^3 \dots + 5x - 1$. Écrivez le terme manquant, avec son signe.
 
-= $x^5 - 5x^4 + 10x^3 - 10x^2 + 5x - 1$
+= $-10x^2$
 
 > Ligne $1, 5, 10, 10, 5, 1$ avec les signes qui alternent : $(-1)^k$.
 
 ## developper-3 · expression
-Développez $(2x + 1)^4$.
+Complétez : $(2x + 1)^4 = 16x^4 + 32x^3 + \dots + 8x + 1$. Écrivez le terme manquant.
 
-= $16x^4 + 32x^3 + 24x^2 + 8x + 1$
+= $24x^2$
 
 > $\dbinom{4}{k}(2x)^{4-k} \times 1^k$ : $1 \times 16x^4$, $4 \times 8x^3 = 32x^3$, $6 \times 4x^2 = 24x^2$, $4 \times 2x = 8x$, $1$. N'oubliez pas de mettre $2$ aussi à la puissance.
 
